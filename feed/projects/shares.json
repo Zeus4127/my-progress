@@ -3,11 +3,11 @@
  "name": "Shares/Crypto",
  "about": "Trades site + SVL app",
  "stage": "build",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "goal": "New look at 90/100 from both checkers",
  "time_to_goal": "3 to 5 days of build",
- "next_step": "The fix for the 4 failing code checks (paths, config, glossary, manual) is ready and tested on the Lenovo; it goes up after \"yes push\", then the nightly update runs again. Check tomorrow evening that the rebuild kept the new look.",
- "needs_zac": "\"yes push\" for the code-check fix.",
+ "next_step": "Running by itself on the Lenovo: site published 00:52 with the new look, apps v1.9.5 and SVL 3.5 downloadable, Keeper on the newest code (all 71 test sets pass). Check this evening that the rebuild kept the new look.",
+ "needs_zac": "A new Claude API key: the saved one is refused (error 401), so the AI watches score nothing. Also: the 7 Dec rounds sealed on the Dell are missing from the Lenovo ledgers (not graded).",
  "picture": "share-crypto-trades",
  "live_link": "zeus4127.github.io/share-crypto-trades",
  "items": [
@@ -91,6 +91,10 @@
  ],
  "report": [
   {
+   "date": "2026-12-10",
+   "text": "PRs 368 and 369 merged; the Keeper took the update at 21:32 with all 71 test sets passing and restarted the live terminal. Health check: site, pages and app downloads all work, data current to the 9 Dec close. Faults: Claude API key refused (401); 7 Dec rounds not in the ledgers."
+  },
+  {
    "date": "2026-12-09",
    "text": "New look restored live (commit 50cedb5) and kept by the 20:57 rebuild. Local terminal shows it too and no longer opens a browser by itself (PR 368 merged). Fix for 4 failing code checks ready, waiting on yes push."
   },
@@ -133,5 +137,5 @@
   "Judge each picking way on its whole record, not the last 4 weeks: short trials did no better than luck."
  ],
  "account": "Ryan",
- "updated_time": "2026-12-09 21:20 AEDT"
+ "updated_time": "2026-12-10 01:10 AEDT"
 }
