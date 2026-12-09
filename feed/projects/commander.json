@@ -6,7 +6,7 @@
  "updated": "2026-12-09",
  "goal": "Website working at 90/100 or more on the strict checker, without zac",
  "time_to_goal": "2 days of build",
- "next_step": "Finish PR 34 (cut/add polish) and the sharper cards and backgrounds job, re-check to 90, then merge.",
+ "next_step": "Finish the sharper cards and Magic backgrounds job, re-check to 90, then merge.",
  "needs_zac": "Say OK to merge PR 32 (cards you love links).",
  "picture": "",
  "live_link": "mtg-commander-deckbuilder-steel.vercel.app",
@@ -20,7 +20,7 @@
    "score_kind": "chk",
    "stage": "build",
    "score_words": "lowest recent: strict \"Score: 90/100. SHOW ZAC\" (9 Dec, PR 31 foil polish). PR 34 cut/add polish now strict 94 \"SHOW ZAC\".",
-   "state": "Website is live and updates itself from GitHub. 2 jobs in build, 1 waiting for zac.",
+   "state": "Website is live and updates itself from GitHub. 1 job in build, 1 waiting for zac.",
    "live_link": "mtg-commander-deckbuilder-steel.vercel.app"
   }
  ],
@@ -75,6 +75,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-09",
+   "text": "5:15 pm: zac said merge, and PR 34 cut/add polish (strict 94) is live (sw v42) with no page errors. The cut/add job is finished; 3 small polish items are saved for later."
+  },
   {
    "date": "2026-12-09",
    "text": "5:00 pm: PR 34 cut/add polish passed: strict 94 (SHOW ZAC), up from 89. Arena of Glory now says it needs a Mountain and the top line is shorter. 572 tests pass; it merges once the online checks are green."
