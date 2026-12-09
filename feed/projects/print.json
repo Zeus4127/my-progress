@@ -6,7 +6,7 @@
  "updated": "2026-12-09",
  "goal": "Website to Level 3, then 90/100 from both checkers",
  "time_to_goal": "2 to 3 days for the rebuild",
- "next_step": "Swap the three drawn 'how to start' pictures for real free photos, then the final check and a video preview.",
+ "next_step": "Show Ryan the video preview beside the live site, then push the first look score from 74 to 90.",
  "needs_zac": "Business name, phone, email and hourly rates. Confirm the P3C order and the 256 mm bed size.",
  "picture": "",
  "live_link": "",
@@ -14,10 +14,10 @@
   {
    "name": "3D printing website",
    "type": "site",
-   "score": 82,
+   "score": 86,
    "score_kind": "strict",
    "stage": "build",
-   "score_words": "Strict overseer: \"Score: 82/100.\" \"Verdict: DO NOT SHOW YET.\" First look: \"Verdict: GOOD. Score 78/100.\"",
+   "score_words": "Strict overseer: \"Rebuild check 3 (round 6), Granite Belt 3D: 86/100, DO NOT SHOW YET\" (passes the 85 gate). First look: \"Verdict: GOOD, 74/100.\"",
    "state": "Rebuilt look: deep colours, full-screen 4K film, 3,058 designs, 6 layouts. Not live.",
    "live_link": ""
   }
@@ -52,9 +52,19 @@
    "round": 5,
    "strict": 82,
    "first_look": 78
+  },
+  {
+   "date": "2026-12-09",
+   "round": 6,
+   "strict": 86,
+   "first_look": 74
   }
  ],
  "report": [
+  {
+   "date": "2026-12-09",
+   "text": "Real free photos added. Strict 86 passes the 85 gate; first look 74."
+  },
   {
    "date": "2026-12-09",
    "text": "Rebuild: strict 82, first look 78. Last big gap is real photos for the three ways to start."
@@ -77,6 +87,6 @@
   "Sell ready designs straight from the site, with prices per material."
  ],
  "account": "Ryan",
- "time": "9 Dec 2026, 9:59 PM AEST",
- "status": "Rebuild under way. Rebuild check 2 is under the 85 gate, so not shown yet."
+ "time": "10 Dec 2026, 12:14 AM AEDT",
+ "status": "Passed the 85 strict gate. Video preview being made for Ryan."
 }
