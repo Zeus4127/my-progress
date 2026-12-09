@@ -6,7 +6,7 @@
  "updated": "2026-12-09",
  "goal": "Website to Level 3, then 90/100 from both checkers",
  "time_to_goal": "2 to 3 days for the rebuild",
- "next_step": "Ryan picks: a rebuild around a full-screen 4K film home with deep colour blocks and cleaner catalogue pictures, or one more fix round.",
+ "next_step": "Swap the three drawn 'how to start' pictures for real free photos, then the final check and a video preview.",
  "needs_zac": "Business name, phone, email and hourly rates. Confirm the P3C order and the 256 mm bed size.",
  "picture": "",
  "live_link": "",
@@ -14,11 +14,11 @@
   {
    "name": "3D printing website",
    "type": "site",
-   "score": 75,
+   "score": 82,
    "score_kind": "strict",
    "stage": "build",
-   "score_words": "Strict overseer: \"Score: 75/100. Verdict: DO NOT SHOW YET.\" First look: \"Verdict: OKAY, 68/100.\"",
-   "state": "3,084-design catalogue in 9 sections with pages, 4K video, 3D printer, gear and parts rack. Not live.",
+   "score_words": "Strict overseer: \"Score: 82/100.\" \"Verdict: DO NOT SHOW YET.\" First look: \"Verdict: GOOD. Score 78/100.\"",
+   "state": "Rebuilt look: deep colours, full-screen 4K film, 3,058 designs, 6 layouts. Not live.",
    "live_link": ""
   }
  ],
@@ -40,9 +40,25 @@
    "round": 3,
    "strict": 75,
    "first_look": 68
+  },
+  {
+   "date": "2026-12-09",
+   "round": 4,
+   "strict": 78,
+   "first_look": 76
+  },
+  {
+   "date": "2026-12-09",
+   "round": 5,
+   "strict": 82,
+   "first_look": 78
   }
  ],
  "report": [
+  {
+   "date": "2026-12-09",
+   "text": "Rebuild: strict 82, first look 78. Last big gap is real photos for the three ways to start."
+  },
   {
    "date": "2026-12-09",
    "text": "Round 3: strict 75, first look 68. Catalogue cleaned to 3,084 designs. Under 85 after 3 rounds, so a rebuild is proposed."
@@ -61,6 +77,6 @@
   "Sell ready designs straight from the site, with prices per material."
  ],
  "account": "Ryan",
- "time": "9 Dec 2026, 9:06 PM AEST",
- "status": "Round 3 checked. Under the 85 gate, so not shown yet. A rebuild is proposed."
+ "time": "9 Dec 2026, 9:59 PM AEST",
+ "status": "Rebuild under way. Rebuild check 2 is under the 85 gate, so not shown yet."
 }
