@@ -6,8 +6,8 @@
  "updated": "2026-12-09",
  "goal": "Website to Level 3, then 90/100 from both checkers",
  "time_to_goal": "4 to 6 days of build, starts after 3D printing",
- "next_step": "Pick between a rebuild using the HorizonX + asset libraries (3D plane, 4K Sydney harbour) or one more fix round on Postcards; then re-check until 85+.",
- "needs_zac": "Tap the rebuild or fix-round choice in the Travel Hull thread.",
+ "next_step": "Proposed: a fresh structure for the lower half (restyle the live tool panels as real controls, no pastel or white surfaces, one video-to-colour join, bigger 3D plane), instead of more fixes on top.",
+ "needs_zac": "Say go for the fresh lower-half build, or keep fixing Postcards.",
  "picture": "quiet-flights",
  "live_link": "zeus4127.github.io/quiet-flights",
  "items": [
@@ -17,7 +17,7 @@
    "score": 71,
    "score_kind": "overseer",
    "stage": "active",
-   "score_words": "strict overseer scored Postcards 71/100 (round 2, 9 Dec)",
+   "score_words": "strict overseer scored Postcards v4 71/100 (round 4, 9 Dec)",
    "state": "Live at 61d7526 with the sunrise flight. New below-flight layout in preview, not pushed.",
    "live_link": "zeus4127.github.io/quiet-flights"
   }
@@ -45,9 +45,33 @@
     "L2": 76,
     "L3": 79
    }
+  },
+  {
+   "date": "2026-12-09",
+   "round": 3,
+   "overseer": {
+    "Postcards": 68
+   },
+   "first_look": {
+    "Postcards": 78
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "round": 4,
+   "overseer": {
+    "Postcards": 71
+   },
+   "first_look": {
+    "Postcards": 80
+   }
   }
  ],
  "report": [
+  {
+   "date": "2026-12-09",
+   "text": "Rounds 3-4 on Postcards built from live: overseer 68 then 71, first look 78 then 80. Under 5 points gained twice, so a fresh lower-half build is proposed."
+  },
   {
    "date": "2026-12-09",
    "text": "Round 2: strict overseer 67 / 62 / 71, first look 66 / 76 / 79. Postcards picked as base; deeper colours added; preview now opens with the live sunrise flight."
@@ -74,7 +98,7 @@
   "Add Travel Hull as a stop on the Studio Hull first screen."
  ],
  "account": "Ryan",
- "time": "2026-12-09 21:20 Sydney",
- "status": "Redesigning everything below the live sunrise flight. 3 new layouts built; Postcards is the base. Under 85 so far, work in progress.",
- "latest_scores": "Strict overseer round 2: \"L1 Road movie: 67/100\", \"L2 Layers: 62/100\", \"L3 Postcards: 71/100\". First look round 2: \"L1 Road movie: 66/100\", \"L2 Layers: 76/100\", \"L3 Postcards: 79/100\"."
+ "time": "2026-12-09 22:00 Sydney",
+ "status": "Rebuilt below the live sunrise flight (3D plane, Sydney Harbour 4K, photo deals, live tools kept). Rounds 3 and 4 gained under 5 points each, so the stop rule is hit.",
+ "latest_scores": "Strict overseer round 4: \"Travel Hull Postcards v4: 71/100\". First look round 4: \"Travel Hull Postcards v4: 80/100\". Round 3: overseer \"68/100\", first look \"78/100\"."
 }
