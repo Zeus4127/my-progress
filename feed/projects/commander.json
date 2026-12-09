@@ -10,16 +10,16 @@
  "needs_zac": "Say OK to merge PR 32 (cards you love links).",
  "picture": "",
  "live_link": "mtg-commander-deckbuilder-steel.vercel.app",
- "score": 89,
+ "score": 90,
  "score_kind": "chk",
  "items": [
   {
    "name": "Commander Deckbuilder",
    "type": "app",
-   "score": 89,
+   "score": 90,
    "score_kind": "chk",
    "stage": "build",
-   "score_words": "strict \"Round 24. Score: 89/100\" \"Verdict: DO NOT SHOW YET\" (9 Dec, PR 34 cut/add polish)",
+   "score_words": "lowest recent: strict \"Score: 90/100. SHOW ZAC\" (9 Dec, PR 31 foil polish). PR 34 cut/add polish now strict 94 \"SHOW ZAC\".",
    "state": "Website is live and updates itself from GitHub. 2 jobs in build, 1 waiting for zac.",
    "live_link": "mtg-commander-deckbuilder-steel.vercel.app"
   }
@@ -66,9 +66,19 @@
    "job": "deck in, plan out (PR 33)",
    "score": 92,
    "words": "strict round 6 \"Score: 92/100 ... Verdict: SHOW ZAC\"; first look round 6 \"Verdict: IMPRESSED, 91/100. Pass.\""
+  },
+  {
+   "date": "2026-12-09",
+   "job": "cut/add polish (PR 34)",
+   "score": 94,
+   "words": "strict round 25 \"94/100\" \"SHOW ZAC\""
   }
  ],
  "report": [
+  {
+   "date": "2026-12-09",
+   "text": "5:00 pm: PR 34 cut/add polish passed: strict 94 (SHOW ZAC), up from 89. Arena of Glory now says it needs a Mountain and the top line is shorter. 572 tests pass; it merges once the online checks are green."
+  },
   {
    "date": "2026-12-09",
    "text": "5:00 pm: zac said yes, and PR 33 'Deck in, plan out' is live (sw v41). Paste a Moxfield or Archidekt link and the plan shows in about 10 seconds. Checked on zac's Dáin deck with no errors."
