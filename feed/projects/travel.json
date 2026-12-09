@@ -6,19 +6,19 @@
  "updated": "2026-12-09",
  "goal": "Website to Level 3, then 90/100 from both checkers",
  "time_to_goal": "4 to 6 days of build, starts after 3D printing",
- "next_step": "Round 11: show the steps once, fill the toolkit dead space, clearer numbers, brighter phone screens, phone chip rows. Aim 85+ from the overseer, then 2-3 layouts for Zac.",
- "needs_zac": "Nothing yet. Round 10 videos are in Travel Hull wip.",
+ "next_step": "Design paused: Studio Hull now leads the look for all projects. Travel Hull waits for the shared design, then rebuilds the pages from it.",
+ "needs_zac": "Ryan: type \"yes push\" in the Travel Hull thread to put the wing fix live.",
  "picture": "quiet-flights",
  "live_link": "zeus4127.github.io/quiet-flights",
  "items": [
   {
    "name": "Travel Hull site + app",
    "type": "app",
-   "score": 79,
+   "score": 73,
    "score_kind": "overseer",
    "stage": "active",
-   "score_words": "strict overseer scored working lower half v10 79/100 (round 10, 9 Dec)",
-   "state": "Live at 61d7526 with the sunrise flight. New below-flight layout in preview, not pushed.",
+   "score_words": "strict overseer scored pages v12 73/100 (round 12, 9 Dec)",
+   "state": "Live at 61d7526 with the sunrise flight. Pages redesign and wing fix in preview, not pushed.",
    "live_link": "zeus4127.github.io/quiet-flights"
   }
  ],
@@ -125,9 +125,33 @@
    "first_look": {
     "Working lower half": 84
    }
+  },
+  {
+   "date": "2026-12-09",
+   "round": 11,
+   "overseer": {
+    "Pages": 74
+   },
+   "first_look": {
+    "Pages": 76
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "round": 12,
+   "overseer": {
+    "Pages": 73
+   },
+   "first_look": {
+    "Pages": 66
+   }
   }
  ],
  "report": [
+  {
+   "date": "2026-12-09",
+   "text": "Rounds 11-12 (pages): overseer 74 then 73, first look 76 then 66. Stop rule hit; design paused for Studio Hull's shared look. Plane wing fixed in preview."
+  },
   {
    "date": "2026-12-09",
    "text": "Round 10 tighter restructure: overseer 79 (+5), first look 84."
@@ -175,6 +199,6 @@
  ],
  "account": "Ryan",
  "time": "2026-12-09 23:39 Sydney",
- "status": "Round 10: tighter restructure of the lower half under the live flight. Real app screens, merged toolkit, footer with privacy and terms. 24 of 24 click checks pass. Preview only, not pushed.",
- "latest_scores": "Strict overseer round 10: \"Travel Hull working lower half v10: 79/100\". First look round 10: \"Travel Hull working lower half v10: 84/100\". Round 9: overseer \"74/100\", first look \"84/100\"."
+ "status": "Round 12: real pages with the 2026 Lagoon and Persimmon palette, photo page headers, ticket-style deals and a 14-answer FAQ. 25 of 25 click checks pass. Wing fix ready. Preview only, not pushed.",
+ "latest_scores": "Strict overseer round 12: \"Travel Hull pages v12: 73/100\". First look round 12: \"Travel Hull pages v12: 66/100\". Round 11: overseer \"74/100\", first look \"76/100\"."
 }
