@@ -36,9 +36,9 @@
    "type": "game",
    "score": null,
    "score_kind": "none",
-   "stage": "paused",
+   "stage": "build",
    "score_words": "No checker score. Old score 95 on 14 Nov, before the strict checkers.",
-   "state": "Version 2 paused until you type \"resume game\".",
+   "state": "Making the game clear and natural. Haze cut, sharper picture, natural dam shorelines. Last look fixes, then both checkers.",
    "live_link": ""
   }
  ],
@@ -55,6 +55,14 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-09",
+   "text": "Game: fixing the last things before the checkers: grassy hills and trees around the dams, softer boulder lichen, plain grey-brown kangaroos, no orange dirt."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Game made clear: haze cut, deeper blue sky, sharper picture. Dams now have natural shorelines with coves and rushes. Video sent (work in progress, not checked)."
+  },
   {
    "date": "2026-12-09",
    "text": "Moved to its own Hill View project."
@@ -78,6 +86,7 @@
  ],
  "ideas": [
   "A real domain and a test booking.",
-  "Finish the offline street map, Applethorpe to Tenterfield."
+  "Finish the offline street map, Applethorpe to Tenterfield.",
+  "Send game previews as small videos and stills in a private page so they open on the phone."
  ]
 }
