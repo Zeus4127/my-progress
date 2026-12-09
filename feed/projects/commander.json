@@ -2,25 +2,25 @@
  "id": "commander",
  "name": "Commander Deckbuilder",
  "about": "MTG app + live-feed site",
- "stage": "build",
+ "stage": "paused",
  "updated": "2026-12-09",
  "goal": "Website working at 90/100 or more on the strict checker, without zac",
  "time_to_goal": "2 days of build",
- "next_step": "Finish the sharper cards and Magic backgrounds job, re-check to 90, then merge.",
- "needs_zac": "Say OK to merge PR 32 (cards you love links).",
+ "next_step": "Paused. When work restarts: fix the Sealed list for 1st Pick, Power9 and Big Bear.",
+ "needs_zac": "",
  "picture": "",
  "live_link": "mtg-commander-deckbuilder-steel.vercel.app",
- "score": 90,
+ "score": 91,
  "score_kind": "chk",
  "items": [
   {
    "name": "Commander Deckbuilder",
    "type": "app",
-   "score": 90,
+   "score": 91,
    "score_kind": "chk",
-   "stage": "build",
-   "score_words": "lowest recent: strict \"Score: 90/100. SHOW ZAC\" (9 Dec, PR 31 foil polish). PR 34 cut/add polish now strict 94 \"SHOW ZAC\".",
-   "state": "Website is live and updates itself from GitHub. 1 job in build, 1 waiting for zac.",
+   "stage": "paused",
+   "score_words": "lowest recent: strict \"91/100, SHOW ZAC\" (9 Dec, PR 35 backgrounds and sharp cards) and strict \"Score: 91/100. SHOW ZAC.\" (PR 32).",
+   "state": "Website is live. All jobs merged; paused at zac's ask. Known issue: 3 Bangkok shops refuse the live Sealed list.",
    "live_link": "mtg-commander-deckbuilder-steel.vercel.app"
   }
  ],
@@ -72,9 +72,23 @@
    "job": "cut/add polish (PR 34)",
    "score": 94,
    "words": "strict round 25 \"94/100\" \"SHOW ZAC\""
+  },
+  {
+   "date": "2026-12-09",
+   "job": "backgrounds, sharp cards, no disclaimers, Decks tab (PR 35)",
+   "score": 91,
+   "words": "strict \"91/100, SHOW ZAC\""
   }
  ],
  "report": [
+  {
+   "date": "2026-12-09",
+   "text": "5:40 pm: Paused at zac's ask. All work is merged and live. Final live check passed 18/18 at iPhone and laptop size. Known issue: 1st Pick, Power9 and Big Bear refuse the live Sealed list, so it shows 4 of 7 Bangkok shops."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "5:35 pm: PR 32 (cards you love links, strict 91) and PR 35 (Magic background per page, sharper cards, no disclaimers, Decks tab from the finder; strict 91 SHOW ZAC) are live."
+  },
   {
    "date": "2026-12-09",
    "text": "5:15 pm: zac said merge, and PR 34 cut/add polish (strict 94) is live (sw v42) with no page errors. The cut/add job is finished; 3 small polish items are saved for later."
