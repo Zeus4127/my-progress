@@ -5,9 +5,9 @@
  "stage": "build",
  "updated": "2026-12-09",
  "goal": "New 3D website to Level 5 at 90/100, then the app",
- "time_to_goal": "2 to 4 days of build",
- "next_step": "Fix the cut-off text, low-contrast words and the overlap at tablet width, then run both checkers.",
- "needs_zac": "",
+ "time_to_goal": "2 to 3 days of build",
+ "next_step": "Redo the add-on before/after pictures, then run both checkers (90+ each before zac sees it).",
+ "needs_zac": "Pick: add the slim top bar and step quote (1 and 10), or just make the site 100% working.",
  "picture": "mega-electrics",
  "live_link": "zeus4127.github.io/mega-electrics",
  "items": [
@@ -24,11 +24,11 @@
   {
    "name": "Mega new 3D version",
    "type": "site",
-   "score": 76,
-   "score_kind": "chk",
+   "score": null,
+   "score_kind": "none",
    "stage": "build",
-   "score_words": "early first-look \"Verdict: GOOD, 76/100. This is a fail because it is under 90.\" (8 Dec)",
-   "state": "Being built, home page first. App comes after the site passes 90.",
+   "score_words": "Not checked yet. Last early check was first-look 76/100 on 8 Dec (old direction).",
+   "state": "Kept the old site, added recent job cards and the 3D map. Add-on before/afters being redone. App comes after the site passes 90.",
    "live_link": ""
   }
  ],
@@ -45,6 +45,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-09",
+   "text": "9 Dec: Kept the old site, added recent job cards and the 3D map. Redoing add-on before/afters; both checkers must give 90+ before zac sees them."
+  },
   {
    "date": "2026-12-09",
    "text": "Moved to its own Mega Electrics project."
