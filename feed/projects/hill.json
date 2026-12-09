@@ -36,7 +36,7 @@
    "type": "game",
    "score": null,
    "score_kind": "none",
-   "stage": "live",
+   "stage": "paused",
    "score_words": "No checker score. Old score 95 on 14 Nov, before the strict checkers.",
    "state": "Live on its own game website (full detail, free to play). Not checked yet. The Hill View site's game link opens it.",
    "live_link": "zeus4127.github.io/hillview-game-play"
@@ -55,6 +55,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-09",
+   "text": "handed to Jarvis, see game/JARVIS_HANDOVER.md"
+  },
   {
    "date": "2026-12-09",
    "text": "Paused at 92% weekly usage (stop line is 95%). The game is live and saved. The next batch (map look, speed, checkers) starts after the reset on 14 Dec."
