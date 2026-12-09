@@ -2,12 +2,12 @@
  "id": "shares",
  "name": "Shares/Crypto",
  "about": "Trades site + SVL app",
- "stage": "build",
+ "stage": "paused",
  "updated": "2026-12-09",
  "goal": "New look at 90/100 from both checkers",
  "time_to_goal": "3 to 5 days of build",
  "next_step": "Lay out the lower parts of each page, then run both checkers on the new look.",
- "needs_zac": "Type \"yes push\" for PR 366 and merge PR 365.",
+ "needs_zac": "Merge PR 365, and the new-look publish fix once it is tested.",
  "picture": "share-crypto-trades",
  "live_link": "zeus4127.github.io/share-crypto-trades",
  "items": [
@@ -36,7 +36,7 @@
    "type": "system",
    "score": 23,
    "score_kind": "est",
-   "stage": "build",
+   "stage": "paused",
    "score_words": "Real-money readiness (not a checker): shares 26.6, crypto 23.4 (9 Dec). Goal: 95/100 automatic, rising 0.5 to 1 point a day.",
    "state": "All six system-to-95 fixes merged. Runs on the Lenovo. Racing moved there today; its logins are still being copied.",
    "live_link": ""
@@ -46,9 +46,9 @@
    "type": "site",
    "score": 74,
    "score_kind": "chk",
-   "stage": "build",
+   "stage": "paused",
    "score_words": "first look \"74/100\"; strict review \"87/100\" (9 Dec)",
-   "state": "Our own token feed is merged (PR 363). Test of 64 ways: none made money after costs; the best lost 2.2% a trade. Box waits on zac.",
+   "state": "Box fix merged (PR 366, 9 Dec 5:33 PM). Test of 64 ways: none made money after costs; best lost 2.2% a trade.",
    "live_link": ""
   },
   {
@@ -90,6 +90,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-09",
+   "text": "All building paused until Mon 14 Dec 4 AM to save usage. Token box fix merged (PR 366). PR 365 still to merge. Handover being saved."
+  },
   {
    "date": "2026-12-09",
    "text": "Waiting on zac: \"yes push\" for PR 366 and a merge of PR 365."
