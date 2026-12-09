@@ -7,7 +7,7 @@
  "goal": "New look at 90/100 from both checkers",
  "time_to_goal": "3 to 5 days of build",
  "next_step": "Lay out the lower parts of each page, then run both checkers on the new look.",
- "needs_zac": "",
+ "needs_zac": "Type \"yes push\" for PR 366 and merge PR 365.",
  "picture": "share-crypto-trades",
  "live_link": "zeus4127.github.io/share-crypto-trades",
  "items": [
@@ -28,8 +28,38 @@
    "score_kind": "est",
    "stage": "live",
    "score_words": "No checker score for the live one. Old score 85 (14 Nov).",
-   "state": "Live and updated by another chat. Numbers belong to that chat.",
+   "state": "Live. The whole system now runs on the Lenovo. All six system-to-95 fixes are merged.",
    "live_link": "zeus4127.github.io/share-crypto-trades"
+  },
+  {
+   "name": "Self-running trading system",
+   "type": "system",
+   "score": 23,
+   "score_kind": "est",
+   "stage": "build",
+   "score_words": "Real-money readiness (not a checker): shares 26.6, crypto 23.4 (9 Dec). Goal: 95/100 automatic, rising 0.5 to 1 point a day.",
+   "state": "All six system-to-95 fixes merged. Runs on the Lenovo. Racing moved there today; its logins are still being copied.",
+   "live_link": ""
+  },
+  {
+   "name": "Token-picking box",
+   "type": "site",
+   "score": 74,
+   "score_kind": "chk",
+   "stage": "build",
+   "score_words": "first look \"74/100\"; strict review \"87/100\" (9 Dec)",
+   "state": "Our own token feed is merged (PR 363). Test of 64 ways: none made money after costs; the best lost 2.2% a trade. Box waits on zac.",
+   "live_link": ""
+  },
+  {
+   "name": "SVL ASX app v3.5",
+   "type": "app",
+   "score": 92,
+   "score_kind": "chk",
+   "stage": "live",
+   "score_words": "checker scored 92 (9 Dec; exact words not passed on)",
+   "state": "v3.5 is live (Android).",
+   "live_link": ""
   }
  ],
  "score_history": [
@@ -42,9 +72,40 @@
    "date": "2026-12-09",
    "score": 48,
    "what": "old overlay"
+  },
+  {
+   "date": "2026-12-09",
+   "score": 92,
+   "what": "SVL app v3.5"
+  },
+  {
+   "date": "2026-12-09",
+   "score": 74,
+   "what": "token box, first look"
+  },
+  {
+   "date": "2026-12-09",
+   "score": 87,
+   "what": "token box, strict review"
   }
  ],
  "report": [
+  {
+   "date": "2026-12-09",
+   "text": "Waiting on zac: \"yes push\" for PR 366 and a merge of PR 365."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Token-picking test: 0 of 64 ways made money after costs, best -2.2% a trade. Its box scored 74 (first look) and 87 (strict)."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Own token feed merged (PR 363). SVL app v3.5 live, checker 92."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "All six system-to-95 fixes merged; system now runs on the Lenovo. Racing moved there today, logins still being copied. Readiness: shares 26.6, crypto 23.4."
+  },
   {
    "date": "2026-12-09",
    "text": "All 16 pages rebuilt in the new look (design B2)."
@@ -60,6 +121,7 @@
  ],
  "ideas": [
   "Every backdrop must fit shares and crypto. No random photos.",
-  "Fill the blank Token watch page."
+  "Fill the blank Token watch page.",
+  "Judge each picking way on its whole record, not the last 4 weeks: short trials did no better than luck."
  ]
 }
