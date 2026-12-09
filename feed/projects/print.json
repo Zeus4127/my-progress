@@ -5,25 +5,48 @@
  "stage": "build",
  "updated": "2026-12-09",
  "goal": "Website to Level 3, then 90/100 from both checkers",
- "time_to_goal": "4 to 6 days of build",
- "next_step": "Redo the first screen so it holds up beside your best 5 sites, then show you.",
- "needs_zac": "",
+ "time_to_goal": "2 to 3 days for the rebuild",
+ "next_step": "Ryan picks: a rebuild around a full-screen 4K film home with deep colour blocks and cleaner catalogue pictures, or one more fix round.",
+ "needs_zac": "Business name, phone, email and hourly rates. Confirm the P3C order and the 256 mm bed size.",
  "picture": "",
  "live_link": "",
  "items": [
   {
    "name": "3D printing website",
    "type": "site",
-   "score": null,
-   "score_kind": "none",
+   "score": 75,
+   "score_kind": "strict",
    "stage": "build",
-   "score_words": "Just started. Nothing to score.",
-   "state": "First in line for Level 3.",
+   "score_words": "Strict overseer: \"Score: 75/100. Verdict: DO NOT SHOW YET.\" First look: \"Verdict: OKAY, 68/100.\"",
+   "state": "3,084-design catalogue in 9 sections with pages, 4K video, 3D printer, gear and parts rack. Not live.",
    "live_link": ""
   }
  ],
- "score_history": [],
+ "score_history": [
+  {
+   "date": "2026-12-09",
+   "round": 1,
+   "strict": 71,
+   "first_look": 78
+  },
+  {
+   "date": "2026-12-09",
+   "round": 2,
+   "strict": 72,
+   "first_look": 76
+  },
+  {
+   "date": "2026-12-09",
+   "round": 3,
+   "strict": 75,
+   "first_look": 68
+  }
+ ],
  "report": [
+  {
+   "date": "2026-12-09",
+   "text": "Round 3: strict 75, first look 68. Catalogue cleaned to 3,084 designs. Under 85 after 3 rounds, so a rebuild is proposed."
+  },
   {
    "date": "2026-12-09",
    "text": "First screen options shown. You said they were too plain, so they are being redone."
@@ -36,5 +59,8 @@
  "ideas": [
   "Open on a real printer scene or a rich 3D print in motion, not a flat grid.",
   "Sell ready designs straight from the site, with prices per material."
- ]
+ ],
+ "account": "Ryan",
+ "time": "9 Dec 2026, 9:06 PM AEST",
+ "status": "Round 3 checked. Under the 85 gate, so not shown yet. A rebuild is proposed."
 }
