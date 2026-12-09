@@ -6,8 +6,8 @@
  "updated": "2026-12-09",
  "goal": "Website working at 90/100 or more on the strict checker, without zac",
  "time_to_goal": "2 days of build",
- "next_step": "Finish PR 33 (deck plan) and PR 34 (cut/add polish), re-check both to 90, then merge.",
- "needs_zac": "Say OK to merge PR 32 (cards you love link lines).",
+ "next_step": "Finish PR 34 (cut/add polish) and the sharper cards and backgrounds job, re-check to 90, then merge.",
+ "needs_zac": "Say OK to merge PR 32 (cards you love links) and PR 33 (deck in, plan out).",
  "picture": "",
  "live_link": "mtg-commander-deckbuilder-steel.vercel.app",
  "score": 89,
@@ -20,7 +20,7 @@
    "score_kind": "chk",
    "stage": "build",
    "score_words": "strict \"Round 24. Score: 89/100\" \"Verdict: DO NOT SHOW YET\" (9 Dec, PR 34 cut/add polish)",
-   "state": "Website is live and updates itself from GitHub. 3 jobs in build, 1 waiting for zac.",
+   "state": "Website is live and updates itself from GitHub. 2 jobs in build, 2 waiting for zac.",
    "live_link": "mtg-commander-deckbuilder-steel.vercel.app"
   }
  ],
@@ -60,9 +60,19 @@
    "job": "cut/add polish (PR 34)",
    "score": 89,
    "words": "strict \"Round 24. Score: 89/100\" \"Verdict: DO NOT SHOW YET\""
+  },
+  {
+   "date": "2026-12-09",
+   "job": "deck in, plan out (PR 33)",
+   "score": 92,
+   "words": "strict round 6 \"Score: 92/100 ... Verdict: SHOW ZAC\"; first look round 6 \"Verdict: IMPRESSED, 91/100. Pass.\""
   }
  ],
  "report": [
+  {
+   "date": "2026-12-09",
+   "text": "5:00 pm: PR 33 'Deck in, plan out' passed: strict 92 (SHOW ZAC), first look 91 (IMPRESSED). One tap from a Moxfield or Archidekt link gives the direction, hidden gems, cuts and adds and a 5-game test plan. Tests pass; waiting for zac's OK to merge."
+  },
   {
    "date": "2026-12-09",
    "text": "4:55 pm: Building: PR 33 one-tap deck plan from a Moxfield link, PR 34 cut/add polish (strict 89, fixing), and sharper card pictures with its own Magic background on each page, no disclaimers, and a Decks link back from the card finder."
