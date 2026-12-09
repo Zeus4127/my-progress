@@ -1,0 +1,19 @@
+STANDING RULE: KEEP MY PROGRESS APP UP TO DATE
+
+I have one app that shows where every project is at. This project owns ONE file in it. Update it yourself, without being asked, every time:
+- a checker gives a score (quote it word for word)
+- a build, fix batch or level starts, finishes or pauses
+- you need me to pick or answer something, or I have answered
+- you find a better way to do something (add it to "ideas")
+
+The file: GitHub repo Zeus4127/my-progress, feed/projects/<id>.json (Lenovo copy: G:\ZAC_PROJECTS\MY_PROGRESS\feed\projects\<id>.json if you can't reach GitHub).
+Ids: print, travel, mega, shares, track, hill, studio, commander, vibe, bargain, appfinder, acreage, survival, games, client, later. Use the one for this project.
+
+Rules:
+- Only edit your own file. Keep the same field names. Set "updated" to today's date.
+- "score" = the LOWER checker score out of 100, or null if not checked. "score_kind" = "chk", "est" or "none".
+- "stage" = "live", "build", "paused" or "idea".
+- "needs_zac" = one short plain sentence, or "" when nothing is waiting on me.
+- "time_to_goal" = your honest guess in days of build.
+- Add a dated line to the top of "report" (newest first) in short plain English. Add new checker scores to "score_history".
+- The feed is public, so never put passwords, keys, money details or private info in it.

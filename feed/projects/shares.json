@@ -1,0 +1,65 @@
+{
+ "id": "shares",
+ "name": "Shares/Crypto",
+ "about": "Trades site + SVL app",
+ "stage": "build",
+ "updated": "2026-12-09",
+ "goal": "New look at 90/100 from both checkers",
+ "time_to_goal": "3 to 5 days of build",
+ "next_step": "Lay out the lower parts of each page, then run both checkers on the new look.",
+ "needs_zac": "",
+ "picture": "share-crypto-trades",
+ "live_link": "zeus4127.github.io/share-crypto-trades",
+ "items": [
+  {
+   "name": "Shares/Crypto new look",
+   "type": "site",
+   "score": null,
+   "score_kind": "none",
+   "stage": "build",
+   "score_words": "New remake not scored yet. Last scored version (old overlay): first look \"NOT IMPRESSED, 48/100.\"; strict \"Score: 69/100\" (9 Dec)",
+   "state": "Design B2 picked. All 16 pages rebuilt as a private preview.",
+   "live_link": ""
+  },
+  {
+   "name": "Shares/Crypto live site + app",
+   "type": "app",
+   "score": 60,
+   "score_kind": "est",
+   "stage": "live",
+   "score_words": "No checker score for the live one. Old score 85 (14 Nov).",
+   "state": "Live and updated by another chat. Numbers belong to that chat.",
+   "live_link": "zeus4127.github.io/share-crypto-trades"
+  }
+ ],
+ "score_history": [
+  {
+   "date": "2026-12-08",
+   "score": 24,
+   "what": "Level 1"
+  },
+  {
+   "date": "2026-12-09",
+   "score": 48,
+   "what": "old overlay"
+  }
+ ],
+ "report": [
+  {
+   "date": "2026-12-09",
+   "text": "All 16 pages rebuilt in the new look (design B2)."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Old overlay scored 48 and 69, so it was dropped for a rebuild."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Level 1 look scored 24 and 53."
+  }
+ ],
+ "ideas": [
+  "Every backdrop must fit shares and crypto. No random photos.",
+  "Fill the blank Token watch page."
+ ]
+}

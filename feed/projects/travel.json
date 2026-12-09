@@ -1,0 +1,48 @@
+{
+ "id": "travel",
+ "name": "Travel Hull",
+ "about": "Flights site + app v1.43 (was Quiet Flights)",
+ "stage": "paused",
+ "updated": "2026-12-09",
+ "goal": "Website to Level 3, then 90/100 from both checkers",
+ "time_to_goal": "4 to 6 days of build, starts after 3D printing",
+ "next_step": "Show you 2 or 3 layouts for Level 3 once the 3D printing site reaches Level 3.",
+ "needs_zac": "",
+ "picture": "quiet-flights",
+ "live_link": "zeus4127.github.io/quiet-flights",
+ "items": [
+  {
+   "name": "Travel Hull site + app",
+   "type": "app",
+   "score": 62,
+   "score_kind": "chk",
+   "stage": "paused",
+   "score_words": "first-look scored the round 2 sample 62/100 (24 Nov)",
+   "state": "Live under the old Quiet Flights name. Batch 12 of fixes not pushed.",
+   "live_link": "zeus4127.github.io/quiet-flights"
+  }
+ ],
+ "score_history": [],
+ "report": [
+  {
+   "date": "2026-12-09",
+   "text": "Put next in line for Level 3. Pages read, nothing changed yet."
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Working copy moved to the Dell."
+  },
+  {
+   "date": "2026-11-28",
+   "text": "Batch 12 of fixes paused, not pushed."
+  },
+  {
+   "date": "2026-11-24",
+   "text": "First-look scored the round 2 sample 62/100."
+  }
+ ],
+ "ideas": [
+  "Change the live name from Quiet Flights to Travel Hull everywhere.",
+  "Add Travel Hull as a stop on the Studio Hull first screen."
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "survival",
+ "name": "Survival apps",
+ "about": "Backbone, Survive Offline, Hunter's Handbook, Survival Library",
+ "stage": "live",
+ "updated": "2026-12-09",
+ "goal": "Not set yet",
+ "time_to_goal": "Not planned yet",
+ "next_step": "Work is on the Dell.",
+ "needs_zac": "",
+ "picture": "survive-offline",
+ "live_link": "",
+ "items": [
+  {
+   "name": "Backbone",
+   "type": "app",
+   "score": 55,
+   "score_kind": "est",
+   "stage": "live",
+   "score_words": "No strict score. Old score 85 (14 Nov).",
+   "state": "Live. An older library site.",
+   "live_link": "zeus4127.github.io/backbone-live"
+  },
+  {
+   "name": "Survive Offline",
+   "type": "app",
+   "score": 55,
+   "score_kind": "est",
+   "stage": "live",
+   "score_words": "No strict score. Old score 85 (14 Nov).",
+   "state": "Live. Big app, about 400 MB.",
+   "live_link": "zeus4127.github.io/survive-offline"
+  },
+  {
+   "name": "Hunter's Handbook",
+   "type": "app",
+   "score": 55,
+   "score_kind": "est",
+   "stage": "live",
+   "score_words": "No strict score. Old score 85 (14 Nov).",
+   "state": "App only, no website.",
+   "live_link": ""
+  },
+  {
+   "name": "Survival Library",
+   "type": "new",
+   "score": null,
+   "score_kind": "none",
+   "stage": "idea",
+   "score_words": "Plan only. Nothing to score.",
+   "state": "An 11-app plan.",
+   "live_link": ""
+  }
+ ],
+ "score_history": [],
+ "report": [],
+ "ideas": []
+}

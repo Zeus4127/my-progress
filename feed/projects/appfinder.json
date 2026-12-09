@@ -1,0 +1,28 @@
+{
+ "id": "appfinder",
+ "name": "App Finder",
+ "about": "Site + app v1.16",
+ "stage": "live",
+ "updated": "2026-12-09",
+ "goal": "Not set yet",
+ "time_to_goal": "Not planned yet",
+ "next_step": "Tick off the finish list: daily run proof, 14-day check, phone test.",
+ "needs_zac": "",
+ "picture": "app-finder",
+ "live_link": "zeus4127.github.io/App-finder",
+ "items": [
+  {
+   "name": "App Finder",
+   "type": "app",
+   "score": 60,
+   "score_kind": "est",
+   "stage": "live",
+   "score_words": "No strict score. Old score 85 (14 Nov). You said \"app finder looks good\" (17 Nov).",
+   "state": "Live. The old laptop publishes it each day.",
+   "live_link": "zeus4127.github.io/App-finder"
+  }
+ ],
+ "score_history": [],
+ "report": [],
+ "ideas": []
+}

@@ -1,0 +1,83 @@
+{
+ "id": "hill",
+ "name": "Hill View",
+ "about": "Live site, upgrade Levels 1 to 3, and the game",
+ "stage": "build",
+ "updated": "2026-12-09",
+ "goal": "Upgrade to Level 3 at 90/100 from both checkers",
+ "time_to_goal": "3 to 5 days of build",
+ "next_step": "Finish the round 3 check that stopped part way.",
+ "needs_zac": "",
+ "picture": "hillview-refuge",
+ "live_link": "zeus4127.github.io/hillview-refuge",
+ "items": [
+  {
+   "name": "Hill View live site",
+   "type": "site",
+   "score": 66,
+   "score_kind": "chk",
+   "stage": "live",
+   "score_words": "first-look \"GOOD 86/100\"; strict \"66/100 DO NOT SHOW YET\" (24 Nov)",
+   "state": "Design locked, bug fixes only. No real domain or test booking yet.",
+   "live_link": "zeus4127.github.io/hillview-refuge"
+  },
+  {
+   "name": "Hill View upgrade (Levels 1 to 3)",
+   "type": "site",
+   "score": 63,
+   "score_kind": "chk",
+   "stage": "build",
+   "score_words": "round 2: first-look \"Verdict: OKAY, 63/100.\"; strict \"Score: 69/100\", \"DO NOT SHOW YET\" (8 Dec)",
+   "state": "Round 3 fixes built. Third check not finished.",
+   "live_link": ""
+  },
+  {
+   "name": "Hill View game",
+   "type": "game",
+   "score": null,
+   "score_kind": "none",
+   "stage": "paused",
+   "score_words": "No checker score. Old score 95 on 14 Nov, before the strict checkers.",
+   "state": "Version 2 paused until you type \"resume game\".",
+   "live_link": ""
+  }
+ ],
+ "score_history": [
+  {
+   "date": "2026-11-24",
+   "score": 66,
+   "what": "live site"
+  },
+  {
+   "date": "2026-12-08",
+   "score": 63,
+   "what": "upgrade"
+  }
+ ],
+ "report": [
+  {
+   "date": "2026-12-09",
+   "text": "Moved to its own Hill View project."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Round 3 fixes built. The check stopped at a usage limit."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Upgrade round 2 scored 63 and 69."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Level 2 motion built."
+  },
+  {
+   "date": "2026-11-24",
+   "text": "Live site scored 86 and 66."
+  }
+ ],
+ "ideas": [
+  "A real domain and a test booking.",
+  "Finish the offline street map, Applethorpe to Tenterfield."
+ ]
+}

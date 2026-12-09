@@ -1,0 +1,33 @@
+{
+ "id": "games",
+ "name": "Games",
+ "about": "Epochs of Conquest, Backroads, Last Island, Hive Breach",
+ "stage": "idea",
+ "updated": "2026-12-09",
+ "goal": "Not set yet",
+ "time_to_goal": "Not planned yet",
+ "next_step": "Open and check each one.",
+ "needs_zac": "",
+ "picture": "",
+ "live_link": "",
+ "items": [
+  {
+   "name": "4 browser games",
+   "type": "game",
+   "score": null,
+   "score_kind": "none",
+   "stage": "idea",
+   "score_words": "Never checked.",
+   "state": "Each is a single file. Not online on their own.",
+   "live_link": ""
+  }
+ ],
+ "score_history": [],
+ "report": [
+  {
+   "date": "2026-12-09",
+   "text": "Backroads, Epochs of Conquest and Hive Breach added to the Our work wall."
+  }
+ ],
+ "ideas": []
+}

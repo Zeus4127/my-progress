@@ -1,0 +1,53 @@
+{
+ "id": "vibe",
+ "name": "Vibe",
+ "about": "Vibe private app, Wavessa cafe, VibeArcade",
+ "stage": "live",
+ "updated": "2026-12-09",
+ "goal": "Vibe is at 90. Wavessa and VibeArcade have no goal set.",
+ "time_to_goal": "Vibe reached. The others are not planned yet.",
+ "next_step": "Sign the Vibe app (SIGN_VIBE.bat double-click).",
+ "needs_zac": "",
+ "picture": "wavessa",
+ "live_link": "",
+ "items": [
+  {
+   "name": "Vibe private app",
+   "type": "app",
+   "score": 90,
+   "score_kind": "chk",
+   "stage": "live",
+   "score_words": "\"Both checks 90 (round 5)\" (28 Nov)",
+   "state": "Private only. Still needs the SIGN_VIBE.bat double-click.",
+   "live_link": ""
+  },
+  {
+   "name": "Wavessa cafe site + app",
+   "type": "app",
+   "score": 55,
+   "score_kind": "est",
+   "stage": "paused",
+   "score_words": "No strict score. Old score 85 (14 Nov).",
+   "state": "Paused until there is money for the devices.",
+   "live_link": "zeus4127.github.io/wavessa"
+  },
+  {
+   "name": "VibeArcade (12 games)",
+   "type": "game",
+   "score": 55,
+   "score_kind": "est",
+   "stage": "live",
+   "score_words": "No strict score. Old score 86 (14 Nov).",
+   "state": "Site live with a test app. No work since November.",
+   "live_link": "zeus4127.github.io/vibearcade"
+  }
+ ],
+ "score_history": [],
+ "report": [
+  {
+   "date": "2026-11-28",
+   "text": "Vibe app passed: both checks 90."
+  }
+ ],
+ "ideas": []
+}

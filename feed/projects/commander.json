@@ -1,0 +1,35 @@
+{
+ "id": "commander",
+ "name": "Commander Deckbuilder",
+ "about": "MTG app + live-feed site",
+ "stage": "build",
+ "updated": "2026-12-09",
+ "goal": "App at 90/100 from both checkers, then go live",
+ "time_to_goal": "1 to 2 days of build",
+ "next_step": "Finish the living card characters, then re-check.",
+ "needs_zac": "",
+ "picture": "",
+ "live_link": "",
+ "items": [
+  {
+   "name": "Commander Deckbuilder",
+   "type": "app",
+   "score": 88,
+   "score_kind": "chk",
+   "stage": "build",
+   "score_words": "first-look \"GOOD, 88/100. Not a pass\"; strict 88 \"DO NOT SHOW YET\" (6 Dec, app round 4)",
+   "state": "In its own project. Going live needs tradingzoo GitHub access.",
+   "live_link": "mtg-commander-deckbuilder-steel.vercel.app"
+  }
+ ],
+ "score_history": [],
+ "report": [
+  {
+   "date": "2026-12-06",
+   "text": "App round 4 scored 88 and 88."
+  }
+ ],
+ "ideas": [
+  "You said it felt \"very basic and boring\": living card characters were started for that."
+ ]
+}

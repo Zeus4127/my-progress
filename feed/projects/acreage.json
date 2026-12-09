@@ -1,0 +1,28 @@
+{
+ "id": "acreage",
+ "name": "Acreage Finder",
+ "about": "Site + app",
+ "stage": "live",
+ "updated": "2026-12-09",
+ "goal": "Not set yet",
+ "time_to_goal": "Not planned yet",
+ "next_step": "No open work found.",
+ "needs_zac": "",
+ "picture": "",
+ "live_link": "zeus4127.github.io/acreage-finder",
+ "items": [
+  {
+   "name": "Acreage Finder",
+   "type": "app",
+   "score": 68,
+   "score_kind": "est",
+   "stage": "live",
+   "score_words": "No checker score. You called it \"way better more alive and future\" (21 Nov).",
+   "state": "Live.",
+   "live_link": "zeus4127.github.io/acreage-finder"
+  }
+ ],
+ "score_history": [],
+ "report": [],
+ "ideas": []
+}

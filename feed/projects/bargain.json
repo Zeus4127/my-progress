@@ -1,0 +1,37 @@
+{
+ "id": "bargain",
+ "name": "Bargain Finder",
+ "about": "Site + app",
+ "stage": "paused",
+ "updated": "2026-12-09",
+ "goal": "Not set yet",
+ "time_to_goal": "About a week once it starts",
+ "next_step": "Finish the app screen redesign (v6.4) that paused part way.",
+ "needs_zac": "",
+ "picture": "bargain-finder",
+ "live_link": "zeus4127.github.io/bargain-finder",
+ "items": [
+  {
+   "name": "Bargain Finder",
+   "type": "app",
+   "score": 58,
+   "score_kind": "chk",
+   "stage": "paused",
+   "score_words": "round 2: first-look 58 (OKAY, fail), strict 76 (DO NOT SHOW YET) (25 Nov)",
+   "state": "Live is v6.2. v6.3 is ready but not pushed.",
+   "live_link": "zeus4127.github.io/bargain-finder"
+  }
+ ],
+ "score_history": [],
+ "report": [
+  {
+   "date": "2026-12-07",
+   "text": "Moved to the Dell."
+  },
+  {
+   "date": "2026-11-25",
+   "text": "Round 2 scored 58 and 76. Redesign paused."
+  }
+ ],
+ "ideas": []
+}

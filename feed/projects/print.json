@@ -1,0 +1,40 @@
+{
+ "id": "print",
+ "name": "3D Printing",
+ "about": "Stanthorpe 3D printing business",
+ "stage": "build",
+ "updated": "2026-12-09",
+ "goal": "Website to Level 3, then 90/100 from both checkers",
+ "time_to_goal": "4 to 6 days of build",
+ "next_step": "Redo the first screen so it holds up beside your best 5 sites, then show you.",
+ "needs_zac": "",
+ "picture": "",
+ "live_link": "",
+ "items": [
+  {
+   "name": "3D printing website",
+   "type": "site",
+   "score": null,
+   "score_kind": "none",
+   "stage": "build",
+   "score_words": "Just started. Nothing to score.",
+   "state": "First in line for Level 3.",
+   "live_link": ""
+  }
+ ],
+ "score_history": [],
+ "report": [
+  {
+   "date": "2026-12-09",
+   "text": "First screen options shown. You said they were too plain, so they are being redone."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Project started: site, designs to sell, materials and prices, custom design and scan service."
+  }
+ ],
+ "ideas": [
+  "Open on a real printer scene or a rich 3D print in motion, not a flat grid.",
+  "Sell ready designs straight from the site, with prices per material."
+ ]
+}

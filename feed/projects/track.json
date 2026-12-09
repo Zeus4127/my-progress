@@ -1,0 +1,43 @@
+{
+ "id": "track",
+ "name": "Track Edge",
+ "about": "Racing site + Android app v2.3",
+ "stage": "live",
+ "updated": "2026-12-09",
+ "goal": "New look at 90/100. Picks and odds never touched.",
+ "time_to_goal": "2 to 3 days to check and fix Level 2",
+ "next_step": "Run both checkers on the Level 2 look. Finish the Best option card.",
+ "needs_zac": "",
+ "picture": "racing-app",
+ "live_link": "zeus4127.github.io/racing-app",
+ "items": [
+  {
+   "name": "Track Edge site + app",
+   "type": "app",
+   "score": 70,
+   "score_kind": "est",
+   "stage": "live",
+   "score_words": "No strict score. Old score 85 (14 Nov). One of your favourites.",
+   "state": "Live, updated every hour. Level 2 look is a private preview, not scored.",
+   "live_link": "zeus4127.github.io/racing-app"
+  }
+ ],
+ "score_history": [],
+ "report": [
+  {
+   "date": "2026-12-09",
+   "text": "Best option card being added to the app."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Level 2 look built as a private preview."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Level 1 look built."
+  }
+ ],
+ "ideas": [
+  "Get a real checker score. It has only an old estimate."
+ ]
+}

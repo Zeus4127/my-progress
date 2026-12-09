@@ -1,0 +1,28 @@
+{
+ "id": "client",
+ "name": "Client demos",
+ "about": "D&K Earthworks spec sheet",
+ "stage": "paused",
+ "updated": "2026-12-09",
+ "goal": "Not set yet",
+ "time_to_goal": "Not planned yet",
+ "next_step": "Put their old colours and dropped content back.",
+ "needs_zac": "",
+ "picture": "",
+ "live_link": "",
+ "items": [
+  {
+   "name": "D&K Earthworks demo",
+   "type": "site",
+   "score": 69,
+   "score_kind": "chk",
+   "stage": "paused",
+   "score_words": "\"last 80 / 69\" (23 Nov, first-look / strict)",
+   "state": "Not finished. Not public.",
+   "live_link": ""
+  }
+ ],
+ "score_history": [],
+ "report": [],
+ "ideas": []
+}

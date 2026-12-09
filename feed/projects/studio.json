@@ -1,0 +1,85 @@
+{
+ "id": "studio",
+ "name": "Studio Hull",
+ "about": "New first screen, 6 launch pages, old live site",
+ "stage": "paused",
+ "updated": "2026-12-09",
+ "goal": "First screen and launch pages at 90/100, then go live",
+ "time_to_goal": "About a week. Likely needs a rebuild, not more fixes.",
+ "next_step": "Waiting on your pick. Then the first screen gets to 90 before the other pages.",
+ "needs_zac": "Pick the next fix batch for the first screen",
+ "picture": "hull-studio",
+ "live_link": "zeus4127.github.io/hull-studio",
+ "items": [
+  {
+   "name": "Studio Hull launch pages",
+   "type": "site",
+   "score": 71,
+   "score_kind": "chk",
+   "stage": "paused",
+   "score_words": "round 8: first-look \"GOOD, 73/100. Fail.\"; strict \"DO NOT SHOW YET. Score 71/100\" (8 Dec)",
+   "state": "Paused 8 Dec. Soft room photos are the main fault.",
+   "live_link": ""
+  },
+  {
+   "name": "Studio Hull old live site",
+   "type": "site",
+   "score": 70,
+   "score_kind": "est",
+   "stage": "live",
+   "score_words": "No strict score for the live one.",
+   "state": "Still the live site. Old level.",
+   "live_link": "zeus4127.github.io/hull-studio"
+  },
+  {
+   "name": "Studio Hull first screen",
+   "type": "site",
+   "score": 66,
+   "score_kind": "chk",
+   "stage": "paused",
+   "score_words": "run C2g: \"OKAY 66/100 (fail)\" (5 Dec, early look only; strict reviewer never run)",
+   "state": "Paused 8 Dec. 8 stops.",
+   "live_link": ""
+  }
+ ],
+ "score_history": [
+  {
+   "date": "2026-11-23",
+   "score": 79,
+   "what": "old version"
+  },
+  {
+   "date": "2026-12-05",
+   "score": 66,
+   "what": "first screen"
+  },
+  {
+   "date": "2026-12-08",
+   "score": 71,
+   "what": "launch pages"
+  }
+ ],
+ "report": [
+  {
+   "date": "2026-12-09",
+   "text": "Quick wall of all 14 sites, apps and games built for the Our work page."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Paused so each company's own website comes first."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Launch pages round 8 scored 73 and 71."
+  },
+  {
+   "date": "2026-12-05",
+   "text": "First screen run C2g scored 66."
+  }
+ ],
+ "ideas": [
+  "Open on one big moving idea, not a stock photo with a template on top.",
+  "Swap the soft room photos for sharp ones.",
+  "Page-to-page transitions."
+ ]
+}

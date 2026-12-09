@@ -1,0 +1,74 @@
+{
+ "id": "mega",
+ "name": "Mega Electrics",
+ "about": "Live website + app, and the new 3D version",
+ "stage": "build",
+ "updated": "2026-12-09",
+ "goal": "New 3D website to Level 5 at 90/100, then the app",
+ "time_to_goal": "2 to 4 days of build",
+ "next_step": "Fix the cut-off text, low-contrast words and the overlap at tablet width, then run both checkers.",
+ "needs_zac": "",
+ "picture": "mega-electrics",
+ "live_link": "zeus4127.github.io/mega-electrics",
+ "items": [
+  {
+   "name": "Mega Electrics live site + app",
+   "type": "site",
+   "score": 90,
+   "score_kind": "chk",
+   "stage": "live",
+   "score_words": "first-look \"IMPRESSED, 90/100\"; strict \"90/100. Verdict: SHOW ZAC\" (26 Nov, v2.57)",
+   "state": "Live since 7 Dec. 66 pages. App v2.57 matches it.",
+   "live_link": "zeus4127.github.io/mega-electrics"
+  },
+  {
+   "name": "Mega new 3D version",
+   "type": "site",
+   "score": 76,
+   "score_kind": "chk",
+   "stage": "build",
+   "score_words": "early first-look \"Verdict: GOOD, 76/100. This is a fail because it is under 90.\" (8 Dec)",
+   "state": "Being built, home page first. App comes after the site passes 90.",
+   "live_link": ""
+  }
+ ],
+ "score_history": [
+  {
+   "date": "2026-11-26",
+   "score": 90,
+   "what": "live site"
+  },
+  {
+   "date": "2026-12-08",
+   "score": 76,
+   "what": "new 3D"
+  }
+ ],
+ "report": [
+  {
+   "date": "2026-12-09",
+   "text": "Moved to its own Mega Electrics project."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Free check on the new 3D version failed: cut-off text, low-contrast words, overlap at tablet width."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "New 3D version early first-look: 76/100."
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Live site went up. 66 pages."
+  },
+  {
+   "date": "2026-11-26",
+   "text": "Live version scored 90 and 90."
+  }
+ ],
+ "ideas": [
+  "One menu bar on the first screen instead of three.",
+  "Run one 3D scene through the whole scroll, not a box halfway down.",
+  "A working quote tool, so the forms do something."
+ ]
+}

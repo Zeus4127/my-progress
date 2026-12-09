@@ -1,0 +1,48 @@
+{
+ "id": "later",
+ "name": "Not built yet",
+ "about": "Discount Finder, Token Watcher, Instagram Video Editor",
+ "stage": "idea",
+ "updated": "2026-12-09",
+ "goal": "Not set yet",
+ "time_to_goal": "Not planned yet",
+ "next_step": "Waiting on you to say where two of them live.",
+ "needs_zac": "Say where Token Watcher and the Instagram Video Editor live",
+ "picture": "",
+ "live_link": "",
+ "items": [
+  {
+   "name": "Discount Finder",
+   "type": "new",
+   "score": 50,
+   "score_kind": "est",
+   "stage": "idea",
+   "score_words": "Old score 50 (14 Nov). No checker score.",
+   "state": "Not online.",
+   "live_link": ""
+  },
+  {
+   "name": "Token Watcher",
+   "type": "new",
+   "score": null,
+   "score_kind": "none",
+   "stage": "idea",
+   "score_words": "Not found as its own app.",
+   "state": "Only a page inside Shares/Crypto.",
+   "live_link": ""
+  },
+  {
+   "name": "Instagram Video Editor",
+   "type": "new",
+   "score": null,
+   "score_kind": "none",
+   "stage": "idea",
+   "score_words": "Not found.",
+   "state": "Not on the Passport or GitHub.",
+   "live_link": ""
+  }
+ ],
+ "score_history": [],
+ "report": [],
+ "ideas": []
+}
