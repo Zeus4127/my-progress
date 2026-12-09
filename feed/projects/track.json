@@ -6,7 +6,7 @@
  "updated": "2026-12-10",
  "goal": "New look at 90/100. Picks and odds never touched.",
  "time_to_goal": "2 to 3 days to check and fix Level 2",
- "next_step": "Full horse place-gap test on 1-minute prices from 7:05 am (paper only), then results.",
+ "next_step": "Your call later: a paper-only live watch of the horse 1-minute place-gap rule (MB3). Nothing switched on.",
  "needs_zac": "",
  "picture": "racing-app",
  "live_link": "zeus4127.github.io/racing-app",
@@ -24,6 +24,10 @@
  ],
  "score_history": [],
  "report": [
+  {
+   "date": "2026-12-10",
+   "text": "Overnight tests (paper only): horse 1-minute place-gap rule made +23.88 per $100 on 753 bets in 2024-25 Betfair files (only +4.23 at SP) - best so far, needs a live paper watch. 8 new ideas: none real (a dog one looked great but was price glitches)."
+  },
   {
    "date": "2026-12-10",
    "text": "Taken over on the new account. All 11 jobs running on the Lenovo, site updating hourly. Horse place-gap test written and tried on 2 days; full run starts 7:05 am (paper only)."
@@ -50,6 +54,7 @@
   }
  ],
  "ideas": [
-  "Get a real checker score. It has only an old estimate."
+  "Get a real checker score. It has only an old estimate.",
+  "Live paper watch of MB3 at the 1-minute price with a non-delayed feed."
  ]
 }
