@@ -6,18 +6,18 @@
  "updated": "2026-12-09",
  "goal": "Website to Level 3, then 90/100 from both checkers",
  "time_to_goal": "4 to 6 days of build, starts after 3D printing",
- "next_step": "Proposed: a tighter, shorter restructure (about half the length) with real app screens in the phone, a proper footer, prices on deal cards. Waiting on a yes.",
- "needs_zac": "Pick: tighter restructure (recommended), keep polishing, or pause here.",
+ "next_step": "Round 11: show the steps once, fill the toolkit dead space, clearer numbers, brighter phone screens, phone chip rows. Aim 85+ from the overseer, then 2-3 layouts for Zac.",
+ "needs_zac": "Nothing yet. Round 10 videos are in Travel Hull wip.",
  "picture": "quiet-flights",
  "live_link": "zeus4127.github.io/quiet-flights",
  "items": [
   {
    "name": "Travel Hull site + app",
    "type": "app",
-   "score": 74,
+   "score": 79,
    "score_kind": "overseer",
    "stage": "active",
-   "score_words": "strict overseer scored working lower half v9 74/100 (round 9, 9 Dec)",
+   "score_words": "strict overseer scored working lower half v10 79/100 (round 10, 9 Dec)",
    "state": "Live at 61d7526 with the sunrise flight. New below-flight layout in preview, not pushed.",
    "live_link": "zeus4127.github.io/quiet-flights"
   }
@@ -115,9 +115,23 @@
    "first_look": {
     "Working lower half": 84
    }
+  },
+  {
+   "date": "2026-12-09",
+   "round": 10,
+   "overseer": {
+    "Working lower half": 79
+   },
+   "first_look": {
+    "Working lower half": 84
+   }
   }
  ],
  "report": [
+  {
+   "date": "2026-12-09",
+   "text": "Round 10 tighter restructure: overseer 79 (+5), first look 84."
+  },
   {
    "date": "2026-12-09",
    "text": "Rounds 8-9: overseer 74 and 74, first look 78 and 84. Stop rule hit; tighter restructure proposed."
@@ -160,7 +174,7 @@
   "Add Travel Hull as a stop on the Studio Hull first screen."
  ],
  "account": "Ryan",
- "time": "2026-12-09 23:25 Sydney",
- "status": "Rounds 8-9 done. The new lower half works (24 of 24 click checks) with the complaints toolkit. Strict overseer flat at 74 for three rounds, so the stop rule is hit. Preview only, not pushed.",
- "latest_scores": "Strict overseer round 9: \"Travel Hull working lower half v9: 74/100\". First look round 9: \"Travel Hull working lower half v9: 84/100\". Round 8: overseer \"74/100\", first look \"78/100\"."
+ "time": "2026-12-09 23:39 Sydney",
+ "status": "Round 10: tighter restructure of the lower half under the live flight. Real app screens, merged toolkit, footer with privacy and terms. 24 of 24 click checks pass. Preview only, not pushed.",
+ "latest_scores": "Strict overseer round 10: \"Travel Hull working lower half v10: 79/100\". First look round 10: \"Travel Hull working lower half v10: 84/100\". Round 9: overseer \"74/100\", first look \"84/100\"."
 }
