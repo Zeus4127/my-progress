@@ -6,21 +6,21 @@
  "updated": "2026-12-09",
  "goal": "Website working at 90/100 or more on the strict checker, without zac",
  "time_to_goal": "2 days of build",
- "next_step": "Paused. When work restarts: fix the Sealed list for 1st Pick, Power9 and Big Bear.",
+ "next_step": "Paused. When work restarts: small polish from the last strict review.",
  "needs_zac": "",
  "picture": "",
  "live_link": "mtg-commander-deckbuilder-steel.vercel.app",
- "score": 91,
+ "score": 90,
  "score_kind": "chk",
  "items": [
   {
    "name": "Commander Deckbuilder",
    "type": "app",
-   "score": 91,
+   "score": 90,
    "score_kind": "chk",
    "stage": "paused",
-   "score_words": "lowest recent: strict \"91/100, SHOW ZAC\" (9 Dec, PR 35 backgrounds and sharp cards) and strict \"Score: 91/100. SHOW ZAC.\" (PR 32).",
-   "state": "Website is live. All jobs merged; paused at zac's ask. Known issue: 3 Bangkok shops refuse the live Sealed list.",
+   "score_words": "lowest recent: strict \"Strict review, round 4: 90/100, SHOW ZAC\" (9 Dec, PR 36 Sealed list fix).",
+   "state": "Website is live. All jobs merged; paused at zac's ask. No known issues.",
    "live_link": "mtg-commander-deckbuilder-steel.vercel.app"
   }
  ],
@@ -78,9 +78,45 @@
    "job": "backgrounds, sharp cards, no disclaimers, Decks tab (PR 35)",
    "score": 91,
    "words": "strict \"91/100, SHOW ZAC\""
+  },
+  {
+   "date": "2026-12-09",
+   "job": "Sealed list fix (PR 36) round 1",
+   "score": 84,
+   "words": "84/100: DO NOT SHOW YET"
+  },
+  {
+   "date": "2026-12-09",
+   "job": "Sealed list fix (PR 36) round 2",
+   "score": 85,
+   "words": "85/100: DO NOT SHOW YET"
+  },
+  {
+   "date": "2026-12-09",
+   "job": "Sealed list fix (PR 36) round 3",
+   "score": 87,
+   "words": "87/100. Verdict: DO NOT SHOW YET"
+  },
+  {
+   "date": "2026-12-09",
+   "job": "Sealed list fix (PR 36) round 4",
+   "score": 90,
+   "words": "Strict review, round 4: 90/100, SHOW ZAC"
   }
  ],
  "report": [
+  {
+   "date": "2026-12-09",
+   "text": "7:00 pm: Sealed list fix (PR 36) is live after strict 84, 85, 87, then 90 SHOW ZAC. Sealed and Deals show all 7 Bangkok shops again, and all Brisbane shops. If a shop refuses again, the site reads its web pages or shows its last good list with a 'checked X ago' note. Paused again at zac's ask."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "6:00 pm: Cause found: from the website's servers, every Shopify shop (1st Pick, Power9, Big Bear and the Brisbane Shopify shops) refused its product list. Only its web pages and search answered."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "5:40 pm: Sealed list fix started. zac picked: keep each shop's last good list with a 'checked X ago' note, check more slowly, and find other ways to reach the shops."
+  },
   {
    "date": "2026-12-09",
    "text": "5:40 pm: Paused at zac's ask. All work is merged and live. Final live check passed 18/18 at iPhone and laptop size. Known issue: 1st Pick, Power9 and Big Bear refuse the live Sealed list, so it shows 4 of 7 Bangkok shops."
@@ -132,6 +168,7 @@
   "One Dáin home page that joins all the Dáin pages.",
   "A buy-now list that merges the price watch and the wishlist.",
   "Tune the game log.",
-  "Fewer, bigger checks per job to save usage."
+  "Fewer, bigger checks per job to save usage.",
+  "Cards page: when a shop refuses its product pages, use the price from the shop's own search."
  ]
 }
