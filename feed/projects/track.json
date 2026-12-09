@@ -3,10 +3,10 @@
  "name": "Track Edge",
  "about": "Racing site + Android app v2.3",
  "stage": "live",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "goal": "New look at 90/100. Picks and odds never touched.",
  "time_to_goal": "2 to 3 days to check and fix Level 2",
- "next_step": "Run both checkers on the Level 2 look. Finish the Best option card.",
+ "next_step": "Full horse place-gap test on 1-minute prices from 7:05 am (paper only), then results.",
  "needs_zac": "",
  "picture": "racing-app",
  "live_link": "zeus4127.github.io/racing-app",
@@ -18,12 +18,24 @@
    "score_kind": "est",
    "stage": "live",
    "score_words": "No strict score. Old score 85 (14 Nov). One of your favourites.",
-   "state": "Live, updated every hour. Level 2 look is a private preview, not scored.",
+   "state": "Live, updated every hour from the Lenovo. 9 Dec Level 4 look (Bright turf) live.",
    "live_link": "zeus4127.github.io/racing-app"
   }
  ],
  "score_history": [],
  "report": [
+  {
+   "date": "2026-12-10",
+   "text": "Taken over on the new account. All 11 jobs running on the Lenovo, site updating hourly. Horse place-gap test written and tried on 2 days; full run starts 7:05 am (paper only)."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Full handover saved on the Passport drive and a start-here note on the laptop, so any Claude account can carry on. Paused at the usage limit."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "New look live on the website (Design options and Best pick tickets). Strike alarm rebuilt on the Lenovo, switched off until checked. Next: horse place-gap test on 1-minute prices after the usage reset."
+  },
   {
    "date": "2026-12-09",
    "text": "Best option card being added to the app."
