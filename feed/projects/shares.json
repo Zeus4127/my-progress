@@ -6,8 +6,8 @@
   "updated": "2026-12-10",
   "goal": "New look at 90/100 from both checkers",
   "time_to_goal": "Profit goal: not on track yet. Following every share pick: -8.8% overall now, 0 of 4 weeks finished in plus (paper, after costs, to 9 Dec).",
-  "next_step": "Running by itself on the Lenovo: site published 00:52 with the new look, apps v1.9.5 and SVL 3.5 downloadable, Keeper on the newest code (all 71 test sets pass). Check this evening that the rebuild kept the new look.",
-  "needs_zac": "Say 'yes push' for: the market.jpg backdrop fix and the 'If you followed every pick' box on the main page. Also: the 7 Dec rounds sealed on the Dell are missing from the Lenovo ledgers (not graded).",
+  "next_step": "Waiting on your picks. Tonight: check the evening rebuild kept the teal look and published the new box.",
+  "needs_zac": "Yes or no on the WFP1 paper book (smooth climbers, paper only, no money). 'yes push' for the manual's test-count fix. 'fix the 7 Dec records' when you're ready.",
   "picture": "share-crypto-trades",
   "live_link": "zeus4127.github.io/share-crypto-trades",
   "items": [
@@ -87,14 +87,24 @@
       "date": "2026-12-09",
       "score": 87,
       "what": "token box, strict review"
+    },
+    {
+      "date": "2026-12-10",
+      "score": 90,
+      "what": "outside-the-box research, strict review"
+    },
+    {
+      "date": "2026-12-10",
+      "score": 90,
+      "what": "winners study, strict review"
     }
   ],
-  "report": "10 Dec: 'If you followed every pick' box built for the top of the main page (staged, needs yes push): overall -8.8% (-$88 per $1,000 a pick, 36 picks), weeks in plus 0 of 4, reliable profit not on track yet. Outside-the-box research: 11 new ways of picking tested, none beat holding STW after costs (best: 'calm in the storm' +4.8% a trade but -4.3%/yr vs STW); strict review running.",
+  "report": "10 Dec: 'If you followed every pick' box is live on the local screen (-8.8% overall, 0 of 4 weeks in plus). Outside-the-box: 11 new ways tested, none good enough to use (strict 90). Winners study: why shares like KOA, EIQ, WBT and MYE ran, 15 named look-alikes per group, and the 'smooth climber' score was promising, right at the pass line (+4.2% a trade; strict 90).",
   "ideas": [
     "Every backdrop must fit shares and crypto. No random photos.",
     "Fill the blank Token watch page.",
     "Judge each picking way on its whole record, not the last 4 weeks: short trials did no better than luck."
   ],
   "account": "Ryan",
-  "updated_time": "01:50"
+  "updated_time": "04:20"
 }
