@@ -2,12 +2,12 @@
  "id": "mega",
  "name": "Mega Electrics",
  "about": "Live website + app, and the new 3D version",
- "stage": "build",
+ "stage": "live",
  "updated": "2026-12-09",
  "goal": "New 3D website to Level 5 at 90/100, then the app",
  "time_to_goal": "2 to 3 days of build",
- "next_step": "Redo the add-on before/after pictures, then run both checkers (90+ each before zac sees it).",
- "needs_zac": "Pick: add the slim top bar and step quote (1 and 10), or just make the site 100% working.",
+ "next_step": "Handover saved; next account carries on from AI HANDOVER\\mega\\HANDOVER.md.",
+ "needs_zac": "",
  "picture": "mega-electrics",
  "live_link": "zeus4127.github.io/mega-electrics",
  "items": [
@@ -26,10 +26,10 @@
    "type": "site",
    "score": null,
    "score_kind": "none",
-   "stage": "build",
+   "stage": "live",
    "score_words": "Not checked yet. Last early check was first-look 76/100 on 8 Dec (old direction).",
-   "state": "Kept the old site, added recent job cards and the 3D map. Add-on before/afters being redone. App comes after the site passes 90.",
-   "live_link": ""
+   "state": "Prototype live 9 Dec: old site plus recent job cards and the 3D map. Not checked yet. v2.57 kept as backup.",
+   "live_link": "zeus4127.github.io/mega-electrics"
   }
  ],
  "score_history": [
@@ -45,6 +45,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-09",
+   "text": "9 Dec: Prototype pushed live (zac said yes push). Not checked yet. Old v2.57 kept as backup. Handover saved."
+  },
   {
    "date": "2026-12-09",
    "text": "9 Dec: Kept the old site, added recent job cards and the 3D map. Redoing add-on before/afters; both checkers must give 90+ before zac sees them."
