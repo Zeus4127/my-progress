@@ -7,7 +7,7 @@
   "goal": "Website to Level 3, then 90/100 from both checkers",
   "time_to_goal": "4 to 6 days of build, starts after 3D printing",
   "next_step": "Design paused: Studio Hull now leads the look for all projects. Travel Hull waits for the shared design, then rebuilds the pages from it.",
-  "needs_zac": "Type \"yes push\" to put the wing fix and tonight's small fixes live.",
+  "needs_zac": "",
   "picture": "quiet-flights",
   "live_link": "zeus4127.github.io/quiet-flights",
   "items": [
@@ -150,6 +150,10 @@
   "report": [
     {
       "date": "2026-12-10",
+      "text": "Pushed live (94aad4b) on Ryan's yes push: wing fix plus overnight small fixes."
+    },
+    {
+      "date": "2026-12-10",
       "text": "Overnight (no design): research on problems at every trip stage, style and budget added to the complaints list; rights and complaint path updated; 7 weak quiet-month routes now flagged; ETIAS date and a dead stats link fixed; '7 nights' cut-off fixed; click test extended to 5 more pages (all pass)."
     },
     {
@@ -203,6 +207,6 @@
   ],
   "account": "Ryan",
   "time": "2026-12-09 23:39 Sydney",
-  "status": "Overnight system work done, no design changes: traveller research across every trip stage and budget, rights rules updated to the official complaint path, data and links checked, 330 controls on the other 5 pages pass. Fixes wait in a ready-to-push copy.",
+  "status": "Live at 94aad4b: full plane wing in the window view, trip fields fit at mid widths, ETIAS and stats link fixed, weak quiet-month routes flagged. Overnight research and rights update done. Design paused for Studio Hull.",
   "latest_scores": "Strict overseer round 12: \"Travel Hull pages v12: 73/100\". First look round 12: \"Travel Hull pages v12: 66/100\". Round 11: overseer \"74/100\", first look \"76/100\"."
 }
