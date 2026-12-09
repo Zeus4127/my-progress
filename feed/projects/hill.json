@@ -6,7 +6,7 @@
  "updated": "2026-12-09",
  "goal": "Upgrade to Level 3 at 90/100 from both checkers",
  "time_to_goal": "3 to 5 days of build",
- "next_step": "After the usage reset (14 Dec): game map look, smooth running, full gameplay check, smaller download, then both checkers.",
+ "next_step": "After the usage reset (14 Dec): game map look, smooth running, full gameplay check, then both checkers.",
  "needs_zac": "",
  "picture": "hillview-refuge",
  "live_link": "zeus4127.github.io/hillview-refuge",
@@ -99,8 +99,6 @@
  "ideas": [
   "A real domain and a test booking.",
   "Finish the offline street map, Applethorpe to Tenterfield.",
-  "Send game previews as small videos and stills in a private page so they open on the phone.",
-  "Shrink the big creature and soldier models (glTF-Transform) so the real-look game fits in a web build.",
-  "Shrink the game's 3D models so the first load is much faster on phones."
+  "Send game previews as small videos and stills in a private page so they open on the phone."
  ]
 }
