@@ -1,204 +1,208 @@
 {
- "id": "travel",
- "name": "Travel Hull",
- "about": "Flights site + app v1.43 (was Quiet Flights)",
- "stage": "active",
- "updated": "2026-12-09",
- "goal": "Website to Level 3, then 90/100 from both checkers",
- "time_to_goal": "4 to 6 days of build, starts after 3D printing",
- "next_step": "Design paused: Studio Hull now leads the look for all projects. Travel Hull waits for the shared design, then rebuilds the pages from it.",
- "needs_zac": "Ryan: type \"yes push\" in the Travel Hull thread to put the wing fix live.",
- "picture": "quiet-flights",
- "live_link": "zeus4127.github.io/quiet-flights",
- "items": [
-  {
-   "name": "Travel Hull site + app",
-   "type": "app",
-   "score": 73,
-   "score_kind": "overseer",
-   "stage": "active",
-   "score_words": "strict overseer scored pages v12 73/100 (round 12, 9 Dec)",
-   "state": "Live at 61d7526 with the sunrise flight. Pages redesign and wing fix in preview, not pushed.",
-   "live_link": "zeus4127.github.io/quiet-flights"
-  }
- ],
- "score_history": [
-  {
-   "date": "2026-12-09",
-   "round": 1,
-   "overseer": {
-    "L1": 68,
-    "L2": 61,
-    "L3": 66
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "round": 2,
-   "overseer": {
-    "L1": 67,
-    "L2": 62,
-    "L3": 71
-   },
-   "first_look": {
-    "L1": 66,
-    "L2": 76,
-    "L3": 79
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "round": 3,
-   "overseer": {
-    "Postcards": 68
-   },
-   "first_look": {
-    "Postcards": 78
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "round": 4,
-   "overseer": {
-    "Postcards": 71
-   },
-   "first_look": {
-    "Postcards": 80
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "round": 5,
-   "overseer": {
-    "Fresh lower half": 76
-   },
-   "first_look": {
-    "Fresh lower half": 84
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "round": 6,
-   "overseer": {
-    "Fresh lower half": 63
-   },
-   "first_look": {
-    "Fresh lower half": 78
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "round": 7,
-   "overseer": {
-    "Working lower half": 74
-   },
-   "first_look": {
-    "Working lower half": 84
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "round": 8,
-   "overseer": {
-    "Working lower half": 74
-   },
-   "first_look": {
-    "Working lower half": 78
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "round": 9,
-   "overseer": {
-    "Working lower half": 74
-   },
-   "first_look": {
-    "Working lower half": 84
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "round": 10,
-   "overseer": {
-    "Working lower half": 79
-   },
-   "first_look": {
-    "Working lower half": 84
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "round": 11,
-   "overseer": {
-    "Pages": 74
-   },
-   "first_look": {
-    "Pages": 76
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "round": 12,
-   "overseer": {
-    "Pages": 73
-   },
-   "first_look": {
-    "Pages": 66
-   }
-  }
- ],
- "report": [
-  {
-   "date": "2026-12-09",
-   "text": "Rounds 11-12 (pages): overseer 74 then 73, first look 76 then 66. Stop rule hit; design paused for Studio Hull's shared look. Plane wing fixed in preview."
-  },
-  {
-   "date": "2026-12-09",
-   "text": "Round 10 tighter restructure: overseer 79 (+5), first look 84."
-  },
-  {
-   "date": "2026-12-09",
-   "text": "Rounds 8-9: overseer 74 and 74, first look 78 and 84. Stop rule hit; tighter restructure proposed."
-  },
-  {
-   "date": "2026-12-09",
-   "text": "Rounds 6-7: everything in the new lower half wired to the real trip engine; complaints toolkit added; overseer 74, first look 84."
-  },
-  {
-   "date": "2026-12-09",
-   "text": "Round 5 fresh lower-half build: overseer 76 (+5), first look 84 (+4). Side-by-side live vs new videos made."
-  },
-  {
-   "date": "2026-12-09",
-   "text": "Rounds 3-4 on Postcards built from live: overseer 68 then 71, first look 78 then 80. Under 5 points gained twice, so a fresh lower-half build is proposed."
-  },
-  {
-   "date": "2026-12-09",
-   "text": "Round 2: strict overseer 67 / 62 / 71, first look 66 / 76 / 79. Postcards picked as base; deeper colours added; preview now opens with the live sunrise flight."
-  },
-  {
-   "date": "2026-12-09",
-   "text": "Put next in line for Level 3. Pages read, nothing changed yet."
-  },
-  {
-   "date": "2026-12-07",
-   "text": "Working copy moved to the Dell."
-  },
-  {
-   "date": "2026-11-28",
-   "text": "Batch 12 of fixes paused, not pushed."
-  },
-  {
-   "date": "2026-11-24",
-   "text": "First-look scored the round 2 sample 62/100."
-  }
- ],
- "ideas": [
-  "Change the live name from Quiet Flights to Travel Hull everywhere.",
-  "Add Travel Hull as a stop on the Studio Hull first screen."
- ],
- "account": "Ryan",
- "time": "2026-12-09 23:39 Sydney",
- "status": "Round 12: real pages with the 2026 Lagoon and Persimmon palette, photo page headers, ticket-style deals and a 14-answer FAQ. 25 of 25 click checks pass. Wing fix ready. Preview only, not pushed.",
- "latest_scores": "Strict overseer round 12: \"Travel Hull pages v12: 73/100\". First look round 12: \"Travel Hull pages v12: 66/100\". Round 11: overseer \"74/100\", first look \"76/100\"."
+  "id": "travel",
+  "name": "Travel Hull",
+  "about": "Flights site + app v1.43 (was Quiet Flights)",
+  "stage": "active",
+  "updated": "2026-12-10",
+  "goal": "Website to Level 3, then 90/100 from both checkers",
+  "time_to_goal": "4 to 6 days of build, starts after 3D printing",
+  "next_step": "Design paused: Studio Hull now leads the look for all projects. Travel Hull waits for the shared design, then rebuilds the pages from it.",
+  "needs_zac": "Type \"yes push\" to put the wing fix and tonight's small fixes live.",
+  "picture": "quiet-flights",
+  "live_link": "zeus4127.github.io/quiet-flights",
+  "items": [
+    {
+      "name": "Travel Hull site + app",
+      "type": "app",
+      "score": 73,
+      "score_kind": "overseer",
+      "stage": "active",
+      "score_words": "strict overseer scored pages v12 73/100 (round 12, 9 Dec)",
+      "state": "Live at 61d7526 with the sunrise flight. Pages redesign and wing fix in preview, not pushed.",
+      "live_link": "zeus4127.github.io/quiet-flights"
+    }
+  ],
+  "score_history": [
+    {
+      "date": "2026-12-09",
+      "round": 1,
+      "overseer": {
+        "L1": 68,
+        "L2": 61,
+        "L3": 66
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "round": 2,
+      "overseer": {
+        "L1": 67,
+        "L2": 62,
+        "L3": 71
+      },
+      "first_look": {
+        "L1": 66,
+        "L2": 76,
+        "L3": 79
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "round": 3,
+      "overseer": {
+        "Postcards": 68
+      },
+      "first_look": {
+        "Postcards": 78
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "round": 4,
+      "overseer": {
+        "Postcards": 71
+      },
+      "first_look": {
+        "Postcards": 80
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "round": 5,
+      "overseer": {
+        "Fresh lower half": 76
+      },
+      "first_look": {
+        "Fresh lower half": 84
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "round": 6,
+      "overseer": {
+        "Fresh lower half": 63
+      },
+      "first_look": {
+        "Fresh lower half": 78
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "round": 7,
+      "overseer": {
+        "Working lower half": 74
+      },
+      "first_look": {
+        "Working lower half": 84
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "round": 8,
+      "overseer": {
+        "Working lower half": 74
+      },
+      "first_look": {
+        "Working lower half": 78
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "round": 9,
+      "overseer": {
+        "Working lower half": 74
+      },
+      "first_look": {
+        "Working lower half": 84
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "round": 10,
+      "overseer": {
+        "Working lower half": 79
+      },
+      "first_look": {
+        "Working lower half": 84
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "round": 11,
+      "overseer": {
+        "Pages": 74
+      },
+      "first_look": {
+        "Pages": 76
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "round": 12,
+      "overseer": {
+        "Pages": 73
+      },
+      "first_look": {
+        "Pages": 66
+      }
+    }
+  ],
+  "report": [
+    {
+      "date": "2026-12-10",
+      "text": "Overnight (no design): research on problems at every trip stage, style and budget added to the complaints list; rights and complaint path updated; 7 weak quiet-month routes now flagged; ETIAS date and a dead stats link fixed; '7 nights' cut-off fixed; click test extended to 5 more pages (all pass)."
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Rounds 11-12 (pages): overseer 74 then 73, first look 76 then 66. Stop rule hit; design paused for Studio Hull's shared look. Plane wing fixed in preview."
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Round 10 tighter restructure: overseer 79 (+5), first look 84."
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Rounds 8-9: overseer 74 and 74, first look 78 and 84. Stop rule hit; tighter restructure proposed."
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Rounds 6-7: everything in the new lower half wired to the real trip engine; complaints toolkit added; overseer 74, first look 84."
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Round 5 fresh lower-half build: overseer 76 (+5), first look 84 (+4). Side-by-side live vs new videos made."
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Rounds 3-4 on Postcards built from live: overseer 68 then 71, first look 78 then 80. Under 5 points gained twice, so a fresh lower-half build is proposed."
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Round 2: strict overseer 67 / 62 / 71, first look 66 / 76 / 79. Postcards picked as base; deeper colours added; preview now opens with the live sunrise flight."
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Put next in line for Level 3. Pages read, nothing changed yet."
+    },
+    {
+      "date": "2026-12-07",
+      "text": "Working copy moved to the Dell."
+    },
+    {
+      "date": "2026-11-28",
+      "text": "Batch 12 of fixes paused, not pushed."
+    },
+    {
+      "date": "2026-11-24",
+      "text": "First-look scored the round 2 sample 62/100."
+    }
+  ],
+  "ideas": [
+    "Change the live name from Quiet Flights to Travel Hull everywhere.",
+    "Add Travel Hull as a stop on the Studio Hull first screen."
+  ],
+  "account": "Ryan",
+  "time": "2026-12-09 23:39 Sydney",
+  "status": "Overnight system work done, no design changes: traveller research across every trip stage and budget, rights rules updated to the official complaint path, data and links checked, 330 controls on the other 5 pages pass. Fixes wait in a ready-to-push copy.",
+  "latest_scores": "Strict overseer round 12: \"Travel Hull pages v12: 73/100\". First look round 12: \"Travel Hull pages v12: 66/100\". Round 11: overseer \"74/100\", first look \"76/100\"."
 }
