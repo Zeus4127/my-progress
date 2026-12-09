@@ -7,7 +7,7 @@
  "goal": "Website working at 90/100 or more on the strict checker, without zac",
  "time_to_goal": "2 days of build",
  "next_step": "Finish PR 34 (cut/add polish) and the sharper cards and backgrounds job, re-check to 90, then merge.",
- "needs_zac": "Say OK to merge PR 32 (cards you love links) and PR 33 (deck in, plan out).",
+ "needs_zac": "Say OK to merge PR 32 (cards you love links).",
  "picture": "",
  "live_link": "mtg-commander-deckbuilder-steel.vercel.app",
  "score": 89,
@@ -20,7 +20,7 @@
    "score_kind": "chk",
    "stage": "build",
    "score_words": "strict \"Round 24. Score: 89/100\" \"Verdict: DO NOT SHOW YET\" (9 Dec, PR 34 cut/add polish)",
-   "state": "Website is live and updates itself from GitHub. 2 jobs in build, 2 waiting for zac.",
+   "state": "Website is live and updates itself from GitHub. 2 jobs in build, 1 waiting for zac.",
    "live_link": "mtg-commander-deckbuilder-steel.vercel.app"
   }
  ],
@@ -69,6 +69,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-09",
+   "text": "5:00 pm: zac said yes, and PR 33 'Deck in, plan out' is live (sw v41). Paste a Moxfield or Archidekt link and the plan shows in about 10 seconds. Checked on zac's Dáin deck with no errors."
+  },
   {
    "date": "2026-12-09",
    "text": "5:00 pm: PR 33 'Deck in, plan out' passed: strict 92 (SHOW ZAC), first look 91 (IMPRESSED). One tap from a Moxfield or Archidekt link gives the direction, hidden gems, cuts and adds and a 5-game test plan. Tests pass; waiting for zac's OK to merge."
