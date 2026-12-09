@@ -4,8 +4,8 @@
  "about": "Racing site + Android app v2.3",
  "stage": "live",
  "updated": "2026-12-10",
- "goal": "New look at 90/100. Picks and odds never touched.",
- "time_to_goal": "2 to 3 days to check and fix Level 2",
+ "goal": "5 profitable paper days on the horse place-gap watch (any profit counts)",
+ "time_to_goal": "0 of 5 done. Likely by Sun 27 Dec (about 18 more days: in the 2024-25 test about 1 day in 3.6 ended in profit)",
  "next_step": "Your call later: a paper-only live watch of the horse 1-minute place-gap rule (MB3). Nothing switched on.",
  "needs_zac": "",
  "picture": "racing-app",
@@ -56,5 +56,7 @@
  "ideas": [
   "Get a real checker score. It has only an old estimate.",
   "Live paper watch of MB3 at the 1-minute price with a non-delayed feed."
- ]
+ ],
+ "goal_progress": "0 of 5",
+ "goal_date": "2026-12-27T21:00+11:00"
 }
