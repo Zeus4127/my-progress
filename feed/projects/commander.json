@@ -4,32 +4,92 @@
  "about": "MTG app + live-feed site",
  "stage": "build",
  "updated": "2026-12-09",
- "goal": "App at 90/100 from both checkers, then go live",
- "time_to_goal": "1 to 2 days of build",
- "next_step": "Finish the living card characters, then re-check.",
- "needs_zac": "",
+ "goal": "Website working at 90/100 or more on the strict checker, without zac",
+ "time_to_goal": "2 days of build",
+ "next_step": "Finish PR 33 (deck plan) and PR 34 (cut/add polish), re-check both to 90, then merge.",
+ "needs_zac": "Say OK to merge PR 32 (cards you love link lines).",
  "picture": "",
- "live_link": "",
+ "live_link": "mtg-commander-deckbuilder-steel.vercel.app",
+ "score": 89,
+ "score_kind": "chk",
  "items": [
   {
    "name": "Commander Deckbuilder",
    "type": "app",
-   "score": 88,
+   "score": 89,
    "score_kind": "chk",
    "stage": "build",
-   "score_words": "first-look \"GOOD, 88/100. Not a pass\"; strict 88 \"DO NOT SHOW YET\" (6 Dec, app round 4)",
-   "state": "In its own project. Going live needs tradingzoo GitHub access.",
+   "score_words": "strict \"Round 24. Score: 89/100\" \"Verdict: DO NOT SHOW YET\" (9 Dec, PR 34 cut/add polish)",
+   "state": "Website is live and updates itself from GitHub. 3 jobs in build, 1 waiting for zac.",
    "live_link": "mtg-commander-deckbuilder-steel.vercel.app"
   }
  ],
- "score_history": [],
+ "score_history": [
+  {
+   "date": "2026-12-08",
+   "job": "new look (PR 23)",
+   "score": 90,
+   "words": "strict 90"
+  },
+  {
+   "date": "2026-12-08",
+   "job": "holo foil and video effects (PR 29)",
+   "score": 90,
+   "words": "strict 90"
+  },
+  {
+   "date": "2026-12-09",
+   "job": "cut/add suggestions (PR 18)",
+   "score": 90,
+   "words": "strict \"Round 23. Score: 90/100\" \"Verdict: SHOW ZAC\"; first look \"Verdict: IMPRESSED, 91/100.\""
+  },
+  {
+   "date": "2026-12-09",
+   "job": "foil polish (PR 31)",
+   "score": 90,
+   "words": "strict \"Score: 90/100. SHOW ZAC\""
+  },
+  {
+   "date": "2026-12-09",
+   "job": "cards you love links (PR 32)",
+   "score": 91,
+   "words": "strict \"Score: 91/100. SHOW ZAC.\""
+  },
+  {
+   "date": "2026-12-09",
+   "job": "cut/add polish (PR 34)",
+   "score": 89,
+   "words": "strict \"Round 24. Score: 89/100\" \"Verdict: DO NOT SHOW YET\""
+  }
+ ],
  "report": [
+  {
+   "date": "2026-12-09",
+   "text": "4:55 pm: Building: PR 33 one-tap deck plan from a Moxfield link, PR 34 cut/add polish (strict 89, fixing), and sharper card pictures with its own Magic background on each page, no disclaimers, and a Decks link back from the card finder."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "PR 32 (cards you love link lines) passed the strict check at 91 and waits for zac's OK to merge."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Live: cut/add suggestions (PR 18, strict 90, first look 91) and foil polish (PR 31, strict 90). The rainbow sweep is gone; the foil shows only under your finger."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Live: new look, holo foil and video background, card wishlist and Singles deals."
+  },
   {
    "date": "2026-12-06",
    "text": "App round 4 scored 88 and 88."
   }
  ],
  "ideas": [
-  "You said it felt \"very basic and boring\": living card characters were started for that."
+  "You said it felt \"very basic and boring\": living card characters were started for that.",
+  "Collection filter: show only cards zac owns.",
+  "One Dáin home page that joins all the Dáin pages.",
+  "A buy-now list that merges the price watch and the wishlist.",
+  "Tune the game log.",
+  "Fewer, bigger checks per job to save usage."
  ]
 }
