@@ -6,7 +6,7 @@
  "updated": "2026-12-09",
  "goal": "Upgrade to Level 3 at 90/100 from both checkers",
  "time_to_goal": "3 to 5 days of build",
- "next_step": "Run both checkers on the game; payments need your own Stripe or itch.io account.",
+ "next_step": "After the usage reset (14 Dec): game map look, smooth running, full gameplay check, smaller download, then both checkers.",
  "needs_zac": "",
  "picture": "hillview-refuge",
  "live_link": "zeus4127.github.io/hillview-refuge",
@@ -55,6 +55,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-09",
+   "text": "Paused at 92% weekly usage (stop line is 95%). The game is live and saved. The next batch (map look, speed, checkers) starts after the reset on 14 Dec."
+  },
   {
    "date": "2026-12-09",
    "text": "Game live on its own website (zeus4127.github.io/hillview-game-play), linked from the Hill View site. Loads in the browser; first load is a big download (about 440 MB)."
