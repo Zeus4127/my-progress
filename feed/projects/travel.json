@@ -150,6 +150,10 @@
   "report": [
     {
       "date": "2026-12-10",
+      "text": "Pushed live (ab14a0b) on Ryan's yes push at 4:33 PM: the fly-in uses the untouched original footage again, so the wing is the real one. The cut-out wing on a sunrise sky was dropped. Step headings are white so they read on the night sky."
+    },
+    {
+      "date": "2026-12-10",
       "text": "Pushed live (28da812) on Ryan's yes push: quiet-month charts for Hobart, Gold Coast, Queenstown and Bangkok now use their most reliable route. Hobart and Gold Coast now show June as the quietest month, not January. Home page and Flights page hold the same figures."
     },
     {
@@ -215,6 +219,6 @@
   ],
   "account": "Ryan",
   "time": "2026-12-10 13:27 Sydney",
-  "status": "Live at 28da812. The quiet-month charts for Hobart, Gold Coast, Queenstown and Bangkok now use a more reliable route. Built with no design changes: 8 tested traveller tools and an emergency pack for all 21 countries on the site. Now building the Level 5 features and data.",
+  "status": "Live at ab14a0b. The fly-in is back to the untouched original footage (real wing, its own night sky) with white step text. Now building the Level 5 features and data.",
   "latest_scores": "Strict overseer round 12: \"Travel Hull pages v12: 73/100\". First look round 12: \"Travel Hull pages v12: 66/100\". Round 11: overseer \"74/100\", first look \"76/100\"."
 }
