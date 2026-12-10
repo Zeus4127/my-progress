@@ -6,7 +6,7 @@
  "updated": "2026-12-10",
  "goal": "5 days that end ahead on the new horse rule (paper bets, any profit counts)",
  "time_to_goal": "0 of 5 done. Likely by Sun 27 Dec (about 18 more days: in the 2024-25 test about 1 day in 3.6 ended in profit)",
- "next_step": "Horse paper watch runs every minute (paper only). Home page money band built locally; waiting on your \"yes push\".",
+ "next_step": "Money panel is live on the Today page. Now: picks card moved under the trial pick + new dogs chart (local preview, being checked); goes live only on your OK.",
  "needs_zac": "",
  "picture": "racing-app",
  "live_link": "zeus4127.github.io/racing-app",
@@ -18,12 +18,16 @@
    "score_kind": "est",
    "stage": "live",
    "score_words": "No strict score. Old score 85 (14 Nov). One of your favourites.",
-   "state": "Live, updated every hour from the Lenovo. 9 Dec Level 4 look (Bright turf) live.",
+   "state": "Live, updated every hour from the Lenovo. 9 Dec Level 4 look live; 10 Dec money panel live (53cdc23).",
    "live_link": "zeus4127.github.io/racing-app"
   }
  ],
  "score_history": [],
  "report": [
+  {
+   "date": "2026-12-10",
+   "text": "Money panel LIVE on the Today page (12:44 pm, commit 53cdc23). Checkers: first look \"IMPRESSED, 91/100\", strict \"Score: 90/100\". Its figures now refresh each night at 11:30 pm and go out with the hourly update; the 1:07 pm hourly update after it pushed fine. Next: your two changes (picks card under the trial pick, a proper dogs chart), built locally and being checked."
+  },
   {
    "date": "2026-12-10",
    "text": "Money check (paper, after 8%): all star picks since 16 Nov -18.0% on 747 bets; 5 of 24 days ended in profit; this week -25.8%; last race day (9 Dec) -55.8%. Horse place-gap watch started 10 Dec: in the 2024-25 test 1 bet was in profit 56% of the time, 10 bets 66%, 100 bets 95%. Reliable answer by 24 Dec."
