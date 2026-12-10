@@ -6,8 +6,8 @@
   "updated": "2026-12-10",
   "goal": "New look at 90/100 from both checkers",
   "time_to_goal": "Profit goal: not on track yet. Following every share pick: -8.8% overall now, 0 of 4 weeks finished in plus (paper, after costs, to 9 Dec).",
-  "next_step": "Look guard ready (90/100), waiting for yes push. Next: WFP1 pot fix, charts fix, then the weekly-plus research round.",
-  "needs_zac": "Type 'yes push' for the look guard (keeps your teal look on the site, shows a plain warning if it ever drops, and fixes the hidden Token watch page).",
+  "next_step": "Look guard pushed as draft PR 373. Next: WFP1 pot fix, charts fix, then the weekly-plus research round.",
+  "needs_zac": "Merge PR 373 (look guard): https://github.com/Zeus4127/asx-trading/pull/373",
   "picture": "share-crypto-trades",
   "live_link": "zeus4127.github.io/share-crypto-trades",
   "items": [
@@ -116,5 +116,5 @@
     "Judge each picking way on its whole record, not the last 4 weeks: short trials did no better than luck."
   ],
   "account": "Ryan",
-  "updated_time": "15:50"
+  "updated_time": "16:00"
 }
