@@ -2,23 +2,43 @@
   "id": "print",
   "name": "3D Printing",
   "about": "Stanthorpe 3D printing business",
-  "stage": "build",
-  "updated": "2026-12-10T14:58+11:00",
-  "goal": "Website to Level 3, then 90/100 from both checkers",
-  "time_to_goal": "2 to 3 days for the rebuild",
-  "next_step": "Catalogue v3 is ready: every design proven (3+ makes), real weights, median price $15, spot check 18 of 20 clean with both problems fixed. All feature modules are done (search, shortlist, plastic picker, price-my-file, request tickets, Google basics). Studio Hull builds them into the next round; nothing goes live without Ryan's yes push. Shopping list sent: X2D Combo from JB, Bambu AU order about $766, mailers from Officeworks.",
-  "needs_zac": "Phone, email, opening hours and hourly rates. A social preview picture would help Google and link sharing.",
+  "stage": "live",
+  "updated": "2026-12-11T10:10+11:00",
+  "goal": "Owner app passes the gate, then phone apps; keep growing the design library",
+  "time_to_goal": "1 to 2 days for the owner app and phone apps",
+  "next_step": "Owner app (orders, print queue, plastic, hunt) is in its final look round with Studio Hull; Undo and clearer messages are added. When it passes, it gets its own address and Android apps for Ryan. Nothing new goes live without Ryan's yes push.",
+  "needs_zac": "Phone, email, opening hours and hourly rates for the website.",
   "picture": "",
-  "live_link": "",
+  "live_link": "https://zeus4127.github.io/granite-belt-3d/",
   "items": [
     {
       "name": "3D printing website",
       "type": "site",
-      "score": 86,
-      "score_kind": "strict",
+      "score": 80,
+      "score_kind": "chk",
+      "stage": "live",
+      "score_words": "First look: \"FIRST LOOK SCORE: 80/100\". Strict: \"STRICT OVERSEER SCORE: 82/100\".",
+      "state": "Live 6-page site, 9,974 designs, 10 sort options, filters, typo-friendly search. Add to home screen works on phones.",
+      "live_link": "https://zeus4127.github.io/granite-belt-3d/"
+    },
+    {
+      "name": "Owner app",
+      "type": "app",
+      "score": 84,
+      "score_kind": "chk",
       "stage": "build",
-      "score_words": "Strict overseer: \"Rebuild check 3 (round 6), Granite Belt 3D: 86/100, DO NOT SHOW YET\" (passes the 85 gate). First look: \"Verdict: GOOD, 74/100.\"",
-      "state": "Rebuilt look: deep colours, full-screen 4K film, 3,058 designs, 6 layouts. Not live.",
+      "score_words": "Strict checker: 84 on the look; Undo now added.",
+      "state": "Orders, print queue, plastic rolls and treasure hunt, locked with a passcode. Final look round.",
+      "live_link": ""
+    },
+    {
+      "name": "Design library (Lenovo)",
+      "type": "system",
+      "score": null,
+      "score_kind": "none",
+      "stage": "live",
+      "score_words": "",
+      "state": "44,636 free sellable designs with photos in 13 sections, incl. Temu favourites, Foam TPU, Building bricks, Custom and local orders. Each card shows which slicer preset to use.",
       "live_link": ""
     }
   ],
@@ -62,6 +82,10 @@
   ],
   "report": [
     {
+      "date": "2026-12-11",
+      "text": "Website live with most-popular-first, 10 sorts, filters and forgiving search. Library now 44,636 designs with Foam TPU, brick and custom-order sections, plus 6 Bambu Studio presets. Owner app got Undo. Photo-to-figurine research done."
+    },
+    {
       "date": "2026-12-10",
       "text": "Catalogue v3 (10,000 proven designs) and all feature modules done and handed to Studio Hull. Weekly trend scan added. Buy lists sent: X2D Combo, Bambu AU order, Officeworks mailers."
     },
@@ -88,9 +112,11 @@
   ],
   "ideas": [
     "Open on a real printer scene or a rich 3D print in motion, not a flat grid.",
-    "Sell ready designs straight from the site, with prices per material."
+    "Sell ready designs straight from the site, with prices per material.",
+    "Custom pet and people figurines from customer photos (Bambu MakerLab first, Meshy or Tripo Pro later).",
+    "Show-day animal figures and \"sold\" house models for local agents."
   ],
   "account": "Ryan",
-  "time": "10 Dec 2026, 12:14 AM AEDT",
-  "status": "LIVE: the new 6-page Granite Belt 3D site with the 10,000-design catalogue (Studio Hull r5, commit f9dff8a). It passed Never Again with 0 fails. Scores: \"FIRST LOOK SCORE: 80/100\", \"STRICT OVERSEER SCORE: 82/100\". The old site is on branch backup-old-site-2026-12-09."
+  "time": "11 Dec 2026, 10:10 AM AEDT",
+  "status": "LIVE: Granite Belt 3D website with 9,974 designs, most popular first, 10 sort options, filters and a forgiving search (pushed 11 Dec, commit ad90810). Gun and drug items hidden."
 }
