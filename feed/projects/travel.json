@@ -7,7 +7,7 @@
   "goal": "Website to Level 3, then 90/100 from both checkers",
   "time_to_goal": "4 to 6 days of build, starts after 3D printing",
   "next_step": "Design paused: Studio Hull now leads the look for all projects. Travel Hull waits for the shared design, then rebuilds the pages from it.",
-  "needs_zac": "",
+  "needs_zac": "Type \"yes push\" to put a small data fix live: better quiet-month charts for Hobart, Gold Coast, Queenstown and Bangkok.",
   "picture": "quiet-flights",
   "live_link": "zeus4127.github.io/quiet-flights",
   "items": [
@@ -150,6 +150,10 @@
   "report": [
     {
       "date": "2026-12-10",
+      "text": "7 traveller tools built and tested (16 of 16); emergency pack for 21 countries from Smartraveller (21 of 21 checks); 4 quiet-month routes moved to a more reliable home city, waiting for yes push."
+    },
+    {
+      "date": "2026-12-10",
       "text": "Pushed live (94aad4b) on Ryan's yes push: wing fix plus overnight small fixes."
     },
     {
@@ -207,6 +211,6 @@
   ],
   "account": "Ryan",
   "time": "2026-12-09 23:39 Sydney",
-  "status": "Live at 94aad4b: full plane wing in the window view, trip fields fit at mid widths, ETIAS and stats link fixed, weak quiet-month routes flagged. Overnight research and rights update done. Design paused for Studio Hull.",
+  "status": "Live at 94aad4b. Built today with no design changes: 7 tested traveller tools, and an emergency pack (numbers, medicine rules, laws, scams) for all 21 countries on the site. Design is paused for Studio Hull.",
   "latest_scores": "Strict overseer round 12: \"Travel Hull pages v12: 73/100\". First look round 12: \"Travel Hull pages v12: 66/100\". Round 11: overseer \"74/100\", first look \"76/100\"."
 }
