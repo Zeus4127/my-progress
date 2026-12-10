@@ -1,125 +1,125 @@
 {
-  "id": "shares",
-  "name": "Shares/Crypto",
-  "about": "Trades site + SVL app",
-  "stage": "build",
-  "updated": "2026-12-10",
-  "goal": "New look at 90/100 from both checkers",
-  "time_to_goal": "Profit goal: not on track yet. Following every share pick: -8.8% overall now, 0 of 4 weeks finished in plus (paper, after costs, to 9 Dec).",
-  "next_step": "WFP1 merged and live on the Lenovo (first picks at the 31 Dec close). Now: charts fix for the winners study, then the weekly-plus research round.",
-  "needs_zac": "Nothing right now.",
-  "picture": "share-crypto-trades",
-  "live_link": "zeus4127.github.io/share-crypto-trades",
-  "items": [
-    {
-      "name": "Shares/Crypto new look",
-      "type": "site",
-      "score": null,
-      "score_kind": "none",
-      "stage": "build",
-      "score_words": "New remake not scored yet. Last scored version (old overlay): first look \"NOT IMPRESSED, 48/100.\"; strict \"Score: 69/100\" (9 Dec)",
-      "state": "The approved 9 Dec teal look (Design options) is back on the live site and the local live terminal. The build now adds it on every rebuild (PR 367, PR 368 merged). Still work in progress: not checker-scored at 90.",
-      "live_link": "zeus4127.github.io/share-crypto-trades"
-    },
-    {
-      "name": "Shares/Crypto live site + app",
-      "type": "app",
-      "score": 60,
-      "score_kind": "est",
-      "stage": "live",
-      "score_words": "No checker score for the live one. Old score 85 (14 Nov).",
-      "state": "Live. The whole system now runs on the Lenovo. All six system-to-95 fixes are merged.",
-      "live_link": "zeus4127.github.io/share-crypto-trades"
-    },
-    {
-      "name": "Self-running trading system",
-      "type": "system",
-      "score": 23,
-      "score_kind": "est",
-      "stage": "paused",
-      "score_words": "Real-money readiness (not a checker): shares 26.6, crypto 23.4 (9 Dec). Goal: 95/100 automatic, rising 0.5 to 1 point a day.",
-      "state": "All six system-to-95 fixes merged. Runs on the Lenovo. Racing moved there today; its logins are still being copied.",
-      "live_link": ""
-    },
-    {
-      "name": "Token-picking box",
-      "type": "site",
-      "score": 74,
-      "score_kind": "chk",
-      "stage": "paused",
-      "score_words": "first look \"74/100\"; strict review \"87/100\" (9 Dec)",
-      "state": "Box fix merged (PR 366, 9 Dec 5:33 PM). Test of 64 ways: none made money after costs; best lost 2.2% a trade.",
-      "live_link": ""
-    },
-    {
-      "name": "SVL ASX app v3.5",
-      "type": "app",
-      "score": 92,
-      "score_kind": "chk",
-      "stage": "live",
-      "score_words": "checker scored 92 (9 Dec; exact words not passed on)",
-      "state": "v3.5 is live (Android).",
-      "live_link": ""
-    }
-  ],
-  "score_history": [
-    {
-      "date": "2026-12-08",
-      "score": 24,
-      "what": "Level 1"
-    },
-    {
-      "date": "2026-12-09",
-      "score": 48,
-      "what": "old overlay"
-    },
-    {
-      "date": "2026-12-09",
-      "score": 92,
-      "what": "SVL app v3.5"
-    },
-    {
-      "date": "2026-12-09",
-      "score": 74,
-      "what": "token box, first look"
-    },
-    {
-      "date": "2026-12-09",
-      "score": 87,
-      "what": "token box, strict review"
-    },
-    {
-      "date": "2026-12-10",
-      "score": 90,
-      "what": "outside-the-box research, strict review"
-    },
-    {
-      "date": "2026-12-10",
-      "score": 90,
-      "what": "winners study, strict review"
-    },
-    {
-      "date": "2026-12-10",
-      "score": 88,
-      "what": "WFP1 paper book, strict review round 2"
-    },
-    {
-      "date": "2026-12-10",
-      "score": 90,
-      "what": "look guard (site keeps your look), strict review"
-    },
-    {
-      "date": "2026-12-10",
-      "score": 92,
-      "what": "WFP1 smooth climber paper book, strict review round 4"
-    }
-  ],
-  "report": "10 Dec: 'If you followed every pick' box is live on the local screen (-8.8% overall, 0 of 4 weeks in plus). Outside-the-box: 11 new ways tested, none good enough to use (strict 90). Winners study: why shares like KOA, EIQ, WBT and MYE ran, 15 named look-alikes per group, and the 'smooth climber' score was promising, right at the pass line (+4.2% a trade; strict 90).",
-  "ideas": [
-    "Every backdrop must fit shares and crypto. No random photos.",
-    "Fill the blank Token watch page.",
-    "Judge each picking way on its whole record, not the last 4 weeks: short trials did no better than luck."
-  ],
-  "account": "Ryan",
-  "updated_time": "17:30"
+ "id": "shares",
+ "name": "Shares/Crypto",
+ "about": "Trades site + SVL app",
+ "stage": "build",
+ "updated": "2026-12-10",
+ "goal": "New look at 90/100 from both checkers",
+ "time_to_goal": "Profit goal: not on track yet. Following every share pick: -8.8% overall now, 0 of 4 weeks finished in plus (paper, after costs, to 9 Dec).",
+ "next_step": "Paused for the night (Ryan, 10 Dec: no overnight work). Level 1 site fixes saved on a local branch, nothing pushed. Practice review scored 79 before the last fixes (side menu Strategies link restored); the real strict review runs after Ryan's go in the morning. Winners phone page and the research round wait until then. Automatic jobs carry on.",
+ "needs_zac": "Nothing tonight. In the morning: say go to restart.",
+ "picture": "share-crypto-trades",
+ "live_link": "zeus4127.github.io/share-crypto-trades",
+ "items": [
+  {
+   "name": "Shares/Crypto new look",
+   "type": "site",
+   "score": null,
+   "score_kind": "none",
+   "stage": "build",
+   "score_words": "New remake not scored yet. Last scored version (old overlay): first look \"NOT IMPRESSED, 48/100.\"; strict \"Score: 69/100\" (9 Dec)",
+   "state": "The approved 9 Dec teal look (Design options) is back on the live site and the local live terminal. The build now adds it on every rebuild (PR 367, PR 368 merged). Still work in progress: not checker-scored at 90.",
+   "live_link": "zeus4127.github.io/share-crypto-trades"
+  },
+  {
+   "name": "Shares/Crypto live site + app",
+   "type": "app",
+   "score": 60,
+   "score_kind": "est",
+   "stage": "live",
+   "score_words": "No checker score for the live one. Old score 85 (14 Nov).",
+   "state": "Live. The whole system now runs on the Lenovo. All six system-to-95 fixes are merged.",
+   "live_link": "zeus4127.github.io/share-crypto-trades"
+  },
+  {
+   "name": "Self-running trading system",
+   "type": "system",
+   "score": 23,
+   "score_kind": "est",
+   "stage": "paused",
+   "score_words": "Real-money readiness (not a checker): shares 26.6, crypto 23.4 (9 Dec). Goal: 95/100 automatic, rising 0.5 to 1 point a day.",
+   "state": "All six system-to-95 fixes merged. Runs on the Lenovo. Racing moved there today; its logins are still being copied.",
+   "live_link": ""
+  },
+  {
+   "name": "Token-picking box",
+   "type": "site",
+   "score": 74,
+   "score_kind": "chk",
+   "stage": "paused",
+   "score_words": "first look \"74/100\"; strict review \"87/100\" (9 Dec)",
+   "state": "Box fix merged (PR 366, 9 Dec 5:33 PM). Test of 64 ways: none made money after costs; best lost 2.2% a trade.",
+   "live_link": ""
+  },
+  {
+   "name": "SVL ASX app v3.5",
+   "type": "app",
+   "score": 92,
+   "score_kind": "chk",
+   "stage": "live",
+   "score_words": "checker scored 92 (9 Dec; exact words not passed on)",
+   "state": "v3.5 is live (Android).",
+   "live_link": ""
+  }
+ ],
+ "score_history": [
+  {
+   "date": "2026-12-08",
+   "score": 24,
+   "what": "Level 1"
+  },
+  {
+   "date": "2026-12-09",
+   "score": 48,
+   "what": "old overlay"
+  },
+  {
+   "date": "2026-12-09",
+   "score": 92,
+   "what": "SVL app v3.5"
+  },
+  {
+   "date": "2026-12-09",
+   "score": 74,
+   "what": "token box, first look"
+  },
+  {
+   "date": "2026-12-09",
+   "score": 87,
+   "what": "token box, strict review"
+  },
+  {
+   "date": "2026-12-10",
+   "score": 90,
+   "what": "outside-the-box research, strict review"
+  },
+  {
+   "date": "2026-12-10",
+   "score": 90,
+   "what": "winners study, strict review"
+  },
+  {
+   "date": "2026-12-10",
+   "score": 88,
+   "what": "WFP1 paper book, strict review round 2"
+  },
+  {
+   "date": "2026-12-10",
+   "score": 90,
+   "what": "look guard (site keeps your look), strict review"
+  },
+  {
+   "date": "2026-12-10",
+   "score": 92,
+   "what": "WFP1 smooth climber paper book, strict review round 4"
+  }
+ ],
+ "report": "10 Dec: 'If you followed every pick' box is live on the local screen (-8.8% overall, 0 of 4 weeks in plus). Outside-the-box: 11 new ways tested, none good enough to use (strict 90). Winners study: why shares like KOA, EIQ, WBT and MYE ran, 15 named look-alikes per group, and the 'smooth climber' score was promising, right at the pass line (+4.2% a trade; strict 90).",
+ "ideas": [
+  "Every backdrop must fit shares and crypto. No random photos.",
+  "Fill the blank Token watch page.",
+  "Judge each picking way on its whole record, not the last 4 weeks: short trials did no better than luck."
+ ],
+ "account": "Ryan",
+ "updated_time": "21:54"
 }
