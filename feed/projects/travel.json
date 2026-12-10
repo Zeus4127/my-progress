@@ -150,6 +150,10 @@
   "report": [
     {
       "date": "2026-12-10",
+      "text": "Pushed live on Ryan's yes push: fa5ae6e (6:08 PM) makes the fly-in play by itself (any scroll, tap or key stops it). cfcfb86 (8:46 PM) makes it smoother: frames blend while moving and settle on a clean frame when still."
+    },
+    {
+      "date": "2026-12-10",
       "text": "Pushed live (ab14a0b) on Ryan's yes push at 4:33 PM: the fly-in uses the untouched original footage again, so the wing is the real one. The cut-out wing on a sunrise sky was dropped. Step headings are white so they read on the night sky."
     },
     {
@@ -219,6 +223,6 @@
   ],
   "account": "Ryan",
   "time": "2026-12-10 13:27 Sydney",
-  "status": "Live at ab14a0b. The fly-in is back to the untouched original footage (real wing, its own night sky) with white step text. Now building the Level 5 features and data.",
+  "status": "Live at cfcfb86. The fly-in uses the untouched original footage, plays by itself when the page opens, and glides smoothly. Now building the Level 5 entry check (visa and passport rules for all 21 countries).",
   "latest_scores": "Strict overseer round 12: \"Travel Hull pages v12: 73/100\". First look round 12: \"Travel Hull pages v12: 66/100\". Round 11: overseer \"74/100\", first look \"76/100\"."
 }
