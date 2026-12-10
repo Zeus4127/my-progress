@@ -6,8 +6,8 @@
   "updated": "2026-12-10",
   "goal": "New look at 90/100 from both checkers",
   "time_to_goal": "Profit goal: not on track yet. Following every share pick: -8.8% overall now, 0 of 4 weeks finished in plus (paper, after costs, to 9 Dec).",
-  "next_step": "Waiting on your picks. Tonight: check the evening rebuild kept the teal look and published the new box.",
-  "needs_zac": "Yes or no on the WFP1 paper book (smooth climbers, paper only, no money). 'yes push' for the manual's test-count fix. 'fix the 7 Dec records' when you're ready.",
+  "next_step": "WFP1 paper book built (88/100, one fix left: show the pretend pot's value). Then the draft PR; it starts at the first month-end after merge (31 Dec if merged by then).",
+  "needs_zac": "Merge PR 371 (manual test count). 'fix the 7 Dec records' when ready.",
   "picture": "share-crypto-trades",
   "live_link": "zeus4127.github.io/share-crypto-trades",
   "items": [
@@ -97,6 +97,11 @@
       "date": "2026-12-10",
       "score": 90,
       "what": "winners study, strict review"
+    },
+    {
+      "date": "2026-12-10",
+      "score": 88,
+      "what": "WFP1 paper book, strict review round 2"
     }
   ],
   "report": "10 Dec: 'If you followed every pick' box is live on the local screen (-8.8% overall, 0 of 4 weeks in plus). Outside-the-box: 11 new ways tested, none good enough to use (strict 90). Winners study: why shares like KOA, EIQ, WBT and MYE ran, 15 named look-alikes per group, and the 'smooth climber' score was promising, right at the pass line (+4.2% a trade; strict 90).",
@@ -106,5 +111,5 @@
     "Judge each picking way on its whole record, not the last 4 weeks: short trials did no better than luck."
   ],
   "account": "Ryan",
-  "updated_time": "04:20"
+  "updated_time": "13:05"
 }
