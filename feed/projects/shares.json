@@ -6,8 +6,8 @@
   "updated": "2026-12-10",
   "goal": "New look at 90/100 from both checkers",
   "time_to_goal": "Profit goal: not on track yet. Following every share pick: -8.8% overall now, 0 of 4 weeks finished in plus (paper, after costs, to 9 Dec).",
-  "next_step": "Look guard live on the Lenovo and public site (teal look kept, Token watch shows). WFP1 draft PR 374 ready to merge. Next: charts fix, then the weekly-plus research round.",
-  "needs_zac": "Merge PR 374 (WFP1 paper book): https://github.com/Zeus4127/asx-trading/pull/374",
+  "next_step": "WFP1 merged and live on the Lenovo (first picks at the 31 Dec close). Now: charts fix for the winners study, then the weekly-plus research round.",
+  "needs_zac": "Nothing right now.",
   "picture": "share-crypto-trades",
   "live_link": "zeus4127.github.io/share-crypto-trades",
   "items": [
@@ -121,5 +121,5 @@
     "Judge each picking way on its whole record, not the last 4 weeks: short trials did no better than luck."
   ],
   "account": "Ryan",
-  "updated_time": "16:45"
+  "updated_time": "17:30"
 }
