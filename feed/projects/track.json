@@ -6,8 +6,8 @@
  "updated": "2026-12-10",
  "goal": "5 days that end ahead on the new horse rule (paper bets, any profit counts)",
  "time_to_goal": "0 of 5 done. Likely by Sun 27 Dec (about 18 more days: in the 2024-25 test about 1 day in 3.6 ended in profit)",
- "next_step": "Waiting for Ryan's 'yes push' on the dogs card redesign + picks card move (first look 90, strict 91). Paper trial of top 20 patterns and horse paper watch run every minute.",
- "needs_zac": "Type 'yes push' to put the dogs card redesign and picks card move live.",
+ "next_step": "Watch the 5:07 pm hourly publish keeps the new dogs chart. Paper trial of top 20 patterns and horse paper watch run every minute.",
+ "needs_zac": "Nothing right now.",
  "picture": "racing-app",
  "live_link": "zeus4127.github.io/racing-app",
  "items": [
@@ -36,7 +36,7 @@
    "strict": 91
   }
  ],
- "report": "10 Dec: the horses card on the live site now shows the honest row: with the price feed we have, 56% / 48% / 46% chance of profit after 1 / 10 / 100 bets (was 65% after 100). Research: every idea tested today fails at prices we can get (dogs gap, drift, top 1-3 a day, streaks, 1,095 patterns). Live paper trial of the top 20 patterns started 2:16 pm.",
+ "report": "10 Dec 4:35 pm: live site updated (Ryan's yes push): 'How today's picks are going' sits right under the next pick, and the dogs card is one big running-total chart where the dollar figure follows your finger, with three big numbers. Checks: first look 90, strict 91.",
  "ideas": [
   "Get a real checker score. It has only an old estimate.",
   "Live paper watch of MB3 at the 1-minute price with a non-delayed feed."
