@@ -7,7 +7,7 @@
  "goal": "5 days that end ahead on the new horse rule (paper bets, any profit counts)",
  "time_to_goal": "0 of 5 done. Likely by Sun 27 Dec (about 18 more days: in the 2024-25 test about 1 day in 3.6 ended in profit)",
  "next_step": "Paper trial of 36 patterns and the horse paper watch keep running on their own.",
- "needs_zac": "Nothing right now. The rebuilt cards will come back with both scores for your OK.",
+ "needs_zac": "Nothing right now. The Races page comes to you once both checkers pass it.",
  "picture": "racing-app",
  "live_link": "zeus4127.github.io/racing-app",
  "items": [
@@ -40,9 +40,19 @@
    "what": "Dogs chart follow-up (preview only, round 10, not passed)",
    "first_look": 66,
    "strict": 89
+  },
+  {
+   "date": "2026-12-11",
+   "what": "Races page with dogs and horses (preview, round 1)",
+   "first_look": 66,
+   "strict": 67
   }
  ],
  "report": [
+  {
+   "date": "2026-12-11",
+   "text": "Races page round 1 scored: first look 66, strict 67. Not a pass, so you didn't see it. Rebuilt around the 10 best dogs and horses by name. The true record (bets and how many landed) is live on the site since 3:07 pm."
+  },
   {
    "date": "2026-12-11",
    "text": "200 ways to pick the day's best are running live on paper, with a top 10, a 7 am message and a nightly improve-or-go-back step. The late price check on the star picks is running too. Best way is 68% of the way to being proven (that's not a chance of profit)."
@@ -114,6 +124,6 @@
  ],
  "goal_progress": "0 of 5",
  "goal_date": "2026-12-27T21:00+11:00",
- "working_now": "Checking the new Races page preview: dogs and horses, next races, top 10 ways",
- "next_up": "Race page preview video for you, then waiting for your yes push"
+ "working_now": "Races page round 2: top 10 dogs and horses by name, 3D track map, live movement. Both checkers next.",
+ "next_up": "Race page video for you, then waiting for your yes push"
 }
