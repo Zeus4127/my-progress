@@ -5,9 +5,9 @@
   "stage": "build",
   "updated": "2026-12-11",
   "goal": "New look at 90/100 from both checkers",
-  "time_to_goal": "Profit goal: not on track yet. Following every share pick: -8.0% overall, 0 of 6 weeks finished in plus (paper, after costs, to 10 Dec). Corrected 11 Dec; the live site still shows -8.6% until the fix goes live.",
-  "next_step": "Merge PR 375 (countdown numbers and fairer paper sales, strict 90/100), then finish the Level 1 site fixes. Paper runs and site updates carry on.",
-  "needs_zac": "Merge PR 375: https://github.com/Zeus4127/asx-trading/pull/375",
+  "time_to_goal": "Profit goal: not on track yet. The countdown is live: -8.6% on 38 picks, 0 of 4 weeks in plus (paper, after costs, to 11 Dec, old count). Monday's run switches it to the fairer count of every pick.",
+  "next_step": "Finish the Level 1 site fixes: full tests, pictures, both checks, then before-and-after pictures for Ryan.",
+  "needs_zac": "One choice: wait for Monday's run to switch to the fairer paper numbers, or say \"rebuild the paper record tonight\".",
   "picture": "share-crypto-trades",
   "live_link": "zeus4127.github.io/share-crypto-trades",
   "items": [
@@ -127,6 +127,10 @@
   "report": [
     {
       "date": "2026-12-11",
+      "text": "PR 375 is merged and the countdown is live on the website and in the app feed. Health check: the main tests are current; the AI recipe test has been stalled since 16 Nov."
+    },
+    {
+      "date": "2026-12-11",
       "text": "Countdown numbers and fairer paper sales pushed on your yes push (strict 90/100). Waiting for you to merge PR 375."
     },
     {
@@ -152,7 +156,7 @@
     "Judge each picking way on its whole record, not the last 4 weeks: short trials did no better than luck."
   ],
   "account": "Ryan",
-  "updated_time": "16:50",
-  "working_now": "Level 1 site fixes: new pictures, then both checks again",
-  "next_up": "Check the live site after PR 375 is merged"
+  "updated_time": "19:20",
+  "working_now": "Level 1 site fixes: full test run and final pictures",
+  "next_up": "Both checks on Level 1, then before-and-after pictures"
 }
