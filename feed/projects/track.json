@@ -6,7 +6,7 @@
  "updated": "2026-12-11",
  "goal": "5 days that end ahead on the new horse rule (paper bets, any profit counts)",
  "time_to_goal": "0 of 5 done. Likely by Sun 27 Dec (about 18 more days: in the 2024-25 test about 1 day in 3.6 ended in profit)",
- "next_step": "Tuesday: take the red off the Today page, then score the wins-only pages again. The paper trials keep running on their own.",
+ "next_step": "Score the wins-only Races and Today pages again, then put them live if both checkers give 80 or more. The paper trials keep running on their own.",
  "needs_zac": "Nothing right now.",
  "picture": "racing-app",
  "live_link": "zeus4127.github.io/racing-app",
@@ -67,6 +67,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-11",
+   "text": "Paused for the night. The red is off the Today page in the new build and it works on a test phone. It still needs its second score, so it is not live yet."
+  },
   {
    "date": "2026-12-11",
    "text": "Wins-only Races page and dogs panel are built but not live: first look 84, strict 77, and the pass mark is 80 from both. Red is still showing on the Today page. That gets fixed on Tuesday, as you said fine-tuning can wait."
@@ -159,5 +163,5 @@
  "goal_progress": "0 of 5",
  "goal_date": "2026-12-27T21:00+11:00",
  "working_now": "",
- "next_up": "Paused until Tuesday; nightly paper runs continue"
+ "next_up": "Resume tomorrow: Today page without red, score, then live"
 }
