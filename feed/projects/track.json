@@ -6,8 +6,8 @@
  "updated": "2026-12-11",
  "goal": "5 days that end ahead on the new horse rule (paper bets, any profit counts)",
  "time_to_goal": "0 of 5 done. Likely by Sun 27 Dec (about 18 more days: in the 2024-25 test about 1 day in 3.6 ended in profit)",
- "next_step": "Paper trial of 36 patterns and the horse paper watch keep running on their own.",
- "needs_zac": "Nothing right now. The lower half of the Races page can still be redone any time.",
+ "next_step": "Tuesday: take the red off the Today page, then score the wins-only pages again. The paper trials keep running on their own.",
+ "needs_zac": "Nothing right now.",
  "picture": "racing-app",
  "live_link": "zeus4127.github.io/racing-app",
  "items": [
@@ -58,9 +58,19 @@
    "what": "Races page with dogs and horses (preview, round 3)",
    "first_look": 74,
    "strict": 90
+  },
+  {
+   "date": "2026-12-11",
+   "what": "Wins-only Races page and dogs panel (preview, round 1)",
+   "first_look": 84,
+   "strict": 77
   }
  ],
  "report": [
+  {
+   "date": "2026-12-11",
+   "text": "Wins-only Races page and dogs panel are built but not live: first look 84, strict 77, and the pass mark is 80 from both. Red is still showing on the Today page. That gets fixed on Tuesday, as you said fine-tuning can wait."
+  },
   {
    "date": "2026-12-11",
    "text": "The new Races page is live on the site and in the new app (you chose 'Put it live as it is', 74/100). Next dog and horse race, top 10 runners by name, top 10 ways to pick, every race, refreshed about every 10 minutes."
@@ -148,6 +158,6 @@
  ],
  "goal_progress": "0 of 5",
  "goal_date": "2026-12-27T21:00+11:00",
- "working_now": "Races page round 2: final pictures, then both checkers",
- "next_up": "Race page video for you, then waiting for your yes push"
+ "working_now": "",
+ "next_up": "Paused until Tuesday; nightly paper runs continue"
 }
