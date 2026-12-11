@@ -3,11 +3,11 @@
  "name": "Shares/Crypto",
  "about": "Trades site + SVL app",
  "stage": "build",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "goal": "New look at 90/100 from both checkers",
  "time_to_goal": "Profit goal: not on track yet. Following every share pick: -8.8% overall now, 0 of 4 weeks finished in plus (paper, after costs, to 9 Dec).",
- "next_step": "Paused for the night (Ryan, 10 Dec: no overnight work). Level 1 site fixes saved on a local branch, nothing pushed. Practice review scored 79 before the last fixes (side menu Strategies link restored); the real strict review runs after Ryan's go in the morning. Winners phone page and the research round wait until then. Automatic jobs carry on.",
- "needs_zac": "Nothing tonight. In the morning: say go to restart.",
+ "next_step": "Building the countdown-to-profit data on a local branch, then the strict re-check of the Level 1 site fixes. Both need Ryan's yes push. The research round is cancelled and the winners phone page is on hold (Ryan, 11 Dec). Paper runs and site updates carry on.",
+ "needs_zac": "Nothing right now.",
  "picture": "share-crypto-trades",
  "live_link": "zeus4127.github.io/share-crypto-trades",
  "items": [
@@ -134,7 +134,7 @@
   "Judge each picking way on its whole record, not the last 4 weeks: short trials did no better than luck."
  ],
  "account": "Ryan",
- "updated_time": "21:54",
- "working_now": "",
- "next_up": "Strict re-check of the Level 1 site fixes, then the winners phone page (scores marked not proven yet), then the weekly-plus research round"
+ "updated_time": "13:47",
+ "working_now": "Countdown to profit: the data for the website (paper money only)",
+ "next_up": "Strict re-check of the Level 1 site fixes"
 }
