@@ -1,7 +1,7 @@
 {
  "id": "track",
  "name": "Track Edge",
- "about": "Racing site + Android app v2.3",
+ "about": "Racing site + Android app v5.4",
  "stage": "live",
  "updated": "2026-12-11",
  "goal": "5 days that end ahead on the new horse rule (paper bets, any profit counts)",
@@ -18,7 +18,7 @@
    "score_kind": "est",
    "stage": "live",
    "score_words": "No strict score. Old score 85 (14 Nov). One of your favourites.",
-   "state": "Live, updated every hour from the Lenovo. 9 Dec Level 4 look live; 10 Dec money panel live (53cdc23).",
+   "state": "Live, updated every hour from the Lenovo. 11 Dec: new phone app v5.4 and the true record are live.",
    "live_link": "zeus4127.github.io/racing-app"
   }
  ],
@@ -49,6 +49,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-11",
+   "text": "New Android app v5.4 is live on the site, on your yes push. It opens the live site, so updates reach it by themselves. It installs beside the old one."
+  },
   {
    "date": "2026-12-11",
    "text": "Races page round 1 scored: first look 66, strict 67. Not a pass, so you didn't see it. Rebuilt around the 10 best dogs and horses by name. The true record (bets and how many landed) is live on the site since 3:07 pm."
@@ -124,6 +128,6 @@
  ],
  "goal_progress": "0 of 5",
  "goal_date": "2026-12-27T21:00+11:00",
- "working_now": "Races page round 2: top 10 dogs and horses by name, 3D track map, live movement. Both checkers next.",
+ "working_now": "Races page round 2: final pictures, then both checkers",
  "next_up": "Race page video for you, then waiting for your yes push"
 }
