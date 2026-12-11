@@ -5,7 +5,7 @@
  "stage": "live",
  "updated": "2026-12-11",
  "goal": "5 days that end ahead on the new horse rule (paper bets, any profit counts)",
- "time_to_goal": "0 of 5 done. Likely by Sun 27 Dec (about 18 more days: in the 2024-25 test about 1 day in 3.6 ended in profit)",
+ "time_to_goal": "1 of 5 done. Likely by Fri 25 Dec (about 15 more days: in the 2024-25 test about 1 day in 3.6 ended in profit)",
  "next_step": "Score the wins-only Races and Today pages again, then put them live if both checkers give 80 or more. The paper trials keep running on their own.",
  "needs_zac": "Nothing right now.",
  "picture": "racing-app",
@@ -160,8 +160,8 @@
   "Get a real checker score. It has only an old estimate.",
   "Live paper watch of MB3 at the 1-minute price with a non-delayed feed."
  ],
- "goal_progress": "0 of 5",
- "goal_date": "2026-12-27T21:00+11:00",
+ "goal_progress": "1 of 5",
+ "goal_date": "2026-12-25T21:00+11:00",
  "working_now": "",
  "next_up": "Resume tomorrow: Today page without red, score, then live"
 }
