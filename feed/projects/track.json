@@ -7,7 +7,7 @@
  "goal": "5 days that end ahead on the new horse rule (paper bets, any profit counts)",
  "time_to_goal": "0 of 5 done. Likely by Sun 27 Dec (about 18 more days: in the 2024-25 test about 1 day in 3.6 ended in profit)",
  "next_step": "Paper trial of 36 patterns and the horse paper watch keep running on their own.",
- "needs_zac": "Nothing right now. The Races page comes to you once both checkers pass it.",
+ "needs_zac": "Pick one for the Races page: \"yes push\" to put it live now, or redo the lower half first.",
  "picture": "racing-app",
  "live_link": "zeus4127.github.io/racing-app",
  "items": [
@@ -46,9 +46,25 @@
    "what": "Races page with dogs and horses (preview, round 1)",
    "first_look": 66,
    "strict": 67
+  },
+  {
+   "date": "2026-12-11",
+   "what": "Races page with dogs and horses (preview, round 2)",
+   "first_look": 73,
+   "strict": 90
+  },
+  {
+   "date": "2026-12-11",
+   "what": "Races page with dogs and horses (preview, round 3)",
+   "first_look": 74,
+   "strict": 90
   }
  ],
  "report": [
+  {
+   "date": "2026-12-11",
+   "text": "Races page finished its 3 rounds: first look 74, strict 90. Not a double pass, so it is not live. Videos sent to you: put it live as it is, or redo the lower half first."
+  },
   {
    "date": "2026-12-11",
    "text": "New Android app v5.4 is live on the site, on your yes push. It opens the live site, so updates reach it by themselves. It installs beside the old one."
