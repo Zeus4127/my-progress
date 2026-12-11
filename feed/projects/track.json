@@ -45,6 +45,10 @@
  "report": [
   {
    "date": "2026-12-11",
+   "text": "Looked into today's poor picks: stars lock 30 to 90 minutes early, and most no longer fit their own rule by race time. Fix suggested, waiting on Ryan. Nothing live changed."
+  },
+  {
+   "date": "2026-12-11",
    "text": "11 Dec: reran the 9 Dec form test with past runs matched properly: still 0 of 92 passed. Also tested 18 rules from experienced racing people: 13 could be tested, none made money. All paper only."
   },
   {
@@ -102,6 +106,6 @@
  ],
  "goal_progress": "0 of 5",
  "goal_date": "2026-12-27T21:00+11:00",
- "working_now": "",
- "next_up": "Paper trial leaderboard 11:30 pm nightly; horse watch report about 24 Dec"
+ "working_now": "Preview of a Dogs / Horses switch with the next race and every race today",
+ "next_up": "Test 50 ways to pick the best few runners each day (paper only)"
 }
