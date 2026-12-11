@@ -6,7 +6,7 @@
  "updated": "2026-12-11",
  "goal": "5 days that end ahead on the new horse rule (paper bets, any profit counts)",
  "time_to_goal": "0 of 5 done. Likely by Sun 27 Dec (about 18 more days: in the 2024-25 test about 1 day in 3.6 ended in profit)",
- "next_step": "Paper trial and horse paper watch keep running. Rerun the 9 Dec form test, which linked runs wrongly.",
+ "next_step": "Paper trial of 36 patterns and the horse paper watch keep running on their own.",
  "needs_zac": "Nothing right now. The rebuilt cards will come back with both scores for your OK.",
  "picture": "racing-app",
  "live_link": "zeus4127.github.io/racing-app",
@@ -36,7 +36,7 @@
    "strict": 89
   }
  ],
- "report": "11 Dec: tested 18 rules from experienced racing people on our own history (paper only). 13 could be tested, none made money after commission and the luck check. 5 need data we don't hold yet. First night of the paper trial: place +$3.20 on 23 bets, lay +$70.09 on 374, win -$1.00 on 1.",
+ "report": "11 Dec: reran the 9 Dec form test with past runs matched properly: still 0 of 92 passed. Also tested 18 rules from experienced racing people: 13 could be tested, none made money. All paper only.",
  "ideas": [
   "Get a real checker score. It has only an old estimate.",
   "Live paper watch of MB3 at the 1-minute price with a non-delayed feed."
