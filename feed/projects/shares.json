@@ -4,21 +4,21 @@
   "about": "Trades site + SVL app",
   "stage": "build",
   "updated": "2026-12-11",
-  "goal": "New look at 90/100 from both checkers",
-  "time_to_goal": "Profit goal: not on track yet. The countdown is live: -8.6% on 38 picks, 0 of 4 weeks in plus (paper, after costs, to 11 Dec, old count). Monday's run switches it to the fairer count of every pick.",
-  "next_step": "Finish the Level 1 site fixes: full tests, pictures, both checks, then before-and-after pictures for Ryan.",
-  "needs_zac": "One choice: wait for Monday's run to switch to the fairer paper numbers, or say \"rebuild the paper record tonight\".",
+  "goal": "80/100 or more from both checkers on each job",
+  "time_to_goal": "Profit goal: not on track yet. The countdown is live: -8.1% on 42 picks, 0 of 6 weeks in plus (paper, after costs, to 11 Dec).",
+  "next_step": "Make every button row even on every page, then both checks again.",
+  "needs_zac": "",
   "picture": "share-crypto-trades",
   "live_link": "zeus4127.github.io/share-crypto-trades",
   "items": [
     {
       "name": "Shares/Crypto new look",
       "type": "site",
-      "score": null,
-      "score_kind": "none",
+      "score": 55,
+      "score_kind": "chk",
       "stage": "build",
-      "score_words": "New remake not scored yet. Last scored version (old overlay): first look \"NOT IMPRESSED, 48/100.\"; strict \"Score: 69/100\" (9 Dec)",
-      "state": "The approved 9 Dec teal look (Design options) is back on the live site and the local live terminal. The build now adds it on every rebuild (PR 367, PR 368 merged). Still work in progress: not checker-scored at 90.",
+      "score_words": "Level 1 fixes, round 3 (11 Dec): strict \"Score: 79/100\"; first look \"OKAY, 55/100. Fail.\"",
+      "state": "Main part merged and live 11 Dec. The last fixes are saved on the laptop only, not pushed. Paused for the night.",
       "live_link": "zeus4127.github.io/share-crypto-trades"
     },
     {
@@ -122,9 +122,18 @@
       "date": "2026-12-11",
       "score": 62,
       "what": "Level 1 site fixes, first look (being fixed)"
+    },
+    {
+      "date": "2026-12-11",
+      "score": 55,
+      "what": "Level 1 fixes, round 3"
     }
   ],
   "report": [
+    {
+      "date": "2026-12-11",
+      "text": "Paused for tonight. Level 1's main part is live. The last fixes scored strict 79 and first look 55, so they are not pushed. Next: even button rows on every page, then app 1.9.6, then the Status chart."
+    },
     {
       "date": "2026-12-11",
       "text": "PR 375 is merged and the countdown is live on the website and in the app feed. Health check: the main tests are current; the AI recipe test has been stalled since 16 Nov."
@@ -156,7 +165,7 @@
     "Judge each picking way on its whole record, not the last 4 weeks: short trials did no better than luck."
   ],
   "account": "Ryan",
-  "updated_time": "19:20",
-  "working_now": "Level 1 site fixes: full test run and final pictures",
-  "next_up": "Both checks on Level 1, then before-and-after pictures"
+  "updated_time": "21:50",
+  "working_now": "",
+  "next_up": "Finish Level 1 fixes (even layout across the site), then app 1.9.6 with SVL look and new Home"
 }
