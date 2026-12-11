@@ -117,6 +117,15 @@ h1 span{color:var(--ink2);display:block}
 .po .big{font:900 50px/.95 var(--disp);font-stretch:var(--stretch);letter-spacing:var(--track);color:var(--k);margin-top:8px;font-variant-numeric:tabular-nums;text-shadow:0 0 26px color-mix(in srgb,var(--k) 45%,transparent)}
 .po .big small{font:500 11px var(--mono);letter-spacing:.08em;color:var(--ink2);margin-left:8px;text-shadow:none}
 .po .ft{font-size:12.5px;color:var(--ink2);margin-top:8px;text-shadow:0 1px 8px var(--bg)}
+.po .nn{display:grid;gap:4px;margin-top:9px;max-width:78%;font-size:12.5px;line-height:1.3}
+.po .nn span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;background:color-mix(in srgb,var(--panel) 82%,transparent);border-radius:8px;padding:0 8px;border-block:4px solid transparent;color:var(--ink)}
+.po .nn b{font:700 10.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;margin-right:6px;color:var(--ink2)}
+.po .nn .on b{color:var(--k)}
+.po .nn i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px;vertical-align:1px;background:var(--ink2)}
+.po .nn .on i{background:#2fbf71;box-shadow:0 0 0 3px #2fbf7140;animation:pulse 1.6s infinite}
+.po .nn .off{color:var(--ink2)}
+.step.nowstep.on{border-left:4px solid #2fbf71}
+@keyframes pulse{50%{box-shadow:0 0 0 6px #2fbf7110}}
 .segs{display:flex;gap:3px;margin-top:10px}
 .segs i{flex:1;height:9px;border-radius:2px;background:color-mix(in srgb,var(--ink) 12%,transparent);transition:background .3s,box-shadow .3s}
 .segs i.on{background:var(--k);box-shadow:0 0 8px color-mix(in srgb,var(--k) 60%,transparent)}
@@ -268,7 +277,7 @@ function gauge(v){const L=Math.PI*104,a=Math.PI*(1-(v??0)/100);let t="";
  <path class="val" d="M26 130A104 104 0 0 1 234 130" fill="none" stroke="url(#gg)" stroke-width="16" stroke-linecap="round" stroke-dasharray="${L}" stroke-dashoffset="${L}" data-o="${L*(1-(v??0)/100)}"/>
  ${v==null?"":`<circle cx="${130+104*Math.cos(a)}" cy="${130-104*Math.sin(a)}" r="6" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>`}</svg>
  <div class="mid">${v==null?`<b class="gt">–</b>`:`<b class="gt" data-count="${v}">${v}<sup>%</sup></b>`}<span class="lbl">to goal</span></div><div class="ends"><span>START</span><span>GOAL · 90/100</span></div></div>`}
-const poster=p=>{const k=kc(p),n=p.pct==null?0:Math.round(p.pct/100*24);return `<button class="po ${k}" data-go="p-${p.id}">${p.i?`<div class="pic"><img src="img/${p.i}.jpg" alt=""></div>`:`<div class="mono">${p.n[0]}</div>`}<span class="st ${p.g}">${PINS.includes(p.id)?"★ Pinned · ":""}${SG[p.g]}${p.need?" · needs you":""}</span><h4>${esc(p.n)}</h4><div class="big">${p.pct==null?"–":p.pct+"%"}<small>${p.pct==null?"NO SCORE YET":p.pct>=100?"GOAL REACHED":"TO GOAL"}</small></div><div class="segs">${Array.from({length:24},(_,i)=>`<i class="${i<n?"on":""}"></i>`).join("")}</div><div class="ft">${p.pct!=null&&p.pct>=100?esc(p.eta):"Time to goal: "+esc(p.eta)}</div></button>`};
+const poster=p=>{const k=kc(p),n=p.pct==null?0:Math.round(p.pct/100*24);return `<button class="po ${k}" data-go="p-${p.id}">${p.i?`<div class="pic"><img src="img/${p.i}.jpg" alt=""></div>`:`<div class="mono">${p.n[0]}</div>`}<span class="st ${p.g}">${PINS.includes(p.id)?"★ Pinned · ":""}${SG[p.g]}${p.need?" · needs you":""}</span><h4>${esc(p.n)}</h4><div class="big">${p.pct==null?"–":p.pct+"%"}<small>${p.pct==null?"NO SCORE YET":p.pct>=100?"GOAL REACHED":"TO GOAL"}</small></div><div class="segs">${Array.from({length:24},(_,i)=>`<i class="${i<n?"on":""}"></i>`).join("")}</div><div class="nn"><span class="${p.now?"on":"off"}"><i></i><b>Now</b>${esc(p.now||"Nothing running")}</span><span><b>Next</b>${esc(p.nxt||p.next||"Not set")}</span></div><div class="ft">${p.pct!=null&&p.pct>=100?esc(p.eta):"Time to goal: "+esc(p.eta)}</div></button>`};
 const race=()=>`<div class="chart race"><div class="gh"><span>START</span><span>GOAL ▸</span></div>${P.filter(p=>p.pct!=null).sort((a,b)=>b.pct-a.pct).map(p=>`<button class="rr ${kc(p)}" data-go="p-${p.id}">${p.i?`<img src="img/${p.i}.jpg" alt="">`:`<span class="av">${p.n[0]}</span>`}<span><span class="nm">${esc(p.n)}</span><span class="tr"><i data-w="${p.pct}"></i></span></span><b>${p.pct}%</b></button>`).join("")}</div>`;
 function stage(){const col={live:"var(--ok)",build:"var(--acc)",paused:"var(--mid)",idea:"var(--none)"},n=g=>ALL.filter(d=>d.g==g).length;
  return `<div class="chart"><span class="lbl" style="margin-bottom:8px">All ${ALL.length} by stage</span><div class="stage">${Object.keys(SG).map(g=>`<i style="flex:${n(g)};background:${col[g]}">${n(g)}</i>`).join("")}</div><div class="leg">${Object.keys(SG).map(g=>`<span><i style="background:${col[g]}"></i>${SG[g]}</span>`).join("")}</div>
@@ -347,7 +356,8 @@ function project(p){
  <div class="gl">${gauge(p.pct)}<div class="kv"><div><span class="lbl">Goal</span><b>${esc(p.goal)}</b></div><div><span class="lbl">Time to goal · my guess</span><b>${esc(p.eta)}</b></div></div></div></div></div>
  <div class="cols">
  ${p.need?`<section><div class="sec" style="margin-top:10px"><h3>Needs you</h3></div><div class="pad"><div class="act"><span><b>${esc(p.need)}</b></span><i>!</i></div></div></section>`:""}
- <section><div class="sec" style="margin-top:10px"><h3>Next step</h3></div><div class="pad"><div class="step">${esc(p.next)}</div></div></section>
+ <section><div class="sec" style="margin-top:10px"><h3>Working on now</h3></div><div class="pad"><div class="step nowstep ${p.now?"on":"off"}">${esc(p.now||"Nothing running right now.")}</div></div></section>
+ <section><div class="sec" style="margin-top:10px"><h3>Next up</h3></div><div class="pad"><div class="step">${esc(p.nxt||p.next||"Not set yet.")}</div></div></section>
  <section><div class="sec"><h3>What is in it</h3><span>${p.it.length} ${p.it.length>1?"things":"thing"}</span></div>
  <div class="pad"><div class="box">${p.it.map(d=>`<div class="it ${c(d.s)}"><div class="r1"><h4>${esc(d.n)}</h4><span class="sc">${scr(d)}<small>/100</small></span></div><span class="st ${d.g}">${SG[d.g]} · ${d.s==null?"no score":d.s>=90?"passed":(90-d.s)+" points to go"} · ${d.k=="chk"?"checker score":d.k=="est"?"my estimate":"not checked"}</span><span class="tr"><i data-w="${d.s==null?0:pc(d.s)}"></i></span><div class="q"><span class="lbl">Score, word for word</span>${esc(d.q)}</div><p>${esc(d.st)}</p>${d.u?`<a class="go" href="https://${d.u}/">Open the live site</a><div class="url">${d.u}</div>`:""}</div>`).join("")}</div></div></section>
  ${hist(p)}
@@ -410,9 +420,9 @@ async function getJSON(base,f){const r=await fetch(base+f+"?t="+Date.now(),{cach
 async function live(){
  for(const base of FEEDS){try{
   const list=await getJSON(base,"list.json"),files=await Promise.all(list.projects.map(id=>getJSON(base,"projects/"+id+".json").catch(()=>null)));
-  const NP=files.filter(Boolean).map(o=>({id:o.id,n:o.name,sub:o.about,g:o.stage,goal:o.goal,eta:o.time_to_goal,next:o.next_step,need:o.needs_zac||"",i:o.picture||"",u:o.live_link||"",
-   it:o.items.map(d=>({n:d.name,t:d.type,s:d.score,k:d.score_kind,g:d.stage,q:d.score_words,st:d.state,u:d.live_link||"",i:o.picture||""})),
-   h:(o.score_history||[]).map(h=>[h.date,h.score,h.what]),rep:(o.report||[]).map(r=>[r.date,r.text]),ideas:o.ideas||[],upd:o.updated}));
+  const NP=files.filter(Boolean).map(o=>({id:o.id,n:o.name,sub:o.about,g:["live","build","paused","idea"].includes(o.stage)?o.stage:o.stage=="active"?"build":"idea",goal:o.goal,eta:o.time_to_goal,next:o.next_step,now:o.working_now||"",nxt:o.next_up||o.next_step||"",need:o.needs_zac||"",i:o.picture||"",u:o.live_link||"",
+   it:(Array.isArray(o.items)?o.items:[]).map(d=>({n:d.name,t:d.type,s:d.score,k:d.score_kind,g:d.stage,q:d.score_words,st:d.state,u:d.live_link||"",i:o.picture||""})),
+   h:(Array.isArray(o.score_history)?o.score_history:[]).map(h=>[h.date,h.score,h.what]),rep:(Array.isArray(o.report)?o.report:o.report?[{date:o.updated,text:String(o.report)}]:[]).map(r=>typeof r=="string"?[o.updated,r]:[r.date,r.text]),ideas:o.ideas||[],upd:o.updated}));
   if(!NP.length)throw 0;
   const ideas=await getJSON(base,"ideas.json").catch(()=>null),queue=await getJSON(base,"queue.json").catch(()=>null);
   sessionStorage.setItem("pa-live",JSON.stringify({NP,ideas,queue,at:new Date().toISOString()}));

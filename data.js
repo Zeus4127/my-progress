@@ -61,10 +61,8 @@ const P=[
  rep:[["2026-12-09","Backroads, Epochs of Conquest and Hive Breach added to the Our work wall."]],ideas:[]},
 {id:"client",n:"Client demos",sub:"D&K Earthworks spec sheet",g:"paused",goal:"Not set yet",eta:"Not planned yet",next:"Put their old colours and dropped content back.",
  it:[{n:"D&K Earthworks demo",t:"site",s:69,k:"chk",g:"paused",q:'"last 80 / 69" (23 Nov, first-look / strict)',st:"Not finished. Not public."}],rep:[],ideas:[]},
-{id:"later",n:"Not built yet",sub:"Discount Finder, Token Watcher, Instagram Video Editor",g:"idea",need:"Say where Token Watcher and the Instagram Video Editor live",goal:"Not set yet",eta:"Not planned yet",next:"Waiting on you to say where two of them live.",
- it:[{n:"Discount Finder",t:"new",s:50,k:"est",g:"idea",q:"Old score 50 (14 Nov). No checker score.",st:"Not online."},
- {n:"Token Watcher",t:"new",s:null,k:"none",g:"idea",q:"Not found as its own app.",st:"Only a page inside Shares/Crypto."},
- {n:"Instagram Video Editor",t:"new",s:null,k:"none",g:"idea",q:"Not found.",st:"Not on the Passport or GitHub."}],rep:[],ideas:[]}
+{id:"later",n:"Not built yet",sub:"Discount Finder",g:"idea",need:"",goal:"Not set yet",eta:"Not planned yet",next:"Not planned yet.",
+ it:[{n:"Discount Finder",t:"new",s:50,k:"est",g:"idea",q:"Old score 50 (14 Nov). No checker score.",st:"Not online."}],rep:[],ideas:[]}
 ];
 // Ideas found while looking for ways to make things better. s = New | Sent | Done
 const IDEAS=[

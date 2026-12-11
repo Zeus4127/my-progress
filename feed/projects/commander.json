@@ -7,6 +7,8 @@
  "goal": "Website working at 90/100 or more on the strict checker, without zac",
  "time_to_goal": "2 days of build",
  "next_step": "Paused. When work restarts: small polish from the last strict review.",
+ "working_now": "",
+ "next_up": "Paused. On restart: small polish from the last strict review.",
  "needs_zac": "",
  "picture": "",
  "live_link": "mtg-commander-deckbuilder-steel.vercel.app",
