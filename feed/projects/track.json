@@ -31,16 +31,77 @@
   },
   {
    "date": "2026-12-10",
+   "what": "Dogs card redesign + picks card move (local, round 9)",
+   "first_look": 90,
+   "strict": 91
+  },
+  {
+   "date": "2026-12-10",
    "what": "Dogs chart follow-up (preview only, round 10, not passed)",
    "first_look": 66,
    "strict": 89
   }
  ],
- "report": "11 Dec: reran the 9 Dec form test with past runs matched properly: still 0 of 92 passed. Also tested 18 rules from experienced racing people: 13 could be tested, none made money. All paper only.",
+ "report": [
+  {
+   "date": "2026-12-11",
+   "text": "11 Dec: reran the 9 Dec form test with past runs matched properly: still 0 of 92 passed. Also tested 18 rules from experienced racing people: 13 could be tested, none made money. All paper only."
+  },
+  {
+   "date": "2026-12-11",
+   "text": "11 Dec: tested 18 rules from experienced racing people on our own history (paper only). 13 could be tested, none made money after commission and the luck check. 5 need data we don't hold yet. First night of the paper trial: place +$3.20 on 23 bets, lay +$70.09 on 374, win -$1.00 on 1."
+  },
+  {
+   "date": "2026-12-10",
+   "text": "10 Dec 4:35 pm: live site updated (Ryan's yes push): 'How today's picks are going' sits right under the next pick, and the dogs card is one big running-total chart where the dollar figure follows your finger, with three big numbers. Checks: first look 90, strict 91."
+  },
+  {
+   "date": "2026-12-10",
+   "text": "10 Dec: the horses card on the live site now shows the honest row: with the price feed we have, 56% / 48% / 46% chance of profit after 1 / 10 / 100 bets (was 65% after 100). Research: every idea tested today fails at prices we can get (dogs gap, drift, top 1-3 a day, streaks, 1,095 patterns). Live paper trial of the top 20 patterns started 2:16 pm."
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Money panel LIVE on the Today page (12:44 pm, commit 53cdc23). Checkers: first look \"IMPRESSED, 91/100\", strict \"Score: 90/100\". Its figures now refresh each night at 11:30 pm and go out with the hourly update; the 1:07 pm hourly update after it pushed fine. Next: your two changes (picks card under the trial pick, a proper dogs chart), built locally and being checked."
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Money check (paper, after 8%): all star picks since 16 Nov -18.0% on 747 bets; 5 of 24 days ended in profit; this week -25.8%; last race day (9 Dec) -55.8%. Horse place-gap watch started 10 Dec: in the 2024-25 test 1 bet was in profit 56% of the time, 10 bets 66%, 100 bets 95%. Reliable answer by 24 Dec."
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Overnight tests (paper only): horse 1-minute place-gap rule made +23.88 per $100 on 753 bets in 2024-25 Betfair files (only +4.23 at SP) - best so far, needs a live paper watch. 8 new ideas: none real (a dog one looked great but was price glitches)."
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Taken over on the new account. All 11 jobs running on the Lenovo, site updating hourly. Horse place-gap test written and tried on 2 days; full run starts 7:05 am (paper only)."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Full handover saved on the Passport drive and a start-here note on the laptop, so any Claude account can carry on. Paused at the usage limit."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "New look live on the website (Design options and Best pick tickets). Strike alarm rebuilt on the Lenovo, switched off until checked. Next: horse place-gap test on 1-minute prices after the usage reset."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Best option card being added to the app."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Level 2 look built as a private preview."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Level 1 look built."
+  }
+ ],
  "ideas": [
   "Get a real checker score. It has only an old estimate.",
   "Live paper watch of MB3 at the 1-minute price with a non-delayed feed."
  ],
  "goal_progress": "0 of 5",
- "goal_date": "2026-12-27T21:00+11:00"
+ "goal_date": "2026-12-27T21:00+11:00",
+ "working_now": "",
+ "next_up": "Paper trial leaderboard 11:30 pm nightly; horse watch report about 24 Dec"
 }
