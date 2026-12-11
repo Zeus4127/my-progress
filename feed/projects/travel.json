@@ -2,7 +2,7 @@
   "id": "travel",
   "name": "Travel Hull",
   "about": "Flights site + app v1.43 (was Quiet Flights)",
-  "stage": "build",
+  "stage": "paused",
   "updated": "2026-12-11",
   "goal": "Website to Level 5 at 90/100, then the app",
   "time_to_goal": "4 to 6 days of build, starts after 3D printing",
@@ -16,7 +16,7 @@
       "type": "app",
       "score": 73,
       "score_kind": "overseer",
-      "stage": "build",
+      "stage": "paused",
       "score_words": "strict overseer scored pages v12 73/100 (round 12, 9 Dec)",
       "state": "Live at cfcfb86: original fly-in footage, plays by itself, smooth frames. Level 5 data files ready for when Studio Hull pages exist.",
       "live_link": "zeus4127.github.io/quiet-flights"
@@ -226,9 +226,9 @@
     "Add Travel Hull as a stop on the Studio Hull first screen."
   ],
   "account": "Ryan",
-  "time": "2026-12-11 12:33 Sydney",
-  "status": "Live at cfcfb86. Level 5 data is built and tested: entry rules for 21 countries, the coming-home pack and plug checks. Paused now; next is the 'pick for me' engine.",
+  "time": "2026-12-11 13:41 Sydney",
+  "status": "Live at cfcfb86. Paused to save usage until the weekly reset on Tuesday 3 AM. Level 5 data is built and tested, ready to wire in.",
   "latest_scores": "Strict overseer round 12: \"Travel Hull pages v12: 73/100\". First look round 12: \"Travel Hull pages v12: 66/100\". Round 11: overseer \"74/100\", first look \"76/100\".",
   "working_now": "",
-  "next_up": "Build the 'pick for me' engine (suggests a trip from budget, dates and style)."
+  "next_up": "After the usage reset (Tue 3 AM): build the 'pick for me' engine."
 }
