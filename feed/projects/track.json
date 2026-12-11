@@ -7,7 +7,7 @@
  "goal": "5 days that end ahead on the new horse rule (paper bets, any profit counts)",
  "time_to_goal": "0 of 5 done. Likely by Sun 27 Dec (about 18 more days: in the 2024-25 test about 1 day in 3.6 ended in profit)",
  "next_step": "Paper trial of 36 patterns and the horse paper watch keep running on their own.",
- "needs_zac": "Pick one for the Races page: \"yes push\" to put it live now, or redo the lower half first.",
+ "needs_zac": "Nothing right now. The lower half of the Races page can still be redone any time.",
  "picture": "racing-app",
  "live_link": "zeus4127.github.io/racing-app",
  "items": [
@@ -18,7 +18,7 @@
    "score_kind": "est",
    "stage": "live",
    "score_words": "No strict score. Old score 85 (14 Nov). One of your favourites.",
-   "state": "Live, updated every hour from the Lenovo. 11 Dec: new phone app v5.4 and the true record are live.",
+   "state": "Live, updated every hour from the Lenovo, Races page about every 10 minutes. 11 Dec: new phone app v5.4, true record and new Races page are live.",
    "live_link": "zeus4127.github.io/racing-app"
   }
  ],
@@ -61,6 +61,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-11",
+   "text": "The new Races page is live on the site and in the new app (you chose 'Put it live as it is', 74/100). Next dog and horse race, top 10 runners by name, top 10 ways to pick, every race, refreshed about every 10 minutes."
+  },
   {
    "date": "2026-12-11",
    "text": "Races page finished its 3 rounds: first look 74, strict 90. Not a double pass, so it is not live. Videos sent to you: put it live as it is, or redo the lower half first."
