@@ -114,12 +114,27 @@
    "what": "WFP1 smooth climber paper book, strict review round 4"
   }
  ],
- "report": "10 Dec: 'If you followed every pick' box is live on the local screen (-8.8% overall, 0 of 4 weeks in plus). Outside-the-box: 11 new ways tested, none good enough to use (strict 90). Winners study: why shares like KOA, EIQ, WBT and MYE ran, 15 named look-alikes per group, and the 'smooth climber' score was promising, right at the pass line (+4.2% a trade; strict 90).",
+ "report": [
+  {
+   "date": "2026-12-10",
+   "text": "Winners study: why shares like KOA, EIQ, WBT and MYE ran, 15 named look-alikes per group, and the 'smooth climber' score was promising, right at the pass line (+4.2% a trade; strict 90)."
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Outside-the-box: 11 new ways tested, none good enough to use (strict 90)."
+  },
+  {
+   "date": "2026-12-10",
+   "text": "'If you followed every pick' box is live on the local screen (-8.8% overall, 0 of 4 weeks in plus)."
+  }
+ ],
  "ideas": [
   "Every backdrop must fit shares and crypto. No random photos.",
   "Fill the blank Token watch page.",
   "Judge each picking way on its whole record, not the last 4 weeks: short trials did no better than luck."
  ],
  "account": "Ryan",
- "updated_time": "21:54"
+ "updated_time": "21:54",
+ "working_now": "",
+ "next_up": "Strict re-check of the Level 1 site fixes, then the winners phone page (scores marked not proven yet), then the weekly-plus research round"
 }
