@@ -45,6 +45,10 @@
  "report": [
   {
    "date": "2026-12-11",
+   "text": "Tested 200 ways to pick the day's best few (paper). 170 beat backing every race; none passes the luck check yet. Best lead: 2 picks a day."
+  },
+  {
+   "date": "2026-12-11",
    "text": "Looked into today's poor picks: stars lock 30 to 90 minutes early, and most no longer fit their own rule by race time. Fix suggested, waiting on Ryan. Nothing live changed."
   },
   {
@@ -106,6 +110,6 @@
  ],
  "goal_progress": "0 of 5",
  "goal_date": "2026-12-27T21:00+11:00",
- "working_now": "Preview of a Dogs / Horses switch with the next race and every race today",
- "next_up": "Test 50 ways to pick the best few runners each day (paper only)"
+ "working_now": "Setting up all 200 ways to run live on paper",
+ "next_up": "Preview: Dogs / Horses switch, top 10 ways today and every race"
 }
