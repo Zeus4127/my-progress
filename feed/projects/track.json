@@ -69,6 +69,10 @@
   "report": [
     {
       "date": "2026-12-12",
+      "text": "Live 8:31 pm: picks card fixes - Today tab goes back to Today, horse detail latest 10 mixed, scratched not counted, detail stays open on refresh. Checks: first look 80, strict 82."
+    },
+    {
+      "date": "2026-12-12",
       "text": "Live 7 pm: picks card with red misses back, own card on Horse picks and Dog picks, quick look with race detail; app 5.5. Checks: first look 87, strict 80."
     },
     {
@@ -179,5 +183,5 @@
   "goal_progress": "1 of 5",
   "goal_date": "2026-12-25T21:00+11:00",
   "working_now": "Nothing running",
-  "next_up": "3 small fixes to the picks card (horse misses listed first, scratched horse in 'to go', Today detail after refresh)"
+  "next_up": "Small: phone Today list window, dark-theme Missed label"
 }
