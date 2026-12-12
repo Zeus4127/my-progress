@@ -69,6 +69,10 @@
  "report": [
   {
    "date": "2026-12-12",
+   "text": "Horse picks and Dog picks pages built and checked: first look 82, strict 85. Horses 10 of 25 green days (-4.8%), dogs 5 of 26 (-20.0%). Waiting on yes push."
+  },
+  {
+   "date": "2026-12-12",
    "text": "Learning loop built (score, recalibrate, blend, Thompson ways, weekly retrain with rollback), paper only, nightly. Tested: good days and weekdays were luck; stop-for-the-day rules give more green days but each $1 still loses. Horses lose far less than dogs (favourite -2% at starting price over 3 years). One dog lead (long-shot limit bets) is unproven. New Dog picks and Horse picks pages built, not live."
   },
   {
@@ -166,6 +170,6 @@
  ],
  "goal_progress": "1 of 5",
  "goal_date": "2026-12-25T21:00+11:00",
- "working_now": "Building Dog picks and Horse picks pages (Ryan picked them 3:54 pm), checkers scoring now; learning loop built and running nightly on paper",
- "next_up": "Both checkers 80+, then video to Ryan for yes push; lookback (1-12 month) test for horses then dogs"
+ "working_now": "Waiting on Ryan: Horse picks + Dog picks pages passed both checks (82 and 85), not live",
+ "next_up": "On \"yes push\": put pages live with the switches on, then check the phone app"
 }
