@@ -3,7 +3,7 @@
  "name": "Track Edge",
  "about": "Racing site + Android app v5.4",
  "stage": "live",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "goal": "5 days that end ahead on the new horse rule (paper bets, any profit counts)",
  "time_to_goal": "1 of 5 done. Likely by Fri 25 Dec (about 15 more days: in the 2024-25 test about 1 day in 3.6 ended in profit)",
  "next_step": "Score the wins-only Races and Today pages again, then put them live if both checkers give 80 or more. The paper trials keep running on their own.",
@@ -67,6 +67,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-12",
+   "text": "Learning loop built (score, recalibrate, blend, Thompson ways, weekly retrain with rollback), paper only, nightly. Tested: good days and weekdays were luck; stop-for-the-day rules give more green days but each $1 still loses. Horses lose far less than dogs (favourite -2% at starting price over 3 years). One dog lead (long-shot limit bets) is unproven. New Dog picks and Horse picks pages built, not live."
+  },
   {
    "date": "2026-12-11",
    "text": "Paused for the night. The red is off the Today page in the new build and it works on a test phone. It still needs its second score, so it is not live yet."
@@ -162,6 +166,6 @@
  ],
  "goal_progress": "1 of 5",
  "goal_date": "2026-12-25T21:00+11:00",
- "working_now": "",
- "next_up": "Resume tomorrow: Today page without red, score, then live"
+ "working_now": "Building Dog picks and Horse picks pages (Ryan picked them 3:54 pm), checkers scoring now; learning loop built and running nightly on paper",
+ "next_up": "Both checkers 80+, then video to Ryan for yes push; lookback (1-12 month) test for horses then dogs"
 }
