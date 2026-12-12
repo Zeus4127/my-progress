@@ -69,6 +69,10 @@
  "report": [
   {
    "date": "2026-12-12",
+   "text": "Yes push: Horse picks and Dog picks pages live, plus wins-only Today and Races. Checked live at phone and laptop sizes, no errors."
+  },
+  {
+   "date": "2026-12-12",
    "text": "Horse picks and Dog picks pages built and checked: first look 82, strict 85. Horses 10 of 25 green days (-4.8%), dogs 5 of 26 (-20.0%). Waiting on yes push."
   },
   {
@@ -170,6 +174,6 @@
  ],
  "goal_progress": "1 of 5",
  "goal_date": "2026-12-25T21:00+11:00",
- "working_now": "Waiting on Ryan: Horse picks + Dog picks pages passed both checks (82 and 85), not live",
- "next_up": "On \"yes push\": put pages live with the switches on, then check the phone app"
+ "working_now": "Horse picks and Dog picks pages are LIVE (12 Dec 5:45 pm); learning loop runs nightly on paper",
+ "next_up": "Small polish: dog photo on phone, horse laptop gap, row inside the green top on Today; horse versions of the dog-only star picks"
 }
