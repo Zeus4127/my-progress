@@ -3,10 +3,10 @@
   "name": "Shares/Crypto",
   "about": "Trades site + SVL app",
   "stage": "build",
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "goal": "80/100 or more from both checkers on each job",
   "time_to_goal": "Profit goal: not on track yet. The countdown is live: -8.1% on 42 picks, 0 of 6 weeks in plus (paper, after costs, to 11 Dec).",
-  "next_step": "Make every button row even on every page, then both checks again.",
+  "next_step": "Antigravity: round 2 checks on app 1.9.6.",
   "needs_zac": "",
   "picture": "share-crypto-trades",
   "live_link": "zeus4127.github.io/share-crypto-trades",
@@ -14,11 +14,11 @@
     {
       "name": "Shares/Crypto new look",
       "type": "site",
-      "score": 55,
+      "score": 78,
       "score_kind": "chk",
       "stage": "build",
-      "score_words": "Level 1 fixes, round 3 (11 Dec): strict \"Score: 79/100\"; first look \"OKAY, 55/100. Fail.\"",
-      "state": "Main part merged and live 11 Dec. The last fixes are saved on the laptop only, not pushed. Paused for the night.",
+      "score_words": "Level 1 fixes, round 4 (15 Dec): first look \"GOOD, 78/100.\"; strict \"79/100. DO NOT SHOW YET\"",
+      "state": "Main part live since 11 Dec. The last fixes are saved on the laptop only, not pushed. Handed to Antigravity 15 Dec.",
       "live_link": "zeus4127.github.io/share-crypto-trades"
     },
     {
@@ -131,6 +131,10 @@
   ],
   "report": [
     {
+      "date": "2026-12-15",
+      "text": "Handed to Antigravity. App 1.9.6 with the SVL page and phone warnings is built but not published: round 1 scored first look 76, strict 38 and 33. The main faults are fixed, not rescored yet. Then the calculator, the even button rows and the Status chart."
+    },
+    {
       "date": "2026-12-11",
       "text": "Paused for tonight. Level 1's main part is live. The last fixes scored strict 79 and first look 55, so they are not pushed. Next: even button rows on every page, then app 1.9.6, then the Status chart."
     },
@@ -165,7 +169,7 @@
     "Judge each picking way on its whole record, not the last 4 weeks: short trials did no better than luck."
   ],
   "account": "Ryan",
-  "updated_time": "21:50",
+  "updated_time": "21:32",
   "working_now": "",
-  "next_up": "Finish Level 1 fixes (even layout across the site), then app 1.9.6 with SVL look and new Home"
+  "next_up": "Handed to Antigravity: app 1.9.6 with SVL warnings, then website fixes"
 }
