@@ -3,11 +3,11 @@
  "name": "Track Edge",
  "about": "Racing site + Android app v5.4",
  "stage": "live",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "goal": "5 days that end ahead on the new horse rule (paper bets, any profit counts)",
  "time_to_goal": "2 of 5 done. Likely by Thu 24 Dec (about 11 more days: in the 2024-25 test about 1 day in 3.6 ended in profit)",
- "next_step": "Score the wins-only Races and Today pages again, then put them live if both checkers give 80 or more. The paper trials keep running on their own.",
- "needs_zac": "Nothing right now.",
+ "next_step": "Put the phone Today list and dark Missed label live after \"yes push\". Paper tests keep running every night.",
+ "needs_zac": "Type \"yes push\" to put the phone list and dark Missed label fixes live (asked 15 Dec).",
  "picture": "racing-app",
  "live_link": "zeus4127.github.io/racing-app",
  "items": [
@@ -64,9 +64,19 @@
    "what": "Wins-only Races page and dogs panel (preview, round 1)",
    "first_look": 84,
    "strict": 77
+  },
+  {
+   "date": "2026-12-15",
+   "what": "Phone Today list + dark Missed label (preview, round 2)",
+   "first_look": 83,
+   "strict": 88
   }
  ],
  "report": [
+  {
+   "date": "2026-12-15",
+   "text": "Phone list and dark Missed label fixed, not live yet (first look 83, strict 88). Paper engine check done: closing price tracking now runs nightly, one small leak fixed, no pick has a proven edge yet."
+  },
   {
    "date": "2026-12-12",
    "text": "Live 8:31 pm: picks card fixes - Today tab goes back to Today, horse detail latest 10 mixed, scratched not counted, detail stays open on refresh. Checks: first look 80, strict 82."
@@ -183,5 +193,5 @@
  "goal_progress": "2 of 5",
  "goal_date": "2026-12-24T21:00+11:00",
  "working_now": "Nothing running",
- "next_up": "Small: phone Today list window, dark-theme Missed label"
+ "next_up": "Phone list fix goes live after \"yes push\"; nightly paper checks"
 }
