@@ -3,13 +3,13 @@
  "name": "Mega Electrics",
  "about": "Live website + app, and the new 3D version",
  "stage": "live",
- "updated": "2026-12-10",
+ "updated": "2026-12-15T17:34:20+11:00",
  "goal": "New 3D website to Level 5 at 90/100, then the app",
  "time_to_goal": "2 to 3 days of build",
- "next_step": "Paused by you on 10 Dec, everything saved. Quote loop built (reference number, visitor copy, staff console), 24 of 24 checks pass, not scored yet. Carries on when you say go.",
+ "next_step": "Connect newsletter and enquiries to the back end; set Clarity and Cloudflare ids; plug Mega data into Studio Hull's Action inbox",
  "working_now": "",
- "next_up": "Paused by you. On your go: finish the Studio Hull pack and the Level 5 feature list.",
- "needs_zac": "",
+ "next_up": "Connect newsletter and enquiries to the back end; set Clarity and Cloudflare ids; plug Mega data into Studio Hull's Action inbox",
+ "needs_zac": "Mega's legal name, ABN, postal address, how long enquiries are kept; Clarity and Cloudflare accounts",
  "picture": "mega-electrics",
  "live_link": "zeus4127.github.io/mega-electrics",
  "items": [
@@ -26,11 +26,11 @@
   {
    "name": "Mega new 3D version",
    "type": "site",
-   "score": null,
-   "score_kind": "none",
+   "score": 81,
+   "score_kind": "chk",
    "stage": "live",
-   "score_words": "Not checked yet. Last early check was first-look 76/100 on 8 Dec (old direction).",
-   "state": "Prototype live 9 Dec: old site plus recent job cards and the 3D map. Not checked yet. v2.57 kept as backup.",
+   "score_words": "First look score: 84/100. Strict overseer score: 81/100 (15 Dec).",
+   "state": "Live 15 Dec: cookies, consent boxes, newsletter, visitor stats and cookie policy. Newsletter sign-ups and outside stats are not connected yet.",
    "live_link": "zeus4127.github.io/mega-electrics"
   }
  ],
@@ -44,9 +44,18 @@
    "date": "2026-12-08",
    "score": 76,
    "what": "new 3D"
+  },
+  {
+   "date": "2026-12-15",
+   "score": 81,
+   "what": "cookies and newsletter update"
   }
  ],
  "report": [
+  {
+   "date": "2026-12-15",
+   "text": "15 Dec: Cookies, consent boxes, newsletter, visitor stats and cookie policy pushed live. First look score: 84/100, Strict overseer score: 81/100. Then a small fix so Mega only clears its own saved files."
+  },
   {
    "date": "2026-12-09",
    "text": "9 Dec: Prototype pushed live (zac said yes push). Not checked yet. Old v2.57 kept as backup. Handover saved."
@@ -80,5 +89,16 @@
   "One menu bar on the first screen instead of three.",
   "Run one 3D scene through the whole scroll, not a box halfway down.",
   "A working quote tool, so the forms do something."
+ ],
+ "account": "Ryan",
+ "time": "2026-12-15T17:34:20+11:00",
+ "status": "Live: cookies, consent boxes, newsletter, visitor stats and cookie policy (15 Dec)",
+ "scores": [
+  "First look score: 84/100",
+  "Strict overseer score: 81/100"
+ ],
+ "commits": [
+  "e66ee34",
+  "4e600c2"
  ]
 }
