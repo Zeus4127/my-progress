@@ -1,26 +1,26 @@
 {
  "id": "hill",
  "name": "Hill View",
- "about": "Live site, upgrade Levels 1 to 3, and the game",
+ "about": "Live site polish to 80+, then push live. Game left as it is.",
  "stage": "build",
- "updated": "2026-12-10",
- "goal": "Upgrade to Level 3 at 90/100 from both checkers",
+ "updated": "2026-12-15",
+ "goal": "Website to 80+ from both checkers, then live after \"yes push\"",
  "time_to_goal": "3 to 5 days of build",
- "next_step": "Paused by you on 10 Dec, everything saved. Kart rebuilt as a bush buggy and night grass fixed, on a private branch, not tested yet. Carries on when you say go.",
- "working_now": "",
- "next_up": "Paused by you. On your go: test the new bush buggy and night grass, then fix the far hills and cave rocks.",
- "needs_zac": "",
+ "next_step": "Neither checker has reached 80 yet. Best so far: strict 78 (round 3). Asking you: split the long homepage into shorter pages, or push the current better version live.",
+ "working_now": "Website polish: 4 rounds done, waiting on your choice",
+ "next_up": "On your choice: rebuild the page layout (species and nearby on their own pages) or push the polish now.",
+ "needs_zac": "Pick an option on the Hill View thread card.",
  "picture": "hillview-refuge",
  "live_link": "zeus4127.github.io/hillview-refuge",
  "items": [
   {
    "name": "Hill View live site",
    "type": "site",
-   "score": 66,
+   "score": 74,
    "score_kind": "chk",
    "stage": "live",
-   "score_words": "first-look \"GOOD 86/100\"; strict \"66/100 DO NOT SHOW YET\" (24 Nov)",
-   "state": "Design locked, bug fixes only. No real domain or test booking yet.",
+   "score_words": "round 4: strict \"SCORE: 74/100\", first look \"GOOD 74/100\" (15 Dec). Round 3: strict \"SCORE: 78/100\", first look \"GOOD 70/100\". Live site: strict \"SCORE: 61/100\", first look \"GOOD 74/100\".",
+   "state": "Polish built and saved, not live. Both checkers say BETTER than the live site.",
    "live_link": "zeus4127.github.io/hillview-refuge"
   },
   {
@@ -40,7 +40,7 @@
    "score_kind": "none",
    "stage": "paused",
    "score_words": "No checker score. Old score 95 on 14 Nov, before the strict checkers.",
-   "state": "Live on its own game website (full detail, free to play). Not checked yet. The Hill View site's game link opens it.",
+   "state": "Left as it is for now (your call, 15 Dec). The Hill View site still links to it.",
    "live_link": "zeus4127.github.io/hillview-game-play"
   }
  ],
@@ -54,9 +54,18 @@
    "date": "2026-12-08",
    "score": 63,
    "what": "upgrade"
+  },
+  {
+   "date": "2026-12-15",
+   "score": 74,
+   "what": "site polish round 4"
   }
  ],
  "report": [
+  {
+   "date": "2026-12-15",
+   "text": "Site polish rounds 1 to 4: strict 70, 73, 78, 74; first look 72, 76, 70, 74. Not at 80 yet. Asked you to choose next step."
+  },
   {
    "date": "2026-12-09",
    "text": "Jarvis now working on the game"
@@ -110,5 +119,7 @@
   "A real domain and a test booking.",
   "Finish the offline street map, Applethorpe to Tenterfield.",
   "Send game previews as small videos and stills in a private page so they open on the phone."
- ]
+ ],
+ "account": "Ryan",
+ "updated_time": "7:37 PM Brisbane time"
 }
