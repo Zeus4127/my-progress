@@ -5,7 +5,7 @@
  "stage": "live",
  "updated": "2026-12-15",
  "goal": "5 days that end ahead on the new horse rule (paper bets, any profit counts)",
- "time_to_goal": "2 of 5 done. Likely by Thu 24 Dec (about 11 more days: in the 2024-25 test about 1 day in 3.6 ended in profit)",
+ "time_to_goal": "2 of 5 done. Likely by Fri 25 Dec (about 11 more days: in the 2024-25 test about 1 day in 3.6 ended in profit)",
  "next_step": "Antigravity continues from the handover. Paper tests and the closing price check keep running every night.",
  "needs_zac": "Nothing right now.",
  "picture": "racing-app",
@@ -203,7 +203,7 @@
   "Live paper watch of MB3 at the 1-minute price with a non-delayed feed."
  ],
  "goal_progress": "2 of 5",
- "goal_date": "2026-12-24T21:00+11:00",
+ "goal_date": "2026-12-25T21:00+11:00",
  "working_now": "Handed to Antigravity 15 Dec. Nothing running on Claude",
  "next_up": "Antigravity picks up the small jobs; paper checks run every night"
 }
