@@ -2,7 +2,7 @@
   "id": "travel",
   "name": "Travel Hull",
   "about": "Flights site + app v1.43 (was Quiet Flights)",
-  "stage": "build",
+  "stage": "paused",
   "updated": "2026-12-15",
   "goal": "Website to Level 5 at 80/100 from both checkers, then the app",
   "time_to_goal": "4 to 6 days of build, starts after 3D printing",
@@ -16,7 +16,7 @@
       "type": "app",
       "score": 73,
       "score_kind": "overseer",
-      "stage": "build",
+      "stage": "paused",
       "score_words": "strict overseer scored pages v12 73/100 (round 12, 9 Dec)",
       "state": "Live at cfcfb86: original fly-in footage, plays by itself, smooth frames. Level 5 data files ready for when Studio Hull pages exist.",
       "live_link": "zeus4127.github.io/quiet-flights"
@@ -230,9 +230,9 @@
     "Add Travel Hull as a stop on the Studio Hull first screen."
   ],
   "account": "Ryan",
-  "time": "2026-12-15 15:40 Sydney",
-  "status": "New Granite Belt page wired in the preview: what's open now, Open Mon–Tue filter, events and 3 day trips, all from checked data. Waiting on Studio Hull's styling before the score checks.",
+  "time": "2026-12-15 21:30 Sydney",
+  "status": "Handed to Antigravity on 15 Dec. Everything is saved in G:\\ZAC_PROJECTS\\CLOUD_WORK\\travel\\. Live at cfcfb86.",
   "latest_scores": "Strict overseer round 12: \"Travel Hull pages v12: 73/100\". First look round 12: \"Travel Hull pages v12: 66/100\". Round 11: overseer \"74/100\", first look \"76/100\".",
   "working_now": "",
-  "next_up": "Studio Hull styles the new Granite Belt page; then Travel Hull checks it at 390, 1000 and 1600."
+  "next_up": "Antigravity takes over: finish the Granite Belt checks and photos, style the Granite Belt page, get pages to 80."
 }
