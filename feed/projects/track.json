@@ -67,15 +67,15 @@
   },
   {
    "date": "2026-12-15",
-   "what": "Phone Today list + dark Missed label (preview, round 2)",
-   "first_look": 83,
-   "strict": 88
+   "what": "Phone Today list + dark Missed label (preview, round 3)",
+   "first_look": 84,
+   "strict": 90
   }
  ],
  "report": [
   {
    "date": "2026-12-15",
-   "text": "Phone list and dark Missed label fixed, not live yet (first look 83, strict 88). Paper engine check done: closing price tracking now runs nightly, one small leak fixed, no pick has a proven edge yet."
+   "text": "Phone list and dark Missed label fixed, not live yet (first look 84, strict 90). Paper engine check done: closing price tracking now runs nightly, one small leak fixed, no pick has a proven edge yet."
   },
   {
    "date": "2026-12-12",
