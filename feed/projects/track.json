@@ -6,8 +6,8 @@
  "updated": "2026-12-15",
  "goal": "5 days that end ahead on the new horse rule (paper bets, any profit counts)",
  "time_to_goal": "2 of 5 done. Likely by Thu 24 Dec (about 11 more days: in the 2024-25 test about 1 day in 3.6 ended in profit)",
- "next_step": "Put the phone Today list and dark Missed label live after \"yes push\". Paper tests keep running every night.",
- "needs_zac": "Type \"yes push\" to put the phone list and dark Missed label fixes live (asked 15 Dec).",
+ "next_step": "Horse picks fix goes live after \"yes push\". Paper tests keep running every night.",
+ "needs_zac": "Type \"yes push\" for the Horse picks fix: the page shows races from 12 Dec as today (asked 15 Dec).",
  "picture": "racing-app",
  "live_link": "zeus4127.github.io/racing-app",
  "items": [
@@ -73,6 +73,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-15",
+   "text": "Live 4:26 pm: phone Today list, dark Missed label, laptop Show all (first look 84, strict 90). Found: Horse picks has shown 12 Dec races since 12 Dec; fix ready."
+  },
   {
    "date": "2026-12-15",
    "text": "Phone list and dark Missed label fixed, not live yet (first look 84, strict 90). Paper engine check done: closing price tracking now runs nightly, one small leak fixed, no pick has a proven edge yet."
@@ -193,5 +197,5 @@
  "goal_progress": "2 of 5",
  "goal_date": "2026-12-24T21:00+11:00",
  "working_now": "Nothing running",
- "next_up": "Phone list fix goes live after \"yes push\"; nightly paper checks"
+ "next_up": "Horse picks showing old races: fix tested, waits for \"yes push\""
 }
