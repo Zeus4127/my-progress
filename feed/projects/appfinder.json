@@ -1,15 +1,15 @@
 {
  "id": "appfinder",
  "name": "App Finder",
- "about": "Site + app v1.16",
+ "about": "Site + app v1.17",
  "stage": "live",
  "updated": "2026-12-15",
  "goal": "Not set yet",
  "time_to_goal": "Not planned yet",
- "next_step": "Switch on the daily scan on GitHub, then check the site says SYSTEM OK.",
- "working_now": "Today Cards look is live (15 Dec). Daily scan is ready but not switched on.",
- "next_up": "Switch on the daily scan, run it once, check SYSTEM OK.",
- "needs_zac": "Approve the GitHub workflow permission, and pick where the scan code lives: private or public.",
+ "next_step": "Check tomorrow's 10:17 am scan ran by itself.",
+ "working_now": "Live. Scans itself every day at 10:17 am on the Lenovo. New phone app v1.17 is out (15 Dec).",
+ "next_up": "Check tomorrow's automatic scan. Refresh the My apps tab (still from 18 Nov).",
+ "needs_zac": "",
  "picture": "app-finder",
  "live_link": "zeus4127.github.io/App-finder",
  "items": [
@@ -20,7 +20,7 @@
    "score_kind": "chk",
    "stage": "live",
    "score_words": "Today Cards look: first look 82, strict 80 (15 Dec, scored by the builder's checkers).",
-   "state": "New look live 15 Dec. Data is from 18 Nov until the daily scan is switched on.",
+   "state": "Live with the 15 Dec scan. The Lenovo scans and publishes daily. Phone app v1.17 tested on an Android 14 test phone.",
    "live_link": "zeus4127.github.io/App-finder"
   }
  ],
