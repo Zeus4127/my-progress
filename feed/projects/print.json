@@ -1,26 +1,26 @@
 {
   "id": "print",
   "name": "3D Printing",
-  "about": "Stanthorpe 3D printing business",
+  "about": "Stanthorpe 3D printing business · worked on by Antigravity",
   "stage": "live",
-  "updated": "2026-12-11T10:10+11:00",
-  "goal": "Owner app passes the gate, then phone apps; keep growing the design library",
-  "time_to_goal": "1 to 2 days for the owner app and phone apps",
-  "next_step": "Owner app (orders, print queue, plastic, hunt) is in its final look round with Studio Hull; Undo and clearer messages are added. When it passes, it gets its own address and Android apps for Ryan. Nothing new goes live without Ryan's yes push.",
-  "working_now": "Owner app (orders, print queue, plastic, hunt): final look round with Studio Hull.",
-  "next_up": "Once it passes: its own web address and Android apps for you.",
-  "needs_zac": "Phone, email, opening hours and hourly rates for the website.",
+  "updated": "2026-12-17",
+  "goal": "Grow the sell-legal catalogue and swap in Ryan's own S22 Ultra 4K print photos as jobs come off the X2D",
+  "time_to_goal": "Website live now (84 / 80.5); real print photos added as jobs run",
+  "next_step": "Slice and print Mum's fixed X2D split-rose build, then swap in Ryan's own S22 Ultra 4K photos and clips as prints come off the X2D.",
+  "working_now": "",
+  "next_up": "Slice and print Mum's fixed X2D rose plates, then add real 4K workshop print photos to the site.",
+  "needs_zac": "",
   "picture": "",
   "live_link": "https://zeus4127.github.io/granite-belt-3d/",
   "items": [
     {
       "name": "3D printing website",
       "type": "site",
-      "score": 80,
+      "score": 80.5,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "First look: \"FIRST LOOK SCORE: 80/100\". Strict: \"STRICT OVERSEER SCORE: 82/100\".",
-      "state": "Live 6-page site, 9,974 designs, 10 sort options, filters, typo-friendly search. Add to home screen works on phones.",
+      "score_words": "First look \"FIRST LOOK SCORE: 84/100\" (home \"FIRST LOOK SCORE: 83/100\"), strict \"SCORE: 80.5/100\" (\"SCORE: 81/100\", \"SCORE: 80/100\") (17 Dec).",
+      "state": "Live on GitHub Pages with 13,012 sell-legal practical, trade, 4WD, fishing, camping, knife-care and cabin designs, Category/trade breakdown filters, redesigned Concrete/Laser/Pre-order/Quote pages, and a separate 466-model Cinderwing3D Premium Models section.",
       "live_link": "https://zeus4127.github.io/granite-belt-3d/"
     },
     {
@@ -80,9 +80,29 @@
       "round": 6,
       "strict": 86,
       "first_look": 74
+    },
+    {
+      "date": "2026-12-16",
+      "round": 7,
+      "strict": 80.5,
+      "first_look": 86
+    },
+    {
+      "date": "2026-12-17",
+      "round": 8,
+      "strict": 80.5,
+      "first_look": 84
     }
   ],
   "report": [
+    {
+      "date": "2026-12-17",
+      "text": "Live after yes push: expanded free sell-legal catalogue to 13,012 practical/trade/4WD/camping/poker designs with deep Category/trade filters, added the separate 466-model Cinderwing3D Premium Models section, synced home counts and cache, and prepped a fail-safe X2D build copy for Mum's split rose print. Checks: first look \"FIRST LOOK SCORE: 84/100\" (home \"83/100\"), strict \"SCORE: 80.5/100\"."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Phase 2 redesign (Garden Concrete, Laser Engraving, Pre-Order, Quote Form and 2.3-screen Phone Catalogue) went live after yes push. Checks: first look \"FIRST LOOK SCORE: 86/100\", strict \"SCORE: 80.5/100\"."
+    },
     {
       "date": "2026-12-11",
       "text": "Website live with most-popular-first, 10 sorts, filters and forgiving search. Library now 44,636 designs with Foam TPU, brick and custom-order sections, plus 6 Bambu Studio presets. Owner app got Undo. Photo-to-figurine research done."
@@ -119,6 +139,6 @@
     "Show-day animal figures and \"sold\" house models for local agents."
   ],
   "account": "Ryan",
-  "time": "11 Dec 2026, 10:10 AM AEDT",
-  "status": "LIVE: Granite Belt 3D website with 9,974 designs, most popular first, 10 sort options, filters and a forgiving search (pushed 11 Dec, commit ad90810). Gun and drug items hidden."
+  "time": "17 Dec 2026, 5:42 PM AEDT",
+  "status": "LIVE: Granite Belt 3D website with 13,012 practical sell-legal designs, Category/trade filters, and separate 466-model Cinderwing3D Premium Models section (84 / 80.5). Fixed X2D build prepped for Mum's split rose print."
 }
