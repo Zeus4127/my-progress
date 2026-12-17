@@ -8,8 +8,8 @@
     "time_to_goal":  "1 to 2 days for the 7-day winning batch",
     "next_step":  "Schedule tonight\u0027s Meta Flash-to-Bang posts and Friday 10:30 AM TikTok and X Puppy Lightning relaunch as soon as Ryan types send.",
     "working_now":  "",
-    "next_up":  "Retry the Friday 11:30 AM Sydney TikTok and X dog-video scheduling once the browser window is responding again.",
-    "needs_zac":  "Click Change and Publish on YouTube\u0027s banner and picture (YouTube blocks automated uploads). Tell me when the browser window is responsive so I can schedule Friday\u0027s TikTok and X posts.",
+    "next_up":  "Watch overnight results (Fri 2:00 AM Sydney posts), then build the next batch from Claude\u0027s playbook.",
+    "needs_zac":  "Tell me what should post on Facebook now. Click Change and Publish on YouTube\u0027s banner and picture (YouTube blocks automated uploads).",
     "picture":  "",
     "live_link":  "",
     "items":  [
@@ -28,6 +28,10 @@
 
                       ],
     "report":  [
+                   {
+                       "text":  "Instagram Flash-to-Bang Reel is live. Facebook, TikTok and X are all scheduled for 2:00 AM Sydney Friday (evening in India, Middle East and South Africa), captions say QLD only. YouTube images still need your manual upload.",
+                       "date":  "2026-12-17"
+                   },
                    {
                        "text":  "Tonight\u0027s Flash-to-Bang Reel is live on Instagram with the counting comment pinned, and scheduled on Facebook for 2:00 AM Sydney. Friday\u0027s TikTok and X dog-video scheduling is blocked because the browser window timed out; YouTube images need your 30-second manual upload.",
                        "date":  "2026-12-17"
