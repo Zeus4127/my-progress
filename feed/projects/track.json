@@ -1,24 +1,24 @@
 {
  "id": "track",
  "name": "Track Edge",
- "about": "Racing site + Android app v5.4",
+ "about": "Racing site + Android app v5.6 · worked on by Antigravity",
  "stage": "live",
- "updated": "2026-12-15",
- "goal": "5 days that end ahead on the new horse rule (paper bets, any profit counts)",
- "time_to_goal": "2 of 5 done. Likely by Fri 25 Dec (about 11 more days: in the 2024-25 test about 1 day in 3.6 ended in profit)",
- "next_step": "Antigravity continues from the handover. Paper tests and the closing price check keep running every night.",
- "needs_zac": "Nothing right now.",
+ "updated": "2026-12-17",
+ "goal": "Reach 3-star forward live paper proof on the 10-slot Dogs and Horses pre-jump roster",
+ "time_to_goal": "Combined target Sat 26 Dec (about 9 days); Dogs Thu 31 Dec; Horses Sun 3 Jan",
+ "next_step": "Hourly live updates and nightly 11 pm forward paper checks keep running on the Lenovo toward the 26 Dec proof date.",
+ "needs_zac": "",
  "picture": "racing-app",
  "live_link": "zeus4127.github.io/racing-app",
  "items": [
   {
    "name": "Track Edge site + app",
    "type": "app",
-   "score": 70,
-   "score_kind": "est",
+   "score": 81,
+   "score_kind": "chk",
    "stage": "live",
-   "score_words": "No strict score. Old score 85 (14 Nov). One of your favourites.",
-   "state": "Live, updated every hour from the Lenovo, Races page about every 10 minutes. 11 Dec: new phone app v5.4, true record and new Races page are live.",
+   "score_words": "First look \"FIRST LOOK: 83/100\", strict \"SCORE: 81.5/100\" (\"SCORE: 80/100\", \"SCORE: 83/100\") (17 Dec).",
+   "state": "Live, updated every hour from the Lenovo, Races page about every 10 minutes. 17 Dec: Option B Dogs vs Horses Selective Spots desk, rich emerald green look, app v5.6 built-in 7 am morning alert, and 10-slot forward paper roster are live.",
    "live_link": "zeus4127.github.io/racing-app"
   }
  ],
@@ -70,9 +70,19 @@
    "what": "Phone Today list + dark Missed label (preview, round 3)",
    "first_look": 84,
    "strict": 90
+  },
+  {
+   "date": "2026-12-17",
+   "what": "Option B Dogs vs Horses Selective Spots desk + rich emerald green look (live)",
+   "first_look": 83,
+   "strict": 81
   }
  ],
  "report": [
+  {
+   "date": "2026-12-17",
+   "text": "Live 4:52 pm (on yes push): Option B Dogs vs Horses Selective Spots desk and rich green look are live on the website and inside the phone app, with time filters, next-spot top card, finished-race price rules hidden, and 10 live pre-jump paper trackers plus 5 backups running hourly. Checks: first look \"FIRST LOOK: 83/100\", strict \"SCORE: 81.5/100\"."
+  },
   {
    "date": "2026-12-15",
    "text": "Handed to Antigravity. The site, phone app and nightly paper checks keep running by themselves. Claude answers small questions only."
@@ -202,8 +212,8 @@
   "Get a real checker score. It has only an old estimate.",
   "Live paper watch of MB3 at the 1-minute price with a non-delayed feed."
  ],
- "goal_progress": "2 of 5",
- "goal_date": "2026-12-25T21:00+11:00",
- "working_now": "Handed to Antigravity 15 Dec. Nothing running on Claude",
- "next_up": "Antigravity picks up the small jobs; paper checks run every night"
+ "goal_progress": "Combined target 26 Dec",
+ "goal_date": "2026-12-26T21:00+11:00",
+ "working_now": "",
+ "next_up": "Watch the forward paper tests and closing-price checks toward the 26 Dec combined proof date"
 }
