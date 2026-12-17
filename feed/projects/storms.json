@@ -1,46 +1,52 @@
-{
-  "id": "storms",
-  "name": "Granite Storms",
-  "about": "Granite Belt 4K storm videos, photos and socials (@granitestorms) · worked on by Antigravity",
-  "stage": "live",
-  "updated": "2026-12-17",
-  "goal": "Grow @granitestorms across all 5 socials with real 4K Granite Belt storm clips and Redgum Revival music videos",
-  "time_to_goal": "1 to 2 days for the 7-day winning batch",
-  "next_step": "Schedule tonight's Meta Flash-to-Bang posts and Friday 10:30 AM TikTok and X Puppy Lightning relaunch as soon as Ryan types send.",
-  "working_now": "",
-  "next_up": "Schedule Instagram (7:00 PM Brisbane), Facebook (1:00 AM Brisbane), and Friday 10:30 AM TikTok and X Puppy Lightning relaunch right on your send.",
-  "needs_zac": "Type send to schedule tonight's Instagram and Facebook posts plus Friday morning's TikTok and X dog-video relaunch (and click Publish on YouTube's 2 images because YouTube blocks automated file uploads).",
-  "picture": "",
-  "live_link": "",
-  "items": [
-    {
-      "name": "@granitestorms socials & 4K video pipeline",
-      "type": "system",
-      "score": null,
-      "score_kind": "chk",
-      "stage": "live",
-      "score_words": "Playbook sample round 3 checks (quoted from Claude sheet, 2026-12-17): first-look 87, strict 92.",
-      "state": "Ryan approved tonight's 16-second Stanthorpe Flash-to-Bang preview; paused at the literal send gate before scheduling Meta (tonight) and TikTok/X (Friday 10:30 AM).",
-      "live_link": ""
-    }
-  ],
-  "score_history": [],
-  "report": [
-    {
-      "date": "2026-12-17",
-      "text": "You approved tonight's 16-second Flash-to-Bang clip; ready to schedule Instagram (7:00 PM Brisbane), Facebook (1:00 AM Brisbane), and Friday 10:30 AM TikTok and X Puppy Lightning relaunch the moment you type send."
-    },
-    {
-      "date": "2026-12-17",
-      "text": "Checked Claude's tonight post sheet (rules and all four time zones verified) and built the matching 16-second unbroken Stanthorpe 7 Dec Flash-to-Bang lightning and real thunder clip in Downloads Watch Here Ryan."
-    },
-    {
-      "date": "2026-12-17",
-      "text": "Finished full frame-by-frame and sound-lift study of 9 winning Facebook and TikTok videos with top comments and live counts, and handed it to Claude."
-    }
-  ],
-  "ideas": [
-    "Open every clip on a bright visual hit at 0.0 s with a clear audio lift or real flash-to-bang countdown.",
-    "Use zero burned-in words on pure 4K storm spectacle clips, keeping only the small top-right @granitestorms watermark."
-  ]
+﻿{
+    "id":  "storms",
+    "name":  "Granite Storms",
+    "about":  "Granite Belt 4K storm videos, photos and socials (@granitestorms) · worked on by Antigravity",
+    "stage":  "live",
+    "updated":  "2026-12-17",
+    "goal":  "Grow @granitestorms across all 5 socials with real 4K Granite Belt storm clips and Redgum Revival music videos",
+    "time_to_goal":  "1 to 2 days for the 7-day winning batch",
+    "next_step":  "Schedule tonight\u0027s Meta Flash-to-Bang posts and Friday 10:30 AM TikTok and X Puppy Lightning relaunch as soon as Ryan types send.",
+    "working_now":  "",
+    "next_up":  "Retry the Friday 11:30 AM Sydney TikTok and X dog-video scheduling once the browser window is responding again.",
+    "needs_zac":  "Click Change and Publish on YouTube\u0027s banner and picture (YouTube blocks automated uploads). Tell me when the browser window is responsive so I can schedule Friday\u0027s TikTok and X posts.",
+    "picture":  "",
+    "live_link":  "",
+    "items":  [
+                  {
+                      "name":  "@granitestorms socials \u0026 4K video pipeline",
+                      "type":  "system",
+                      "score":  null,
+                      "score_kind":  "chk",
+                      "stage":  "live",
+                      "score_words":  "Playbook sample round 3 checks (quoted from Claude sheet, 2026-12-17): first-look 87, strict 92.",
+                      "state":  "Ryan approved tonight\u0027s 16-second Stanthorpe Flash-to-Bang preview; paused at the literal send gate before scheduling Meta (tonight) and TikTok/X (Friday 10:30 AM).",
+                      "live_link":  ""
+                  }
+              ],
+    "score_history":  [
+
+                      ],
+    "report":  [
+                   {
+                       "text":  "Tonight\u0027s Flash-to-Bang Reel is live on Instagram with the counting comment pinned, and scheduled on Facebook for 2:00 AM Sydney. Friday\u0027s TikTok and X dog-video scheduling is blocked because the browser window timed out; YouTube images need your 30-second manual upload.",
+                       "date":  "2026-12-17"
+                   },
+                   {
+                       "date":  "2026-12-17",
+                       "text":  "You approved tonight\u0027s 16-second Flash-to-Bang clip; ready to schedule Instagram (7:00 PM Brisbane), Facebook (1:00 AM Brisbane), and Friday 10:30 AM TikTok and X Puppy Lightning relaunch the moment you type send."
+                   },
+                   {
+                       "date":  "2026-12-17",
+                       "text":  "Checked Claude\u0027s tonight post sheet (rules and all four time zones verified) and built the matching 16-second unbroken Stanthorpe 7 Dec Flash-to-Bang lightning and real thunder clip in Downloads Watch Here Ryan."
+                   },
+                   {
+                       "date":  "2026-12-17",
+                       "text":  "Finished full frame-by-frame and sound-lift study of 9 winning Facebook and TikTok videos with top comments and live counts, and handed it to Claude."
+                   }
+               ],
+    "ideas":  [
+                  "Open every clip on a bright visual hit at 0.0 s with a clear audio lift or real flash-to-bang countdown.",
+                  "Use zero burned-in words on pure 4K storm spectacle clips, keeping only the small top-right @granitestorms watermark."
+              ]
 }
