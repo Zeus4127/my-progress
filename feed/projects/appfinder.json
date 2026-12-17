@@ -1,14 +1,14 @@
 {
  "id": "appfinder",
  "name": "App Finder",
- "about": "App Finder · worked on by Antigravity",
+ "about": "Site + app v1.17 (v1.18 built) · worked on by Antigravity",
  "stage": "live",
  "updated": "2026-12-17",
- "goal": "Not set yet",
- "time_to_goal": "Not planned yet",
- "next_step": "Round 3 fixes on the gold and green look (strict 78, 2 short of 80), then yes push.",
+ "goal": "Get the gold and green shelf look and phone app 1.18 past 80 on Claude's independent strict check",
+ "time_to_goal": "Ready for Claude's independent strict check now",
+ "next_step": "Claude runs the independent strict check on Round 3; once 80+, ready for yes push.",
  "working_now": "",
- "next_up": "Round 3 fixes on the gold and green look (strict 78, 2 short of 80), then yes push.",
+ "next_up": "Claude runs the independent strict check on Round 3; once 80+, ready for yes push.",
  "needs_zac": "",
  "picture": "app-finder",
  "live_link": "zeus4127.github.io/App-finder",
@@ -16,11 +16,11 @@
   {
    "name": "App Finder",
    "type": "app",
-   "score": 80,
+   "score": 78,
    "score_kind": "chk",
    "stage": "live",
-   "score_words": "Today Cards look: first look 82, strict 80 (15 Dec, scored by the builder's checkers).",
-   "state": "Live with the 15 Dec scan. The Lenovo scans and publishes daily. Phone app v1.17 tested on an Android 14 test phone.",
+   "score_words": "Gold shelf Round 3: first look \"FIRST LOOK: 86/100\" (17 Dec), automatic gate 342/342 pass; sent to Claude for independent strict check (Round 2 strict was 78/100). Live Today Cards look: first look 82, strict 80 (15 Dec).",
+   "state": "Live with today's 17 Dec scan and phone app v1.17. Round 3 gold and green shelf website + phone app v1.18 rebuilt privately (342/342 gate pass, first look 86/100) and sent to Claude for independent strict check.",
    "live_link": "zeus4127.github.io/App-finder"
   }
  ],
@@ -33,6 +33,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-17",
+   "text": "Round 3 gold and green shelf website and phone app 1.18 rebuilt privately with today's 17 Dec scan: cleared all automatic gate flags (342 of 342 pass, 88 of 88 tests pass) and scored \"FIRST LOOK: 86/100\" across 3 fresh first-look checks. Check request sent to Claude for the independent strict check."
+  },
   {
    "date": "2026-12-17",
    "text": "Daily scans keep running. New gold and green look: first look 84, strict 78. Not live yet."
