@@ -6,9 +6,9 @@
   "updated": "2026-12-17",
   "goal": "Grow the sell-legal catalogue and swap in Ryan's own S22 Ultra 4K print photos as jobs come off the X2D",
   "time_to_goal": "Website live now (84 / 80.5); real print photos added as jobs run",
-  "next_step": "Slice and print Mum's fixed X2D split-rose build, then swap in Ryan's own S22 Ultra 4K photos and clips as prints come off the X2D.",
+  "next_step": "Easy-Peel Supports X2D presets (0.16 mm and 0.20 mm) installed in Bambu Studio alongside the updated rose build; next swap in Ryan's own S22 Ultra 4K print photos as jobs come off the X2D.",
   "working_now": "",
-  "next_up": "Slice and print Mum's fixed X2D rose plates, then add real 4K workshop print photos to the site.",
+  "next_up": "Use the new Easy-Peel Supports X2D preset on upcoming prints and swap real S22 Ultra 4K print photos onto the site.",
   "needs_zac": "",
   "picture": "",
   "live_link": "https://zeus4127.github.io/granite-belt-3d/",
@@ -97,7 +97,7 @@
   "report": [
     {
       "date": "2026-12-17",
-      "text": "Live after yes push: expanded free sell-legal catalogue to 13,012 practical/trade/4WD/camping/poker designs with deep Category/trade filters, added the separate 466-model Cinderwing3D Premium Models section, synced home counts and cache, and prepped a fail-safe X2D build copy for Mum's split rose print. Checks: first look \"FIRST LOOK SCORE: 84/100\" (home \"83/100\"), strict \"SCORE: 80.5/100\"."
+      "text": "Installed permanent Easy-Peel Supports presets for the Bambu Lab X2D in Bambu Studio (and updated Mum's rose build) so future PLA tree supports snap off cleanly in one piece. Website live after yes push with 13,012 practical designs, Category/trade filters, and 466 Cinderwing3D Premium Models. Checks: first look \"FIRST LOOK SCORE: 84/100\" (home \"83/100\"), strict \"SCORE: 80.5/100\"."
     },
     {
       "date": "2026-12-16",
@@ -139,6 +139,6 @@
     "Show-day animal figures and \"sold\" house models for local agents."
   ],
   "account": "Ryan",
-  "time": "17 Dec 2026, 5:42 PM AEDT",
-  "status": "LIVE: Granite Belt 3D website with 13,012 practical sell-legal designs, Category/trade filters, and separate 466-model Cinderwing3D Premium Models section (84 / 80.5). Fixed X2D build prepped for Mum's split rose print."
+  "time": "17 Dec 2026, 6:46 PM AEDT",
+  "status": "LIVE: Granite Belt 3D website with 13,012 practical sell-legal designs, Category/trade filters, and 466 Cinderwing3D Premium Models (84 / 80.5). Installed Easy-Peel Supports X2D presets in Bambu Studio."
 }
