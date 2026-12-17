@@ -6,10 +6,10 @@
   "updated": "2026-12-17",
   "goal": "Grow the sell-legal catalogue and swap in Ryan's own S22 Ultra 4K print photos as jobs come off the X2D",
   "time_to_goal": "Website live now (84 / 80.5); real print photos added as jobs run",
-  "next_step": "Easy-Peel Supports X2D presets (0.16 mm and 0.20 mm) installed in Bambu Studio alongside the updated rose build; next swap in Ryan's own S22 Ultra 4K print photos as jobs come off the X2D.",
+  "next_step": "Option A (86 / 80) and Option B (86 / 80.5) for the 20-section 44,699-design catalogue & zero-orphan filter bar both passed 80+ and beat live (69); waiting on Ryan's pick.",
   "working_now": "",
-  "next_up": "Use the new Easy-Peel Supports X2D preset on upcoming prints and swap real S22 Ultra 4K print photos onto the site.",
-  "needs_zac": "",
+  "next_up": "Wire all 44,699 Lenovo library designs (incl. viral gadgets, big helmets/props, mechanisms & gift-only prints) into Ryan's chosen layout in site/ and prepare for yes push",
+  "needs_zac": "Pick Option A (4-tab showcase + 20-section 4x5 grid + 16-box 8x2 filters) or Option B (3 named groups of 6 sections + wide 12-box 6x2 filters) for the 44,699-design catalogue upgrade",
   "picture": "",
   "live_link": "https://zeus4127.github.io/granite-belt-3d/",
   "items": [
@@ -97,6 +97,10 @@
   "report": [
     {
       "date": "2026-12-17",
+      "text": "Built and checked two 44,699-design catalogue & clean filter-bar options (eliminating the lone 17th orphan filter row, adding exciting mechanisms, viral gadgets, wearable helmets/masks, and Gift-only holiday prints, plus a private Lenovo Grinch/helmet/V8 bookmark). Option A checks: first look \"FIRST LOOK: 86/100\", strict \"SCORE: 80/100\" (middle of 78, 80, 85). Option B checks: first look \"FIRST LOOK: 86/100\", strict \"SCORE: 80.5/100\" (80 and 81). Beat live (\"SCORE: 69/100\") and won blind compares 2-0 each. Waiting on Ryan's pick."
+    },
+    {
+      "date": "2026-12-17",
       "text": "Installed permanent Easy-Peel Supports presets for the Bambu Lab X2D in Bambu Studio (and updated Mum's rose build) so future PLA tree supports snap off cleanly in one piece. Website live after yes push with 13,012 practical designs, Category/trade filters, and 466 Cinderwing3D Premium Models. Checks: first look \"FIRST LOOK SCORE: 84/100\" (home \"83/100\"), strict \"SCORE: 80.5/100\"."
     },
     {
@@ -139,6 +143,6 @@
     "Show-day animal figures and \"sold\" house models for local agents."
   ],
   "account": "Ryan",
-  "time": "17 Dec 2026, 6:46 PM AEDT",
-  "status": "LIVE: Granite Belt 3D website with 13,012 practical sell-legal designs, Category/trade filters, and 466 Cinderwing3D Premium Models (84 / 80.5). Installed Easy-Peel Supports X2D presets in Bambu Studio."
+  "time": "17 Dec 2026, 8:12 PM AEDT",
+  "status": "PICK NEEDED: Option A (86 / 80) vs Option B (86 / 80.5) for 44,699-design 20-section catalogue & clean filter bar (live site untouched at 84 / 80.5)."
 }
