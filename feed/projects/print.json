@@ -6,20 +6,20 @@
   "updated": "2026-12-18",
   "goal": "Grow the sell-legal catalogue and swap in Ryan's own S22 Ultra 4K print photos as jobs come off the X2D",
   "time_to_goal": "Website live now (84 / 80.5); real print photos added as jobs run",
-  "next_step": "Wait for yes push to publish the 29,099-design catalogue, 3-tab showpieces, and Sell-legal vs Gift-only badges; Part 2 moves Gift-only items behind a login before public launch.",
+  "next_step": "Wait for yes push. Part 2 later: login-only family page for Gift only items.",
   "working_now": "",
   "next_up": "Wire the Lenovo library (Temu, helmets, big builds) into the site in chunks and fix the home hero crowding",
-  "needs_zac": "Reply yes push to make the 29,099-design catalogue & 3-tab showpieces live.",
+  "needs_zac": "Reply yes push to make the 4 new sections live.",
   "picture": "",
   "live_link": "https://zeus4127.github.io/granite-belt-3d/",
   "items": [
     {
       "name": "3D printing website",
       "type": "site",
-      "score": 85.5,
+      "score": 81.5,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "First look \"FIRST LOOK SCORE: 86/100\" (86, 86, 82), strict \"SCORE: 85.5/100\" (\"SCORE: 89/100\", \"SCORE: 82/100\") (18 Dec, 0 gate fails, ready for yes push).",
+      "score_words": "First look \"FIRST LOOK SCORE: 86/100\" (86, 86, 84), strict \"SCORE: 81.5/100\" (\"SCORE: 80/100\", \"SCORE: 83/100\") (18 Dec, 0 gate fails).",
       "state": "Live on GitHub Pages with 13,012 sell-legal practical, trade, 4WD, fishing, camping, knife-care and cabin designs, Category/trade breakdown filters, redesigned Concrete/Laser/Pre-order/Quote pages, and a separate 466-model Cinderwing3D Premium Models section.",
       "live_link": "https://zeus4127.github.io/granite-belt-3d/"
     },
@@ -97,6 +97,10 @@
   "report": [
     {
       "date": "2026-12-18",
+      "text": "Added 4 sections (knives & field tools, collector wall display, stone & museum sculptures, beyond what 3D can do), 24 ways to browse, 958 new designs, Queensland filter (39 items hidden). Also fixed a Show-all button that was broken on phones. Checks: first look \"FIRST LOOK SCORE: 86/100\", strict \"SCORE: 81.5/100\". Waiting on your yes push."
+    },
+    {
+      "date": "2026-12-18",
       "text": "Added the 3-tab Featured Showpieces (Stone & Museum Sculptures incl. Stairway to the Mind & classical busts; Extreme 3D Builds incl. V8 engine, 36:1 turbine, Crystal Dragon & gauntlets; Legal Workshop & Field Handles — 100% QLD-legal) and Sell-legal vs Gift only · family/login badges across all 29,099 designs. Gate: 0 fails across all 11 pages. Checks passed: first look \"FIRST LOOK SCORE: 86/100\" (86, 86, 82), strict \"SCORE: 85.5/100\" (89, 82). Waiting on yes push."
     },
     {
@@ -159,6 +163,6 @@
     "Show-day animal figures and \"sold\" house models for local agents."
   ],
   "account": "Ryan",
-  "time": "18 Dec 2026, 1:11 AM AEDT",
-  "status": "READY FOR YES PUSH: 29,099 designs + 3-tab Featured Showpieces (Sculptures, Extreme 3D, Legal Workshop Handles) + Sell-legal/Gift-only badges passing 86 / 85.5 (0 gate fails)."
+  "time": "18 Dec 2026, 1:50 AM AEDT",
+  "status": "READY FOR YES PUSH: 4 new sections (knives, collector wall, sculptures, beyond 3D), 24 browse tiles, Queensland filter applied, 0 gate fails, passing 86 / 81.5."
 }
