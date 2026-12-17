@@ -6,10 +6,10 @@
   "updated": "2026-12-17",
   "goal": "Grow the sell-legal catalogue and swap in Ryan's own S22 Ultra 4K print photos as jobs come off the X2D",
   "time_to_goal": "Website live now (84 / 80.5); real print photos added as jobs run",
-  "next_step": "Option A (86 / 80) and Option B (86 / 80.5) for the 20-section 44,699-design catalogue & zero-orphan filter bar both passed 80+ and beat live (69); waiting on Ryan's pick.",
+  "next_step": "Catalogue redesign live: 20 ways to browse with real counts and a clean filter bar. The 44,699 Lenovo library is not on the site yet.",
   "working_now": "",
-  "next_up": "Wire all 44,699 Lenovo library designs (incl. viral gadgets, big helmets/props, mechanisms & gift-only prints) into Ryan's chosen layout in site/ and prepare for yes push",
-  "needs_zac": "Pick Option A (4-tab showcase + 20-section 4x5 grid + 16-box 8x2 filters) or Option B (3 named groups of 6 sections + wide 12-box 6x2 filters) for the 44,699-design catalogue upgrade",
+  "next_up": "Wire the Lenovo library (Temu, helmets, big builds) into the site in chunks and fix the home hero crowding",
+  "needs_zac": "",
   "picture": "",
   "live_link": "https://zeus4127.github.io/granite-belt-3d/",
   "items": [
@@ -97,6 +97,10 @@
   "report": [
     {
       "date": "2026-12-17",
+      "text": "Option A catalogue look went live on your order with real numbers (13,012 designs, 20 ways to browse, clean filter bar). Checks: first look \"FIRST LOOK: 78/100\", strict \"SCORE: 79.5/100\" (under 80, pushed on your direct order). The bigger Lenovo library is not on the site yet."
+    },
+    {
+      "date": "2026-12-17",
       "text": "Built and checked two 44,699-design catalogue & clean filter-bar options (eliminating the lone 17th orphan filter row, adding exciting mechanisms, viral gadgets, wearable helmets/masks, and Gift-only holiday prints, plus a private Lenovo Grinch/helmet/V8 bookmark). Option A checks: first look \"FIRST LOOK: 86/100\", strict \"SCORE: 80/100\" (middle of 78, 80, 85). Option B checks: first look \"FIRST LOOK: 86/100\", strict \"SCORE: 80.5/100\" (80 and 81). Beat live (\"SCORE: 69/100\") and won blind compares 2-0 each. Waiting on Ryan's pick."
     },
     {
@@ -143,6 +147,6 @@
     "Show-day animal figures and \"sold\" house models for local agents."
   ],
   "account": "Ryan",
-  "time": "17 Dec 2026, 8:12 PM AEDT",
+  "time": "17 Dec 2026, 10:05 PM AEDT",
   "status": "PICK NEEDED: Option A (86 / 80) vs Option B (86 / 80.5) for 44,699-design 20-section catalogue & clean filter bar (live site untouched at 84 / 80.5)."
 }
