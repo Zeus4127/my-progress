@@ -8,8 +8,8 @@
     "time_to_goal":  "1 to 2 days for the 7-day winning batch",
     "next_step":  "Schedule tonight\u0027s Meta Flash-to-Bang posts and Friday 10:30 AM TikTok and X Puppy Lightning relaunch as soon as Ryan types send.",
     "working_now":  "",
-    "next_up":  "Schedule Ryan\u0027s approved Friday 18 Dec batch once he watches the Fri18 files and types send.",
-    "needs_zac":  "Watch the 9 finished Friday 18 Dec videos in WEEK_18-24_DEC\\\\Fri18 and type send for the ones you want scheduled.",
+    "next_up":  "Review Friday 18 Dec 9-video batch in WEEK_18-24_DEC\\\\Fri18 and schedule approved clips once Ryan types send.",
+    "needs_zac":  "Facebook desktop browser timed out and desktop hides the Facebook AI label; upload Option A from the Facebook phone app with Add AI label ON (or cross-share from your AI-labeled Instagram Reel).",
     "picture":  "",
     "live_link":  "",
     "items":  [
@@ -28,6 +28,10 @@
 
                       ],
     "report":  [
+                   {
+                       "text":  "Logged permanent rule not to post AI Reels to Facebook from desktop Business Suite (missing AI label toggle). Ryan deleted the unlabeled Facebook copy; desktop browser timed out on retry, so quickest safe route is uploading from the Facebook phone app with Add AI label ON.",
+                       "date":  "2026-12-18"
+                   },
                    {
                        "text":  "Pushed HERO_ONE_TAKE_StillStanding to granite-redgum-posts, published Option A live to FB and IG (AI label ON), and built + QA-checked all 9 Friday 18 Dec videos (Jobs 1-4 + 3 extra storm clips) with RULES_CHECK.md.",
                        "date":  "2026-12-18"
