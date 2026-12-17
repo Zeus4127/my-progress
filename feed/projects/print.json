@@ -6,10 +6,10 @@
   "updated": "2026-12-18",
   "goal": "Grow the sell-legal catalogue and swap in Ryan's own S22 Ultra 4K print photos as jobs come off the X2D",
   "time_to_goal": "Website live now (84 / 80.5); real print photos added as jobs run",
-  "next_step": "Wait for yes push to publish the 48/page upgrade and clean Knives & field tools section (30,048 designs).",
+  "next_step": "Part 2: login-only family page for Gift only items before public launch; brother Claude builds the S25 Ultra WebView APK.",
   "working_now": "",
   "next_up": "Wire the Lenovo library (Temu, helmets, big builds) into the site in chunks and fix the home hero crowding",
-  "needs_zac": "Reply yes push to make the 48/page catalogue and 30 MakerWorld utility knives live.",
+  "needs_zac": "Paste the S25 Ultra APK handover to your brother's Claude.",
   "picture": "",
   "live_link": "https://zeus4127.github.io/granite-belt-3d/",
   "items": [
@@ -97,6 +97,10 @@
   "report": [
     {
       "date": "2026-12-18",
+      "text": "Went live on your yes push (7b2bf45): 48 designs per page on laptop (24 on phone), 30 real Queensland-legal MakerWorld EDC tactical utility knives (SPEC-CUT MK1, MK2, MK3 and more) leading Knives & field tools, and S25 Ultra APK handover written for your brother's Claude. Checks: first look 83, strict 88."
+    },
+    {
+      "date": "2026-12-18",
       "text": "Added 30 real Queensland-legal MakerWorld EDC utility knives (SPEC-CUT MK1, MK2, MK3, Paracord, Kumiko, MHK-1, Safety Knife PRO and more) to Knives & field tools (removed credit-card covers and sink bridges), raised page length to 48 prints per page on laptop (24 on phone), and wrote the S25 Ultra APK handover for your brother's Claude. Checks passed: first look \"FIRST LOOK SCORE: 83/100\" (84, 83, 82), strict \"SCORE: 88/100\" (87, 89). Waiting on yes push."
     },
     {
@@ -171,6 +175,6 @@
     "Show-day animal figures and \"sold\" house models for local agents."
   ],
   "account": "Ryan",
-  "time": "18 Dec 2026, 2:18 AM AEDT",
-  "status": "READY FOR YES PUSH: 30 real MakerWorld tactical utility knives (SPEC-CUT MK1/MK2/MK3 etc.) + 48 prints/page (24 phone) passing 83 / 88; APK handover written for brother Claude."
+  "time": "18 Dec 2026, 2:26 AM AEDT",
+  "status": "LIVE (7b2bf45): 30,048 designs, 48/page (24 phone), 30 MakerWorld tactical utility knives (SPEC-CUT MK1/MK2/MK3), clean Knives & field tools. APK handover ready for brother Claude."
 }
