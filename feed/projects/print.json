@@ -6,20 +6,20 @@
   "updated": "2026-12-18",
   "goal": "Grow the sell-legal catalogue and swap in Ryan's own S22 Ultra 4K print photos as jobs come off the X2D",
   "time_to_goal": "Website live now (84 / 80.5); real print photos added as jobs run",
-  "next_step": "Part 2: login-only family page for Gift only items before the site goes public. MakerWorld photos for Augustus, David, Goddess, SPEC-CUT still needed.",
+  "next_step": "Wait for yes push to publish the 48/page upgrade and clean Knives & field tools section (30,048 designs).",
   "working_now": "",
   "next_up": "Wire the Lenovo library (Temu, helmets, big builds) into the site in chunks and fix the home hero crowding",
-  "needs_zac": "Send screenshots for Augustus, David, Greek Goddess and SPEC-CUT MK1 (MakerWorld blocks scripts). Decide on the borderline items.",
+  "needs_zac": "Reply yes push to make the 48/page catalogue and 30 MakerWorld utility knives live.",
   "picture": "",
   "live_link": "https://zeus4127.github.io/granite-belt-3d/",
   "items": [
     {
       "name": "3D printing website",
       "type": "site",
-      "score": 81.5,
+      "score": 88,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "First look \"FIRST LOOK SCORE: 86/100\" (86, 86, 84), strict \"SCORE: 81.5/100\" (\"SCORE: 80/100\", \"SCORE: 83/100\") (18 Dec, 0 gate fails).",
+      "score_words": "First look \"FIRST LOOK SCORE: 83/100\" (84, 83, 82), strict \"SCORE: 88/100\" (\"SCORE: 87/100\", \"SCORE: 89/100\") (18 Dec, ready for yes push).",
       "state": "Live on GitHub Pages with 13,012 sell-legal practical, trade, 4WD, fishing, camping, knife-care and cabin designs, Category/trade breakdown filters, redesigned Concrete/Laser/Pre-order/Quote pages, and a separate 466-model Cinderwing3D Premium Models section.",
       "live_link": "https://zeus4127.github.io/granite-belt-3d/"
     },
@@ -97,6 +97,10 @@
   "report": [
     {
       "date": "2026-12-18",
+      "text": "Added 30 real Queensland-legal MakerWorld EDC utility knives (SPEC-CUT MK1, MK2, MK3, Paracord, Kumiko, MHK-1, Safety Knife PRO and more) to Knives & field tools (removed credit-card covers and sink bridges), raised page length to 48 prints per page on laptop (24 on phone), and wrote the S25 Ultra APK handover for your brother's Claude. Checks passed: first look \"FIRST LOOK SCORE: 83/100\" (84, 83, 82), strict \"SCORE: 88/100\" (87, 89). Waiting on yes push."
+    },
+    {
+      "date": "2026-12-18",
       "text": "Went live on your yes push (138e65f): 30,018 designs, 4 new sections (knives & field tools, collector wall display, stone & museum sculptures, beyond what 3D can do), 24 ways to browse, Gift only tags, Saved prints, Queensland filter. Checked live: 24 sections, collector tab and photo sheets all load."
     },
     {
@@ -167,6 +171,6 @@
     "Show-day animal figures and \"sold\" house models for local agents."
   ],
   "account": "Ryan",
-  "time": "18 Dec 2026, 1:52 AM AEDT",
-  "status": "LIVE (138e65f): 30,018 designs, 4 new sections, 24 ways to browse, Gift only tags, Saved prints, Queensland filter."
+  "time": "18 Dec 2026, 2:18 AM AEDT",
+  "status": "READY FOR YES PUSH: 30 real MakerWorld tactical utility knives (SPEC-CUT MK1/MK2/MK3 etc.) + 48 prints/page (24 phone) passing 83 / 88; APK handover written for brother Claude."
 }
