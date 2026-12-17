@@ -7,9 +7,9 @@
     "goal":  "Grow @granitestorms across all 5 socials with real 4K Granite Belt storm clips and Redgum Revival music videos",
     "time_to_goal":  "1 to 2 days for the 7-day winning batch",
     "next_step":  "Schedule tonight\u0027s Meta Flash-to-Bang posts and Friday 10:30 AM TikTok and X Puppy Lightning relaunch as soon as Ryan types send.",
-    "working_now":  "",
+    "working_now":  "Regenerating a clean 1080p Kling Avatar clip for Option B (zero patching) after deleting the clipped patch.",
     "next_up":  "Post Ryan\u0027s picked solo lip-sync Redgum Revival video once he watches and types send, plus retry YouTube images when ready.",
-    "needs_zac":  "Watch the two fixed 1080p solo lip-sync music videos (Option A and Option B) in Downloads Watch Here Ryan and tell me which one to post (or if you also want the rain-walk shot remade with your profile man).",
+    "needs_zac":  "Click Allow in the browser pane if Kling asks to approve the upload.",
     "picture":  "",
     "live_link":  "",
     "items":  [
@@ -28,6 +28,10 @@
 
                       ],
     "report":  [
+                   {
+                       "text":  "Deleted the botched Option B patch that clipped the singer\u0027s forehead, logged a permanent brain rule never to static-patch near a moving face and always check full-size frames, and started a clean 1080p Kling Avatar regeneration for Option B.",
+                       "date":  "2026-12-18"
+                   },
                    {
                        "text":  "Cleaned the Kling white swirl glitch out of Option B (0 credits used), re-rendered Option B to 7/7 QA pass, and updated the QA gate to enforce no Post # prefixes in captions.",
                        "date":  "2026-12-18"
