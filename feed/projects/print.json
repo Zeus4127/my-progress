@@ -6,20 +6,20 @@
   "updated": "2026-12-17",
   "goal": "Grow the sell-legal catalogue and swap in Ryan's own S22 Ultra 4K print photos as jobs come off the X2D",
   "time_to_goal": "Website live now (84 / 80.5); real print photos added as jobs run",
-  "next_step": "Catalogue redesign live: 20 ways to browse with real counts and a clean filter bar. The 44,699 Lenovo library is not on the site yet.",
+  "next_step": "Wait for yes push to publish the 18,410-design catalogue (with Temu/viral gadgets & big builds) and the fixed single-arrow filter bar.",
   "working_now": "",
   "next_up": "Wire the Lenovo library (Temu, helmets, big builds) into the site in chunks and fix the home hero crowding",
-  "needs_zac": "",
+  "needs_zac": "Reply yes push to make the 18,410-design Temu/viral catalogue & fixed filter bar live.",
   "picture": "",
   "live_link": "https://zeus4127.github.io/granite-belt-3d/",
   "items": [
     {
       "name": "3D printing website",
       "type": "site",
-      "score": 80.5,
+      "score": 81,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "First look \"FIRST LOOK SCORE: 84/100\" (home \"FIRST LOOK SCORE: 83/100\"), strict \"SCORE: 80.5/100\" (\"SCORE: 81/100\", \"SCORE: 80/100\") (17 Dec).",
+      "score_words": "First look \"FIRST LOOK SCORE: 82/100\" (84, 82, 81), strict \"SCORE: 81/100\" (\"SCORE: 82/100\", \"SCORE: 80/100\") (17 Dec, ready for yes push).",
       "state": "Live on GitHub Pages with 13,012 sell-legal practical, trade, 4WD, fishing, camping, knife-care and cabin designs, Category/trade breakdown filters, redesigned Concrete/Laser/Pre-order/Quote pages, and a separate 466-model Cinderwing3D Premium Models section.",
       "live_link": "https://zeus4127.github.io/granite-belt-3d/"
     },
@@ -97,6 +97,10 @@
   "report": [
     {
       "date": "2026-12-17",
+      "text": "Fixed the double dropdown arrows and squished filter boxes at laptop widths, and wired 5,354 new commercial-sell Library-v5 designs (including Temu & viral clever gadgets and big builds) into the site (now 18,410 designs; searching china or temu returns 3,432 results). Checks passed: first look \"FIRST LOOK SCORE: 82/100\" (84, 82, 81), strict \"SCORE: 81/100\" (82, 80). Waiting on your yes push."
+    },
+    {
+      "date": "2026-12-17",
       "text": "Option A catalogue look went live on your order with real numbers (13,012 designs, 20 ways to browse, clean filter bar). Checks: first look \"FIRST LOOK: 78/100\", strict \"SCORE: 79.5/100\" (under 80, pushed on your direct order). The bigger Lenovo library is not on the site yet."
     },
     {
@@ -147,6 +151,6 @@
     "Show-day animal figures and \"sold\" house models for local agents."
   ],
   "account": "Ryan",
-  "time": "17 Dec 2026, 10:05 PM AEDT",
-  "status": "PICK NEEDED: Option A (86 / 80) vs Option B (86 / 80.5) for 44,699-design 20-section catalogue & clean filter bar (live site untouched at 84 / 80.5)."
+  "time": "17 Dec 2026, 11:08 PM AEDT",
+  "status": "READY FOR YES PUSH: 18,410 designs (3,432 Temu/China viral results) + double-arrow filter fix passing 82 / 81."
 }
