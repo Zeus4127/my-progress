@@ -3,23 +3,23 @@
   "name": "3D Printing",
   "about": "Stanthorpe 3D printing business · worked on by Antigravity",
   "stage": "live",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "goal": "Grow the sell-legal catalogue and swap in Ryan's own S22 Ultra 4K print photos as jobs come off the X2D",
   "time_to_goal": "Website live now (84 / 80.5); real print photos added as jobs run",
-  "next_step": "Wait for yes push to publish the 18,410-design catalogue (with Temu/viral gadgets & big builds) and the fixed single-arrow filter bar.",
+  "next_step": "Wait for yes push to publish Part 1 (29,099 designs + Gift-only tag + Saved prints shortlist); Part 2 adds private login before public launch.",
   "working_now": "",
   "next_up": "Wire the Lenovo library (Temu, helmets, big builds) into the site in chunks and fix the home hero crowding",
-  "needs_zac": "Reply yes push to make the 18,410-design Temu/viral catalogue & fixed filter bar live.",
+  "needs_zac": "Reply yes push to publish the 29,099-design catalogue with Gift-only tags and Saved prints shortlist.",
   "picture": "",
   "live_link": "https://zeus4127.github.io/granite-belt-3d/",
   "items": [
     {
       "name": "3D printing website",
       "type": "site",
-      "score": 81,
+      "score": 85,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "First look \"FIRST LOOK SCORE: 82/100\" (84, 82, 81), strict \"SCORE: 81/100\" (\"SCORE: 82/100\", \"SCORE: 80/100\") (17 Dec, ready for yes push).",
+      "score_words": "First look \"FIRST LOOK SCORE: 84/100\" (84, 83, 84), strict \"SCORE: 85/100\" (\"SCORE: 84/100\", \"SCORE: 86/100\") (18 Dec, ready for yes push).",
       "state": "Live on GitHub Pages with 13,012 sell-legal practical, trade, 4WD, fishing, camping, knife-care and cabin designs, Category/trade breakdown filters, redesigned Concrete/Laser/Pre-order/Quote pages, and a separate 466-model Cinderwing3D Premium Models section.",
       "live_link": "https://zeus4127.github.io/granite-belt-3d/"
     },
@@ -96,6 +96,10 @@
   ],
   "report": [
     {
+      "date": "2026-12-18",
+      "text": "Part 1 ready for yes push: 29,099 designs now wired (18,410 commercial + 10,689 Gift-only personal prints including sculptures, Grinch/seasonal, helmets, big builds, and Temu/viral gadgets), with a Gift-only sticker, Open file link (no bulk downloads), Save button on every card + Saved prints shortlist, and fixed single-arrow filters. Checks passed: first look \"FIRST LOOK SCORE: 84/100\" (84, 83, 84), strict \"SCORE: 85/100\" (84, 86)."
+    },
+    {
       "date": "2026-12-17",
       "text": "Fixed the double dropdown arrows and squished filter boxes at laptop widths, and wired 5,354 new commercial-sell Library-v5 designs (including Temu & viral clever gadgets and big builds) into the site (now 18,410 designs; searching china or temu returns 3,432 results). Checks passed: first look \"FIRST LOOK SCORE: 82/100\" (84, 82, 81), strict \"SCORE: 81/100\" (82, 80). Waiting on your yes push."
     },
@@ -151,6 +155,6 @@
     "Show-day animal figures and \"sold\" house models for local agents."
   ],
   "account": "Ryan",
-  "time": "17 Dec 2026, 11:08 PM AEDT",
-  "status": "READY FOR YES PUSH: 18,410 designs (3,432 Temu/China viral results) + double-arrow filter fix passing 82 / 81."
+  "time": "18 Dec 2026, 12:46 AM AEDT",
+  "status": "READY FOR YES PUSH: Part 1 built (29,099 designs, Gift-only sticker, Saved prints shortlist, fixed filters) passing 84 / 85."
 }
