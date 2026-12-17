@@ -7,9 +7,9 @@
     "goal":  "Grow @granitestorms across all 5 socials with real 4K Granite Belt storm clips and Redgum Revival music videos",
     "time_to_goal":  "1 to 2 days for the 7-day winning batch",
     "next_step":  "Schedule tonight\u0027s Meta Flash-to-Bang posts and Friday 10:30 AM TikTok and X Puppy Lightning relaunch as soon as Ryan types send.",
-    "working_now":  "Regenerating a clean 1080p Kling Avatar clip for Option B (zero patching) after deleting the clipped patch.",
-    "next_up":  "Post Ryan\u0027s picked solo lip-sync Redgum Revival video once he watches and types send, plus retry YouTube images when ready.",
-    "needs_zac":  "Click Allow in the browser pane if Kling asks to approve the upload.",
+    "working_now":  "",
+    "next_up":  "Schedule Ryan\u0027s approved Friday 18 Dec batch once he watches the Fri18 files and types send.",
+    "needs_zac":  "Watch the 9 finished Friday 18 Dec videos in WEEK_18-24_DEC\\\\Fri18 and type send for the ones you want scheduled.",
     "picture":  "",
     "live_link":  "",
     "items":  [
@@ -28,6 +28,10 @@
 
                       ],
     "report":  [
+                   {
+                       "text":  "Pushed HERO_ONE_TAKE_StillStanding to granite-redgum-posts, published Option A live to FB and IG (AI label ON), and built + QA-checked all 9 Friday 18 Dec videos (Jobs 1-4 + 3 extra storm clips) with RULES_CHECK.md.",
+                       "date":  "2026-12-18"
+                   },
                    {
                        "text":  "Deleted the botched Option B patch that clipped the singer\u0027s forehead, logged a permanent brain rule never to static-patch near a moving face and always check full-size frames, and started a clean 1080p Kling Avatar regeneration for Option B.",
                        "date":  "2026-12-18"
