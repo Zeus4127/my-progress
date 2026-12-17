@@ -6,10 +6,10 @@
   "updated": "2026-12-18",
   "goal": "Grow the sell-legal catalogue and swap in Ryan's own S22 Ultra 4K print photos as jobs come off the X2D",
   "time_to_goal": "Website live now (84 / 80.5); real print photos added as jobs run",
-  "next_step": "Wait for yes push. Part 2 later: login-only family page for Gift only items.",
+  "next_step": "Part 2: login-only family page for Gift only items before the site goes public. MakerWorld photos for Augustus, David, Goddess, SPEC-CUT still needed.",
   "working_now": "",
   "next_up": "Wire the Lenovo library (Temu, helmets, big builds) into the site in chunks and fix the home hero crowding",
-  "needs_zac": "Reply yes push to make the 4 new sections live.",
+  "needs_zac": "Send screenshots for Augustus, David, Greek Goddess and SPEC-CUT MK1 (MakerWorld blocks scripts). Decide on the borderline items.",
   "picture": "",
   "live_link": "https://zeus4127.github.io/granite-belt-3d/",
   "items": [
@@ -97,6 +97,10 @@
   "report": [
     {
       "date": "2026-12-18",
+      "text": "Went live on your yes push (138e65f): 30,018 designs, 4 new sections (knives & field tools, collector wall display, stone & museum sculptures, beyond what 3D can do), 24 ways to browse, Gift only tags, Saved prints, Queensland filter. Checked live: 24 sections, collector tab and photo sheets all load."
+    },
+    {
+      "date": "2026-12-18",
       "text": "Added 4 sections (knives & field tools, collector wall display, stone & museum sculptures, beyond what 3D can do), 24 ways to browse, 958 new designs, Queensland filter (39 items hidden). Also fixed a Show-all button that was broken on phones. Checks: first look \"FIRST LOOK SCORE: 86/100\", strict \"SCORE: 81.5/100\". Waiting on your yes push."
     },
     {
@@ -163,6 +167,6 @@
     "Show-day animal figures and \"sold\" house models for local agents."
   ],
   "account": "Ryan",
-  "time": "18 Dec 2026, 1:50 AM AEDT",
-  "status": "READY FOR YES PUSH: 4 new sections (knives, collector wall, sculptures, beyond 3D), 24 browse tiles, Queensland filter applied, 0 gate fails, passing 86 / 81.5."
+  "time": "18 Dec 2026, 1:52 AM AEDT",
+  "status": "LIVE (138e65f): 30,018 designs, 4 new sections, 24 ways to browse, Gift only tags, Saved prints, Queensland filter."
 }
