@@ -29,6 +29,10 @@
                       ],
     "report":  [
                    {
+                       "text":  "Cleaned the Kling white swirl glitch out of Option B (0 credits used), re-rendered Option B to 7/7 QA pass, and updated the QA gate to enforce no Post # prefixes in captions.",
+                       "date":  "2026-12-18"
+                   },
+                   {
                        "text":  "Logged new standing rule to Brain INBOX: never put Post # numbers in social captions; lead straight with a sharp hook. Updated the ready music video build script and captions.",
                        "date":  "2026-12-18"
                    },
