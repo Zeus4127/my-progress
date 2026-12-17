@@ -1,17 +1,17 @@
 [
  {
-  "project": "print",
+  "project": "shares",
   "when": "Now",
-  "text": "3D printing website to Level 3"
+  "text": "Shares/Crypto: pick website look A, B or C"
  },
  {
   "project": "travel",
   "when": "Next",
-  "text": "Travel Hull website to Level 3"
+  "text": "Travel Hull: bring the travel tools into the new live version"
  },
  {
-  "project": null,
+  "project": "client",
   "when": "Then",
-  "text": "The next website to Level 3. Your pick."
+  "text": "D&K Earthworks: mock-ups with the old colours back, for your pick"
  }
 ]

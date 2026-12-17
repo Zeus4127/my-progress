@@ -1,15 +1,15 @@
 {
  "id": "hill",
  "name": "Hill View",
- "about": "Live site polish to 80+, then push live. Game left as it is.",
- "stage": "build",
- "updated": "2026-12-15",
+ "about": "Hill View site + app (game is with Grok)",
+ "stage": "paused",
+ "updated": "2026-12-17",
  "goal": "Website to 80+ from both checkers, then live after \"yes push\"",
  "time_to_goal": "3 to 5 days of build",
- "next_step": "Split done: strict 74, first look 76. Still under 80, and small fixes have stopped moving the score. Asking you: a real rebuild, or push the current better version.",
- "working_now": "Website split into 3 pages and checked twice. Waiting on your choice.",
- "next_up": "On your choice: real rebuild of the site design, or set up the Lenovo push.",
- "needs_zac": "Pick an option on the Hill View thread card.",
+ "next_step": "Website waits until the other sites reach 80, then a real rebuild.",
+ "working_now": "Game (Grok): fitting the hat, pack and bedroll, and fixing the dam edge.",
+ "next_up": "Website waits until the other sites reach 80, then a real rebuild.",
+ "needs_zac": "",
  "picture": "hillview-refuge",
  "live_link": "zeus4127.github.io/hillview-refuge",
  "items": [
@@ -67,6 +67,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-17",
+   "text": "Website parked until the other sites reach 80 (best strict 78). Grok is working on the game."
+  },
   {
    "date": "2026-12-15",
    "text": "Split the site into homepage, species page and nearby page. Two checks: strict 74 and 74, first look 76 and 76. Not at 80. Asked you: rebuild or push."

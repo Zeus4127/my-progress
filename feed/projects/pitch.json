@@ -1,0 +1,35 @@
+{
+ "id": "pitch",
+ "name": "Stanthorpe pitch kits",
+ "about": "Finished-looking sites for local businesses, to pitch in person",
+ "stage": "build",
+ "updated": "2026-12-17",
+ "goal": "Every kit 80+ on both checks",
+ "time_to_goal": "Not planned yet",
+ "next_step": "Show each owner their kit on the showroom page, then sign up the ones who want it.",
+ "working_now": "",
+ "next_up": "Show each owner their kit on the showroom page, then sign up the ones who want it.",
+ "needs_zac": "",
+ "picture": "",
+ "live_link": "",
+ "items": [
+  {
+   "name": "Pitch kits",
+   "type": "site",
+   "score": 80,
+   "score_kind": "chk",
+   "stage": "build",
+   "score_words": "7 kits at 80 or over (17 Dec)",
+   "state": "8 kits built, handed to Studio Hull for the showroom page.",
+   "live_link": ""
+  }
+ ],
+ "score_history": [],
+ "report": [
+  {
+   "date": "2026-12-17",
+   "text": "8 pitch kits built; 7 score 80 or over. Handed to Studio Hull."
+  }
+ ],
+ "ideas": []
+}

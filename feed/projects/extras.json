@@ -1,0 +1,35 @@
+{
+ "id": "extras",
+ "name": "Other work",
+ "about": "Smaller jobs",
+ "stage": "live",
+ "updated": "2026-12-17",
+ "goal": "Not set yet",
+ "time_to_goal": "Not planned yet",
+ "next_step": "Nothing planned.",
+ "working_now": "",
+ "next_up": "Nothing planned.",
+ "needs_zac": "",
+ "picture": "",
+ "live_link": "",
+ "items": [
+  {
+   "name": "Card deck website",
+   "type": "site",
+   "score": null,
+   "score_kind": "none",
+   "stage": "live",
+   "score_words": "Not scored by the checkers.",
+   "state": "Finished, put up by Zac's Claude.",
+   "live_link": ""
+  }
+ ],
+ "score_history": [],
+ "report": [
+  {
+   "date": "2026-12-17",
+   "text": "Card deck website finished."
+  }
+ ],
+ "ideas": []
+}

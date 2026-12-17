@@ -1,15 +1,15 @@
 {
  "id": "studio",
  "name": "Studio Hull",
- "about": "New first screen, 6 launch pages, old live site",
- "stage": "build",
- "updated": "2026-12-10",
+ "about": "Website company: site, owner consoles, client showroom",
+ "stage": "live",
+ "updated": "2026-12-17",
  "goal": "First screen and launch pages at 90/100, then go live",
  "time_to_goal": "About a week. Likely needs a rebuild, not more fixes.",
- "next_step": "Building the Granite Belt 3D owner page. Round 5: first look 86, strict 83. Fixing the last faults, then a video for you. Studio Hull's own first screen and launch pages wait until after.",
- "working_now": "Granite Belt 3D owner page: fixing the last faults (round 5: first look 86, strict 83).",
- "next_up": "Film the video for you, then Studio Hull's own first screen and launch pages.",
- "needs_zac": "",
+ "next_step": "Yes push for each of the 3 owner consoles (all pass 80), then D&K Earthworks mock-ups.",
+ "working_now": "",
+ "next_up": "Yes push for each of the 3 owner consoles (all pass 80), then D&K Earthworks mock-ups.",
+ "needs_zac": "Yes push for the 3 owner consoles (Studio Hull, Mega, Granite Belt 3D).",
  "picture": "hull-studio",
  "live_link": "zeus4127.github.io/hull-studio",
  "items": [
@@ -62,6 +62,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-17",
+   "text": "Private showroom page with the Stanthorpe sites is live (link is private, sent to owners after your visit). Owner consoles all pass 80: Studio 88/84, Mega 84/85, Granite 84/84."
+  },
   {
    "date": "2026-12-09",
    "text": "Quick wall of all 14 sites, apps and games built for the Our work page."

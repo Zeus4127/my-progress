@@ -1,5 +1,5 @@
 // The feed. Each project owns one entry. it = items: n name, t site|app|game|new, s score, k chk|est|none, g live|build|paused|idea, q score words, st state, u live link, i screenshot
-const TODAY="2026-12-09";
+const TODAY=new Date(Date.now()+11*3600e3).toISOString().slice(0,10);
 const P=[
 {id:"print",n:"3D Printing",sub:"Stanthorpe 3D printing business",g:"build",goal:"Website to Level 3, then 90/100 from both checkers",eta:"4 to 6 days of build",next:"Redo the first screen so it holds up beside your best 5 sites, then show you.",
  it:[{n:"3D printing website",t:"site",s:null,k:"none",g:"build",q:"Just started. Nothing to score.",st:"First in line for Level 3."}],

@@ -1,12 +1,12 @@
 {
   "id": "travel",
   "name": "Travel Hull",
-  "about": "Flights site + app v1.43 (was Quiet Flights)",
-  "stage": "build",
-  "updated": "2026-12-15",
+  "about": "Travel site + app · worked on by Antigravity",
+  "stage": "live",
+  "updated": "2026-12-17",
   "goal": "Website to Level 5 at 80/100 from both checkers, then the app",
-  "time_to_goal": "4 to 6 days of build, starts after 3D printing",
-  "next_step": "Studio Hull leads the look, so design here stays paused. Travel Hull is building the features and data each level needs: entry rules for every country, a coming-home pack, tool wiring that fits any design, the app screen list and a 'pick for me' engine.",
+  "time_to_goal": "Passes 80. About 1 to 2 days to bring the tools across.",
+  "next_step": "Bring the 7 travel tools and 5 Granite Belt photos into the new live version.",
   "needs_zac": "",
   "picture": "quiet-flights",
   "live_link": "zeus4127.github.io/quiet-flights/travel-hull/",
@@ -14,11 +14,11 @@
     {
       "name": "Travel Hull site + app",
       "type": "app",
-      "score": 73,
-      "score_kind": "overseer",
-      "stage": "paused",
-      "score_words": "strict overseer scored pages v12 73/100 (round 12, 9 Dec)",
-      "state": "Live at cfcfb86: original fly-in footage, plays by itself, smooth frames. Level 5 data files ready for when Studio Hull pages exist.",
+      "score": 82,
+      "score_kind": "chk",
+      "stage": "live",
+      "score_words": "strict 83, first look 82 (17 Dec)",
+      "state": "New version live (was 21.5 before).",
       "live_link": "zeus4127.github.io/quiet-flights"
     }
   ],
@@ -149,6 +149,10 @@
   ],
   "report": [
     {
+      "date": "2026-12-17",
+      "text": "New version live after your yes push: strict 83, first look 82. Won 2 blind compares against the old site."
+    },
+    {
       "date": "2026-12-15",
       "text": "Granite Belt research checked: 11 mistakes fixed, including the farmers market being Friday not Saturday, Balancing Heart opening Tuesday, and the Christmas Farm being shut Mon and Tue. Data built with an 'open now' list, an 'Open Mon–Tue' filter, events by date and 3 day-trip loops. Unconfirmed places never show as open."
     },
@@ -233,6 +237,6 @@
   "time": "2026-12-15 21:30 Sydney",
   "status": "Handed to Antigravity on 15 Dec. Everything is saved in G:\\ZAC_PROJECTS\\CLOUD_WORK\\travel\\. Live at cfcfb86.",
   "latest_scores": "Strict overseer round 12: \"Travel Hull pages v12: 73/100\". First look round 12: \"Travel Hull pages v12: 66/100\". Round 11: overseer \"74/100\", first look \"76/100\".",
-  "working_now": "New version scores about 80 on first look but about 45 on the strict check; small fixes have stopped helping.",
-  "next_up": "Lock one website design and one set of facts, get real Australian photos, then rebuild every page and score again."
+  "working_now": "",
+  "next_up": "Bring the 7 travel tools and 5 Granite Belt photos into the new live version."
 }

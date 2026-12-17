@@ -1,14 +1,14 @@
 {
  "id": "appfinder",
  "name": "App Finder",
- "about": "Site + app v1.17",
+ "about": "App Finder · worked on by Antigravity",
  "stage": "live",
- "updated": "2026-12-15",
+ "updated": "2026-12-17",
  "goal": "Not set yet",
  "time_to_goal": "Not planned yet",
- "next_step": "Check tomorrow's 10:17 am scan ran by itself.",
- "working_now": "Live. Scans itself every day at 10:17 am on the Lenovo. New phone app v1.17 is out (15 Dec).",
- "next_up": "Check tomorrow's automatic scan. Refresh the My apps tab (still from 18 Nov).",
+ "next_step": "Round 3 fixes on the gold and green look (strict 78, 2 short of 80), then yes push.",
+ "working_now": "",
+ "next_up": "Round 3 fixes on the gold and green look (strict 78, 2 short of 80), then yes push.",
  "needs_zac": "",
  "picture": "app-finder",
  "live_link": "zeus4127.github.io/App-finder",
@@ -32,6 +32,11 @@
    "strict": 80
   }
  ],
- "report": [],
+ "report": [
+  {
+   "date": "2026-12-17",
+   "text": "Daily scans keep running. New gold and green look: first look 84, strict 78. Not live yet."
+  }
+ ],
  "ideas": []
 }

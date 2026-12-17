@@ -1,15 +1,15 @@
 {
  "id": "acreage",
  "name": "Acreage Finder",
- "about": "Site + app",
- "stage": "live",
- "updated": "2026-12-09",
+ "about": "Acreage Finder · worked on by Antigravity",
+ "stage": "paused",
+ "updated": "2026-12-17",
  "goal": "Not set yet",
  "time_to_goal": "Not planned yet",
- "next_step": "No open work found.",
+ "next_step": "Rebuild the new look from the Level 5 branch, or wait for the 3 missing files: your call.",
  "working_now": "",
- "next_up": "No open work.",
- "needs_zac": "",
+ "next_up": "Rebuild the new look from the Level 5 branch, or wait for the 3 missing files: your call.",
+ "needs_zac": "Rebuild Acreage Finder's new look, or wait for the missing files?",
  "picture": "",
  "live_link": "zeus4127.github.io/acreage-finder",
  "items": [
@@ -25,6 +25,11 @@
   }
  ],
  "score_history": [],
- "report": [],
+ "report": [
+  {
+   "date": "2026-12-17",
+   "text": "The approved new look's 3 files never arrived, so it isn't live. Live site and daily data unchanged."
+  }
+ ],
  "ideas": []
 }

@@ -303,7 +303,7 @@ function home(){
  const pinned=P.filter(p=>PINS.includes(p.id)),up=pinned.concat(P.filter(p=>!PINS.includes(p.id))).slice(0,Math.max(4,pinned.length));
  const verdict=`<b>${AT90} of ${ALL.length}</b> have passed 90. ${esc(close.n)} is ${90-close.s} points away. ${BUILD} are being built right now.`;
  const quick=`<div class="quick"><button class="hot" data-sc="need"><span class="lbl">Needs you</span><b>${NEED.length}</b></button><button data-sc="news"><span class="lbl">New moves</span><b>${NEWS.filter(n=>n.d>="2026-12-08").length}</b></button><button data-sc="pj"><span class="lbl">Being built</span><b>${BUILD}</b></button></div>`;
- const eye=`<div class="eye">All your work · Wed 9 Dec</div>`,C=2*Math.PI*84;
+ const eye=`<div class="eye">All your work · ${new Date().toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short"})}</div>`,C=2*Math.PI*84;
  const tops={
   gauge:`<div class="in"><div>${eye}<h1><em>${OVER}%</em> there.<span>${NEED.length} things need you.</span></h1>${quick}</div><div class="gl">${gauge(OVER)}<p>${verdict}</p></div></div>`,
   big:`<div class="in"><div>${eye}<div class="bigp gt" data-count="${OVER}">${OVER}<sup>%</sup></div><div class="segs">${Array.from({length:30},(_,i)=>`<i class="${i<Math.round(OVER*.3)?"on":""}"></i>`).join("")}</div><p class="line1">${verdict}</p></div><div><h1 style="font-size:30px">${NEED.length} things need you.</h1>${quick}</div></div>`,

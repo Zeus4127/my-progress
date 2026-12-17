@@ -1,14 +1,14 @@
 {
  "id": "bargain",
  "name": "Bargain Finder",
- "about": "Site + app",
- "stage": "paused",
- "updated": "2026-12-09",
+ "about": "Used ute, caravan and trailer price checker",
+ "stage": "live",
+ "updated": "2026-12-17",
  "goal": "Not set yet",
  "time_to_goal": "About a week once it starts",
- "next_step": "Finish the app screen redesign (v6.4) that paused part way.",
+ "next_step": "Make the 3 app screens match and fix the engine numbers that don't add up.",
  "working_now": "",
- "next_up": "Paused. Finish the app screen redesign (v6.4).",
+ "next_up": "Make the 3 app screens match and fix the engine numbers that don't add up.",
  "needs_zac": "",
  "picture": "bargain-finder",
  "live_link": "zeus4127.github.io/bargain-finder",
@@ -16,16 +16,20 @@
   {
    "name": "Bargain Finder",
    "type": "app",
-   "score": 58,
+   "score": 61,
    "score_kind": "chk",
-   "stage": "paused",
-   "score_words": "round 2: first-look 58 (OKAY, fail), strict 76 (DO NOT SHOW YET) (25 Nov)",
-   "state": "Live is v6.2. v6.3 is ready but not pushed.",
+   "stage": "live",
+   "score_words": "64 and 61 (17 Dec, new look C)",
+   "state": "New look C live on all 8 pages.",
    "live_link": "zeus4127.github.io/bargain-finder"
   }
  ],
  "score_history": [],
  "report": [
+  {
+   "date": "2026-12-17",
+   "text": "New look C live on all 8 pages after your yes push. Scores 64 and 61, still under 80."
+  },
   {
    "date": "2026-12-07",
    "text": "Moved to the Dell."
