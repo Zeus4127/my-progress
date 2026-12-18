@@ -8,8 +8,8 @@
     "time_to_goal":  "1 to 2 days for the 7-day winning batch",
     "next_step":  "Schedule tonight\u0027s Meta Flash-to-Bang posts and Friday 10:30 AM TikTok and X Puppy Lightning relaunch as soon as Ryan types send.",
     "working_now":  "",
-    "next_up":  "Wait for other Claude to drop D_closeup_LIPSYNC.mp4 into the finished 22s Still Standing one-take hero video and run both checks; schedule Ryan\u0027s approved Fri18 clips on send.",
-    "needs_zac":  "Paste \u0027lipsync pushed\u0027 to your other Claude so it finishes the 22s movie-style Still Standing video, and reply send when ready to schedule today\u0027s Fri18 storm posts.",
+    "next_up":  "Grab the final 3 uncut 12 Dec phone videos once Ryan unlocks his phone, then cut the best new strikes (starting with 20261207_205553\u0027s 6-strike -1.4 dB thunder storm).",
+    "needs_zac":  "Unlock your phone for 30s to copy the final 3 big 12 Dec videos (883 MB), and tell me which Fri18 clips to schedule tonight (send).",
     "picture":  "",
     "live_link":  "",
     "items":  [
@@ -28,6 +28,10 @@
 
                       ],
     "report":  [
+                   {
+                       "text":  "Copied 46 of 49 uncut 7-18 Dec videos (1.66 GB, 30.6 min) from S25 Ultra onto D: and scanned the 12 newly pulled full-length clips. Big finds: brand-new 20261207_205553.mp4 (6 strikes + -1.4 dB thunder) and full-length thunder on 195600 (-3.4 dB), 200144 (-11 dB), and 195808 (-12.2 dB). Final 3 big 12 Dec files paused when phone locked.",
+                       "date":  "2026-12-18"
+                   },
                    {
                        "text":  "Completed Kling Lip Sync on the 14s shed push-in close-up (1080p, watermark-free, only 15 credits used), verified all 4 full-size frames clean, and pushed D_closeup_LIPSYNC.mp4 back to granite-redgum-posts for the other Claude.",
                        "date":  "2026-12-18"
