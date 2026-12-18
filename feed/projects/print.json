@@ -9,7 +9,7 @@
   "next_step": "Part 2: login-only family page for Gift only items before public launch; brother Claude builds the S25 Ultra WebView APK.",
   "working_now": "",
   "next_up": "Wire the Lenovo library (Temu, helmets, big builds) into the site in chunks and fix the home hero crowding",
-  "needs_zac": "Type yes push to make the 783-pick Curated Photo-Wall (Christmas + WOW + Huge + Guys/Girls) + 6-filter upgrade live on Granite Belt 3D.",
+  "needs_zac": "",
   "picture": "",
   "live_link": "https://zeus4127.github.io/granite-belt-3d/",
   "items": [
@@ -19,8 +19,8 @@
       "score": 88,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "First look 86/100 (86, 86, 84), strict v2 81/100 (81, 81, 0 blockers) (18 Dec, ready for yes push).",
-      "state": "Built locally (awaiting yes push): 783 curated showpieces up front (Christmas 72, WOW Builds 120, Huge Builds 133, Sculptures 94, Lamps 88, Utility Knives 41, Dragons 65, Tools & Tech 170) with Everyone/Guys/Girls filter, all 24 archive sections (30,048 designs) collapsible below, and section filters trimmed from 16 down to 6.",
+      "score_words": "First look 86/100 (86, 86, 84), strict v2 81/100 (81, 81, 0 blockers) (18 Dec, live on main).",
+      "state": "Live on GitHub Pages: 783 curated showpieces up front (Christmas 72, WOW Builds 120, Huge Builds 133, Sculptures 94, Lamps 88, Utility Knives 41, Dragons 65, Tools & Tech 170) with Everyone/Guys/Girls filter, all 24 archive sections (30,048 designs) collapsible below, and section filters trimmed from 16 down to 6.",
       "live_link": "https://zeus4127.github.io/granite-belt-3d/"
     },
     {
