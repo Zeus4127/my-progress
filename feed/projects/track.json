@@ -3,9 +3,9 @@
  "name": "Track Edge",
  "about": "Racing site + Android app v5.6 · worked on by Antigravity",
  "stage": "live",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "goal": "5 days that end ahead on the new horse rule (paper bets, any profit counts)",
- "time_to_goal": "2 of 5 done. Likely by Sun 27 Dec (about 11 more days: in the 2024-25 test about 1 day in 3.6 ended in profit)",
+ "time_to_goal": "2 of 5 done. Likely by Mon 28 Dec (about 11 more days: in the 2024-25 test about 1 day in 3.6 ended in profit)",
  "next_step": "Hourly live updates and nightly 11 pm forward paper checks keep running on the Lenovo toward the 26 Dec proof date.",
  "needs_zac": "",
  "picture": "racing-app",
@@ -213,7 +213,7 @@
   "Live paper watch of MB3 at the 1-minute price with a non-delayed feed."
  ],
  "goal_progress": "2 of 5",
- "goal_date": "2026-12-27T21:00+11:00",
+ "goal_date": "2026-12-28T21:00+11:00",
  "working_now": "",
  "next_up": "Watch the forward paper tests and closing-price checks toward the 26 Dec combined proof date"
 }
