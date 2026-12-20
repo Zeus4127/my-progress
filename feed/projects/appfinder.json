@@ -3,13 +3,13 @@
  "name": "App Finder",
  "about": "Site + app v1.18 (gold shelf) · worked on by Antigravity",
  "stage": "live",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "goal": "Keep daily scans running on the new gold shelf look and phone app v1.18",
  "time_to_goal": "Live now (20 Dec)",
- "next_step": "Confirm whether the new Social Media Updater app goes inside My apps or reuses the App Finder app shell as its own app.",
- "working_now": "",
- "next_up": "Confirm whether the new Social Media Updater app goes inside My apps or reuses the App Finder app shell as its own app.",
- "needs_zac": "Confirm whether the Social Media Updater app goes inside My apps or as its own app using the App Finder shell.",
+ "next_step": "Strict check on the live gold look.",
+ "working_now": "Daily scans keep running.",
+ "next_up": "Strict check on the live gold look.",
+ "needs_zac": "",
  "picture": "app-finder",
  "live_link": "zeus4127.github.io/App-finder",
  "items": [
@@ -33,6 +33,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-21",
+   "text": "Gold shelf look and phone app v1.18 live 20 Dec. First look 86."
+  },
   {
    "date": "2026-12-20",
    "text": "Live 1:35 pm (on yes push): gold-and-green shelf website and Android phone app v1.18 (2.9 MB) pushed live with today's 20 Dec scan, and daily scanner updated so future scans keep the new look. Gate 342 of 342 pass, first look \"FIRST LOOK: 86/100\"."

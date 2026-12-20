@@ -3,12 +3,12 @@
   "name": "3D Printing",
   "about": "Stanthorpe 3D printing business · worked on by Antigravity",
   "stage": "live",
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "goal": "Grow the sell-legal catalogue and swap in Ryan's own S22 Ultra 4K print photos as jobs come off the X2D",
   "time_to_goal": "Website live now (84 / 80.5); real print photos added as jobs run",
-  "next_step": "Part 2: login-only family page for Gift only items before public launch; brother Claude builds the S25 Ultra WebView APK.",
+  "next_step": "Weekly top-ups of new designs, then a family-only page before the public launch.",
   "working_now": "",
-  "next_up": "Wire the Lenovo library (Temu, helmets, big builds) into the site in chunks and fix the home hero crowding",
+  "next_up": "Weekly top-ups of new designs, then a family-only page before the public launch.",
   "needs_zac": "",
   "picture": "",
   "live_link": "https://zeus4127.github.io/granite-belt-3d/",
@@ -16,7 +16,7 @@
     {
       "name": "3D printing website",
       "type": "site",
-      "score": 88,
+      "score": 81,
       "score_kind": "chk",
       "stage": "live",
       "score_words": "First look 86/100 (86, 86, 84), strict v2 81/100 (81, 81, 0 blockers) (18 Dec, live on main).",
@@ -95,6 +95,10 @@
     }
   ],
   "report": [
+    {
+      "date": "2026-12-21",
+      "text": "Live: 34,062 designs, character items now gift-only. Phone app v1.1 built. First look 86, strict 81."
+    },
     {
       "date": "2026-12-18",
       "text": "Went live on your yes push (7b2bf45): 48 designs per page on laptop (24 on phone), 30 real Queensland-legal MakerWorld EDC tactical utility knives (SPEC-CUT MK1, MK2, MK3 and more) leading Knives & field tools, and S25 Ultra APK handover written for your brother's Claude. Checks: first look 83, strict 88."

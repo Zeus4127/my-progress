@@ -1,31 +1,35 @@
 {
  "id": "music",
- "name": "Redgum Revival",
- "about": "Music project · worked on by Antigravity",
+ "name": "Granite Thunder",
+ "about": "Music project (was Redgum Revival) · worked on by Antigravity",
  "stage": "build",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "goal": "Release songs with videos",
  "time_to_goal": "Not planned yet",
- "next_step": "Antigravity loads all 10 songs of Album 3 \"Second Vows\" into Suno.",
- "working_now": "",
- "next_up": "Antigravity loads all 10 songs of Album 3 \"Second Vows\" into Suno.",
- "needs_zac": "",
+ "next_step": "Finish Album 3 tracks 5 to 10, then the Kling video scene for each song.",
+ "working_now": "Loading Album 4 outlaw songs into Suno.",
+ "next_up": "Finish Album 3 tracks 5 to 10, then the Kling video scene for each song.",
+ "needs_zac": "Type \"send\" to rename the music accounts to Granite Thunder.",
  "picture": "",
  "live_link": "",
  "items": [
   {
-   "name": "Redgum Revival",
+   "name": "Granite Thunder",
    "type": "new",
    "score": null,
    "score_kind": "none",
    "stage": "build",
    "score_words": "Not scored by the checkers.",
-   "state": "Song \"Still Standing\" submitted to DistroKid. Two video styles ready.",
+   "state": "Album 1 mastered, Album 2 made, Album 3 part loaded, Album 4 written.",
    "live_link": ""
   }
  ],
  "score_history": [],
  "report": [
+  {
+   "date": "2026-12-21",
+   "text": "Renamed to Granite Thunder (@granitethundermusic). Album 1 mastered, Album 2 made, Album 3 tracks 1 to 4 in Suno, Album 4 (outlaw) all 10 songs written and rewritten after research."
+  },
   {
    "date": "2026-12-20",
    "text": "Album 3 \"Second Vows\": all 10 songs written, ready for Antigravity to load into Suno."
