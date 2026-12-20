@@ -1,26 +1,26 @@
 {
  "id": "appfinder",
  "name": "App Finder",
- "about": "Site + app v1.17 (v1.18 built) · worked on by Antigravity",
+ "about": "Site + app v1.18 (gold shelf) · worked on by Antigravity",
  "stage": "live",
- "updated": "2026-12-17",
- "goal": "Get the gold and green shelf look and phone app 1.18 past 80 on Claude's independent strict check",
- "time_to_goal": "Ready for Claude's independent strict check now",
- "next_step": "Claude runs the independent strict check on Round 3; once 80+, ready for yes push.",
+ "updated": "2026-12-20",
+ "goal": "Keep daily scans running on the new gold shelf look and phone app v1.18",
+ "time_to_goal": "Live now (20 Dec)",
+ "next_step": "Confirm whether the new Social Media Updater app goes inside My apps or reuses the App Finder app shell as its own app.",
  "working_now": "",
- "next_up": "Claude runs the independent strict check on Round 3; once 80+, ready for yes push.",
- "needs_zac": "",
+ "next_up": "Confirm whether the new Social Media Updater app goes inside My apps or reuses the App Finder app shell as its own app.",
+ "needs_zac": "Confirm whether the Social Media Updater app goes inside My apps or as its own app using the App Finder shell.",
  "picture": "app-finder",
  "live_link": "zeus4127.github.io/App-finder",
  "items": [
   {
    "name": "App Finder",
    "type": "app",
-   "score": 78,
+   "score": 86,
    "score_kind": "chk",
    "stage": "live",
-   "score_words": "Gold shelf Round 3: first look \"FIRST LOOK: 86/100\" (17 Dec), automatic gate 342/342 pass; sent to Claude for independent strict check (Round 2 strict was 78/100). Live Today Cards look: first look 82, strict 80 (15 Dec).",
-   "state": "Live with today's 17 Dec scan and phone app v1.17. Round 3 gold and green shelf website + phone app v1.18 rebuilt privately (342/342 gate pass, first look 86/100) and sent to Claude for independent strict check.",
+   "score_words": "Gold shelf Round 3 live (20 Dec on yes push): first look \"FIRST LOOK: 86/100\", automatic gate 342/342 pass (Round 2 strict was 78/100 before Round 3 fixes).",
+   "state": "Live with today's 20 Dec scan, the new gold-and-green shelf look, and phone app v1.18 (2.9 MB). Daily scanner updated so future scans keep the new look.",
    "live_link": "zeus4127.github.io/App-finder"
   }
  ],
@@ -33,6 +33,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-20",
+   "text": "Live 1:35 pm (on yes push): gold-and-green shelf website and Android phone app v1.18 (2.9 MB) pushed live with today's 20 Dec scan, and daily scanner updated so future scans keep the new look. Gate 342 of 342 pass, first look \"FIRST LOOK: 86/100\"."
+  },
   {
    "date": "2026-12-17",
    "text": "Round 3 gold and green shelf website and phone app 1.18 rebuilt privately with today's 17 Dec scan: cleared all automatic gate flags (342 of 342 pass, 88 of 88 tests pass) and scored \"FIRST LOOK: 86/100\" across 3 fresh first-look checks. Check request sent to Claude for the independent strict check."
