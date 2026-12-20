@@ -1,0 +1,35 @@
+{
+ "id": "social",
+ "name": "Social Manager",
+ "about": "App to run all the socials in one place (built on the Track Edge app)",
+ "stage": "build",
+ "updated": "2026-12-20",
+ "goal": "Live on your phone, 80/100 from both checks",
+ "time_to_goal": "Ready once you say yes push",
+ "next_step": "Goes live once you type yes push.",
+ "working_now": "",
+ "next_up": "Goes live once you type yes push.",
+ "needs_zac": "Yes push to put the Social Manager app live.",
+ "picture": "",
+ "live_link": "",
+ "items": [
+  {
+   "name": "Social Manager app",
+   "type": "app",
+   "score": null,
+   "score_kind": "none",
+   "stage": "build",
+   "score_words": "Not scored by the checkers yet.",
+   "state": "Version 2.0 built, not live yet.",
+   "live_link": ""
+  }
+ ],
+ "score_history": [],
+ "report": [
+  {
+   "date": "2026-12-20",
+   "text": "Social Manager app v2.0 built on the Track Edge app. Live link waits on your yes push."
+  }
+ ],
+ "ideas": []
+}
