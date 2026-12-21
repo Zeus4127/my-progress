@@ -3,12 +3,12 @@
  "name": "Stanthorpe pitch kits",
  "about": "Finished-looking sites for local businesses, to pitch in person",
  "stage": "build",
- "updated": "2026-12-17",
+ "updated": "2026-12-21",
  "goal": "Every kit 80+ on both checks",
  "time_to_goal": "Not planned yet",
- "next_step": "Show each owner their kit on the showroom page, then sign up the ones who want it.",
- "working_now": "",
- "next_up": "Show each owner their kit on the showroom page, then sign up the ones who want it.",
+ "next_step": "Run the 3 Fable checks when you say so, then add passing kits to the private showroom on your yes push.",
+ "working_now": "5 kits passed at 80+. 3 more fixed and scoring 85 to 88 on the cheap check, waiting on one Fable check each.",
+ "next_up": "Run the 3 Fable checks when you say so, then add passing kits to the private showroom on your yes push.",
  "needs_zac": "",
  "picture": "",
  "live_link": "",
@@ -26,6 +26,10 @@
  ],
  "score_history": [],
  "report": [
+  {
+   "date": "2026-12-21",
+   "text": "Brass Monkey, Apple & Grape and Granite Belt Motel fixed: 85 to 88 on the cheap check, Fable check still owed. Nothing live."
+  },
   {
    "date": "2026-12-17",
    "text": "8 pitch kits built; 7 score 80 or over. Handed to Studio Hull."
