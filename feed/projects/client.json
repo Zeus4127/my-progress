@@ -3,13 +3,13 @@
  "name": "Client demos",
  "about": "D&K Earthworks · moving to Studio Hull",
  "stage": "paused",
- "updated": "2026-12-17",
+ "updated": "2026-12-21",
  "goal": "Not set yet",
  "time_to_goal": "Not planned yet",
- "next_step": "Studio Hull builds 2 or 3 mock-ups with the old colours and all content back, for your pick.",
+ "next_step": "Pick option A, B or C (sent 21 Dec). Then Studio Hull builds it with the real services, industries and address from the old site files on the Lenovo.",
  "working_now": "",
- "next_up": "Studio Hull builds 2 or 3 mock-ups with the old colours and all content back, for your pick.",
- "needs_zac": "",
+ "next_up": "Pick option A, B or C (sent 21 Dec). Then Studio Hull builds it with the real services, industries and address from the old site files on the Lenovo.",
+ "needs_zac": "Pick a D&K option: A, B or C.",
  "picture": "",
  "live_link": "",
  "items": [
@@ -20,11 +20,16 @@
    "score_kind": "chk",
    "stage": "paused",
    "score_words": "\"last 80 / 69\" (23 Nov, first-look / strict)",
-   "state": "Not finished. Not public.",
+   "state": "3 rough options made 21 Dec (no build). Not public.",
    "live_link": ""
   }
  ],
  "score_history": [],
- "report": [],
+ "report": [
+  {
+   "date": "2026-12-21",
+   "text": "3 rough options with their old green and both phone numbers back, beside their old site. Waiting for your pick."
+  }
+ ],
  "ideas": []
 }

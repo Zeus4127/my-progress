@@ -3,13 +3,13 @@
  "name": "Studio Hull",
  "about": "Website company: site, owner consoles, client showroom",
  "stage": "live",
- "updated": "2026-12-17",
+ "updated": "2026-12-21",
  "goal": "First screen and launch pages at 90/100, then go live",
  "time_to_goal": "About a week. Likely needs a rebuild, not more fixes.",
- "next_step": "Yes push for each of the 3 owner consoles (all pass 80), then D&K Earthworks mock-ups.",
+ "next_step": "Pick a D&K option and a launch pages option (pictures sent 21 Dec), then yes push for the 3 owner consoles.",
  "working_now": "",
- "next_up": "Yes push for each of the 3 owner consoles (all pass 80), then D&K Earthworks mock-ups.",
- "needs_zac": "Yes push for the 3 owner consoles (Studio Hull, Mega, Granite Belt 3D).",
+ "next_up": "Pick a D&K option and a launch pages option (pictures sent 21 Dec), then yes push for the 3 owner consoles.",
+ "needs_zac": "Yes push for the 3 owner consoles (all pass 80). Pick: D&K option A, B or C; launch pages option A, B or C.",
  "picture": "hull-studio",
  "live_link": "zeus4127.github.io/hull-studio",
  "items": [
@@ -20,7 +20,7 @@
    "score_kind": "chk",
    "stage": "paused",
    "score_words": "round 8: first-look \"GOOD, 73/100. Fail.\"; strict \"DO NOT SHOW YET. Score 71/100\" (8 Dec)",
-   "state": "Paused 8 Dec. Soft room photos are the main fault.",
+   "state": "Paused 8 Dec. 3 rough rebuild directions made 21 Dec, waiting for your pick.",
    "live_link": ""
   },
   {
@@ -63,8 +63,12 @@
  ],
  "report": [
   {
+   "date": "2026-12-21",
+   "text": "Granite console fixed over 3 more rounds, now strict 80.5 (81, 80) and first look 86 (88, 86, 86), Sonnet checks. 3 rough options each for D&K Earthworks and the launch pages, waiting for your pick."
+  },
+  {
    "date": "2026-12-17",
-   "text": "Private showroom page with the Stanthorpe sites is live (link is private, sent to owners after your visit). Owner consoles all pass 80: Studio 88/84, Mega 84/85, Granite 84/84."
+   "text": "Private showroom page with the Stanthorpe sites is live (link is private, sent to owners after your visit). Owner consoles all pass 80: Studio 88/84, Mega 84/85, Granite 80.5/84."
   },
   {
    "date": "2026-12-09",
