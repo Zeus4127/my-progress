@@ -3,12 +3,12 @@
  "name": "Granite Thunder",
  "about": "Music project (was Redgum Revival) · worked on by Antigravity",
  "stage": "build",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "goal": "Release songs with videos",
  "time_to_goal": "Not planned yet",
- "next_step": "Finish Album 3 tracks 5 to 10, then the Kling video scene for each song.",
+ "next_step": "Antigravity loads the 10 checked outlaw songs into Suno using the new song system, then makes the Kling clip for each.",
  "working_now": "Loading Album 4 outlaw songs into Suno.",
- "next_up": "Finish Album 3 tracks 5 to 10, then the Kling video scene for each song.",
+ "next_up": "Antigravity loads the 10 checked outlaw songs into Suno using the new song system, then makes the Kling clip for each.",
  "needs_zac": "Type \"send\" to rename the music accounts to Granite Thunder.",
  "picture": "",
  "live_link": "",
@@ -20,12 +20,16 @@
    "score_kind": "none",
    "stage": "build",
    "score_words": "Not scored by the checkers.",
-   "state": "Album 1 mastered, Album 2 made, Album 3 part loaded, Album 4 written.",
+   "state": "Album 1 mastered, Album 2 made, Album 3 part loaded, Album 4: all 10 songs passed the harsh checker (86 to 88 out of 100). Song, social and clip systems written.",
    "live_link": ""
   }
  ],
  "score_history": [],
  "report": [
+  {
+   "date": "2026-12-22",
+   "text": "Master system built for songs, socials and clips. All 10 outlaw songs passed a fresh harsh checker, 86 to 88 out of 100. 30-day posting plan written and added to the Social Manager update (waiting on yes push). Six Album 2 and 3 songs rebuilt, five still need a re-check."
+  },
   {
    "date": "2026-12-21",
    "text": "Renamed to Granite Thunder (@granitethundermusic). Album 1 mastered, Album 2 made, Album 3 tracks 1 to 4 in Suno, Album 4 (outlaw) all 10 songs written and rewritten after research."
