@@ -428,7 +428,9 @@ async function live(){
    it:(Array.isArray(o.items)?o.items:[]).map(d=>({n:d.name,t:d.type,s:d.score,k:d.score_kind,g:d.stage,q:d.score_words,st:d.state,u:d.live_link||"",i:o.picture||""})),
    h:(Array.isArray(o.score_history)?o.score_history:[]).map(h=>[h.date,h.score,h.what]),rep:(Array.isArray(o.report)?o.report:o.report?[{date:o.updated,text:String(o.report)}]:[]).map(r=>typeof r=="string"?[o.updated,r]:[r.date,r.text]),ideas:o.ideas||[],upd:o.updated}));
   if(!NP.length)throw 0;
-  const ideas=await getJSON(base,"ideas.json").catch(()=>null),queue=await getJSON(base,"queue.json").catch(()=>null);
+  const ideas=await getJSON(base,"ideas.json").catch(()=>null),queue0=await getJSON(base,"queue.json").catch(()=>null);
+  const run=files.filter(o=>o&&o.working_now),nx=files.filter(o=>o&&!o.working_now&&o.next_up&&(o.stage=="build"||o.stage=="live")).sort((x,y)=>String(y.updated).localeCompare(String(x.updated)));
+  const queue=run.length||nx.length?[...run.map(o=>({project:o.id,when:"Now",text:o.name+": "+o.working_now})),...nx.map(o=>({project:o.id,when:"Next",text:o.name+": "+o.next_up}))].slice(0,6):queue0;
   sessionStorage.setItem("pa-live",JSON.stringify({NP,ideas,queue,at:new Date().toISOString()}));
   if(!sessionStorage.getItem("pa-live-used")){sessionStorage.setItem("pa-live-used","1");location.reload()}
   return}catch(e){}}
