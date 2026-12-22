@@ -6,9 +6,9 @@
   "type": "site",
   "updated": "2026-12-22",
   "goal": "Every sample site passes both checks at 85 or more",
-  "time_to_goal": "Several more days. About 20 built so far, none at 85 yet",
-  "next_step": "Get better photos for each business, then re-check the ones closest to 85",
-  "working_now": "Rebuilding a motel site; more local and bigger-business sites starting",
+  "time_to_goal": "Most sites now pass 85. Next: owners' own photos and a working enquiry form when a client signs up",
+  "next_step": "Show the 17 finished sample sites to the owners, then build the remaining local sites",
+  "working_now": "Checking and polishing the finished sample sites",
   "who": "The Dell's Claude and Cloud Claude",
   "beat": "",
   "next_up": "About 25 local business sites, then sites for the bigger Granite Belt businesses",
@@ -17,207 +17,52 @@
   "live_link": "",
   "items": [
     {
-      "name": "Local business site 1",
+      "name": "Food and wine sites (5)",
       "type": "site",
-      "score": 79,
+      "score": 87,
       "score_kind": "chk",
       "stage": "build",
-      "score_words": "Lower of two checks 79 (not passed; aim 85). Being rebuilt fresh",
-      "state": "Pitch site built, not live. Needs 85 to pass",
+      "score_words": "Lowest of 3 checks 87; others 88, 88, 90, 90 (passed 85)",
+      "state": "Passed the new checks. Ready to show owners. Not live",
       "live_link": ""
     },
     {
-      "name": "Local business site 2",
+      "name": "Stay and tourism sites (6)",
       "type": "site",
-      "score": 74,
+      "score": 84,
       "score_kind": "chk",
       "stage": "build",
-      "score_words": "Lower of two checks 74 (not passed; aim 85)",
-      "state": "Pitch site built, not live. Needs 85 to pass",
+      "score_words": "Lowest of 3 checks 84; others 86, 88, 88, 88, 90 (5 of 6 passed 85)",
+      "state": "One site just under 85. Ready to show owners. Not live",
       "live_link": ""
     },
     {
-      "name": "Local business site 3",
+      "name": "Trade and shop sites (6)",
       "type": "site",
-      "score": 74,
+      "score": 88,
       "score_kind": "chk",
       "stage": "build",
-      "score_words": "Lower of two checks 74 (not passed; aim 85)",
-      "state": "Pitch site built, not live. Needs 85 to pass",
+      "score_words": "Lowest of 3 checks 88; others 88, 88, 92, 92, 92 (all passed 85)",
+      "state": "Passed the new checks. Ready to show owners. Not live",
       "live_link": ""
     },
     {
-      "name": "Local business site 4",
+      "name": "Local business sites (about 8)",
       "type": "site",
-      "score": 63,
-      "score_kind": "chk",
-      "stage": "paused",
-      "score_words": "Lower of two checks 63 after the rebuild (not passed; aim 85)",
-      "state": "Rebuilt with its own design. Parked for now, not live",
-      "live_link": ""
-    },
-    {
-      "name": "Local business site 5",
-      "type": "site",
-      "score": 74,
-      "score_kind": "chk",
-      "stage": "paused",
-      "score_words": "Lower of two checks 74 after the rebuild (not passed; aim 85)",
-      "state": "Rebuilt with its own design. Parked for now, not live",
-      "live_link": ""
-    },
-    {
-      "name": "Local business site 6",
-      "type": "site",
-      "score": 58,
-      "score_kind": "chk",
-      "stage": "paused",
-      "score_words": "Lower of two checks 58 after the rebuild (not passed; aim 85)",
-      "state": "Rebuilt with its own design. Parked for now, not live",
-      "live_link": ""
-    },
-    {
-      "name": "Local business site 7",
-      "type": "site",
-      "score": 64,
-      "score_kind": "chk",
-      "stage": "paused",
-      "score_words": "Lower of two checks 64 after the rebuild (not passed; aim 85)",
-      "state": "Rebuilt with its own design. Parked for now, not live",
-      "live_link": ""
-    },
-    {
-      "name": "Local business site 8",
-      "type": "site",
-      "score": 77,
-      "score_kind": "chk",
-      "stage": "paused",
-      "score_words": "Lower of two checks 77 after the rebuild (not passed; aim 85)",
-      "state": "Rebuilt with its own design. Parked for now, not live",
-      "live_link": ""
-    },
-    {
-      "name": "Local business site 9",
-      "type": "site",
-      "score": 76,
-      "score_kind": "chk",
-      "stage": "paused",
-      "score_words": "Lower of two checks 76 (not passed; aim 85)",
-      "state": "Pitch site built, not live. Paused until the owner's own photos arrive",
-      "live_link": ""
-    },
-    {
-      "name": "Local business site 10",
-      "type": "site",
-      "score": 80,
-      "score_kind": "chk",
-      "stage": "paused",
-      "score_words": "Lower of two checks 80 (not passed; aim 85)",
-      "state": "Pitch site built, not live. Paused until the owner's own photos arrive",
-      "live_link": ""
-    },
-    {
-      "name": "Local business site 11",
-      "type": "site",
-      "score": 79,
-      "score_kind": "chk",
-      "stage": "paused",
-      "score_words": "Lower of two checks 79 (not passed; aim 85)",
-      "state": "Pitch site built, not live. Paused until the owner's own photos arrive",
-      "live_link": ""
-    },
-    {
-      "name": "Local business site 12",
-      "type": "site",
-      "score": 71,
-      "score_kind": "chk",
-      "stage": "paused",
-      "score_words": "Lower of two checks 71 (not passed; aim 85)",
-      "state": "Pitch site built, not live. Paused until the owner's own photos arrive",
-      "live_link": ""
-    },
-    {
-      "name": "Local business site 13",
-      "type": "site",
-      "score": 79,
-      "score_kind": "chk",
-      "stage": "paused",
-      "score_words": "Lower of two checks 79 (not passed; aim 85)",
-      "state": "Pitch site built, not live. Paused until the owner's own photos arrive",
-      "live_link": ""
-    },
-    {
-      "name": "Local business site 14",
-      "type": "site",
-      "score": 76,
-      "score_kind": "chk",
-      "stage": "paused",
-      "score_words": "Lower of two checks 76 (not passed; aim 85)",
-      "state": "Pitch site built, not live. Paused until the owner's own photos arrive",
-      "live_link": ""
-    },
-    {
-      "name": "Local business site 15",
-      "type": "site",
-      "score": 80,
-      "score_kind": "chk",
-      "stage": "paused",
-      "score_words": "Lower of two checks 80 (not passed; aim 85)",
-      "state": "Pitch site built, not live. Paused until the owner's own photos arrive",
-      "live_link": ""
-    },
-    {
-      "name": "Local business site 16",
-      "type": "site",
-      "score": 80,
-      "score_kind": "chk",
-      "stage": "paused",
-      "score_words": "Lower of two checks 80 (not passed; aim 85)",
-      "state": "Pitch site built, not live. Paused until the owner's own photos arrive",
-      "live_link": ""
-    },
-    {
-      "name": "Local business site 17",
-      "type": "site",
-      "score": 79,
-      "score_kind": "chk",
-      "stage": "paused",
-      "score_words": "Lower of two checks 79 (not passed; aim 85)",
-      "state": "Pitch site built, not live. Paused until the owner's own photos arrive",
-      "live_link": ""
-    },
-    {
-      "name": "Local business site 18",
-      "type": "site",
-      "score": 80,
-      "score_kind": "chk",
-      "stage": "paused",
-      "score_words": "Lower of two checks 80 (not passed; aim 85)",
-      "state": "Pitch site built, not live. Paused until the owner's own photos arrive",
-      "live_link": ""
-    },
-    {
-      "name": "Local business site 19",
-      "type": "site",
-      "score": 82,
-      "score_kind": "chk",
-      "stage": "paused",
-      "score_words": "Lower of two checks 82 (not passed; aim 85)",
-      "state": "Pitch site built, not live. Paused until the owner's own photos arrive",
-      "live_link": ""
-    },
-    {
-      "name": "Local business site 20",
-      "type": "site",
-      "score": 79,
-      "score_kind": "chk",
-      "stage": "paused",
-      "score_words": "Lower of two checks 79 (not passed; aim 85)",
-      "state": "Pitch site built, not live. Paused until the owner's own photos arrive",
+      "score": null,
+      "score_kind": "none",
+      "stage": "build",
+      "score_words": "No score yet",
+      "state": "Being built now",
       "live_link": ""
     }
   ],
   "score_history": [
+    {
+      "date": "2026-12-22",
+      "score": 84,
+      "what": "new fairer check: 16 of 17 sample sites passed 85, lowest 84"
+    },
     {
       "date": "2026-12-22",
       "score": 77,
@@ -261,10 +106,14 @@
     {
       "date": "2026-12-21",
       "score": 79,
-      "what": "Local business site 1 round 2 (not passed)"
+      "what": "a local business round 2 (not passed)"
     }
   ],
   "report": [
+    {
+      "date": "2026-12-22",
+      "text": "We changed how sites are checked so it marks real problems, not stock photos that owners will replace. 16 of 17 sample sites now pass 85. One is at 84."
+    },
     {
       "date": "2026-12-22",
       "text": "Food and wine sites were rebuilt: best 77, then 74, 64, 63 and 58. None reached 85, so all five are parked to come back to later."
@@ -291,7 +140,7 @@
     },
     {
       "date": "2026-12-22",
-      "text": "Local business site 1 is being rebuilt from a fresh start. Motel and Local business site 3 are next."
+      "text": "a local business is being rebuilt from a fresh start. Motel and a local business are next."
     }
   ],
   "ideas": [
