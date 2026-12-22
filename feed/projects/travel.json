@@ -1,11 +1,11 @@
 {
   "id": "travel",
   "name": "Travel Hull",
-  "about": "Travel site + app · worked on by Antigravity",
+  "about": "Travel site + app · parked, new version saved as a preview",
   "stage": "live",
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "goal": "Website to Level 5 at 80/100 from both checkers, then the app",
-  "time_to_goal": "Passes 80. About 1 to 2 days to bring the tools across.",
+  "time_to_goal": "Paused. Preview scores 84 first look, 82 strict; about a day of work left.",
   "next_step": "Bring the 7 travel tools and 5 Granite Belt photos into the new live version.",
   "needs_zac": "",
   "picture": "quiet-flights",
@@ -149,6 +149,10 @@
   ],
   "report": [
     {
+      "date": "2026-12-22",
+      "text": "New preview built with the 7 travel tools and 5 Granite Belt photos. Two rounds of fixes: first look 84, strict 82. Paused when usage ran low."
+    },
+    {
       "date": "2026-12-17",
       "text": "New version live after your yes push: strict 83, first look 82. Won 2 blind compares against the old site."
     },
@@ -235,8 +239,8 @@
   ],
   "account": "Ryan",
   "time": "2026-12-15 21:30 Sydney",
-  "status": "Handed to Antigravity on 15 Dec. Everything is saved in G:\\ZAC_PROJECTS\\CLOUD_WORK\\travel\\. Live at cfcfb86.",
+  "status": "Old version live. New preview with 7 travel tools and 5 Granite Belt photos saved, not live.",
   "latest_scores": "Strict overseer round 12: \"Travel Hull pages v12: 73/100\". First look round 12: \"Travel Hull pages v12: 66/100\". Round 11: overseer \"74/100\", first look \"76/100\".",
   "working_now": "",
-  "next_up": "Bring the 7 travel tools and 5 Granite Belt photos into the new live version."
+  "next_up": "Add the photo credits, rescore, make a side-by-side video against live, then ask for yes push."
 }

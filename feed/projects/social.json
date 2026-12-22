@@ -3,12 +3,12 @@
  "name": "Social Manager",
  "about": "App to run all the socials in one place (built on the Track Edge app)",
  "stage": "live",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "goal": "Live on your phone, 80/100 from both checks",
- "time_to_goal": "Ready once you say yes push",
+ "time_to_goal": "Live now (v3.6)",
  "next_step": "Phone app v3.2 ready to install; website look update stays on hold until you say.",
  "working_now": "",
- "next_up": "Phone app v3.2 ready to install; website look update stays on hold until you say.",
+ "next_up": "Antigravity saves this week's queue, posts and follower numbers as a new data file. Its own thread does every push.",
  "needs_zac": "",
  "picture": "",
  "live_link": "",
@@ -26,6 +26,10 @@
  ],
  "score_history": [],
  "report": [
+  {
+   "date": "2026-12-22",
+   "text": "Social Manager 3.6 live on the website and as the phone app: 30-day plan, song scores, faces test, What's new and Planned-for lines."
+  },
   {
    "date": "2026-12-21",
    "text": "Website and write-back live 20 Dec. Phone app v3.2 built. Website look update on hold (your call)."

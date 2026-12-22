@@ -3,7 +3,7 @@
  "name": "Other work",
  "about": "Smaller jobs",
  "stage": "live",
- "updated": "2026-12-17",
+ "updated": "2026-12-22",
  "goal": "Not set yet",
  "time_to_goal": "Not planned yet",
  "next_step": "Nothing planned.",
@@ -26,6 +26,10 @@
  ],
  "score_history": [],
  "report": [
+  {
+   "date": "2026-12-22",
+   "text": "My Progress phone app v1.1 built: alerts when a card newly needs you or goes live."
+  },
   {
    "date": "2026-12-17",
    "text": "Card deck website finished."

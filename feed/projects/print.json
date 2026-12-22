@@ -1,15 +1,15 @@
 {
   "id": "print",
-  "name": "3D Printing",
-  "about": "Stanthorpe 3D printing business · worked on by Antigravity",
+  "name": "Granite Belt 3D",
+  "about": "Granite Belt 3D printing business · worked on by Antigravity",
   "stage": "live",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "goal": "Grow the sell-legal catalogue and swap in Ryan's own S22 Ultra 4K print photos as jobs come off the X2D",
-  "time_to_goal": "Website live now (84 / 80.5); real print photos added as jobs run",
+  "time_to_goal": "Website live now; real print photos added as jobs come off the X2D.",
   "next_step": "Make the twice-weekly scan tag character items gift-only instead of dropping them.",
-  "working_now": "",
-  "next_up": "Make the twice-weekly scan tag character items gift-only instead of dropping them.",
-  "needs_zac": "",
+  "working_now": "Antigravity, after its 4:20 PM reset: Christmas gift prints on the X2D, filmed as timelapses.",
+  "next_up": "A small top-up of up to 100 real-photo designs, and check the Granite Belt 3D social pages.",
+  "needs_zac": "Type \"print\" to Antigravity before each print, once the bed is clear.",
   "picture": "",
   "live_link": "https://zeus4127.github.io/granite-belt-3d/",
   "items": [
@@ -95,6 +95,10 @@
     }
   ],
   "report": [
+    {
+      "date": "2026-12-22",
+      "text": "Live: 9,685 more designs from the Lenovo library, 48,247 in all. 56 weapon and smoking items removed on a last review."
+    },
     {
       "date": "2026-12-21",
       "text": "Live: 4,500 more sellable designs (Temu, helmets, big builds, no guns) and 446 character items as gift-only, 38,562 in all. Home top tidied."
@@ -184,5 +188,5 @@
   ],
   "account": "Ryan",
   "time": "18 Dec 2026, 2:26 AM AEDT",
-  "status": "LIVE (7b2bf45): 30,048 designs, 48/page (24 phone), 30 MakerWorld tactical utility knives (SPEC-CUT MK1/MK2/MK3), clean Knives & field tools. APK handover ready for brother Claude."
+  "status": "LIVE: 48,247 designs (22 Dec). Gifts only for now, character items tagged gift-only."
 }
