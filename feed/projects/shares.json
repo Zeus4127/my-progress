@@ -3,11 +3,11 @@
   "name": "Shares/Crypto",
   "about": "Share/Crypto site + app · worked on by Antigravity",
   "stage": "build",
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "goal": "80/100 or more from both checkers on each job",
   "time_to_goal": "Profit goal: not on track yet. The countdown is live: -8.1% on 42 picks, 0 of 6 weeks in plus (paper, after costs, to 11 Dec).",
   "next_step": "Build only the look you pick (A, B or C), then both checks.",
-  "needs_zac": "Pick website look A, B or C.",
+  "needs_zac": "",
   "picture": "share-crypto-trades",
   "live_link": "zeus4127.github.io/share-crypto-trades",
   "items": [
@@ -131,6 +131,10 @@
   ],
   "report": [
     {
+      "date": "2026-12-22",
+      "text": "The A, B or C look pick is dropped. The website will be upgraded through the Studio Hull system instead."
+    },
+    {
       "date": "2026-12-17",
       "text": "3 new website looks built (Track Edge layout, Mega polish, SVL teal). Waiting on your pick. Live site untouched."
     },
@@ -174,6 +178,6 @@
   ],
   "account": "Ryan",
   "updated_time": "21:32",
-  "working_now": "3 new website looks built on real data, waiting for your pick.",
-  "next_up": "Build only the look you pick (A, B or C), then both checks."
+  "working_now": "",
+  "next_up": "The website gets a new look through the Studio Hull system. Antigravity runs the rest."
 }
