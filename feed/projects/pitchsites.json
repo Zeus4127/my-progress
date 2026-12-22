@@ -8,7 +8,7 @@
   "goal": "Every sample site passes both checks at 85 or more",
   "time_to_goal": "Several more days. About 20 built so far, none at 85 yet",
   "next_step": "Get better photos for each business, then re-check the ones closest to 85",
-  "working_now": "Rebuilding two motel sites; more local and bigger-business sites starting",
+  "working_now": "Rebuilding a motel site; more local and bigger-business sites starting",
   "who": "The Dell's Claude and Cloud Claude",
   "beat": "",
   "next_up": "About 25 local business sites, then sites for the bigger Granite Belt businesses",
@@ -49,51 +49,51 @@
     {
       "name": "Local business site 4",
       "type": "site",
-      "score": 78,
+      "score": 63,
       "score_kind": "chk",
-      "stage": "build",
-      "score_words": "Lower of two checks 78 (not passed)",
-      "state": "Pitch site built, not live. Needs 85 to pass",
+      "stage": "paused",
+      "score_words": "Lower of two checks 63 after the rebuild (not passed; aim 85)",
+      "state": "Rebuilt with its own design. Parked for now, not live",
       "live_link": ""
     },
     {
       "name": "Local business site 5",
       "type": "site",
-      "score": 78,
+      "score": 74,
       "score_kind": "chk",
-      "stage": "build",
-      "score_words": "Lower of two checks 78 (not passed)",
-      "state": "Pitch site built, not live. Needs 85 to pass",
+      "stage": "paused",
+      "score_words": "Lower of two checks 74 after the rebuild (not passed; aim 85)",
+      "state": "Rebuilt with its own design. Parked for now, not live",
       "live_link": ""
     },
     {
       "name": "Local business site 6",
       "type": "site",
-      "score": 72,
+      "score": 58,
       "score_kind": "chk",
-      "stage": "build",
-      "score_words": "Lower of two checks 72 (not passed)",
-      "state": "Pitch site built, not live. Needs 85 to pass",
+      "stage": "paused",
+      "score_words": "Lower of two checks 58 after the rebuild (not passed; aim 85)",
+      "state": "Rebuilt with its own design. Parked for now, not live",
       "live_link": ""
     },
     {
       "name": "Local business site 7",
       "type": "site",
-      "score": 71,
+      "score": 64,
       "score_kind": "chk",
-      "stage": "build",
-      "score_words": "Lower of two checks 71 (not passed)",
-      "state": "Pitch site built, not live. Needs 85 to pass",
+      "stage": "paused",
+      "score_words": "Lower of two checks 64 after the rebuild (not passed; aim 85)",
+      "state": "Rebuilt with its own design. Parked for now, not live",
       "live_link": ""
     },
     {
       "name": "Local business site 8",
       "type": "site",
-      "score": 71,
+      "score": 77,
       "score_kind": "chk",
-      "stage": "build",
-      "score_words": "Lower of two checks 71 (not passed)",
-      "state": "Pitch site built, not live. Needs 85 to pass",
+      "stage": "paused",
+      "score_words": "Lower of two checks 77 after the rebuild (not passed; aim 85)",
+      "state": "Rebuilt with its own design. Parked for now, not live",
       "live_link": ""
     },
     {
@@ -220,6 +220,16 @@
   "score_history": [
     {
       "date": "2026-12-22",
+      "score": 77,
+      "what": "food and wine rebuilds, best 77 (not passed); parked"
+    },
+    {
+      "date": "2026-12-22",
+      "score": 58,
+      "what": "food and wine sites on the stricter check, best 58 (not passed); rebuilding"
+    },
+    {
+      "date": "2026-12-22",
       "score": 82,
       "what": "trade and shop sites final round, best 82 (not passed)"
     },
@@ -251,10 +261,18 @@
     {
       "date": "2026-12-21",
       "score": 79,
-      "what": "Motel site round 2 (not passed)"
+      "what": "Local business site 1 round 2 (not passed)"
     }
   ],
   "report": [
+    {
+      "date": "2026-12-22",
+      "text": "Food and wine sites were rebuilt: best 77, then 74, 64, 63 and 58. None reached 85, so all five are parked to come back to later."
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Food and wine sites were re-checked with a tougher first look and dropped to 55 to 58. Each is being rebuilt with its own design."
+    },
     {
       "date": "2026-12-22",
       "text": "Trade and shop sites finished their last round: best 82, none at 85. Paused until the owners' own photos arrive."
@@ -273,7 +291,7 @@
     },
     {
       "date": "2026-12-22",
-      "text": "One motel site is being rebuilt from a fresh start; two more are next."
+      "text": "Local business site 1 is being rebuilt from a fresh start. Motel and Local business site 3 are next."
     }
   ],
   "ideas": [
