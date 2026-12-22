@@ -1,13 +1,13 @@
 {
  "id": "track",
  "name": "Track Edge",
- "about": "Racing site + Android app v5.7 · worked on by Antigravity",
+ "about": "Racing site + Android app v5.8 · worked on by Antigravity",
  "stage": "live",
  "updated": "2026-12-22",
  "goal": "5 days that end ahead on the new horse rule (paper bets, any profit counts)",
  "time_to_goal": "2 of 5 done. Likely by Wed 30 Dec (about 11 more days: in the 2024-25 test about 1 day in 3.6 ended in profit)",
  "next_step": "Hourly live updates and nightly 11 pm forward paper checks keep running on the Lenovo toward the 26 Dec proof date.",
- "needs_zac": "Review the Positive Live Paper Tests preview pictures and type yes push to put them live.",
+ "needs_zac": "",
  "picture": "racing-app",
  "live_link": "zeus4127.github.io/racing-app",
  "items": [
@@ -18,7 +18,7 @@
    "score_kind": "chk",
    "stage": "live",
    "score_words": "First look \"FIRST LOOK: 83/100\", strict \"SCORE: 81.5/100\" (\"SCORE: 80/100\", \"SCORE: 83/100\") (17 Dec).",
-   "state": "Live, updated every hour from the Lenovo, Races page about every 10 minutes. 20 Dec: green Android app v5.7 rebuilt and pushed with the Option B emerald green website design, built-in 7 am morning alert, and today's offline backup.",
+   "state": "Live, updated every hour from the Lenovo. 22 Dec: Positive Live Paper Tests (7 winning of 168 tested), #1 Best-Test red/green squares scoreboard with green-dot wins, and rebuilt green Android app v5.8 are all live.",
    "live_link": "zeus4127.github.io/racing-app"
   }
  ],
@@ -79,6 +79,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-22",
+   "text": "Live 11:05 am (on yes push): Positive Live Paper Tests (7 winning of 168 tested across 43,604 live runners), the #1 Best-Test spaced red-and-green squares scoreboard with green-dot wins, and rebuilt green Android app v5.8 are all live and verified."
+  },
   {
    "date": "2026-12-22",
    "text": "Audited 36 days of real live pre-jump data (43,604 runners) and built a Positive Live Paper Tests section showing only winning tests (7 of 168 tested, led by Horses Post-Scratching Short-Fav Place Lay at +25.7% across 252 live bets) with the #1 best test on the red-and-green squares tray with green-dot wins. Preview ready for yes push."
@@ -223,5 +227,5 @@
  "goal_progress": "2 of 5",
  "goal_date": "2026-12-30T21:00+11:00",
  "working_now": "",
- "next_up": "Waiting on Ryan yes push to put the 7 Positive Live Paper Tests and #1 Best-Test scoreboard live."
+ "next_up": "Keep hourly updates and nightly forward paper checks running on the 7 positive live tests and selective spots."
 }
