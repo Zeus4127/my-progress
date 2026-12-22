@@ -8,7 +8,7 @@
  "time_to_goal": "Not planned yet",
  "next_step": "Pick option A, B or C (sent 21 Dec). Then Studio Hull builds it with the real services, industries and address from the old site files on the Lenovo.",
  "working_now": "",
- "next_up": "The Dell's Claude runs D&K Earthworks through the website level tests. You'll ask the owner if he wants a Level 1 site.",
+ "next_up": "The Dell's Claude runs D&K Earthworks through the website level tests.",
  "needs_zac": "",
  "picture": "",
  "live_link": "",
@@ -28,7 +28,7 @@
  "report": [
   {
    "date": "2026-12-22",
-   "text": "D&K now goes through the website level tests on the Dell instead of waiting for an A, B or C pick. You'll ask the owner if he wants a Level 1 site."
+   "text": "D&K now goes through the website level tests on the Dell instead of waiting for an A, B or C pick."
   },
   {
    "date": "2026-12-21",
