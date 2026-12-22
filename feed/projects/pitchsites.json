@@ -8,7 +8,7 @@
   "goal": "Every sample site passes both checks at 85 or more",
   "time_to_goal": "Most sites now pass 85. Next: owners' own photos and a working enquiry form when a client signs up",
   "next_step": "Show the 17 finished sample sites to the owners, then build the remaining local sites",
-  "working_now": "Checking and polishing the finished sample sites",
+  "working_now": "Building Android files for the sample apps",
   "who": "The Dell's Claude and Cloud Claude",
   "beat": "",
   "next_up": "About 25 local business sites, then sites for the bigger Granite Belt businesses",
@@ -47,6 +47,26 @@
       "live_link": ""
     },
     {
+      "name": "Big-money winery sites (4)",
+      "type": "site",
+      "score": 88,
+      "score_kind": "chk",
+      "stage": "build",
+      "score_words": "Lowest of 3 checks 88; others 92, 92, 96 (all passed 85)",
+      "state": "Built, not live",
+      "live_link": ""
+    },
+    {
+      "name": "Pitch apps (17)",
+      "type": "app",
+      "score": 91,
+      "score_kind": "chk",
+      "stage": "build",
+      "score_words": "First app check, lowest 91; range 91 to 96 (passed)",
+      "state": "Android files being built now, not live",
+      "live_link": ""
+    },
+    {
       "name": "Local business sites (about 8)",
       "type": "site",
       "score": null,
@@ -58,6 +78,11 @@
     }
   ],
   "score_history": [
+    {
+      "date": "2026-12-22",
+      "score": 88,
+      "what": "big-money winery sites, lowest 88 (passed)"
+    },
     {
       "date": "2026-12-22",
       "score": 84,
@@ -102,14 +127,13 @@
       "date": "2026-12-21",
       "score": 78,
       "what": "food and wine sites round 1, best 78 (not passed)"
-    },
-    {
-      "date": "2026-12-21",
-      "score": 79,
-      "what": "a local business round 2 (not passed)"
     }
   ],
   "report": [
+    {
+      "date": "2026-12-22",
+      "text": "Four bigger winery sites all passed (88 to 96). 17 sample apps passed the first app check (91 to 96); their Android files are being built."
+    },
     {
       "date": "2026-12-22",
       "text": "We changed how sites are checked so it marks real problems, not stock photos that owners will replace. 16 of 17 sample sites now pass 85. One is at 84."
@@ -137,10 +161,6 @@
     {
       "date": "2026-12-22",
       "text": "About 20 sample sites built across food and wine, stays and tourism, and trades and shops. Best is 80, none at 85 yet. Main holdup is good photos of rooms, food and shopfronts; the sites use free photos marked as stand-ins."
-    },
-    {
-      "date": "2026-12-22",
-      "text": "a local business is being rebuilt from a fresh start. Motel and a local business are next."
     }
   ],
   "ideas": [
