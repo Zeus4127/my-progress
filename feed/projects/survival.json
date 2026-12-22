@@ -1,60 +1,171 @@
 {
  "id": "survival",
  "name": "Survival apps",
- "about": "Backbone, Survive Offline, Hunter's Handbook, Survival Library · parked, with your brother's Claude",
+ "about": "Five offline survival apps for Australia when help is gone, each just under 4 GB",
  "stage": "paused",
- "updated": "2026-12-17",
- "goal": "Not set yet",
- "time_to_goal": "Not planned yet",
- "next_step": "Your brother's Claude ranks it keep or drop, then works the best one to 80.",
+ "updated": "2026-12-22",
+ "goal": "Five offline apps under 4 GB each, every page 90/100 from both checks",
+ "time_to_goal": "Waiting on the new testing to be ready, then about 2 to 3 days of work",
+ "next_step": "Wait for the better design checks, then put the new home look into all 5 apps",
  "working_now": "",
- "next_up": "Your brother's Claude ranks it keep or drop, then works the best one to 80.",
- "needs_zac": "",
- "picture": "survive-offline",
- "live_link": "",
+ "who": "Claude on zac's PC",
+ "beat": "",
+ "next_up": "Then part numbers on the 4WD and SUV pages, the bike and earthmoving pages, and the checks",
+ "needs_zac": "Click the 3 new files so they reach the laptop, and plug your phone in",
+ "picture": "",
+ "live_link": "zeus4127.github.io/survive-offline",
  "items": [
   {
-   "name": "Backbone",
+   "name": "SK survival apps (5)",
    "type": "app",
-   "score": 55,
-   "score_kind": "est",
-   "stage": "live",
-   "score_words": "No strict score. Old score 85 (14 Nov).",
-   "state": "Live. An older library site.",
-   "live_link": "zeus4127.github.io/backbone-live"
-  },
-  {
-   "name": "Survive Offline",
-   "type": "app",
-   "score": 55,
-   "score_kind": "est",
-   "stage": "live",
-   "score_words": "No strict score. Old score 85 (14 Nov).",
-   "state": "Live. Big app, about 400 MB.",
-   "live_link": "zeus4127.github.io/survive-offline"
-  },
-  {
-   "name": "Hunter's Handbook",
-   "type": "app",
-   "score": 55,
-   "score_kind": "est",
-   "stage": "live",
-   "score_words": "No strict score. Old score 85 (14 Nov).",
-   "state": "App only, no website.",
+   "score": 60,
+   "score_kind": "chk",
+   "stage": "build",
+   "score_words": "Ranked 58/100: KEEP. Design check round 3: first look 60, strict 63 (not passed; aim 80)",
+   "state": "All 5 apps built and checked (3.5 to 3.7 GB each). 3 are on the phone; the 4 newest still to copy",
    "live_link": ""
   },
   {
-   "name": "Survival Library",
-   "type": "new",
+   "name": "Survival website (works offline)",
+   "type": "site",
+   "score": 82,
+   "score_kind": "chk",
+   "stage": "build",
+   "score_words": "Ranked 58/100: KEEP. Checks passed: first look 87, strict 82",
+   "state": "All 5 books in one website. Saves to the phone and works with no internet. Ready to publish when zac says",
+   "live_link": ""
+  },
+  {
+   "name": "Vehicle pages (49)",
+   "type": "app",
+   "score": 80,
+   "score_kind": "chk",
+   "stage": "build",
+   "score_words": "Sample 5 pages 90/90 and utes 90/91 passed. 4WDs 82 and SUVs 80, first look only, not passed",
+   "state": "12 pages passed; 4WD and SUV pages need part numbers; bikes and earthmoving still to do",
+   "live_link": ""
+  },
+  {
+   "name": "Ready AU",
+   "type": "app",
+   "score": 88,
+   "score_kind": "chk",
+   "stage": "paused",
+   "score_words": "Older build passed: first look 82, strict 88 (16 Dec). Newer build lost in the laptop reset",
+   "state": "Folded into the SK set; only the older version survives",
+   "live_link": ""
+  },
+  {
+   "name": "Survive Offline site",
+   "type": "site",
    "score": null,
    "score_kind": "none",
-   "stage": "idea",
-   "score_words": "Plan only. Nothing to score.",
-   "state": "An 11-app plan.",
-   "live_link": ""
+   "stage": "live",
+   "score_words": "Not checked yet",
+   "state": "Old site still live",
+   "live_link": "zeus4127.github.io/survive-offline"
   }
  ],
- "score_history": [],
- "report": [],
+ "score_history": [
+  {
+   "date": "2026-12-20",
+   "score": 60,
+   "what": "app design round 3: first look 60, strict 63 (not passed)"
+  },
+  {
+   "date": "2026-12-20",
+   "score": 62,
+   "what": "app design round 2: first look 74, strict 62 (not passed)"
+  },
+  {
+   "date": "2026-12-20",
+   "score": 53,
+   "what": "app design round 1: first look 55, strict 53 (not passed)"
+  },
+  {
+   "date": "2026-12-20",
+   "score": 82,
+   "what": "survival website, first look 87 / strict 82 (passed)"
+  },
+  {
+   "date": "2026-12-20",
+   "score": 80,
+   "what": "first look, SUV pages (not passed)"
+  },
+  {
+   "date": "2026-12-19",
+   "score": 90,
+   "what": "ute pages, first look 90 / strict 91 (passed)"
+  },
+  {
+   "date": "2026-12-18",
+   "score": 90,
+   "what": "sample vehicle pages, 90/90 (passed)"
+  },
+  {
+   "date": "2026-12-16",
+   "score": 69,
+   "what": "strict check, newest build"
+  },
+  {
+   "date": "2026-12-16",
+   "score": 82,
+   "what": "first look, earlier build (passed)"
+  }
+ ],
+ "report": [
+  {
+   "date": "2026-12-22",
+   "text": "Paused. All design and app building is on hold until the new testing is good enough to hold every project to 85 or more. Nothing is lost; the 5 apps and the website stay as they are."
+  },
+  {
+   "date": "2026-12-21",
+   "text": "zac picked: put the new home look in all 5 apps now. Not passed yet (78); drawings stay basic for now. Waiting for the files to reach the laptop."
+  },
+  {
+   "date": "2026-12-21",
+   "text": "All 5 apps rebuilt and checked, each in its own colour again. 3 are on the phone; the other 4 wait for the cable. Design still under 80; next is one new first screen in the Ready AU look."
+  },
+  {
+   "date": "2026-12-20",
+   "text": "New apps built one by one onto the backup drive and copied to the phone over the cable. Design checks still under 80; fixes going in."
+  },
+  {
+   "date": "2026-12-20",
+   "text": "Survival website passed its checks (87 and 82). All 5 books, works offline, updates itself while online. Waiting on zac to say where it goes live."
+  },
+  {
+   "date": "2026-12-20",
+   "text": "All 5 apps built offline just under 4 GB each. Added Start here guides and 25 how-to drawings. Cleared 18.7 GB of copies off the backup drive."
+  },
+  {
+   "date": "2026-12-19",
+   "text": "Ute pages passed 90/91. Paused to save usage."
+  },
+  {
+   "date": "2026-12-18",
+   "text": "Started the SK apps. Sample vehicle pages passed 90/90."
+  },
+  {
+   "date": "2026-12-18",
+   "text": "The old laptop was reset. The set waits for the new computer."
+  },
+  {
+   "date": "2026-12-17",
+   "text": "Paused while the laptop was offline. Next is the Move and Fuel app."
+  },
+  {
+   "date": "2026-12-17",
+   "text": "zac asked for a full set of apps. Six planned."
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Big library added. Strict check 69, held back as it wasn't tested on a phone."
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Ready AU passed: 82 and 88."
+  }
+ ],
  "ideas": []
 }
