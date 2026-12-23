@@ -28,7 +28,7 @@ h1,h2,h3,h4,.d{font-family:var(--disp);font-stretch:var(--stretch);letter-spacin
 .chip{display:inline-flex;align-items:center;gap:6px;font:500 11.5px var(--mono);border:1px solid var(--line);background:color-mix(in srgb,var(--bg) 60%,transparent);border-radius:999px;padding:5px 10px;white-space:nowrap}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--acc);animation:pulse 2s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 var(--acc)}70%{box-shadow:0 0 0 7px transparent}100%{box-shadow:0 0 0 0 transparent}}
-.back,.pin{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-weight:600;font-size:13.5px;min-height:38px}
+.back,.pin{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-weight:600;font-size:13.5px;min-height:44px}
 .pin.on{background:var(--acc);color:var(--accink);border-color:var(--acc)}
 /* hero */
 .hero{position:relative;margin-top:-58px;padding:76px 16px 18px;isolation:isolate}
@@ -65,7 +65,7 @@ h1 span{color:var(--ink2);display:block}
 .quick button.hot{background:var(--grad);color:var(--accink);border-color:transparent}.quick button.hot .lbl{color:inherit;opacity:.8}
 /* sections */
 .sec{display:flex;justify-content:space-between;align-items:baseline;margin:28px 16px 10px;gap:10px}
-.sec h3{font-weight:800;font-size:19px;margin:0}.sec span,.sec button{font:500 11px var(--mono);color:var(--ink2);letter-spacing:.06em;background:none;border:0;padding:6px 0;text-transform:uppercase;text-align:right}
+.sec h3{font-weight:800;font-size:19px;margin:0}.sec span,.sec button{min-height:44px;font:500 11px var(--mono);color:var(--ink2);letter-spacing:.06em;background:none;border:0;padding:6px 0;text-transform:uppercase;text-align:right}
 .sec button{color:var(--acc)}
 .pad{margin:0 14px}
 .act{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;width:100%;text-align:left;border:0;background:var(--grad);color:var(--accink);border-radius:var(--r);padding:15px 16px;margin-bottom:8px;box-shadow:0 16px 26px -18px color-mix(in srgb,var(--acc) 70%,#000)}
@@ -112,13 +112,13 @@ h1 span{color:var(--ink2);display:block}
 .po .pic{position:absolute;right:-14px;top:-10px;bottom:-10px;width:62%;z-index:-1;-webkit-mask-image:linear-gradient(90deg,transparent 8%,#000 80%);mask-image:linear-gradient(90deg,transparent 8%,#000 80%);opacity:1}
 .po .pic img{width:100%;height:100%;object-fit:cover;object-position:top;transform:perspective(600px) rotateY(-14deg) scale(1.08);transform-origin:right center}
 .po .mono{position:absolute;right:8px;top:-30px;z-index:-1;font:900 180px/1 var(--disp);color:transparent;-webkit-text-stroke:2px color-mix(in srgb,var(--k) 45%,transparent);opacity:.7}
-.po::after{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(220px 160px at 15% 110%,color-mix(in srgb,var(--k) 30%,transparent),transparent),linear-gradient(0deg,var(--panel) 30%,transparent 62%)}
+.po::after{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(220px 160px at 15% 110%,color-mix(in srgb,var(--k) 30%,transparent),transparent),linear-gradient(0deg,var(--panel) 45%,transparent 80%),linear-gradient(90deg,color-mix(in srgb,var(--bg) 80%,transparent) 35%,transparent 70%)}
 .po h4{font-weight:800;font-size:19px;line-height:1.1;margin:6px 0 0;text-shadow:0 1px 12px var(--bg)}
 .po .big{font:900 50px/.95 var(--disp);font-stretch:var(--stretch);letter-spacing:var(--track);color:var(--k);margin-top:8px;font-variant-numeric:tabular-nums;text-shadow:0 0 26px color-mix(in srgb,var(--k) 45%,transparent)}
 .po .big small{font:500 11px var(--mono);letter-spacing:.08em;color:var(--ink2);margin-left:8px;text-shadow:none}
 .po .ft{font-size:12.5px;color:var(--ink2);margin-top:8px;text-shadow:0 1px 8px var(--bg)}
 .po .age{font:600 10.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);margin-top:8px}
-.po .age.old{color:#f0a63a}
+.po .age.old{color:#ffc46b}
 .po .age.old:before{content:"● ";}
 .po .nn{display:grid;gap:4px;margin-top:9px;max-width:78%;font-size:12.5px;line-height:1.3}
 .po .nn span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;background:color-mix(in srgb,var(--panel) 82%,transparent);border-radius:8px;padding:0 8px;border-block:4px solid transparent;color:var(--ink)}
@@ -164,7 +164,7 @@ div.th{display:grid;place-items:center;font:800 20px var(--disp);color:var(--k);
 .tl{margin:0 14px 0 20px;padding-left:18px;border-left:2px solid var(--line)}
 .tl div{position:relative;padding:0 0 14px;font-size:14px}.tl div::before{content:"";position:absolute;left:-24px;top:5px;width:10px;height:10px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px var(--bg),0 0 12px var(--acc)}
 .tl small{display:block;font:700 10.5px var(--mono);letter-spacing:.08em;color:var(--acc)}
-.idea{border:1px solid var(--line);background:var(--panel);border-radius:var(--r);padding:12px 14px;font-size:14.5px;margin-bottom:9px;display:block;width:100%;text-align:left}
+.idea:not(.st){border:1px solid var(--line);background:var(--panel);border-radius:var(--r);padding:12px 14px;font-size:14.5px;margin-bottom:9px;display:block;width:100%;text-align:left}
 .idea .r1{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:6px}
 .idea small{font:500 10.5px var(--mono);letter-spacing:.06em;color:var(--ink2);text-transform:uppercase}
 .note{margin:22px 16px 0;font-size:12.5px;color:var(--ink2)}
@@ -225,7 +225,7 @@ div.th{display:grid;place-items:center;font:800 20px var(--disp);color:var(--k);
 }
 @media(min-width:1250px){.cols.c3{grid-template-columns:1fr 1fr 1fr}}
 }
-</style></head><body>
+</style><style>/* round 4: phone text at least 13.5px (counting script found 67% under) */@media(max-width:700px){.wip,.chip,.eye,.lbl,.gauge .ends,.sec span,.sec button,.act small,.nw,.nw small,.st,.tag,.chart text,.chart text.s,.race .gh,.rr .nm,.leg,.po .big small,.po .ft,.po .age,.po .nn,.po .nn b,.segc button,.row .rk,.scr small,.it .sc small,.url,.tl small,.idea small,.note,.tabs button,.tabs em,.sheet pre,.og,.sw button{font-size:13.5px!important}}</style></head><body>
 <div id="app"></div>
 <div class="shade" id="shade"><div class="sheet" id="sheet"></div></div>
 <script src="data.js"></script>
@@ -253,12 +253,14 @@ let LIVEAT=null;try{const L=JSON.parse(sessionStorage.getItem("pa-live")||"null"
 const SG={live:"Live",build:"Being built",paused:"Paused",idea:"Not started"};
 const F=[["all","All"],["site","Websites"],["app","Apps"],["game","Games"],["new","Not built"]];
 const c=s=>s==null?"n":s>=90?"g":s>=70?"m":"b";
-const pc=s=>Math.min(100,Math.round(s/90*100));
-const esc=t=>String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;");
+const pc=(s,m=90)=>Math.min(100,Math.round(s/m*100)),PASS={pitchsites:85},pmOf=o=>num(o.pass)||PASS[o.id]||90;
+const esc=t=>String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
+const num=v=>{const x=typeof v=="number"?v:parseFloat(v);return Number.isFinite(x)?x:null};
+const host=u=>String(u||"").replace(/^(https?:\/\/)+/i,"").replace(/\/+$/,"");
 const avg=a=>a.length?Math.round(a.reduce((x,y)=>x+y,0)/a.length):null;
-P.forEach(p=>{const s=p.it.filter(d=>d.s!=null);p.pct=avg(s.map(d=>pc(d.s)));p.it.forEach(d=>d.p=p)});
+P.forEach(p=>{const s=p.it.filter(d=>d.s!=null);p.pm=p.pm||90;p.pct=avg(s.map(d=>pc(d.s,p.pm)));p.it.forEach(d=>{d.p=p;d.pm=p.pm})});
 const ALL=P.flatMap(p=>p.it),SCORED=ALL.filter(d=>d.s!=null);
-const OVER=avg(SCORED.map(d=>pc(d.s))),AT90=ALL.filter(d=>d.s>=90).length,BUILD=ALL.filter(d=>d.g=="build").length;
+const OVER=avg(SCORED.map(d=>pc(d.s,d.pm))),AT90=ALL.filter(d=>d.s>=d.pm).length,BUILD=ALL.filter(d=>d.g=="build").length;
 const NEED=P.filter(p=>p.need);
 const NEWS=P.flatMap(p=>p.rep.map(r=>({d:r[0],t:r[1],p}))).sort((a,b)=>b.d.localeCompare(a.d));
 const day=d=>{const x=new Date(d+"T00:00:00");return x.getDate()+" "+["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][x.getMonth()]};
@@ -273,14 +275,14 @@ const tabs=v=>`<div class="tabs">${[["home","Home"],["projects","Projects"],["al
 const topbar=(back,extra)=>`<div class="wip">WORK IN PROGRESS · ${LIVEAT?"live feed":"snapshot from 9 Dec"}</div><div class="top">${back?`<button class="back" data-go="${back}">‹ Back</button><b></b>${extra||""}`:`<button class="logo" data-go="home" aria-label="Home"></button><b>Progress</b><span class="chip"><i class="dot"></i>${LIVEAT?"Live · "+LIVEAT.toLocaleTimeString([],{hour:"numeric",minute:"2-digit"}):"Snapshot 9 Dec"}</span>`}</div>`;
 const WALL=["mega-electrics","racing-app","hillview-refuge","quiet-flights","hull-studio","share-crypto-trades","vibearcade","bargain-finder","survive-offline","wavessa","app-finder","backbone-live"];
 const wall=()=>`<div class="wall"><div class="gr">${WALL.concat(WALL.slice(0,4)).map(w=>`<img src="img/${w}.jpg" alt="">`).join("")}</div></div>`;
-function gauge(v){const L=Math.PI*104,a=Math.PI*(1-(v??0)/100);let t="";
+function gauge(v,m=90){const L=Math.PI*104,a=Math.PI*(1-(v??0)/100);let t="";
  for(let i=0;i<=20;i++){const A=Math.PI*(1-i/20),r1=i%5?84:80;t+=`<line x1="${130+r1*Math.cos(A)}" y1="${130-r1*Math.sin(A)}" x2="${130+90*Math.cos(A)}" y2="${130-90*Math.sin(A)}" stroke="var(--ink)" stroke-opacity="${i%5?.22:.55}" stroke-width="${i%5?1:2}"/>`}
  return `<div class="gauge"><svg viewBox="0 0 260 140" role="img" aria-label="${v==null?"No score yet":v+" percent of the way to the goal"}"><defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="var(--bad)"/><stop offset=".5" stop-color="var(--mid)"/><stop offset=".8" stop-color="var(--acc)"/><stop offset="1" stop-color="var(--acc2)"/></linearGradient></defs>
  <path d="M26 130A104 104 0 0 1 234 130" fill="none" stroke="var(--ink)" stroke-opacity=".1" stroke-width="16" stroke-linecap="round"/>${t}
  <path class="val" d="M26 130A104 104 0 0 1 234 130" fill="none" stroke="url(#gg)" stroke-width="16" stroke-linecap="round" stroke-dasharray="${L}" stroke-dashoffset="${L}" data-o="${L*(1-(v??0)/100)}"/>
  ${v==null?"":`<circle cx="${130+104*Math.cos(a)}" cy="${130-104*Math.sin(a)}" r="6" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>`}</svg>
- <div class="mid">${v==null?`<b class="gt">–</b>`:`<b class="gt" data-count="${v}">${v}<sup>%</sup></b>`}<span class="lbl">to goal</span></div><div class="ends"><span>START</span><span>GOAL · 90/100</span></div></div>`}
-const ageTag=p=>{const u=String(p.upd||"").slice(0,10);if(!u)return"";const d=Math.max(0,Math.round((Date.parse(new Date().toISOString().slice(0,10))-Date.parse(u))/864e5));const w=(String(p.sub||"").match(/·\s*(?:worked on by\s*)?(.+)$/)||[])[1]||"";return `<div class="age ${d>3?"old":""}">${d==0?"Updated today":d==1?"Updated yesterday":"Updated "+d+" days ago"}${w?" · "+esc(w):""}</div>`};
+ <div class="mid">${v==null?`<b class="gt">–</b>`:`<b class="gt" data-count="${v}">${v}<sup>%</sup></b>`}<span class="lbl">to goal</span></div><div class="ends"><span>START</span><span>GOAL · ${m}/100</span></div></div>`}
+const ageTag=p=>{const u=String(p.upd||"").slice(0,10);if(!u)return"";const d=Math.max(0,Math.round((Date.parse(TODAY)-Date.parse(u))/864e5));const w=(String(p.sub||"").match(/·\s*(?:worked on by\s*)?(.+)$/)||[])[1]||"";return `<div class="age ${d>3?"old":""}">${d==0?"Updated today":d==1?"Updated yesterday":"Updated "+d+" days ago"}${w?" · "+esc(w):""}</div>`};
 const poster=p=>{const k=kc(p),n=p.pct==null?0:Math.round(p.pct/100*24);return `<button class="po ${k}" data-go="p-${p.id}">${p.i?`<div class="pic"><img src="img/${p.i}.jpg" alt=""></div>`:`<div class="mono">${p.n[0]}</div>`}<span class="st ${p.g}">${PINS.includes(p.id)?"★ Pinned · ":""}${SG[p.g]}${p.need?" · needs you":""}</span><h4>${esc(p.n)}</h4><div class="big">${p.pct==null?"–":p.pct+"%"}<small>${p.pct==null?"NO SCORE YET":p.pct>=100?"GOAL REACHED":"TO GOAL"}</small></div><div class="segs">${Array.from({length:24},(_,i)=>`<i class="${i<n?"on":""}"></i>`).join("")}</div>${ageTag(p)}<div class="nn"><span class="${p.now?"on":"off"}"><i></i><b>Now</b>${esc(p.now||"Nothing running")}</span><span><b>Next</b>${esc(p.nxt||p.next||"Not set")}</span></div><div class="ft">${p.pct!=null&&p.pct>=100?esc(p.eta):"Time to goal: "+esc(p.eta)}</div></button>`};
 const race=()=>`<div class="chart race"><div class="gh"><span>START</span><span>GOAL ▸</span></div>${P.filter(p=>p.pct!=null).sort((a,b)=>b.pct-a.pct).map(p=>`<button class="rr ${kc(p)}" data-go="p-${p.id}">${p.i?`<img src="img/${p.i}.jpg" alt="">`:`<span class="av">${p.n[0]}</span>`}<span><span class="nm">${esc(p.n)}</span><span class="tr"><i data-w="${p.pct}"></i></span></span><b>${p.pct}%</b></button>`).join("")}</div>`;
 function stage(){const col={live:"var(--ok)",build:"var(--acc)",paused:"var(--mid)",idea:"var(--none)"},n=g=>ALL.filter(d=>d.g==g).length;
@@ -291,22 +293,22 @@ function spread(){const W=340,x=s=>14+s*3.12,seen={};let dots="";
  return `<svg viewBox="0 0 ${W} 132" role="img" aria-label="Dot chart of every score from 0 to 100, with the pass mark at 90"><rect x="${x(90)}" y="6" width="${x(100)-x(90)}" height="98" fill="var(--ok)" opacity=".1" rx="4"/><line x1="${x(90)}" x2="${x(90)}" y1="6" y2="104" stroke="var(--ok)" stroke-dasharray="4 4" stroke-width="1.5"/><text x="${x(90)-5}" y="16" text-anchor="end" style="fill:var(--ok)">PASS 90</text>
  <line x1="${x(0)}" x2="${x(100)}" y1="104" y2="104" stroke="var(--ink)" stroke-opacity=".3"/>${[0,25,50,75,100].map(v=>`<line x1="${x(v)}" x2="${x(v)}" y1="104" y2="109" stroke="var(--ink)" stroke-opacity=".4"/><text class="s" x="${x(v)}" y="124" text-anchor="middle">${v}</text>`).join("")}${dots}</svg>
  <span class="st">${ALL.length-SCORED.length} more have no score yet</span>`}
-function hist(p){if(!p.h||p.h.length<2)return"";const W=340,H=176,x0=30,x1=310,t=p.h.map(h=>+new Date(h[0])),tm=Math.min(...t),tM=Math.max(...t),X=i=>x0+(x1-x0)*(t[i]-tm)/(tM-tm||1),Y=s=>24+(100-s)*1.3;
+function hist(p){if(!p.h||p.h.length<2)return"";const W=340,H=176,x0=46,x1=310,n=p.h.length,every=Math.ceil(n/7),X=i=>x0+(x1-x0)*i/(n-1),Y=s=>24+(100-s)*1.3;
  const pts=p.h.map((h,i)=>[X(i),Y(h[1])]),d=pts.map((q,i)=>(i?"L":"M")+q[0].toFixed(1)+" "+q[1].toFixed(1)).join("");
- return `<section><div class="sec"><h3>Scores over time</h3><span>Lower checker counts</span></div><div class="pad"><div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Line chart of checker scores over time against the 90 pass mark"><defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--acc)" stop-opacity=".45"/><stop offset="1" stop-color="var(--acc)" stop-opacity="0"/></linearGradient><linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="var(--acc)"/><stop offset="1" stop-color="var(--acc2)"/></linearGradient></defs>
+ return `<section><div class="sec"><h3>Scores over time</h3><span>Lower checker counts</span></div><div class="pad"><div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Line chart of checker scores over time against the ${p.pm} pass mark"><defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--acc)" stop-opacity=".45"/><stop offset="1" stop-color="var(--acc)" stop-opacity="0"/></linearGradient><linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="var(--acc)"/><stop offset="1" stop-color="var(--acc2)"/></linearGradient></defs>
  ${[20,40,60,80].map(v=>`<line x1="6" x2="${W-6}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--ink)" stroke-opacity=".08"/><text class="s" x="6" y="${Y(v)-3}">${v}</text>`).join("")}
- <line x1="6" x2="${W-6}" y1="${Y(90)}" y2="${Y(90)}" stroke="var(--ok)" stroke-dasharray="5 5" stroke-width="1.5"/><text x="${W-6}" y="${Y(90)-6}" text-anchor="end" style="fill:var(--ok)">PASS 90</text>
+ <line x1="6" x2="${W-6}" y1="${Y(p.pm)}" y2="${Y(p.pm)}" stroke="var(--ok)" stroke-dasharray="5 5" stroke-width="1.5"/><text x="${W-6}" y="${Y(p.pm)-6}" text-anchor="end" style="fill:var(--ok)">PASS ${p.pm}</text>
  <path d="${d}L${pts.at(-1)[0]} ${H-22}L${pts[0][0]} ${H-22}Z" fill="url(#hg)"/><path class="ln" d="${d}" fill="none" stroke="url(#hl)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
- ${pts.map((q,i)=>`<circle cx="${q[0]}" cy="${q[1]}" r="6" fill="var(--bg)" stroke="var(--acc)" stroke-width="3"/><text x="${q[0]}" y="${q[1]+(p.h[i][1]>=80?22:-12)}" text-anchor="middle" style="font-size:13px">${p.h[i][1]}</text><text class="s" x="${q[0]}" y="${H-6}" text-anchor="${i==0?"start":i==pts.length-1?"end":"middle"}">${day(p.h[i][0])} · ${p.h[i][2]}</text>`).join("")}</svg></div></div></section>`}
-const row=(d,i)=>`<button class="row ${c(d.s)}" data-go="p-${d.p.id}"><span class="rk">${i+1}</span>${d.i?`<img class="th" src="img/${d.i}.jpg" alt="">`:`<div class="th">${d.n[0]}</div>`}<div class="mid"><h4>${esc(d.n)}</h4><span class="st ${d.g}">${SG[d.g]}</span><span class="tr"><i data-w="${d.s==null?0:pc(d.s)}"></i></span></div><div class="scr">${scr(d)}<small>${d.s==null?"NO SCORE":d.s>=90?"PASSED":(90-d.s)+" TO GO"}</small></div></button>`;
+ ${pts.map((q,i)=>{const lab=i==n-1||(i%every==0&&n-1-i>=every);return`<circle cx="${q[0]}" cy="${q[1]}" r="${n>12?3.5:6}" fill="var(--bg)" stroke="var(--acc)" stroke-width="${n>12?2:3}"/>${lab?`<text x="${q[0]}" y="${q[1]+(p.h[i][1]>=72?22:-12)}" text-anchor="middle" style="font-size:13px">${p.h[i][1]}</text>`:""}`}).join("")}<text class="s" x="${x0-30}" y="${H-6}">${day(p.h[0][0])}</text><text class="s" x="${x1+14}" y="${H-6}" text-anchor="end">${day(p.h[n-1][0])}</text></svg></div></div></section>`}
+const row=(d,i)=>`<button class="row ${c(d.s)}" data-go="p-${d.p.id}"><span class="rk">${i+1}</span>${d.i?`<img class="th" src="img/${d.i}.jpg" alt="">`:`<div class="th">${d.n[0]}</div>`}<div class="mid"><h4>${esc(d.n)}</h4><span class="st ${d.g}">${SG[d.g]}</span><span class="tr"><i data-w="${d.s==null?0:pc(d.s,d.pm)}"></i></span></div><div class="scr">${scr(d)}<small>${d.s==null?"NO SCORE":d.s>=d.pm?"PASSED":(d.pm-d.s)+" TO GO"}</small></div></button>`;
 const idea=x=>`<div class="idea"><div class="r1"><small>${day(x.d)} · ${esc(x.for)}</small><span class="tag ${x.s=="Done"?"g":x.s=="Sent"?"m":"b"}">${x.s=="Sent"?"Sent to builds":x.s}</span></div>${esc(x.t)}<br><small>From: ${esc(x.src)}</small></div>`;
-const summary=()=>`My progress, ${day(TODAY)}\n${OVER}% of the way to the goal overall.\n${AT90} of ${ALL.length} have passed 90. ${close.n} is closest at ${close.s}.\n\nNeeds me:\n${NEED.map(p=>"- "+p.need+" ("+p.n+")").join("\n")}\n\nBuilding now: ${QUEUE[0].t}\nNext: ${QUEUE[1].t}\n\nBy project:\n${P.filter(p=>p.pct!=null).sort((a,b)=>b.pct-a.pct).map(p=>"- "+p.n+": "+p.pct+"%").join("\n")}`;
+const summary=()=>`My progress, ${day(TODAY)}\n${OVER}% of the way to the goal overall.\n${AT90} of ${ALL.length} have passed. ${close.n} is closest at ${close.s}.\n\nNeeds me:\n${NEED.map(p=>"- "+p.need+" ("+p.n+")").join("\n")}\n\nBuilding now: ${QUEUE[0].t}\nNext: ${QUEUE[1].t}\n\nBy project:\n${P.filter(p=>p.pct!=null).sort((a,b)=>b.pct-a.pct).map(p=>"- "+p.n+": "+p.pct+"%").join("\n")}`;
 /* ---------- views ---------- */
 let filt="all",sort="score",find="";
 function home(){
  const pinned=P.filter(p=>PINS.includes(p.id)),up=pinned.concat(P.filter(p=>!PINS.includes(p.id))).slice(0,Math.max(4,pinned.length));
- const verdict=`<b>${AT90} of ${ALL.length}</b> have passed 90. ${esc(close.n)} is ${90-close.s} points away. ${BUILD} are being built right now.`;
- const quick=`<div class="quick"><button class="hot" data-sc="need"><span class="lbl">Needs you</span><b>${NEED.length}</b></button><button data-sc="news"><span class="lbl">New moves</span><b>${NEWS.filter(n=>n.d>="2026-12-08").length}</b></button><button data-sc="pj"><span class="lbl">Being built</span><b>${BUILD}</b></button></div>`;
+ const verdict=`<b>${AT90} of ${ALL.length}</b> have passed. ${esc(close.n)} is ${close.pm-close.s} points away. ${BUILD} are being built right now.`;
+ const quick=`<div class="quick"><button class="hot" data-sc="need"><span class="lbl">Needs you</span><b>${NEED.length}</b></button><button data-sc="news"><span class="lbl">New moves</span><b>${NEWS.filter(n=>n.d>=new Date(Date.parse(TODAY)-864e5).toISOString().slice(0,10)).length}</b></button><button data-sc="pj"><span class="lbl">Being built</span><b>${BUILD}</b></button></div>`;
  const eye=`<div class="eye">All your work · ${new Date().toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short"})}</div>`,C=2*Math.PI*84;
  const tops={
   gauge:`<div class="in"><div>${eye}<h1><em>${OVER}%</em> there.<span>${NEED.length} things need you.</span></h1>${quick}</div><div class="gl">${gauge(OVER)}<p>${verdict}</p></div></div>`,
@@ -317,8 +319,8 @@ function home(){
  <div class="cols">
  <section><div class="sec" id="need"><h3>Needs you</h3><span>${NEED.length} things · tap to open</span></div>
  <div class="pad">${NEED.map(p=>`<button class="act" data-go="p-${p.id}"><span><b>${esc(p.need)}</b><small>${esc(p.n)}</small></span><i>›</i></button>`).join("")}</div></section>
- <section><div class="sec"><h3>The queue</h3><span>Your order</span></div>
- <div class="pad"><div class="queue">${QUEUE.map((q,i)=>{const p=P.find(x=>x.id==q.id);return `<button class="qs ${i==0?"now":""}" ${p?`data-go="p-${p.id}"`:""}><span class="n">${i+1}</span><span><span class="lbl">${q.w}</span><b>${esc(q.t)}</b>${i==0&&p?`<p>${esc(p.next)} Time to goal: ${esc(p.eta)}.</p>`:""}</span></button>`}).join("")}</div></div></section>
+ <section><div class="sec"><h3>The queue</h3><span>Running now, then next</span></div>
+ <div class="pad"><div class="queue">${QUEUE.map((q,i)=>{const p=P.find(x=>x.id==q.id);return `<button class="qs ${i==0?"now":""}" ${p?`data-go="p-${p.id}"`:""}><span class="n">${i+1}</span><span><span class="lbl">${q.w}</span><b>${esc(q.t)}</b>${i==0&&p?`<p>${esc(p.next)} Time to goal: ${esc(String(p.eta||"").replace(/\.+$/,""))}.</p>`:""}</span></button>`}).join("")}</div></div></section>
  <section class="full"><div class="sec" id="news"><h3>Latest moves</h3><span>Swipe · newest first</span></div>
  <div class="strip">${NEWS.slice(0,9).map(n=>`<button class="nw" data-go="p-${n.p.id}"><small>${day(n.d).toUpperCase()}</small><b>${esc(n.p.n)}</b><span>${esc(n.t)}</span></button>`).join("")}</div></section>
  <section><div class="sec" id="pj"><h3>Race to 90</h3><span>Tap a row</span></div><div class="pad">${race()}</div></section>
@@ -328,7 +330,7 @@ function home(){
  <section class="full"><div class="sec"><h3>Fresh ideas</h3><button data-go="ideas">All ${IDEAS.length} ›</button></div>
  <div class="pad">${IDEAS.filter(x=>x.s=="New").slice(0,2).map(idea).join("")}<button class="go alt" data-copy>Copy today's summary</button></div></section>
  </div>
- <p class="note">The score is the latest checker score out of 100, quoted word for word on each project page. A ~ means my estimate. "% to goal" measures the score against the 90 pass mark. Times to goal are my guesses.</p>`+tabs("home");
+ <p class="note">The score is the latest checker score out of 100, quoted word for word on each project page. A ~ means my estimate. "% to goal" measures the score against the 90 pass mark. Times to goal are my guesses. Scores only count faults. They do not say how good something looks.</p>`+tabs("home");
 }
 function projects(){
  const L=P.filter(p=>PINS.includes(p.id)).concat(P.filter(p=>!PINS.includes(p.id)));
@@ -357,13 +359,13 @@ function ideas(){
 function project(p){
  const on=PINS.includes(p.id);
  return topbar("projects",`<button class="pin ${on?"on":""}" data-pin="${p.id}">${on?"★ Pinned":"☆ Pin"}</button>`)+`<div class="hero hp">${p.i?`<div class="wall"><img class="one" src="img/${p.i}.jpg" alt=""></div>`:`<div class="wall"></div>`}<div class="in"><div><div class="eye">${SG[p.g]}</div><h1>${esc(p.n)}<span style="font-size:.42em;line-height:1.3;margin-top:8px;font-weight:600">${esc(p.sub)}</span></h1></div>
- <div class="gl">${gauge(p.pct)}<div class="kv"><div><span class="lbl">Goal</span><b>${esc(p.goal)}</b></div><div><span class="lbl">Time to goal · my guess</span><b>${esc(p.eta)}</b></div></div></div></div></div>
+ <div class="gl">${gauge(p.pct,p.pm)}<div class="kv"><div><span class="lbl">Goal</span><b>${esc(p.goal)}</b></div><div><span class="lbl">Time to goal · my guess</span><b>${esc(p.eta)}</b></div></div></div></div></div>
  <div class="cols">
  ${p.need?`<section><div class="sec" style="margin-top:10px"><h3>Needs you</h3></div><div class="pad"><div class="act"><span><b>${esc(p.need)}</b></span><i>!</i></div></div></section>`:""}
  <section><div class="sec" style="margin-top:10px"><h3>Working on now</h3></div><div class="pad"><div class="step nowstep ${p.now?"on":"off"}">${esc(p.now||"Nothing running right now.")}</div></div></section>
  <section><div class="sec" style="margin-top:10px"><h3>Next up</h3></div><div class="pad"><div class="step">${esc(p.nxt||p.next||"Not set yet.")}</div></div></section>
  <section><div class="sec"><h3>What is in it</h3><span>${p.it.length} ${p.it.length>1?"things":"thing"}</span></div>
- <div class="pad"><div class="box">${p.it.map(d=>`<div class="it ${c(d.s)}"><div class="r1"><h4>${esc(d.n)}</h4><span class="sc">${scr(d)}<small>/100</small></span></div><span class="st ${d.g}">${SG[d.g]} · ${d.s==null?"no score":d.s>=90?"passed":(90-d.s)+" points to go"} · ${d.k=="chk"?"checker score":d.k=="est"?"my estimate":"not checked"}</span><span class="tr"><i data-w="${d.s==null?0:pc(d.s)}"></i></span><div class="q"><span class="lbl">Score, word for word</span>${esc(d.q)}</div><p>${esc(d.st)}</p>${d.u?`<a class="go" href="https://${d.u}/">Open the live site</a><div class="url">${d.u}</div>`:""}</div>`).join("")}</div></div></section>
+ <div class="pad"><div class="box">${p.it.map(d=>`<div class="it ${c(d.s)}"><div class="r1"><h4>${esc(d.n)}</h4><span class="sc">${scr(d)}<small>/100</small></span></div><span class="st ${d.g}">${SG[d.g]} · ${d.s==null?"no score":d.s>=d.pm?"passed":(d.pm-d.s)+" points to go"} · ${d.k=="chk"?"checker score":d.k=="est"?"my estimate":"not checked"}</span><span class="tr"><i data-w="${d.s==null?0:pc(d.s,d.pm)}"></i></span><div class="q"><span class="lbl">Score, word for word</span>${esc(d.q)}</div><p>${esc(d.st)}</p>${d.u?`<a class="go" href="https://${d.u}/">Open the live site</a><div class="url">${d.u}</div>`:""}</div>`).join("")}</div></div></section>
  ${hist(p)}
  <section><div class="sec"><h3>Progress report</h3><span>Newest first</span></div>
  ${p.rep.length?`<div class="tl">${p.rep.map(r=>`<div><small>${day(r[0]).toUpperCase()}</small>${esc(r[1])}</div>`).join("")}</div>`:`<p class="note" style="margin-top:0">No updates logged yet. This fills in when that project sends its first update.</p>`}</section>
@@ -371,7 +373,9 @@ function project(p){
  <div class="pad">${p.ideas.length?p.ideas.map(t=>`<div class="idea">${esc(t)}</div>`).join(""):`<p class="note" style="margin:0 2px">None yet.</p>`}</div></section></div>`+tabs("projects");
 }
 /* ---------- sheets ---------- */
-const show=h=>{document.getElementById("sheet").innerHTML=h;document.getElementById("shade").classList.add("on")};
+const show=h=>{document.getElementById("sheet").innerHTML=h;document.getElementById("shade").classList.add("on");if(!/; wv\)/.test(navigator.userAgent)&&!(history.state&&history.state.sheet))history.pushState({sheet:1},"")};
+const shut=()=>{document.getElementById("shade").classList.remove("on");if(history.state&&history.state.sheet)history.back()};
+addEventListener("popstate",()=>document.getElementById("shade").classList.remove("on"));
 function opt(){
  const b=(k,v,l,sw)=>`<button data-set="${k}:${v}" class="${S[k]==v?"on":""}">${sw?`<i style="background:${sw}"></i>`:""}${l}</button>`;
  const cs=(k,L)=>`<div class="cs">${L.map(x=>`<button data-set="${k}:${x[1]}" class="${S[k]==x[1]?"on":""}" style="background:${x[1]}" title="${x[0]}" aria-label="${x[0]}"></button>`).join("")}</div>`;
@@ -408,7 +412,7 @@ document.addEventListener("click",e=>{
  else if(q("[data-savelook]")){if(LOOKS.length<6){LOOKS.push({...S});save("pa-looks-v5",LOOKS)}opt()}
  else if(t=q("[data-look]")){S={...DEF,...LOOKS[+t.dataset.look]};theme();draw();opt()}
  else if(t=q("[data-unlook]")){LOOKS.splice(+t.dataset.unlook,1);save("pa-looks-v5",LOOKS);opt()}
- else if(q("[data-x]")||e.target.id=="shade")document.getElementById("shade").classList.remove("on");
+ else if(q("[data-x]")||e.target.id=="shade")shut();
  else if(q("[data-opt]"))opt();
  else if(t=q("[data-pin]")){const id=t.dataset.pin;PINS=PINS.includes(id)?PINS.filter(x=>x!=id):PINS.concat(id);save("pa-pins",PINS);draw()}
  else if(q("[data-copy]")){const txt=summary(),fb=()=>show(`<button class="x" data-x>Close</button><h2>Today's summary</h2><p>Press and hold the text to copy it.</p><pre>${esc(txt)}</pre>`);
@@ -424,14 +428,17 @@ async function getJSON(base,f){const r=await fetch(base+f+"?t="+Date.now(),{cach
 async function live(){
  for(const base of FEEDS){try{
   const list=await getJSON(base,"list.json"),files=await Promise.all(list.projects.map(id=>getJSON(base,"projects/"+id+".json").catch(()=>null)));
-  const NP=files.filter(Boolean).map(o=>({id:o.id,n:o.name,sub:o.about,g:["live","build","paused","idea"].includes(o.stage)?o.stage:o.stage=="active"?"build":"idea",goal:o.goal,eta:o.time_to_goal,next:o.next_step,now:o.working_now||"",nxt:o.next_up||o.next_step||"",need:o.needs_zac||"",i:o.picture||"",u:o.live_link||"",
-   it:(Array.isArray(o.items)?o.items:[]).map(d=>({n:d.name,t:d.type,s:d.score,k:d.score_kind,g:d.stage,q:d.score_words,st:d.state,u:d.live_link||"",i:o.picture||""})),
-   h:(Array.isArray(o.score_history)?o.score_history:[]).map(h=>[h.date,h.score,h.what]),rep:(Array.isArray(o.report)?o.report:o.report?[{date:o.updated,text:String(o.report)}]:[]).map(r=>typeof r=="string"?[o.updated,r]:[r.date,r.text]),ideas:o.ideas||[],upd:o.updated}));
+  const NP=files.filter(Boolean).map(o=>({id:o.id,n:o.name||o.id,pm:pmOf(o),sub:o.about,g:["live","build","paused","idea"].includes(o.stage)?o.stage:o.stage=="active"?"build":"idea",goal:o.goal,eta:o.time_to_goal,next:o.next_step,now:o.working_now||"",nxt:o.next_up||o.next_step||"",need:o.needs_zac||"",i:o.picture||"",u:host(o.live_link),
+   it:(Array.isArray(o.items)?o.items:[]).map(d=>({n:d.name,t:d.type,s:num(d.score),k:d.score_kind,g:d.stage,q:d.score_words,st:d.state,u:host(d.live_link),i:o.picture||""})),
+   h:(Array.isArray(o.score_history)?o.score_history:[]).map(h=>{const v=[h.score,h.strict,h.overseer,h.first_look].flatMap(x=>x&&typeof x=="object"?Object.values(x):[x]).map(num).filter(x=>x!=null);return[h.date,num(h.score)??(v.length?Math.min(...v):null),h.what||(h.round?"Round "+h.round:"")]}).filter(h=>h[1]!=null).map((h,i,a)=>a.length>1&&String(a[0][0])>String(a[a.length-1][0])?a[a.length-1-i]:h).sort((x,y)=>String(x[0]).localeCompare(String(y[0]))),rep:(Array.isArray(o.report)?o.report:o.report?[{date:o.updated,text:String(o.report)}]:[]).map(r=>typeof r=="string"?[o.updated,r]:[r.date,r.text]),ideas:o.ideas||[],upd:o.updated}));
   if(!NP.length)throw 0;
   const ideas=await getJSON(base,"ideas.json").catch(()=>null),queue0=await getJSON(base,"queue.json").catch(()=>null);
   const run=files.filter(o=>o&&o.working_now),nx=files.filter(o=>o&&!o.working_now&&o.next_up&&(o.stage=="build"||o.stage=="live")).sort((x,y)=>String(y.updated).localeCompare(String(x.updated)));
   const queue=run.length||nx.length?[...run.map(o=>({project:o.id,when:"Now",text:o.name+": "+o.working_now})),...nx.map(o=>({project:o.id,when:"Next",text:o.name+": "+o.next_up}))].slice(0,6):queue0;
+  let was=null;try{const L=JSON.parse(sessionStorage.getItem("pa-live")||"null");was=L&&JSON.stringify([L.NP,L.ideas,L.queue])}catch(e){}
+  const same=was===JSON.stringify([NP,ideas,queue]);
   sessionStorage.setItem("pa-live",JSON.stringify({NP,ideas,queue,at:new Date().toISOString()}));
+  if(same&&LIVEAT){sessionStorage.setItem("pa-live-used","1")}
   if(!sessionStorage.getItem("pa-live-used")){sessionStorage.setItem("pa-live-used","1");location.reload()}
   return}catch(e){}}
 }

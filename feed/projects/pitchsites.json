@@ -1,169 +1,112 @@
 {
-  "id": "pitchsites",
-  "name": "Granite Belt pitch sites",
-  "about": "Sample websites for Granite Belt businesses, to show what a better site could look like · worked on by the Dell's Claude",
-  "stage": "build",
-  "type": "site",
-  "updated": "2026-12-22",
-  "goal": "Every sample site passes both checks at 85 or more",
-  "time_to_goal": "Most sites now pass 85. Next: owners' own photos and a working enquiry form when a client signs up",
-  "next_step": "Show the 17 finished sample sites to the owners, then build the remaining local sites",
-  "working_now": "Building Android files for the sample apps",
-  "who": "The Dell's Claude and Cloud Claude",
-  "beat": "",
-  "next_up": "About 25 local business sites, then sites for the bigger Granite Belt businesses",
-  "needs_zac": "",
-  "picture": "",
-  "live_link": "",
-  "items": [
-    {
-      "name": "Food and wine sites (5)",
-      "type": "site",
-      "score": 87,
-      "score_kind": "chk",
-      "stage": "build",
-      "score_words": "Lowest of 3 checks 87; others 88, 88, 90, 90 (passed 85)",
-      "state": "Passed the new checks. Ready to show owners. Not live",
-      "live_link": ""
-    },
-    {
-      "name": "Stay and tourism sites (6)",
-      "type": "site",
-      "score": 84,
-      "score_kind": "chk",
-      "stage": "build",
-      "score_words": "Lowest of 3 checks 84; others 86, 88, 88, 88, 90 (5 of 6 passed 85)",
-      "state": "One site just under 85. Ready to show owners. Not live",
-      "live_link": ""
-    },
-    {
-      "name": "Trade and shop sites (6)",
-      "type": "site",
-      "score": 88,
-      "score_kind": "chk",
-      "stage": "build",
-      "score_words": "Lowest of 3 checks 88; others 88, 88, 92, 92, 92 (all passed 85)",
-      "state": "Passed the new checks. Ready to show owners. Not live",
-      "live_link": ""
-    },
-    {
-      "name": "Big-money winery sites (4)",
-      "type": "site",
-      "score": 88,
-      "score_kind": "chk",
-      "stage": "build",
-      "score_words": "Lowest of 3 checks 88; others 92, 92, 96 (all passed 85)",
-      "state": "Built, not live",
-      "live_link": ""
-    },
-    {
-      "name": "Pitch apps (17)",
-      "type": "app",
-      "score": 91,
-      "score_kind": "chk",
-      "stage": "build",
-      "score_words": "First app check, lowest 91; range 91 to 96 (passed)",
-      "state": "Android files being built now, not live",
-      "live_link": ""
-    },
-    {
-      "name": "Local business sites (about 8)",
-      "type": "site",
-      "score": null,
-      "score_kind": "none",
-      "stage": "build",
-      "score_words": "No score yet",
-      "state": "Being built now",
-      "live_link": ""
-    }
-  ],
-  "score_history": [
-    {
-      "date": "2026-12-22",
-      "score": 88,
-      "what": "big-money winery sites, lowest 88 (passed)"
-    },
-    {
-      "date": "2026-12-22",
-      "score": 84,
-      "what": "new fairer check: 16 of 17 sample sites passed 85, lowest 84"
-    },
-    {
-      "date": "2026-12-22",
-      "score": 77,
-      "what": "food and wine rebuilds, best 77 (not passed); parked"
-    },
-    {
-      "date": "2026-12-22",
-      "score": 58,
-      "what": "food and wine sites on the stricter check, best 58 (not passed); rebuilding"
-    },
-    {
-      "date": "2026-12-22",
-      "score": 82,
-      "what": "trade and shop sites final round, best 82 (not passed)"
-    },
-    {
-      "date": "2026-12-22",
-      "score": 84,
-      "what": "trade and shop sites round 3, best 84 (not passed)"
-    },
-    {
-      "date": "2026-12-22",
-      "score": 80,
-      "what": "stays and tourism final round, best 80 (not passed)"
-    },
-    {
-      "date": "2026-12-22",
-      "score": 80,
-      "what": "trade and shop sites after 2 fix rounds, best 80 (not passed)"
-    },
-    {
-      "date": "2026-12-22",
-      "score": 80,
-      "what": "stay and tourism sites after round 3, best 80 (not passed)"
-    },
-    {
-      "date": "2026-12-21",
-      "score": 78,
-      "what": "food and wine sites round 1, best 78 (not passed)"
-    }
-  ],
-  "report": [
-    {
-      "date": "2026-12-22",
-      "text": "Four bigger winery sites all passed (88 to 96). 17 sample apps passed the first app check (91 to 96); their Android files are being built."
-    },
-    {
-      "date": "2026-12-22",
-      "text": "We changed how sites are checked so it marks real problems, not stock photos that owners will replace. 16 of 17 sample sites now pass 85. One is at 84."
-    },
-    {
-      "date": "2026-12-22",
-      "text": "Food and wine sites were rebuilt: best 77, then 74, 64, 63 and 58. None reached 85, so all five are parked to come back to later."
-    },
-    {
-      "date": "2026-12-22",
-      "text": "Food and wine sites were re-checked with a tougher first look and dropped to 55 to 58. Each is being rebuilt with its own design."
-    },
-    {
-      "date": "2026-12-22",
-      "text": "Trade and shop sites finished their last round: best 82, none at 85. Paused until the owners' own photos arrive."
-    },
-    {
-      "date": "2026-12-22",
-      "text": "Trade and shop sites moved up: best 84, three more at 80 to 83. The top three get one more photo pass to reach 85."
-    },
-    {
-      "date": "2026-12-22",
-      "text": "Stays and tourism sites finished their last check round: best 80, none at 85. These six are paused until the owners' own photos arrive."
-    },
-    {
-      "date": "2026-12-22",
-      "text": "About 20 sample sites built across food and wine, stays and tourism, and trades and shops. Best is 80, none at 85 yet. Main holdup is good photos of rooms, food and shopfronts; the sites use free photos marked as stand-ins."
-    }
-  ],
-  "ideas": [
-    "A list of 300 more local businesses to pitch is growing"
-  ]
+ "id": "pitchsites",
+ "name": "Granite Belt pitch sites",
+ "about": "Sample websites for Granite Belt businesses, to show what a better site could look like",
+ "stage": "build",
+ "type": "site",
+ "updated": "2026-12-23",
+ "goal": "Every sample site passes both checks at 85 or more",
+ "time_to_goal": "Being re-checked now. Old scores are withdrawn. New scores to come",
+ "next_step": "Score every sample site again with the stricter check, then fix any that miss",
+ "working_now": "Re-checking 58 sample sites and their apps. Facts put right on 40 of them",
+ "who": "Claude on zac's PC and in the cloud",
+ "beat": "",
+ "next_up": "Click-test every button and form, then update the pitch kit",
+ "needs_zac": "",
+ "picture": "",
+ "live_link": "",
+ "items": [
+  {
+   "name": "Food and wine sites",
+   "type": "site",
+   "score": null,
+   "score_kind": "none",
+   "stage": "build",
+   "score_words": "Old score withdrawn. Being re-checked",
+   "state": "Being re-checked. Not live. Not ready to show owners yet",
+   "live_link": ""
+  },
+  {
+   "name": "Stay and tourism sites",
+   "type": "site",
+   "score": null,
+   "score_kind": "none",
+   "stage": "build",
+   "score_words": "Old score withdrawn. Being re-checked",
+   "state": "Being re-checked. Not live. Not ready to show owners yet",
+   "live_link": ""
+  },
+  {
+   "name": "Trade, shop and service sites",
+   "type": "site",
+   "score": null,
+   "score_kind": "none",
+   "stage": "build",
+   "score_words": "Old score withdrawn. Being re-checked",
+   "state": "Being re-checked. Not live. Not ready to show owners yet",
+   "live_link": ""
+  },
+  {
+   "name": "Bigger winery sites",
+   "type": "site",
+   "score": null,
+   "score_kind": "none",
+   "stage": "build",
+   "score_words": "Old score withdrawn. Being re-checked",
+   "state": "Being re-checked. Not live. Not ready to show owners yet",
+   "live_link": ""
+  },
+  {
+   "name": "Sample apps",
+   "type": "app",
+   "score": null,
+   "score_kind": "none",
+   "stage": "build",
+   "score_words": "Old score withdrawn. Being re-checked",
+   "state": "Being re-checked. Not live. Not ready to show owners yet",
+   "live_link": ""
+  }
+ ],
+ "score_history": [],
+ "report": [
+  {
+   "date": "2026-12-23",
+   "text": "Old scores withdrawn. A stricter check found claims we could not back up. Facts were put right on 40 of 58 sample sites. New scores are still to come."
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Earlier result, since withdrawn: Four bigger winery sites all passed (88 to 96). 17 sample apps passed the first app check (91 to 96); their Android files are being built."
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Earlier result, since withdrawn: We changed how sites are checked so it marks real problems, not stock photos that owners will replace. 16 of 17 sample sites now pass 85. One is at 84."
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Earlier result, since withdrawn: Food and wine sites were rebuilt: best 77, then 74, 64, 63 and 58. None reached 85, so all five are parked to come back to later."
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Earlier result, since withdrawn: Food and wine sites were re-checked with a tougher first look and dropped to 55 to 58. Each is being rebuilt with its own design."
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Earlier result, since withdrawn: Trade and shop sites finished their last round: best 82, none at 85. Paused until the owners' own photos arrive."
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Earlier result, since withdrawn: Trade and shop sites moved up: best 84, three more at 80 to 83. The top three get one more photo pass to reach 85."
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Earlier result, since withdrawn: Stays and tourism sites finished their last check round: best 80, none at 85. These six are paused until the owners' own photos arrive."
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Earlier result, since withdrawn: About 20 sample sites built across food and wine, stays and tourism, and trades and shops. Best is 80, none at 85 yet. Main holdup is good photos of rooms, food and shopfronts; the sites use free photos marked as stand-ins."
+  }
+ ],
+ "ideas": [
+  "A list of 300 more local businesses to pitch is growing"
+ ]
 }

@@ -6,10 +6,10 @@
  "updated": "2026-12-23",
  "goal": "New 3D website to Level 5 at 80/100, then the app",
  "time_to_goal": "2 to 3 days of build",
- "next_step": "Connect newsletter and enquiries to the back end; Mega to supply legal name, ABN and address.",
+ "next_step": "Connect newsletter and enquiries to the back end. Those parts stay closed until then.",
  "working_now": "Being checked against the Dell's improved copy. Nothing goes live without your yes push.",
- "next_up": "Side-by-side pictures of live and new. Mega to supply legal name, ABN and address.",
- "needs_zac": "Mega's legal name, ABN, postal address, how long enquiries are kept; Clarity and Cloudflare accounts",
+ "next_up": "Waits until the Dell's Claude finishes its website work.",
+ "needs_zac": "",
  "picture": "mega-electrics",
  "live_link": "zeus4127.github.io/mega-electrics",
  "items": [
