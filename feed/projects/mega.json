@@ -6,9 +6,9 @@
  "updated": "2026-12-23",
  "goal": "New 3D website to Level 5 at 80/100, then the app",
  "time_to_goal": "2 to 3 days of build",
- "next_step": "Connect newsletter and enquiries to the back end. Those parts stay closed until then.",
- "working_now": "Being checked against the Dell's improved copy. Nothing goes live without your yes push.",
- "next_up": "Waits until the Dell's Claude finishes its website work.",
+ "next_step": "Nothing planned. The live site stays as it is.",
+ "working_now": "",
+ "next_up": "Nothing planned. The live site stays as it is.",
  "needs_zac": "",
  "picture": "mega-electrics",
  "live_link": "zeus4127.github.io/mega-electrics",
@@ -52,6 +52,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-23",
+   "text": "Done. Fault fixes are live (the quote Continue button works on the QLD, NSW and VIC pages, and the wording says 33 kV). The live site stays as it is."
+  },
   {
    "date": "2026-12-17",
    "text": "Cookies, consent, newsletter and stats live since 15 Dec (first look 84, strict 81). Go-live plan for week of 11 Jan."

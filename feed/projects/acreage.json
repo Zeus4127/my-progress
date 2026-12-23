@@ -2,13 +2,13 @@
  "id": "acreage",
  "name": "Acreage Finder",
  "about": "Acreage Finder",
- "stage": "build",
+ "stage": "live",
  "updated": "2026-12-23",
  "goal": "Not set yet",
  "time_to_goal": "Not planned yet",
- "next_step": "Rebuild the new look from the Level 5 branch, or wait for the 3 missing files: your call.",
- "working_now": "Being checked against the Dell's improved copy. Nothing goes live without your yes push.",
- "next_up": "Side-by-side pictures of live and new.",
+ "next_step": "Nothing planned.",
+ "working_now": "",
+ "next_up": "Nothing planned.",
  "needs_zac": "",
  "picture": "",
  "live_link": "zeus4127.github.io/acreage-finder",
@@ -26,6 +26,10 @@
  ],
  "score_history": [],
  "report": [
+  {
+   "date": "2026-12-23",
+   "text": "New design is live."
+  },
   {
    "date": "2026-12-17",
    "text": "The approved new look's 3 files never arrived, so it isn't live. Live site and daily data unchanged."

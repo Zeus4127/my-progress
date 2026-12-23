@@ -2,11 +2,11 @@
   "id": "travel",
   "name": "Travel Hull",
   "about": "Travel site + app",
-  "stage": "build",
+  "stage": "live",
   "updated": "2026-12-23",
   "goal": "Website to Level 5 at 80/100 from both checkers, then the app",
   "time_to_goal": "About a day or two",
-  "next_step": "Bring the 7 travel tools and 5 Granite Belt photos into the new live version.",
+  "next_step": "Nothing planned.",
   "needs_zac": "",
   "picture": "quiet-flights",
   "live_link": "zeus4127.github.io/quiet-flights/travel-hull/",
@@ -155,6 +155,10 @@
   ],
   "report": [
     {
+      "date": "2026-12-23",
+      "text": "Done. Nothing more planned."
+    },
+    {
       "date": "2026-12-22",
       "text": "New preview built with the 7 travel tools and 5 Granite Belt photos. Two rounds of fixes: first look 84, strict 82. Paused when usage ran low."
     },
@@ -247,6 +251,6 @@
   "time": "2026-12-15 21:30 Sydney",
   "status": "17 Dec version live. A newer preview with 7 travel tools and 5 Granite Belt photos is saved, not live.",
   "latest_scores": "Strict overseer round 12: \"Travel Hull pages v12: 73/100\". First look round 12: \"Travel Hull pages v12: 66/100\". Round 11: overseer \"74/100\", first look \"76/100\".",
-  "working_now": "Back on: being checked against the saved preview and the Dell's copy.",
-  "next_up": "Add the photo credits, rescore, then side-by-side pictures against live."
+  "working_now": "",
+  "next_up": "Nothing planned."
 }
