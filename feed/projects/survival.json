@@ -2,8 +2,8 @@
  "id": "survival",
  "name": "Survival apps",
  "about": "Five offline survival apps for Australia when help is gone, each just under 4 GB",
- "stage": "paused",
- "updated": "2026-12-22",
+ "stage": "live",
+ "updated": "2026-12-23",
  "goal": "Five offline apps under 4 GB each, every page 90/100 from both checks",
  "time_to_goal": "Waiting on the new testing to be ready, then about 2 to 3 days of work",
  "next_step": "Wait for the better design checks, then put the new home look into all 5 apps",
@@ -30,10 +30,10 @@
    "type": "site",
    "score": 82,
    "score_kind": "chk",
-   "stage": "build",
-   "score_words": "Ranked 58/100: KEEP. Checks passed: first look 87, strict 82",
-   "state": "All 5 books in one website. Saves to the phone and works with no internet. Ready to publish when zac says",
-   "live_link": ""
+   "stage": "live",
+   "score_words": "First look 87, strict 82",
+   "state": "Live since 23 Dec. Works with no internet after one visit.",
+   "live_link": "zeus4127.github.io/survive-offline"
   },
   {
    "name": "Vehicle pages (49)",
@@ -54,16 +54,6 @@
    "score_words": "Older build passed: first look 82, strict 88 (16 Dec). Newer build lost in the laptop reset",
    "state": "Folded into the SK set; only the older version survives",
    "live_link": ""
-  },
-  {
-   "name": "Survive Offline site",
-   "type": "site",
-   "score": null,
-   "score_kind": "none",
-   "stage": "live",
-   "score_words": "Not checked yet",
-   "state": "Old site still live",
-   "live_link": "zeus4127.github.io/survive-offline"
   },
   {
    "name": "Backbone",
@@ -144,6 +134,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-23",
+   "text": "Survival Knowledge website live after your yes push: first look 87, strict 82. Works with no internet after one visit. The old site is kept as a backup."
+  },
   {
    "date": "2026-12-22",
    "text": "Paused. All design and app building is on hold until the new testing is good enough to hold every project to 85 or more. Nothing is lost; the 5 apps and the website stay as they are."
