@@ -6,12 +6,12 @@
  "updated": "2026-12-25",
  "goal": "Five offline apps under 4 GB each, every page 90/100 from both checks",
  "time_to_goal": "Waiting on the new testing to be ready, then about 2 to 3 days of work",
- "next_step": "Put the same first aid and bushfire fixes into the phone apps.",
+ "next_step": "Put the tested website safety fixes live after approval, then fix the phone apps.",
  "working_now": "",
  "who": "Claude",
  "beat": "",
  "next_up": "Put the same first aid safety fixes into the phone apps.",
- "needs_zac": "",
+ "needs_zac": "Approve the website safety fixes. The old and new words are in the Survival chat.",
  "picture": "survive-offline",
  "live_link": "zeus4127.github.io/survive-offline",
  "items": [
@@ -32,7 +32,7 @@
    "score_kind": "chk",
    "stage": "live",
    "score_words": "First look 87, strict 82",
-   "state": "Live. First aid safety fixes, new drawings and the flood depth fix went live 25 Dec. The bushfire-in-a-car fix is live too.",
+   "state": "Live. Two more sets of safety wording fixes are tested on a copy and waiting for approval.",
    "live_link": "zeus4127.github.io/survive-offline"
   },
   {
