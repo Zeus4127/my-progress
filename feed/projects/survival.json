@@ -3,15 +3,15 @@
  "name": "Survival apps",
  "about": "Five offline survival apps for Australia when help is gone, each just under 4 GB",
  "stage": "live",
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "goal": "Five offline apps under 4 GB each, every page 90/100 from both checks",
  "time_to_goal": "Waiting on the new testing to be ready, then about 2 to 3 days of work",
- "next_step": "The five apps are paused. The website stays live.",
+ "next_step": "Look at the new first aid drawings and say yes push drawings if you like them.",
  "working_now": "",
  "who": "Claude on zac's PC",
  "beat": "",
- "next_up": "Apps paused. If they start again: get the 3 newest files onto the laptop, then the phone.",
- "needs_zac": "",
+ "next_up": "Put the same first aid safety fixes into the phone apps.",
+ "needs_zac": "Look at the new first aid drawings and say if they can go live.",
  "picture": "survive-offline",
  "live_link": "zeus4127.github.io/survive-offline",
  "items": [
@@ -32,7 +32,7 @@
    "score_kind": "chk",
    "stage": "live",
    "score_words": "First look 87, strict 82",
-   "state": "Live since 23 Dec. Works with no internet after one visit.",
+   "state": "Live. First aid safety fixes went live 25 Dec. New drawings are ready to look at, not live yet.",
    "live_link": "zeus4127.github.io/survive-offline"
   },
   {
@@ -88,6 +88,11 @@
  ],
  "score_history": [
   {
+   "date": "2026-12-25",
+   "score": 80,
+   "what": "new first aid drawings, strict check only, sixth round: 80 (earlier rounds 74, 81, 80, 79, 79)"
+  },
+  {
    "date": "2026-12-20",
    "score": 60,
    "what": "app design round 3: first look 60, strict 63 (not passed)"
@@ -134,6 +139,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-25",
+   "text": "First aid safety fixes went live after your yes push both: poison number, push on the chest, pages that vanished, choking, allergy and child dose advice. The phone apps still need the same fixes."
+  },
   {
    "date": "2026-12-23",
    "text": "Survival Knowledge website live after your yes push: first look 87, strict 82. Works with no internet after one visit. The old site is kept as a backup."
