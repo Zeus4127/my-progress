@@ -6,8 +6,8 @@
  "updated": "2026-12-23",
  "goal": "Live on your phone, 80/100 from both checks",
  "time_to_goal": "Live now (v3.6)",
- "next_step": "Phone app v3.2 ready to install; website look update stays on hold until you say.",
- "working_now": "Being checked against the Dell's improved copy. Nothing goes live without your yes push.",
+ "next_step": "Website look update stays on hold for now.",
+ "working_now": "Being checked against an improved copy. Nothing goes live without approval.",
  "next_up": "Side-by-side pictures of live and new.",
  "needs_zac": "",
  "picture": "",
@@ -20,7 +20,7 @@
    "score_kind": "none",
    "stage": "live",
    "score_words": "Not scored by the checkers yet.",
-   "state": "Website and write-back live. Phone app v3.2 built.",
+   "state": "Website, write-back and phone app v3.6 are live.",
    "live_link": ""
   }
  ],
@@ -36,7 +36,7 @@
   },
   {
    "date": "2026-12-20",
-   "text": "Social Manager app v2.0 built on the Track Edge app. Live link waits on your yes push."
+   "text": "Social Manager app v2.0 built on the Track Edge app."
   }
  ],
  "ideas": []

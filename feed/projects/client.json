@@ -1,20 +1,20 @@
 {
  "id": "client",
  "name": "Client demos",
- "about": "D&K Earthworks · worked on by the Dell's Claude",
+ "about": "Earthworks demo · worked on by the Dell's Claude",
  "stage": "paused",
  "updated": "2026-12-22",
  "goal": "Not set yet",
  "time_to_goal": "Not planned yet",
- "next_step": "Pick option A, B or C (sent 21 Dec). Then Studio Hull builds it with the real services, industries and address from the old site files on the Lenovo.",
+ "next_step": "Pick option A, B or C. Then Studio Hull builds it.",
  "working_now": "",
- "next_up": "The Dell's Claude runs D&K Earthworks through the website level tests.",
+ "next_up": "The demo goes through the website level tests.",
  "needs_zac": "",
  "picture": "",
  "live_link": "",
  "items": [
   {
-   "name": "D&K Earthworks demo",
+   "name": "Earthworks demo",
    "type": "site",
    "score": 69,
    "score_kind": "chk",
@@ -28,11 +28,11 @@
  "report": [
   {
    "date": "2026-12-22",
-   "text": "D&K now goes through the website level tests on the Dell instead of waiting for an A, B or C pick."
+   "text": "The demo now goes through the website level tests instead of waiting for an A, B or C pick."
   },
   {
    "date": "2026-12-21",
-   "text": "3 rough options with their old green and both phone numbers back, beside their old site. Waiting for your pick."
+   "text": "3 rough options in the old green, beside the old site. Waiting for a pick."
   }
  ],
  "ideas": []

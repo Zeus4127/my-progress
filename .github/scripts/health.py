@@ -120,9 +120,12 @@ def card(rows, before, now):
     today = f"{local:%Y-%m-%d}"
     # the checks go in the report, not in "items": My Progress counts every item as a project
     checks = [{"date": today, "text": f"{n}: {w}"} for n, _, w in rows]
-    history = [r for r in before.get("report", []) if r["text"].startswith("Overall: ")]
+    history = [r for r in before.get("report", []) if r["text"].startswith(("Overall: ", "Earlier: "))]
     head = "Overall: everything checked is running." if not bad else "Overall: needs a look: " + ", ".join(n for n, _, _ in bad) + "."
     if not history or history[0]["text"] != head:
+        # only the newest verdict is "now": the older ones are put in the past tense
+        history = [{**r, "text": r["text"].replace("Overall: ", "Earlier: ").replace(" is running", " was running")
+                    .replace("needs a look", "needed a look")} for r in history]
         history.insert(0, {"date": today, "text": head})
     return {"id": "system", "name": "System health", "about": "Is everything running?", "stage": "live",
             "updated": f"{local:%Y-%m-%d}", "goal": "Every job and site running, with one alert when something stops",

@@ -5,10 +5,10 @@
   "stage": "live",
   "updated": "2026-12-23",
   "goal": "Website to Level 5 at 80/100 from both checkers, then the app",
-  "time_to_goal": "About a day or two",
+  "time_to_goal": "Website goal reached. App not planned yet.",
   "next_step": "Nothing planned.",
   "needs_zac": "",
-  "picture": "quiet-flights",
+  "picture": "travel-hull",
   "live_link": "zeus4127.github.io/quiet-flights/travel-hull/",
   "items": [
     {
@@ -19,7 +19,7 @@
       "stage": "live",
       "score_words": "strict 83, first look 82 (17 Dec)",
       "state": "New version live (was 21.5 before).",
-      "live_link": "zeus4127.github.io/quiet-flights"
+      "live_link": "zeus4127.github.io/quiet-flights/travel-hull/"
     }
   ],
   "score_history": [
@@ -164,7 +164,7 @@
     },
     {
       "date": "2026-12-17",
-      "text": "New version live after your yes push: strict 83, first look 82. Won 2 blind compares against the old site."
+      "text": "New version live after approval: strict 83, first look 82. Won 2 blind compares against the old site."
     },
     {
       "date": "2026-12-15",
@@ -172,27 +172,27 @@
     },
     {
       "date": "2026-12-11",
-      "text": "Level 5 data built and tested, not live yet: entry and passport rules for 21 countries (128 of 128 checks), coming-home duty-free and customs pack (15 of 15), plug and voltage check (29 of 29). They get wired in once Studio Hull's new pages exist. A weekly ideas scan was set up, then paused at Ryan's request until the projects are done."
+      "text": "Level 5 data built and tested, not live yet: entry and passport rules for 21 countries (128 of 128 checks), coming-home duty-free and customs pack (15 of 15), plug and voltage check (29 of 29). They get wired in once Studio Hull's new pages exist. A weekly ideas scan was set up, then paused on request until the projects are done."
     },
     {
       "date": "2026-12-10",
-      "text": "Pushed live on Ryan's yes push: fa5ae6e (6:08 PM) makes the fly-in play by itself (any scroll, tap or key stops it). cfcfb86 (8:46 PM) makes it smoother: frames blend while moving and settle on a clean frame when still."
+      "text": "Pushed live: fa5ae6e (6:08 PM) makes the fly-in play by itself (any scroll, tap or key stops it). cfcfb86 (8:46 PM) makes it smoother: frames blend while moving and settle on a clean frame when still."
     },
     {
       "date": "2026-12-10",
-      "text": "Pushed live (ab14a0b) on Ryan's yes push at 4:33 PM: the fly-in uses the untouched original footage again, so the wing is the real one. The cut-out wing on a sunrise sky was dropped. Step headings are white so they read on the night sky."
+      "text": "Pushed live at 4:33 PM: the fly-in uses the untouched original footage again, so the wing is the real one. The cut-out wing on a sunrise sky was dropped. Step headings are white so they read on the night sky."
     },
     {
       "date": "2026-12-10",
-      "text": "Pushed live (28da812) on Ryan's yes push: quiet-month charts for Hobart, Gold Coast, Queenstown and Bangkok now use their most reliable route. Hobart and Gold Coast now show June as the quietest month, not January. Home page and Flights page hold the same figures."
+      "text": "Pushed live: quiet-month charts for Hobart, Gold Coast, Queenstown and Bangkok now use their most reliable route. Hobart and Gold Coast now show June as the quietest month, not January. Home page and Flights page hold the same figures."
     },
     {
       "date": "2026-12-10",
-      "text": "7 traveller tools built and tested (16 of 16); emergency pack for 21 countries from Smartraveller (21 of 21 checks); 4 quiet-month routes moved to a more reliable home city, waiting for yes push."
+      "text": "7 traveller tools built and tested (16 of 16); emergency pack for 21 countries from Smartraveller (21 of 21 checks); 4 quiet-month routes moved to a more reliable home city, Waiting for approval."
     },
     {
       "date": "2026-12-10",
-      "text": "Pushed live (94aad4b) on Ryan's yes push: wing fix plus overnight small fixes."
+      "text": "Pushed live: wing fix plus overnight small fixes."
     },
     {
       "date": "2026-12-10",
@@ -247,7 +247,6 @@
     "Change the live name from Quiet Flights to Travel Hull everywhere.",
     "Add Travel Hull as a stop on the Studio Hull first screen."
   ],
-  "account": "Ryan",
   "time": "2026-12-15 21:30 Sydney",
   "status": "17 Dec version live. A newer preview with 7 travel tools and 5 Granite Belt photos is saved, not live.",
   "latest_scores": "Strict overseer round 12: \"Travel Hull pages v12: 73/100\". First look round 12: \"Travel Hull pages v12: 66/100\". Round 11: overseer \"74/100\", first look \"76/100\".",

@@ -6,7 +6,7 @@
  "updated": "2026-12-23",
  "goal": "First screen and launch pages at 90/100, then go live",
  "time_to_goal": "About a week. Likely needs a rebuild, not more fixes.",
- "next_step": "Pick a D&K option and a launch pages option (pictures sent 21 Dec), then yes push for the 3 owner consoles.",
+ "next_step": "Pick an earthworks option and a launch pages option, then approve the 3 owner consoles.",
  "working_now": "Look-only check of the live site while the Dell's Claude finishes its rebuild.",
  "next_up": "Work starts here once the Dell's Claude says it has finished.",
  "needs_zac": "",
@@ -72,11 +72,11 @@
   },
   {
    "date": "2026-12-21",
-   "text": "Granite console fixed over 3 more rounds, now strict 80.5 (81, 80) and first look 86 (88, 86, 86), Sonnet checks. 3 rough options each for D&K Earthworks and the launch pages, waiting for your pick."
+   "text": "Granite console fixed over 3 more rounds, now strict 80.5 (81, 80) and first look 86 (88, 86, 86). 3 rough options each for the earthworks site and the launch pages, waiting for a pick."
   },
   {
    "date": "2026-12-17",
-   "text": "Private showroom page with the Stanthorpe sites is live (link is private, sent to owners after your visit). Owner consoles all pass 80: Studio 88/84, Mega 84/85, Granite 80.5/84."
+   "text": "Private showroom page finished. Owner consoles all pass 80: Studio 88/84, Mega 84/85, Granite 80.5/84."
   },
   {
    "date": "2026-12-09",

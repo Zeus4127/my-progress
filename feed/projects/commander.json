@@ -1,16 +1,16 @@
 {
  "id": "commander",
  "name": "Commander Deckbuilder",
- "about": "MTG app + live-feed site · parked, with your brother's Claude",
+ "about": "MTG app + live-feed site · parked",
  "stage": "paused",
  "updated": "2026-12-17",
- "goal": "Website working at 90/100 or more on the strict checker, without zac",
- "time_to_goal": "2 days of build",
- "next_step": "Your brother's Claude ranks it keep or drop, then works the best one to 80.",
+ "goal": "Website working at 90/100 or more on the strict checker",
+ "time_to_goal": "Goal reached (9 Dec)",
+ "next_step": "Paused. Next it gets ranked keep or drop, then the best one is worked up to 80.",
  "working_now": "",
- "next_up": "Your brother's Claude ranks it keep or drop, then works the best one to 80.",
+ "next_up": "Paused. Next it gets ranked keep or drop, then the best one is worked up to 80.",
  "needs_zac": "",
- "picture": "",
+ "picture": "commander",
  "live_link": "mtg-commander-deckbuilder-steel.vercel.app",
  "score": 90,
  "score_kind": "chk",
@@ -21,95 +21,95 @@
    "score": 90,
    "score_kind": "chk",
    "stage": "paused",
-   "score_words": "lowest recent: strict \"Strict review, round 4: 90/100, SHOW ZAC\" (9 Dec, PR 36 Sealed list fix).",
-   "state": "Website is live. All jobs merged; paused at zac's ask. No known issues.",
+   "score_words": "lowest recent: strict \"Strict review, round 4: 90/100\" (9 Dec, Sealed list fix).",
+   "state": "Website is live. All jobs are finished and it is paused. No known issues.",
    "live_link": "mtg-commander-deckbuilder-steel.vercel.app"
   }
  ],
  "score_history": [
   {
    "date": "2026-12-08",
-   "job": "new look (PR 23)",
+   "job": "new look",
    "score": 90,
    "words": "strict 90"
   },
   {
    "date": "2026-12-08",
-   "job": "holo foil and video effects (PR 29)",
+   "job": "holo foil and video effects",
    "score": 90,
    "words": "strict 90"
   },
   {
    "date": "2026-12-09",
-   "job": "cut/add suggestions (PR 18)",
+   "job": "cut/add suggestions",
    "score": 90,
-   "words": "strict \"Round 23. Score: 90/100\" \"Verdict: SHOW ZAC\"; first look \"Verdict: IMPRESSED, 91/100.\""
+   "words": "strict \"Round 23. Score: 90/100\" \"Verdict: SHOW\"; first look \"Verdict: IMPRESSED, 91/100.\""
   },
   {
    "date": "2026-12-09",
-   "job": "foil polish (PR 31)",
+   "job": "foil polish",
    "score": 90,
-   "words": "strict \"Score: 90/100. SHOW ZAC\""
+   "words": "strict \"Score: 90/100. SHOW\""
   },
   {
    "date": "2026-12-09",
-   "job": "cards you love links (PR 32)",
+   "job": "cards you love links",
    "score": 91,
-   "words": "strict \"Score: 91/100. SHOW ZAC.\""
+   "words": "strict \"Score: 91/100. SHOW.\""
   },
   {
    "date": "2026-12-09",
-   "job": "cut/add polish (PR 34)",
+   "job": "cut/add polish",
    "score": 89,
    "words": "strict \"Round 24. Score: 89/100\" \"Verdict: DO NOT SHOW YET\""
   },
   {
    "date": "2026-12-09",
-   "job": "deck in, plan out (PR 33)",
+   "job": "deck in, plan out",
    "score": 92,
-   "words": "strict round 6 \"Score: 92/100 ... Verdict: SHOW ZAC\"; first look round 6 \"Verdict: IMPRESSED, 91/100. Pass.\""
+   "words": "strict round 6 \"Score: 92/100 ... Verdict: SHOW\"; first look round 6 \"Verdict: IMPRESSED, 91/100. Pass.\""
   },
   {
    "date": "2026-12-09",
-   "job": "cut/add polish (PR 34)",
+   "job": "cut/add polish",
    "score": 94,
-   "words": "strict round 25 \"94/100\" \"SHOW ZAC\""
+   "words": "strict round 25 \"94/100\" \"SHOW\""
   },
   {
    "date": "2026-12-09",
-   "job": "backgrounds, sharp cards, no disclaimers, Decks tab (PR 35)",
+   "job": "backgrounds, sharp cards, no disclaimers, Decks tab",
    "score": 91,
-   "words": "strict \"91/100, SHOW ZAC\""
+   "words": "strict \"91/100, SHOW\""
   },
   {
    "date": "2026-12-09",
-   "job": "Sealed list fix (PR 36) round 1",
+   "job": "Sealed list fix round 1",
    "score": 84,
    "words": "84/100: DO NOT SHOW YET"
   },
   {
    "date": "2026-12-09",
-   "job": "Sealed list fix (PR 36) round 2",
+   "job": "Sealed list fix round 2",
    "score": 85,
    "words": "85/100: DO NOT SHOW YET"
   },
   {
    "date": "2026-12-09",
-   "job": "Sealed list fix (PR 36) round 3",
+   "job": "Sealed list fix round 3",
    "score": 87,
    "words": "87/100. Verdict: DO NOT SHOW YET"
   },
   {
    "date": "2026-12-09",
-   "job": "Sealed list fix (PR 36) round 4",
+   "job": "Sealed list fix round 4",
    "score": 90,
-   "words": "Strict review, round 4: 90/100, SHOW ZAC"
+   "words": "Strict review, round 4: 90/100, SHOW"
   }
  ],
  "report": [
   {
    "date": "2026-12-09",
-   "text": "7:00 pm: Sealed list fix (PR 36) is live after strict 84, 85, 87, then 90 SHOW ZAC. Sealed and Deals show all 7 Bangkok shops again, and all Brisbane shops. If a shop refuses again, the site reads its web pages or shows its last good list with a 'checked X ago' note. Paused again at zac's ask."
+   "text": "7:00 pm: Sealed list fix is live after strict 84, 85, 87, then 90. Sealed and Deals show all 7 Bangkok shops again, and all Brisbane shops. If a shop refuses again, the site reads its web pages or shows its last good list with a 'checked X ago' note. Paused again."
   },
   {
    "date": "2026-12-09",
@@ -117,43 +117,43 @@
   },
   {
    "date": "2026-12-09",
-   "text": "5:40 pm: Sealed list fix started. zac picked: keep each shop's last good list with a 'checked X ago' note, check more slowly, and find other ways to reach the shops."
+   "text": "5:40 pm: Sealed list fix started: keep each shop's last good list with a 'checked X ago' note, check more slowly, and find other ways to reach the shops."
   },
   {
    "date": "2026-12-09",
-   "text": "5:40 pm: Paused at zac's ask. All work is merged and live. Final live check passed 18/18 at iPhone and laptop size. Known issue: 1st Pick, Power9 and Big Bear refuse the live Sealed list, so it shows 4 of 7 Bangkok shops."
+   "text": "5:40 pm: Paused. All work is live. Final live check passed 18/18 at iPhone and laptop size. Known issue then: 1st Pick, Power9 and Big Bear refused the live Sealed list, so it showed 4 of 7 Bangkok shops."
   },
   {
    "date": "2026-12-09",
-   "text": "5:35 pm: PR 32 (cards you love links, strict 91) and PR 35 (Magic background per page, sharper cards, no disclaimers, Decks tab from the finder; strict 91 SHOW ZAC) are live."
+   "text": "5:35 pm: Cards you love links (strict 91) and the Magic background per page, sharper cards, no disclaimers and Decks tab from the finder (strict 91) are live."
   },
   {
    "date": "2026-12-09",
-   "text": "5:15 pm: zac said merge, and PR 34 cut/add polish (strict 94) is live (sw v42) with no page errors. The cut/add job is finished; 3 small polish items are saved for later."
+   "text": "5:15 pm: Cut/add polish (strict 94) is live with no page errors. The cut/add job is finished; 3 small polish items are saved for later."
   },
   {
    "date": "2026-12-09",
-   "text": "5:00 pm: PR 34 cut/add polish passed: strict 94 (SHOW ZAC), up from 89. Arena of Glory now says it needs a Mountain and the top line is shorter. 572 tests pass; it merges once the online checks are green."
+   "text": "5:00 pm: Cut/add polish passed: strict 94, up from 89. Arena of Glory now says it needs a Mountain and the top line is shorter. 572 tests pass."
   },
   {
    "date": "2026-12-09",
-   "text": "5:00 pm: zac said yes, and PR 33 'Deck in, plan out' is live (sw v41). Paste a Moxfield or Archidekt link and the plan shows in about 10 seconds. Checked on zac's Dáin deck with no errors."
+   "text": "5:00 pm: 'Deck in, plan out' is live. Paste a Moxfield or Archidekt link and the plan shows in about 10 seconds. Checked on a real Dáin deck with no errors."
   },
   {
    "date": "2026-12-09",
-   "text": "5:00 pm: PR 33 'Deck in, plan out' passed: strict 92 (SHOW ZAC), first look 91 (IMPRESSED). One tap from a Moxfield or Archidekt link gives the direction, hidden gems, cuts and adds and a 5-game test plan. Tests pass; waiting for zac's OK to merge."
+   "text": "5:00 pm: 'Deck in, plan out' passed: strict 92, first look 91 (IMPRESSED). One tap from a Moxfield or Archidekt link gives the direction, hidden gems, cuts and adds and a 5-game test plan. Tests pass."
   },
   {
    "date": "2026-12-09",
-   "text": "4:55 pm: Building: PR 33 one-tap deck plan from a Moxfield link, PR 34 cut/add polish (strict 89, fixing), and sharper card pictures with its own Magic background on each page, no disclaimers, and a Decks link back from the card finder."
+   "text": "4:55 pm: Building: one-tap deck plan from a Moxfield link, cut/add polish (strict 89, fixing), and sharper card pictures with its own Magic background on each page, no disclaimers, and a Decks link back from the card finder."
   },
   {
    "date": "2026-12-09",
-   "text": "PR 32 (cards you love link lines) passed the strict check at 91 and waits for zac's OK to merge."
+   "text": "Cards you love link lines passed the strict check at 91."
   },
   {
    "date": "2026-12-09",
-   "text": "Live: cut/add suggestions (PR 18, strict 90, first look 91) and foil polish (PR 31, strict 90). The rainbow sweep is gone; the foil shows only under your finger."
+   "text": "Live: cut/add suggestions (strict 90, first look 91) and foil polish (strict 90). The rainbow sweep is gone; the foil shows only under your finger."
   },
   {
    "date": "2026-12-08",
@@ -166,7 +166,7 @@
  ],
  "ideas": [
   "You said it felt \"very basic and boring\": living card characters were started for that.",
-  "Collection filter: show only cards zac owns.",
+  "Collection filter: show only cards you own.",
   "One Dáin home page that joins all the Dáin pages.",
   "A buy-now list that merges the price watch and the wishlist.",
   "Tune the game log.",

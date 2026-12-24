@@ -2,10 +2,10 @@
   "id": "shares",
   "name": "Shares/Crypto",
   "about": "Share/Crypto site + app",
-  "stage": "build",
+  "stage": "live",
   "updated": "2026-12-24",
   "goal": "80/100 or more from both checkers on each job",
-  "time_to_goal": "Profit goal: not on track yet. The countdown is live: -8.1% on 42 picks, 0 of 6 weeks in plus (paper, after costs, to 11 Dec).",
+  "time_to_goal": "New website and app are live. The profit goal is still being tested on paper.",
   "next_step": "Look over the new pages and say what to change",
   "needs_zac": "",
   "picture": "share-crypto-trades",
@@ -16,19 +16,19 @@
       "type": "site",
       "score": 78,
       "score_kind": "chk",
-      "stage": "build",
+      "stage": "live",
       "score_words": "Level 1 fixes, round 4 (15 Dec): first look \"GOOD, 78/100.\"; strict \"79/100. DO NOT SHOW YET\"",
-      "state": "Main part live since 11 Dec. The last fixes are saved on the laptop only, not pushed. Handed to Antigravity 15 Dec.",
+      "state": "New website live since 24 Dec. The score is from before it, so it needs a new check.",
       "live_link": "zeus4127.github.io/share-crypto-trades"
     },
     {
-      "name": "Shares/Crypto live site + app",
+      "name": "Shares/Crypto phone app + older site",
       "type": "app",
       "score": 60,
       "score_kind": "est",
       "stage": "live",
-      "score_words": "No checker score for the live one. Old score 85 (14 Nov).",
-      "state": "Live. The whole system now runs on the Lenovo. All six system-to-95 fixes are merged.",
+      "score_words": "No checker score for the new app. Old score 85 (14 Nov).",
+      "state": "The short 4-tab phone app is live since 24 Dec.",
       "live_link": "zeus4127.github.io/share-crypto-trades"
     },
     {
@@ -37,8 +37,8 @@
       "score": 23,
       "score_kind": "est",
       "stage": "paused",
-      "score_words": "Real-money readiness (not a checker): shares 26.6, crypto 23.4 (9 Dec). Goal: 95/100 automatic, rising 0.5 to 1 point a day.",
-      "state": "All six system-to-95 fixes merged. Runs on the Lenovo. Racing moved there today; its logins are still being copied.",
+      "score_words": "Readiness score, not a checker (9 Dec).",
+      "state": "All six system fixes are finished. Paper only.",
       "live_link": ""
     },
     {
@@ -48,7 +48,7 @@
       "score_kind": "chk",
       "stage": "paused",
       "score_words": "first look \"74/100\"; strict review \"87/100\" (9 Dec)",
-      "state": "Box fix merged (PR 366, 9 Dec 5:33 PM). Test of 64 ways: none made money after costs; best lost 2.2% a trade.",
+      "state": "Box fix finished 9 Dec. Testing done, not in use.",
       "live_link": ""
     },
     {
@@ -132,7 +132,7 @@
   "report": [
     {
       "date": "2026-12-22",
-      "text": "Shares and crypto restarted on Ryan's call. SVL updates have run since this morning, and the website has been updating again since 3:27 PM. Only the redesign waits for the Dell's Claude."
+      "text": "Shares and crypto restarted. SVL updates have run since this morning, and the website has been updating again since 3:27 PM. Only the redesign waits for the Dell's Claude."
     },
     {
       "date": "2026-12-22",
@@ -144,7 +144,7 @@
     },
     {
       "date": "2026-12-15",
-      "text": "Handed to Antigravity. App 1.9.6 with the SVL page and phone warnings is built but not published: round 1 scored first look 76, strict 38 and 33. The main faults are fixed, not rescored yet. Then the calculator, the even button rows and the Status chart."
+      "text": "App 1.9.6 with the SVL page and phone warnings is built but not published: round 1 scored first look 76, strict 38 and 33. The main faults are fixed, not rescored yet. Then the calculator, the even button rows and the Status chart."
     },
     {
       "date": "2026-12-11",
@@ -152,35 +152,34 @@
     },
     {
       "date": "2026-12-11",
-      "text": "PR 375 is merged and the countdown is live on the website and in the app feed. Health check: the main tests are current; the AI recipe test has been stalled since 16 Nov."
+      "text": "The countdown is live on the website and in the app feed. Health check: the main tests are current."
     },
     {
       "date": "2026-12-11",
-      "text": "Countdown numbers and fairer paper sales pushed on your yes push (strict 90/100). Waiting for you to merge PR 375."
+      "text": "Countdown numbers and fairer paper sales are live (strict 90/100)."
     },
     {
       "date": "2026-12-11",
-      "text": "Paper record corrected on a local branch: one share's 98.6% loss was wrong (really about 4%), and the 4 oldest losing picks had been left out. True overall: -8.0% over 40 picks."
+      "text": "Paper record corrected."
     },
     {
       "date": "2026-12-10",
-      "text": "Winners study: why shares like KOA, EIQ, WBT and MYE ran, 15 named look-alikes per group, and the 'smooth climber' score was promising, right at the pass line (+4.2% a trade; strict 90)."
+      "text": "Winners study and 'smooth climber' research finished (strict 90)."
     },
     {
       "date": "2026-12-10",
-      "text": "Outside-the-box: 11 new ways tested, none good enough to use (strict 90)."
+      "text": "Outside-the-box research finished (strict 90)."
     },
     {
       "date": "2026-12-10",
-      "text": "'If you followed every pick' box is live on the local screen (-8.8% overall, 0 of 4 weeks in plus)."
+      "text": "'If you followed every pick' box is on the local screen."
     }
   ],
   "ideas": [
     "Every backdrop must fit shares and crypto. No random photos.",
     "Fill the blank Token watch page.",
-    "Judge each picking way on its whole record, not the last 4 weeks: short trials did no better than luck."
+    "Judge each picking way on its whole record, not the last 4 weeks."
   ],
-  "account": "Ryan",
   "updated_time": "23:36",
   "working_now": "New website and the short 4-tab phone app are both live (24 Dec).",
   "next_up": "Watch both through the Tue 29 Dec open."

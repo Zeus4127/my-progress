@@ -6,9 +6,9 @@
  "updated": "2026-12-25",
  "goal": "Five offline apps under 4 GB each, every page 90/100 from both checks",
  "time_to_goal": "Waiting on the new testing to be ready, then about 2 to 3 days of work",
- "next_step": "Look at the new first aid drawings and say yes push drawings if you like them.",
+ "next_step": "Look at the new first aid drawings and choose if they go live.",
  "working_now": "",
- "who": "Claude on zac's PC",
+ "who": "Claude",
  "beat": "",
  "next_up": "Put the same first aid safety fixes into the phone apps.",
  "needs_zac": "Look at the new first aid drawings and say if they can go live.",
@@ -22,7 +22,7 @@
    "score_kind": "chk",
    "stage": "build",
    "score_words": "Ranked 58/100: KEEP. Design check round 3: first look 60, strict 63 (not passed; aim 80)",
-   "state": "All 5 apps built and checked (3.5 to 3.7 GB each). 3 are on the phone; the 4 newest still to copy",
+   "state": "All 5 apps built and checked (3.5 to 3.7 GB each). Paused before the newest ones were copied to the phone.",
    "live_link": ""
   },
   {
@@ -51,7 +51,7 @@
    "score": 88,
    "score_kind": "chk",
    "stage": "paused",
-   "score_words": "Older build passed: first look 82, strict 88 (16 Dec). Newer build lost in the laptop reset",
+   "score_words": "Older build passed: first look 82, strict 88 (16 Dec). Newer build was lost",
    "state": "Folded into the SK set; only the older version survives",
    "live_link": ""
   },
@@ -141,11 +141,11 @@
  "report": [
   {
    "date": "2026-12-25",
-   "text": "First aid safety fixes went live after your yes push both: poison number, push on the chest, pages that vanished, choking, allergy and child dose advice. The phone apps still need the same fixes."
+   "text": "First aid safety fixes went live after approval: poison number, push on the chest, pages that vanished, choking, allergy and child dose advice. The phone apps still need the same fixes."
   },
   {
    "date": "2026-12-23",
-   "text": "Survival Knowledge website live after your yes push: first look 87, strict 82. Works with no internet after one visit. The old site is kept as a backup."
+   "text": "Survival Knowledge website live after approval: first look 87, strict 82. Works with no internet after one visit. The old site is kept as a backup."
   },
   {
    "date": "2026-12-22",
@@ -153,7 +153,7 @@
   },
   {
    "date": "2026-12-21",
-   "text": "zac picked: put the new home look in all 5 apps now. Not passed yet (78); drawings stay basic for now. Waiting for the files to reach the laptop."
+   "text": "Put the new home look in all 5 apps now. Not passed yet (78); drawings stay basic for now. Waiting for the files to reach the laptop."
   },
   {
    "date": "2026-12-21",
@@ -165,7 +165,7 @@
   },
   {
    "date": "2026-12-20",
-   "text": "Survival website passed its checks (87 and 82). All 5 books, works offline, updates itself while online. Waiting on zac to say where it goes live."
+   "text": "Survival website passed its checks (87 and 82). All 5 books, works offline, updates itself while online. Next: choose where it goes live."
   },
   {
    "date": "2026-12-20",
@@ -189,7 +189,7 @@
   },
   {
    "date": "2026-12-17",
-   "text": "zac asked for a full set of apps. Six planned."
+   "text": "A full set of apps is planned. Six in all."
   },
   {
    "date": "2026-12-16",

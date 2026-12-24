@@ -5,7 +5,7 @@
  "stage": "live",
  "updated": "2026-12-23",
  "goal": "New 3D website to Level 5 at 80/100, then the app",
- "time_to_goal": "2 to 3 days of build",
+ "time_to_goal": "Website goal reached. App not planned yet.",
  "next_step": "Nothing planned. The live site stays as it is.",
  "working_now": "",
  "next_up": "Nothing planned. The live site stays as it is.",
@@ -14,14 +14,14 @@
  "live_link": "zeus4127.github.io/mega-electrics",
  "items": [
   {
-   "name": "Mega Electrics live site + app",
+   "name": "Mega Electrics v2.57 + app (older version)",
    "type": "site",
    "score": 90,
    "score_kind": "chk",
-   "stage": "live",
-   "score_words": "first-look \"IMPRESSED, 90/100\"; strict \"90/100. Verdict: SHOW ZAC\" (26 Nov, v2.57)",
-   "state": "Live since 7 Dec. 66 pages. App v2.57 matches it.",
-   "live_link": "zeus4127.github.io/mega-electrics"
+   "stage": "paused",
+   "score_words": "first-look \"IMPRESSED, 90/100\"; strict \"90/100. Verdict: SHOW\" (26 Nov, v2.57)",
+   "state": "Went live 7 Dec, 66 pages. Replaced by the 3D version and kept as a backup.",
+   "live_link": ""
   },
   {
    "name": "Mega new 3D version",
@@ -66,11 +66,11 @@
   },
   {
    "date": "2026-12-09",
-   "text": "9 Dec: Prototype pushed live (zac said yes push). Not checked yet. Old v2.57 kept as backup. Handover saved."
+   "text": "9 Dec: Prototype pushed live. Not checked yet. Old v2.57 kept as backup."
   },
   {
    "date": "2026-12-09",
-   "text": "9 Dec: Kept the old site, added recent job cards and the 3D map. Redoing add-on before/afters; both checkers must give 90+ before zac sees them."
+   "text": "9 Dec: Kept the old site, added recent job cards and the 3D map. Redoing add-on before/afters; both checkers must give 90+ before they are shown."
   },
   {
    "date": "2026-12-09",
@@ -98,15 +98,10 @@
   "Run one 3D scene through the whole scroll, not a box halfway down.",
   "A working quote tool, so the forms do something."
  ],
- "account": "Ryan",
  "time": "2026-12-15T17:34:20+11:00",
  "status": "Live: cookies, consent boxes, newsletter, visitor stats and cookie policy (15 Dec)",
  "scores": [
   "First look score: 84/100",
   "Strict overseer score: 81/100"
- ],
- "commits": [
-  "e66ee34",
-  "4e600c2"
  ]
 }

@@ -6,7 +6,7 @@ I have one app that shows where every project is at. This project owns ONE file 
 - you need me to pick or answer something, or I have answered
 - you find a better way to do something (add it to "ideas")
 
-The file: GitHub repo Zeus4127/my-progress, feed/projects/<id>.json (Lenovo copy: G:\ZAC_PROJECTS\MY_PROGRESS\feed\projects\<id>.json if you can't reach GitHub).
+The file: GitHub repo Zeus4127/my-progress, feed/projects/<id>.json.
 Ids: print, travel, mega, shares, track, hill, studio, commander, vibe, bargain, appfinder, acreage, survival, games, client, later. Use the one for this project.
 
 Rules:
@@ -18,4 +18,5 @@ Rules:
 - "next_up" = the very next job after that, one short line. Never leave it empty.
 - "time_to_goal" = your honest guess in days of build.
 - Add a dated line to the top of "report" (newest first) in short plain English. Add new checker scores to "score_history".
-- The feed is public, so never put passwords, keys, money details or private info in it.
+- The feed is public. Never put in it: passwords, keys or anything about logins; money, bets, profit or loss figures, picks or odds; family or other people; client business names; file names, folder paths, commit ids or pull request numbers.
+- Write for anyone who opens the page, not as a note to one person.

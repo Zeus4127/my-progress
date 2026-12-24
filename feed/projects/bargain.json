@@ -3,12 +3,12 @@
  "name": "Bargain Finder",
  "about": "Used ute, caravan and trailer price checker",
  "stage": "live",
- "updated": "2026-12-22",
+ "updated": "2026-12-25",
  "goal": "Not set yet",
  "time_to_goal": "About a week once it starts",
- "next_step": "Make the 3 app screens match and fix the engine numbers that don't add up.",
+ "next_step": "Get Marketplace alerts arriving on the laptop, then the design upgrade when it is this project's turn.",
  "working_now": "",
- "next_up": "App fixes: waits until the Dell's Claude finishes its website work.",
+ "next_up": "Get Marketplace alerts arriving on the laptop, then the design upgrade when it is this project's turn.",
  "needs_zac": "",
  "picture": "bargain-finder",
  "live_link": "zeus4127.github.io/bargain-finder",
@@ -20,15 +20,19 @@
    "score_kind": "chk",
    "stage": "live",
    "score_words": "64 and 61 (17 Dec, new look C)",
-   "state": "New look C live on all 8 pages.",
+   "state": "New look C live on all 8 pages, with a small price fix added on 25 Dec.",
    "live_link": "zeus4127.github.io/bargain-finder"
   }
  ],
  "score_history": [],
  "report": [
   {
+   "date": "2026-12-25",
+   "text": "Small fix live: caravan offers never go above the asking price, a $1 ad asks for the real price first, and \"walk away\" never goes above \"pay no more than\"."
+  },
+  {
    "date": "2026-12-17",
-   "text": "New look C live on all 8 pages after your yes push. Scores 64 and 61, still under 80."
+   "text": "New look C live on all 8 pages after approval. Scores 64 and 61, still under 80."
   },
   {
    "date": "2026-12-07",

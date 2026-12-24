@@ -9,7 +9,7 @@
     "next_step": "Cut fresh storm reels from the new 24 GB of phone footage.",
     "working_now": "",
     "next_up": "Antigravity readies this week's clips and a watch page, then cuts the two new cloud timelapses (T1 and T2).",
-    "needs_zac": "Type \"send\" when Antigravity asks to book this week's posts, or say which to bin.",
+    "needs_zac": "Approve this week's posts, or say which to bin.",
     "picture": "",
     "live_link": "",
     "items": [
@@ -19,8 +19,8 @@
             "score": null,
             "score_kind": "chk",
             "stage": "live",
-            "score_words": "Playbook sample round 3 checks (quoted from Claude sheet, 2026-12-17): first-look 87, strict 92.",
-            "state": "Ryan approved tonight's 16-second Stanthorpe Flash-to-Bang preview; paused at the literal send gate before scheduling Meta (tonight) and TikTok/X (Friday 10:30 AM).",
+            "score_words": "Playbook sample round 3 checks (17 Dec): first-look 87, strict 92.",
+            "state": "10 posts went out on 19 Dec. This week's line-up has been redone and waits for approval.",
             "live_link": ""
         }
     ],
@@ -35,87 +35,87 @@
             "text": "10 posts went out 19 Dec across Instagram, Facebook, TikTok and X. 13-story pack and top 3 YouTube Shorts ready."
         },
         {
-            "text": "Built 8 PASS Granite Storms v2 Reels locally using OpenCV + VapourSynth R82 + Shotcut melt.exe + FFmpeg (6 packed multi-strike lightning barrages + 2 rolling-cloud timelapses, all passing automatic QC + IG 3.5 Mbps squash test, 0 black gaps >= 1s). Copied to Downloads\\WATCH_HERE_RYAN\\v2_READY for Ryan to watch before send.",
+            "text": "Built 8 storm Reels (6 packed multi-strike lightning barrages and 2 rolling-cloud timelapses). All passed the automatic picture and sound check, with no black gaps of a second or more.",
             "date": "2026-12-19"
         },
         {
-            "text": "Granite Storms v2 Phase 2 Overseer PASS: scanned all 62/62 raw storm videos at full frame rate (0 missed strikes across 18,000 spot-checked frames, 0/149 bad thumbnails after sequential fix) and built STRIKE_SHEET.html (149 strong strikes across 14 camera angle groups). Stopped at Ryan/Zac approval gate before Phase 3-7 builds.",
+            "text": "Scanned all 62 raw storm videos at full frame rate (0 missed strikes across 18,000 spot-checked frames) and built a strike sheet: 149 strong strikes across 14 camera angles.",
             "date": "2026-12-19"
         },
         {
-            "text": "Published Puppy Lightning + Still Standing (Bridge/Final Chorus, zero AI, zero watermark) live across all 4 Redgum Revival socials (FB, IG @redgumrevival, X @RedgumRevival, TikTok @redgum.revival) after Ryan typed send. Also completed Granite Storms v2 Phase 1 installs on Lenovo (Overseer PASS) and running Phase 2 full-frame OpenCV strike scan (60+/62 videos done).",
+            "text": "Puppy Lightning with Still Standing (bridge and final chorus, no AI, no watermark) went live on all 4 Redgum Revival socials. The full strike scan of the storm videos is running (60+ of 62 done).",
             "date": "2026-12-19"
         },
         {
-            "text": "6:30 AM check: Pulled Batch 2 (commit 6a13a96) from the other Claude. Its two independent checkers scored the set 62/100 (first look) and 67/100 (strict) — under the 80 pass mark — so all 7 reels (and Batch 1) were moved to NEEDS_WORK. Cleared the dropped Batch 1 folder from Downloads\\WATCH_HERE_RYAN and posted nothing. Standing by for the next hourly check once reels pass 80+.",
+            "text": "6:30 AM check: the second batch of reels scored 62/100 (first look) and 67/100 (strict), under the 80 pass mark, so all 7 were sent back for more work, along with the first batch. Nothing posted.",
             "date": "2026-12-19"
         },
         {
-            "text": "Pulled and QA-checked Batch 1 from the other Claude (commit 6846f23: 4/4 PASS at 88-96/100 — 12Dec_dusk_wide_01 lightning + 3 rolling-cloud timelapses). Copied all 4 previews to Downloads\\WATCH_HERE_RYAN\\Batch1_19Dec and slotted them into WEEKLY_LINEUP_PLAN.md (Sat 19 Dec - Tue 22 Dec). Nothing posted until Ryan watches and types send.",
+            "text": "First batch of storm reels checked: 4 of 4 passed at 88 to 96/100 (a dusk lightning clip and 3 rolling-cloud timelapses). Lined up for 19 to 22 Dec. Nothing posted until approved.",
             "date": "2026-12-19"
         },
         {
-            "text": "Launched Redgum Revival across 4/4 automatable socials (FB, IG @redgumrevival, X @RedgumRevival, TikTok @redgum.revival) with avatars, bios, banners, Spotify links, Still Standing cover posts live, and launch Reels live/scheduled for 2:30 AM and 7:30 AM Sydney. Set 6:30 AM timer to pull and QA-check the other Claude's READY_FOR_ANTI_2026-12-19 batch.",
+            "text": "Launched Redgum Revival on 4 socials (FB, IG @redgumrevival, X @RedgumRevival, TikTok @redgum.revival) with pictures, bios, banners, Spotify links and Still Standing cover posts, plus launch Reels at 2:30 AM and 7:30 AM Sydney.",
             "date": "2026-12-19"
         },
         {
-            "text": "Launched Redgum Revival Facebook Page 100% (cover banner, bio, Spotify link live; Still Standing single cover post live now; 2 clean watermark-free 4K storm+music launch Reels scheduled for 2:30 AM and 7:30 AM Sydney). Staged all 4 clean launch files in Downloads\\REDGUM_LAUNCH_PACK for IG, TikTok, X, and YouTube once signed in.",
+            "text": "Launched the Redgum Revival Facebook Page (cover banner, bio, Spotify link; Still Standing cover post live; 2 clean 4K storm and music launch Reels set for 2:30 AM and 7:30 AM Sydney).",
             "date": "2026-12-19"
         },
         {
-            "text": "Published & scheduled all 10 tonight @granitestorms posts (100% real camera footage, 16-18 Mbps, no AI, no post numbers): IG & FB = The Tower (LIVE now), 4K Rolling Storm Clouds (2:00 AM), Dusk Shelf Wall (5:30 AM); TikTok & X = Giant Loop (LIVE now) + 4K Rolling Storm Clouds (2:00 AM). Also verified all 5 newly created Redgum Revival socials (@redgumrevival / @redgum.revival).",
+            "text": "All 10 @granitestorms posts for the night of 18 Dec published or scheduled (100% real camera footage, no AI): The Tower, 4K Rolling Storm Clouds and Dusk Shelf Wall on IG and FB; Giant Loop and 4K Rolling Storm Clouds on TikTok and X.",
             "date": "2026-12-19"
         },
         {
-            "text": "Locked Ryan's new channel split (Granite Storms = 100% real camera footage + Redgum Revival songs on silent clips; Redgum Revival = epic AI nature/power fly-throughs, no lip-sync), remastered Flash-to-Bang to 18 Mbps cinema clarity, staged all 5 tonight Reels in Downloads\\TONIGHT_READY, and built the full 13-Story weekly pack in Downloads\\STORY_PACK_13.",
+            "text": "Channel split settled: Granite Storms is 100% real camera footage with Redgum Revival songs on silent clips; Redgum Revival is epic AI nature fly-throughs with no lip-sync. Flash-to-Bang remastered to 18 Mbps, 5 Reels and a 13-story weekly pack built.",
             "date": "2026-12-18"
         },
         {
-            "text": "Copied the 3 brand-new 18 Dec Galaxy S25 Ultra storm videos (4.52 GB: 153319, 153815, 155500) onto D: alongside the 10 S22 Ultra videos (19.1 GB) and prepared the handover for the other Claude to cut and edit all clips.",
+            "text": "3 new 18 Dec storm videos (4.52 GB) copied off the phone beside the earlier 10 (19.1 GB), ready to cut and edit.",
             "date": "2026-12-18"
         },
         {
-            "text": "Copied all 10/10 Galaxy S22 Ultra storm videos (~19.1 GB, ~4.2 hours) onto D: and fast-scanned them: 2h 06m vertical 4K night lightning storm with 10 loud thunder strikes (top -0.2 dB), 4 vertical 4K rolling-cloud hyperlapses (14-15 Dec), and 5 today's 18 Dec rolling storm shelf clips (up to 43 min vertical, 15 thunder cracks).",
+            "text": "10 storm videos copied off the phone (about 19.1 GB, 4.2 hours) and scanned: 2h 06m vertical 4K night lightning storm with 10 loud thunder strikes, 4 vertical 4K rolling-cloud hyperlapses (14-15 Dec), and 5 rolling storm shelf clips from 18 Dec (up to 43 min, 15 thunder cracks).",
             "date": "2026-12-18"
         },
         {
-            "text": "Completed Round 2 Kling Lip Sync on the stormy rain-in-shed 14s close-up (D2_closeup_LIPSYNC.mp4, 1080p, watermark-free, 15 credits used), verified all 4 full-size frames spotless, and pushed to granite-redgum-posts for the other Claude to finish the 22s movie-style Still Standing video.",
+            "text": "Second lip-sync round finished on the stormy rain-in-shed 14s close-up (1080p, watermark-free), all 4 full-size frames spotless. Next: the 22s movie-style Still Standing video.",
             "date": "2026-12-18"
         },
         {
-            "text": "Finished copying all 49/49 uncut 7-18 Dec videos (2.53 GB, ~42 min total) from S25 Ultra to D:. Confirmed the two longest 12 Dec files (7.6 min & 4.2 min) are mostly dark waiting between strikes, while 195600 (-3.4 dB), 200144 (-11 dB), and 195808 (-12.2 dB) now have their full uncut thunder recovered.",
+            "text": "All 49 uncut 7-18 Dec videos copied off the phone (2.53 GB, about 42 min). The two longest 12 Dec clips are mostly dark waiting between strikes; 3 others now have their full thunder back.",
             "date": "2026-12-18"
         },
         {
-            "text": "Copied 46 of 49 uncut 7-18 Dec videos (1.66 GB, 30.6 min) from S25 Ultra onto D: and scanned the 12 newly pulled full-length clips. Big finds: brand-new 20261207_205553.mp4 (6 strikes + -1.4 dB thunder) and full-length thunder on 195600 (-3.4 dB), 200144 (-11 dB), and 195808 (-12.2 dB). Final 3 big 12 Dec files paused when phone locked.",
+            "text": "46 of 49 uncut 7-18 Dec videos copied (1.66 GB, 30.6 min) and 12 full-length clips scanned. Big find: a new 7 Dec clip with 6 strikes and loud thunder. The final 3 big files paused part way.",
             "date": "2026-12-18"
         },
         {
-            "text": "Completed Kling Lip Sync on the 14s shed push-in close-up (1080p, watermark-free, only 15 credits used), verified all 4 full-size frames clean, and pushed D_closeup_LIPSYNC.mp4 back to granite-redgum-posts for the other Claude.",
+            "text": "Lip-sync finished on the 14s shed push-in close-up (1080p, watermark-free), all 4 full-size frames clean.",
             "date": "2026-12-18"
         },
         {
-            "text": "Logged permanent rule not to post AI Reels to Facebook from desktop Business Suite (missing AI label toggle). Ryan deleted the unlabeled Facebook copy; desktop browser timed out on retry, so quickest safe route is uploading from the Facebook phone app with Add AI label ON.",
+            "text": "New rule: AI Reels go to Facebook from the phone app with the AI label on, not from the desktop, which has no label switch. The one unlabelled copy was deleted.",
             "date": "2026-12-18"
         },
         {
-            "text": "Pushed HERO_ONE_TAKE_StillStanding to granite-redgum-posts, published Option A live to FB and IG (AI label ON), and built + QA-checked all 9 Friday 18 Dec videos (Jobs 1-4 + 3 extra storm clips) with RULES_CHECK.md.",
+            "text": "Still Standing one-take video published on FB and IG (AI label on), and all 9 Friday 18 Dec videos built and checked.",
             "date": "2026-12-18"
         },
         {
-            "text": "Deleted the botched Option B patch that clipped the singer's forehead, logged a permanent brain rule never to static-patch near a moving face and always check full-size frames, and started a clean 1080p Kling Avatar regeneration for Option B.",
+            "text": "Dropped a patch on Option B that clipped the singer's forehead. New rule: never patch near a moving face, and always check full-size frames. A clean 1080p remake of Option B has started.",
             "date": "2026-12-18"
         },
         {
-            "text": "Cleaned the Kling white swirl glitch out of Option B (0 credits used), re-rendered Option B to 7/7 QA pass, and updated the QA gate to enforce no Post # prefixes in captions.",
+            "text": "Cleaned the white swirl glitch out of Option B, re-rendered it to a 7/7 pass, and the check now blocks post numbers in captions.",
             "date": "2026-12-18"
         },
         {
-            "text": "Logged new standing rule to Brain INBOX: never put Post # numbers in social captions; lead straight with a sharp hook. Updated the ready music video build script and captions.",
+            "text": "New rule: no post numbers in social captions; lead straight with a sharp hook. The music video captions are updated.",
             "date": "2026-12-18"
         },
         {
-            "text": "Rebuilt both Still Standing AI music videos using Kling Avatar 1080p (128 credits used, 2.8k left) with your exact profile-photo man alone at the mic and exact vocal lip-sync (no woman in the male solo section). Both passed 7/7 QA and are ready in Downloads Watch Here Ryan.",
+            "text": "Rebuilt both Still Standing AI music videos in 1080p with the same singer alone at the mic and exact vocal lip-sync. Both passed 7/7 checks.",
             "date": "2026-12-18"
         },
         {
@@ -123,16 +123,16 @@
             "date": "2026-12-17"
         },
         {
-            "text": "Tonight's Flash-to-Bang Reel is live on Instagram with the counting comment pinned, and scheduled on Facebook for 2:00 AM Sydney. Friday's TikTok and X dog-video scheduling is blocked because the browser window timed out; YouTube images need your 30-second manual upload.",
+            "text": "The Flash-to-Bang Reel is live on Instagram with the counting comment pinned, and scheduled on Facebook for 2:00 AM Sydney. Friday's TikTok and X scheduling did not finish; YouTube images still need a manual upload.",
             "date": "2026-12-17"
         },
         {
             "date": "2026-12-17",
-            "text": "You approved tonight's 16-second Flash-to-Bang clip; ready to schedule Instagram (7:00 PM Brisbane), Facebook (1:00 AM Brisbane), and Friday 10:30 AM TikTok and X Puppy Lightning relaunch the moment you type send."
+            "text": "The 16-second Flash-to-Bang clip was approved: Instagram 7:00 PM Brisbane, Facebook 1:00 AM Brisbane, and Friday 10:30 AM for the TikTok and X Puppy Lightning relaunch."
         },
         {
             "date": "2026-12-17",
-            "text": "Checked Claude's tonight post sheet (rules and all four time zones verified) and built the matching 16-second unbroken Stanthorpe 7 Dec Flash-to-Bang lightning and real thunder clip in Downloads Watch Here Ryan."
+            "text": "Checked the night's post sheet (rules and all four time zones) and built the matching 16-second unbroken Stanthorpe 7 Dec Flash-to-Bang clip with real thunder."
         },
         {
             "date": "2026-12-17",
