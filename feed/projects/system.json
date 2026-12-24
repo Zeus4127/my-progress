@@ -3,7 +3,7 @@
  "name": "System health",
  "about": "Is everything running?",
  "stage": "live",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "goal": "Every job and site running, with one alert when something stops",
  "time_to_goal": "Always on",
  "next_step": "Keeps checking by itself.",
@@ -16,31 +16,31 @@
  "score_history": [],
  "report": [
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "text": "Live sites: All 14 open."
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "text": "Lenovo: Awake and publishing."
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "text": "Shares nightly run: Up to date."
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "text": "Crypto data: Up to date."
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "text": "Acreage Finder scan: Up to date."
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "text": "App Finder scan: Up to date."
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "text": "Lenovo jobs: Public share calls check was skipped"
   },
   {
