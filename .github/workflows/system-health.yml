@@ -1,0 +1,43 @@
+# System health card: reads the public sites and feeds, then updates feed/projects/system.json when something changes.
+# GitHub often runs timers hours late, so this is a backstop, not an instant alarm. Free: this repository is public.
+name: system health
+on:
+  schedule:
+    - cron: "9,29,49 * * * *"
+  push:
+    branches: [main]
+    paths: ["feed/system_pc.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: system-health
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 .github/scripts/health.py
+      - name: Save the card if it changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add feed/projects/system.json
+          git diff --cached --quiet && exit 0
+          git config user.name "System health"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "System health: card updated"
+          for n in 1 2 3; do
+            if git push -q origin HEAD:main; then
+              # a push made with this token does not rebuild the site by itself
+              gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+              exit 0
+            fi
+            git pull -q --rebase origin main
+          done
+          exit 1

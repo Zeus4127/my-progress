@@ -1,0 +1,48 @@
+{
+ "id": "system",
+ "name": "System health",
+ "about": "Is everything running?",
+ "stage": "live",
+ "updated": "2026-12-24",
+ "goal": "Every job and site running, with one alert when something stops",
+ "time_to_goal": "Always on",
+ "next_step": "Keeps checking by itself.",
+ "working_now": "",
+ "next_up": "Keeps checking by itself.",
+ "needs_zac": "",
+ "picture": "",
+ "live_link": "",
+ "items": [],
+ "score_history": [],
+ "report": [
+  {
+   "date": "2026-12-24",
+   "text": "Live sites: All 14 open."
+  },
+  {
+   "date": "2026-12-24",
+   "text": "Lenovo: Awake and publishing."
+  },
+  {
+   "date": "2026-12-24",
+   "text": "Shares nightly run: Up to date."
+  },
+  {
+   "date": "2026-12-24",
+   "text": "Crypto data: Up to date."
+  },
+  {
+   "date": "2026-12-24",
+   "text": "Acreage Finder scan: Up to date."
+  },
+  {
+   "date": "2026-12-24",
+   "text": "App Finder scan: Up to date."
+  },
+  {
+   "date": "2026-12-24",
+   "text": "Overall: everything checked is running."
+  }
+ ],
+ "ideas": []
+}
