@@ -6,12 +6,12 @@
  "updated": "2026-12-25",
  "goal": "Five offline apps under 4 GB each, every page 90/100 from both checks",
  "time_to_goal": "Waiting on the new testing to be ready, then about 2 to 3 days of work",
- "next_step": "Look at the new first aid drawings and choose if they go live.",
+ "next_step": "Read the new bushfire-in-a-car wording and choose if it goes live.",
  "working_now": "",
  "who": "Claude",
  "beat": "",
  "next_up": "Put the same first aid safety fixes into the phone apps.",
- "needs_zac": "Look at the new first aid drawings and say if they can go live.",
+ "needs_zac": "Read the new bushfire-in-a-car wording and say if it can go live.",
  "picture": "survive-offline",
  "live_link": "zeus4127.github.io/survive-offline",
  "items": [
@@ -32,7 +32,7 @@
    "score_kind": "chk",
    "stage": "live",
    "score_words": "First look 87, strict 82",
-   "state": "Live. First aid safety fixes went live 25 Dec. New drawings are ready to look at, not live yet.",
+   "state": "Live. First aid safety fixes, new drawings and the flood depth fix went live 25 Dec. A bushfire-in-a-car fix is ready, not live yet.",
    "live_link": "zeus4127.github.io/survive-offline"
   },
   {
@@ -139,6 +139,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-25",
+   "text": "New first aid drawings (12 emergencies, 42 pictures) and the corrected flood depth went live after approval. Last strict check 80. No first aid professional has checked them."
+  },
   {
    "date": "2026-12-25",
    "text": "First aid safety fixes went live after approval: poison number, push on the chest, pages that vanished, choking, allergy and child dose advice. The phone apps still need the same fixes."
