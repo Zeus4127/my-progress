@@ -9,7 +9,7 @@
  "next_step": "Keeps checking by itself.",
  "working_now": "",
  "next_up": "Keeps checking by itself.",
- "needs_zac": "",
+ "needs_zac": "Public share calls check was skipped.",
  "picture": "",
  "live_link": "",
  "items": [],
@@ -41,7 +41,11 @@
   },
   {
    "date": "2026-12-24",
-   "text": "Lenovo jobs: No problems reported."
+   "text": "Lenovo jobs: Public share calls check was skipped"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "Overall: needs a look: Lenovo jobs."
   },
   {
    "date": "2026-12-24",
