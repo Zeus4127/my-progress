@@ -9,7 +9,7 @@
  "next_step": "Keeps checking by itself.",
  "working_now": "",
  "next_up": "Keeps checking by itself.",
- "needs_zac": "Public share calls check was skipped.",
+ "needs_zac": "Public share calls check was skipped; Track Edge private backup failed; Nightly second copy failed.",
  "picture": "",
  "live_link": "",
  "items": [],
@@ -41,7 +41,7 @@
   },
   {
    "date": "2026-12-25",
-   "text": "Lenovo jobs: Public share calls check was skipped; Nightly second copy failed"
+   "text": "Lenovo jobs: Public share calls check was skipped; Track Edge private backup failed; Nightly second copy failed"
   },
   {
    "date": "2026-12-24",
