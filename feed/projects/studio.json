@@ -3,12 +3,12 @@
  "name": "Studio Hull",
  "about": "Website company: site, owner consoles, client showroom · worked on by the Dell's Claude",
  "stage": "live",
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "goal": "First screen and launch pages at 90/100, then go live",
- "time_to_goal": "About a week. Likely needs a rebuild, not more fixes.",
- "next_step": "Pick an earthworks option and a launch pages option, then approve the 3 owner consoles.",
- "working_now": "Look-only check of the live site while the Dell's Claude finishes its rebuild.",
- "next_up": "Work starts here once the Dell's Claude says it has finished.",
+ "time_to_goal": "The new pages are live. They need a new check.",
+ "next_step": "A price builder Back button fix is ready on a copy, waiting for approval. Then a matching phone app.",
+ "working_now": "",
+ "next_up": "A price builder Back button fix is ready on a copy, waiting for approval. Then a matching phone app.",
  "needs_zac": "",
  "picture": "hull-studio",
  "live_link": "zeus4127.github.io/hull-studio",
@@ -18,9 +18,9 @@
    "type": "site",
    "score": 71,
    "score_kind": "chk",
-   "stage": "paused",
+   "stage": "live",
    "score_words": "round 8: first-look \"GOOD, 73/100. Fail.\"; strict \"DO NOT SHOW YET. Score 71/100\" (8 Dec)",
-   "state": "Paused 8 Dec. 3 rough rebuild directions made 21 Dec, waiting for your pick.",
+   "state": "Live since 24 and 25 Dec, with prices. The score is from an older version, so it needs a new check.",
    "live_link": ""
   },
   {
@@ -28,9 +28,9 @@
    "type": "site",
    "score": 70,
    "score_kind": "est",
-   "stage": "live",
+   "stage": "paused",
    "score_words": "No strict score for the live one.",
-   "state": "Still the live site. Old level.",
+   "state": "Replaced by the new pages on 24 Dec.",
    "live_link": "zeus4127.github.io/hull-studio"
   },
   {
@@ -62,6 +62,14 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-25",
+   "text": "Live 7:25 pm: honest sample wording, fixed photo layouts, and the price builder now carries your picks into the project brief."
+  },
+  {
+   "date": "2026-12-25",
+   "text": "New pages with prices, and new owner pages for Mega Electrics and Granite Belt 3D, are live."
+  },
   {
    "date": "2026-12-22",
    "text": "Granite owner console went live on 21 Dec (sample data only, hidden from Google)."

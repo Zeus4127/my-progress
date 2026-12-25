@@ -5,10 +5,10 @@
  "stage": "live",
  "updated": "2026-12-25",
  "goal": "Not set yet",
- "time_to_goal": "About a week once it starts",
- "next_step": "Get Marketplace alerts arriving on the laptop, then the design upgrade when it is this project's turn.",
+ "time_to_goal": "Live now",
+ "next_step": "Bring the phone app up to date with the website, once approved.",
  "working_now": "",
- "next_up": "Get Marketplace alerts arriving on the laptop, then the design upgrade when it is this project's turn.",
+ "next_up": "Bring the phone app up to date with the website, once approved.",
  "needs_zac": "",
  "picture": "bargain-finder",
  "live_link": "zeus4127.github.io/bargain-finder",
@@ -20,12 +20,20 @@
    "score_kind": "chk",
    "stage": "live",
    "score_words": "64 and 61 (17 Dec, new look C)",
-   "state": "New look C live on all 8 pages, with a small price fix added on 25 Dec.",
+   "state": "New look C live on all 8 pages, with price and duty fixes on 25 Dec. The phone app does not have these yet.",
    "live_link": "zeus4127.github.io/bargain-finder"
   }
  ],
  "score_history": [],
  "report": [
+  {
+   "date": "2026-12-25",
+   "text": "Live 7:16 pm: correct Queensland stamp duty, and plain older cars are no longer priced like race cars."
+  },
+  {
+   "date": "2026-12-25",
+   "text": "Second small fix live, about 10 am: the example deals stay on the Deals board, \"Reselling it?\" opens with the ad you checked, and caravan lengths are checked."
+  },
   {
    "date": "2026-12-25",
    "text": "Small fix live: caravan offers never go above the asking price, a $1 ad asks for the real price first, and \"walk away\" never goes above \"pay no more than\"."

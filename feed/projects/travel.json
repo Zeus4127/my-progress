@@ -3,10 +3,10 @@
   "name": "Travel Hull",
   "about": "Travel site + app",
   "stage": "live",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "goal": "Website to Level 5 at 80/100 from both checkers, then the app",
-  "time_to_goal": "Website goal reached. App not planned yet.",
-  "next_step": "Nothing planned.",
+  "time_to_goal": "The live site has reached its goal. A new look is being built.",
+  "next_step": "Put travel safety advice for 12 countries live once approved, then show the new look beside the live site.",
   "needs_zac": "",
   "picture": "travel-hull",
   "live_link": "zeus4127.github.io/quiet-flights/travel-hull/",
@@ -155,6 +155,14 @@
   ],
   "report": [
     {
+      "date": "2026-12-25",
+      "text": "Emergency numbers and entry facts corrected and live."
+    },
+    {
+      "date": "2026-12-25",
+      "text": "Coastal magazine look picked from new designs. Building it across the whole site on a copy."
+    },
+    {
       "date": "2026-12-23",
       "text": "Done. Nothing more planned."
     },
@@ -248,8 +256,8 @@
     "Add Travel Hull as a stop on the Studio Hull first screen."
   ],
   "time": "2026-12-15 21:30 Sydney",
-  "status": "17 Dec version live. A newer preview with 7 travel tools and 5 Granite Belt photos is saved, not live.",
+  "status": "Live. A new look is being built on a copy.",
   "latest_scores": "Strict overseer round 12: \"Travel Hull pages v12: 73/100\". First look round 12: \"Travel Hull pages v12: 66/100\". Round 11: overseer \"74/100\", first look \"76/100\".",
-  "working_now": "",
-  "next_up": "Nothing planned."
+  "working_now": "Building the new coastal magazine look on a copy.",
+  "next_up": "Put travel safety advice for 12 countries live once approved, then show the new look beside the live site."
 }

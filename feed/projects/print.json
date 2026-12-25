@@ -3,12 +3,12 @@
   "name": "Granite Belt 3D",
   "about": "Granite Belt 3D printing business · worked on by Antigravity",
   "stage": "live",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "goal": "Grow the sell-legal catalogue and swap in our own 4K print photos as jobs come off the printer",
   "time_to_goal": "Website live now. Our own print photos get added as jobs come off the printer.",
-  "next_step": "Nothing planned.",
-  "working_now": "",
-  "next_up": "Nothing planned.",
+  "next_step": "Put the shop clean-up live once approved.",
+  "working_now": "A shop clean-up is finished on a copy, waiting for approval.",
+  "next_up": "Put the shop clean-up live once approved.",
   "needs_zac": "",
   "picture": "granite-belt-3d",
   "live_link": "https://zeus4127.github.io/granite-belt-3d/",
@@ -20,7 +20,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "First look 86/100 (86, 86, 84), strict v2 81/100 (81, 81, 0 blockers) (18 Dec, live on main).",
-      "state": "Live on GitHub Pages (33,677 total designs) + signed Android APK v1.1: Live Bambu hero video, 3,163 curated showpieces (48/page) incl. Vases/Planters/Lamps (1,120 — Luxury Vases 255, Designer Planters 209, Animal Planters 201, Engraved Amphora & Urns 177), Sculptures & Wildlife (1,077), Games & Party (234), Christmas (72), WOW (120), Huge (129), 1,341 tagged Big & Fast, Everyone/Guys/Girls, Photo-to-3D banner, and 30,048 archive designs.",
+      "state": "New look live since 24 Dec, with 10,000 picked-out prints added on 25 Dec. Phone app v1.1.",
       "live_link": "https://zeus4127.github.io/granite-belt-3d/"
     },
     {
@@ -40,7 +40,7 @@
       "score_kind": "none",
       "stage": "live",
       "score_words": "",
-      "state": "44,636 free sellable designs with photos in 13 sections, incl. Temu favourites, Foam TPU, Building bricks, Custom and local orders. Each card shows which slicer preset to use.",
+      "state": "47,348 designs in total, in sections such as Foam TPU, Building bricks, Custom and local orders. Each card shows which slicer preset to use.",
       "live_link": ""
     }
   ],
@@ -95,6 +95,18 @@
     }
   ],
   "report": [
+    {
+      "date": "2026-12-25",
+      "text": "The new owner pages are live."
+    },
+    {
+      "date": "2026-12-25",
+      "text": "Live 10:27 am: 10,000 picked-out prints, tidier pages, and some items taken off or no longer for order."
+    },
+    {
+      "date": "2026-12-24",
+      "text": "New look live."
+    },
     {
       "date": "2026-12-23",
       "text": "Done. Nothing more planned."
@@ -191,5 +203,5 @@
     "Show-day animal figures and \"sold\" house models for local agents."
   ],
   "time": "18 Dec 2026, 2:26 AM AEDT",
-  "status": "LIVE: 48,247 designs (22 Dec). Gifts only for now, character items tagged gift-only."
+  "status": "Live: 47,348 designs (25 Dec). Gifts only for now, character items tagged gift-only."
 }
