@@ -52,7 +52,7 @@ h1 span{color:var(--ink2);display:block}
 .lbl{display:block;font:500 max(10.5px,var(--min)) var(--mono);letter-spacing:.1em;color:var(--ink2);text-transform:uppercase}
 .gl{border:1px solid var(--line);border-radius:calc(var(--r) + 4px);padding:6px 14px 14px;margin-top:16px;background:radial-gradient(120% 90% at 50% 0,color-mix(in srgb,var(--acc) 22%,transparent),transparent 62%),color-mix(in srgb,var(--deep) 88%,transparent);backdrop-filter:blur(14px);border-color:color-mix(in srgb,var(--acc) 40%,var(--line));box-shadow:0 30px 50px -30px #000}
 .gl p{margin:12px 0 0;font-size:max(15px,var(--min));text-align:center;text-wrap:balance}.gl p b{color:var(--acc)}
-.gl .kv{display:grid;gap:12px;margin-top:14px;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);padding-top:12px}.kv b{display:block;font:700 max(14.5px,var(--min))/1.25 var(--disp);font-stretch:var(--stretch);margin-top:2px}
+.gl .kv{display:grid;gap:12px;margin-top:14px;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);padding-top:12px}.gl .kv:first-child{border-top:0;margin-top:0;padding-top:8px}.kv b{display:block;font:700 max(14.5px,var(--min))/1.25 var(--disp);font-stretch:var(--stretch);margin-top:2px}
 .gauge{position:relative;width:100%;max-width:300px;margin:14px auto 0}
 .gauge svg{display:block;width:100%;overflow:visible}
 .gauge .val{transition:stroke-dashoffset 1.4s cubic-bezier(.2,.7,.2,1);filter:drop-shadow(0 0 8px color-mix(in srgb,var(--acc) 65%,transparent))}
@@ -464,7 +464,7 @@ function ideas(){
 function project(p){
  const on=PINS.includes(p.id);
  return topbar("projects",`<button class="pin ${on?"on":""}" data-pin="${p.id}">${on?"★ Pinned":"☆ Pin"}</button>`)+`<div class="hero hp">${p.i?`<div class="wall"><img class="one" src="img/${p.i}.jpg" alt=""></div>`:`<div class="wall"></div>`}<div class="in"><div><div class="eye">${SG[p.g]}</div><h1>${esc(p.n)}<span style="font-size:.42em;line-height:1.3;margin-top:8px;font-weight:600">${esc(p.sub)}</span></h1></div>
- <div class="gl">${gauge(p.pct,p.pm,p.gs)}<div class="kv"><div><span class="lbl">Goal</span><b>${esc(p.goal)}</b></div><div><span class="lbl">Time to goal · my guess</span><b>${esc(p.eta)}</b></div></div></div></div></div>
+ <div class="gl">${p.pct==null&&!p.it.length?"":gauge(p.pct,p.pm,p.gs)}<div class="kv"><div><span class="lbl">Goal</span><b>${esc(p.goal)}</b></div><div><span class="lbl">Time to goal · my guess</span><b>${esc(p.eta)}</b></div></div></div></div></div>
  <div class="cols">
  ${p.need?`<section><div class="sec" style="margin-top:10px"><h3>Quick job</h3></div><div class="pad"><div class="act"><span><b>${esc(p.need)}</b></span><i>!</i></div></div></section>`:""}
  <section><div class="sec" style="margin-top:10px"><h3>Working on now</h3></div><div class="pad"><div class="step nowstep ${p.now?"on":"off"}">${esc(p.now||"Nothing running right now.")}</div></div></section>
