@@ -6,7 +6,7 @@
  "updated": "2026-12-25",
  "goal": "Five offline apps under 4 GB each, every page 90/100 from both checks",
  "time_to_goal": "Waiting on the new testing to be ready, then about 2 to 3 days of work",
- "next_step": "Rebuild the public Android app with the corrected safety advice.",
+ "next_step": "Fix the last smaller safety lines on the website, then in the next Android app.",
  "working_now": "",
  "who": "Claude",
  "beat": "",
@@ -32,7 +32,7 @@
    "score_kind": "chk",
    "stage": "live",
    "score_words": "First look 87, strict 82",
-   "state": "Live. All the safety advice fixes, including the flood depth and WA bushfire lines, went live on 25 Dec.",
+   "state": "Live. The newest safety fixes and the link to Android app 4.22 went live on 25 Dec.",
    "live_link": "zeus4127.github.io/survive-offline"
   },
   {
