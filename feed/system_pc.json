@@ -1,8 +1,7 @@
 {
- "at": "2026-12-25T12:30:04+11:00",
+ "at": "2026-12-26T08:30:03+11:00",
  "problems": [
   "Public crypto calls check was skipped",
-  "Track Edge private backup failed",
   "Nightly second copy failed"
  ]
 }
