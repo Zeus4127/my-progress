@@ -9,7 +9,7 @@
  "next_step": "Keeps checking by itself.",
  "working_now": "",
  "next_up": "Keeps checking by itself.",
- "needs_zac": "Nightly second copy failed.",
+ "needs_zac": "",
  "picture": "",
  "live_link": "",
  "items": [],
@@ -41,15 +41,19 @@
   },
   {
    "date": "2026-12-26",
-   "text": "Lenovo jobs: Nightly second copy failed"
+   "text": "Lenovo jobs: No problems reported."
   },
   {
-   "date": "2026-12-24",
-   "text": "Overall: needs a look: Lenovo jobs."
-  },
-  {
-   "date": "2026-12-24",
+   "date": "2026-12-26",
    "text": "Overall: everything checked is running."
+  },
+  {
+   "date": "2026-12-24",
+   "text": "Earlier: needed a look: Lenovo jobs."
+  },
+  {
+   "date": "2026-12-24",
+   "text": "Earlier: everything checked was running."
   }
  ],
  "ideas": []
