@@ -1,58 +1,72 @@
 {
  "id": "social",
- "name": "Social Manager",
- "about": "App to run all the socials in one place (built on the Track Edge app)",
+ "name": "Social Media & Music",
+ "about": "Social Manager app + Granite Storms (@granitestorms) & Granite Thunder (@granitethundermusic) across all 5 platforms",
  "stage": "live",
  "updated": "2026-12-27",
- "goal": "Live on your phone, 80/100 from both checks",
- "time_to_goal": "Live now",
- "next_step": "Push Social Manager v3.9 app/site upgrade with the morning batch.",
- "working_now": "Live auto-refresh active: 16 checked previews now in Approve tab; v3.9 upgrade waiting for morning list",
- "next_up": "Push Social Manager v3.9 app/site upgrade with the morning batch.",
- "needs_zac": "16 checked clips ready in your Approve tab now.",
+ "goal": "Both brands growing smoothly across all 5 platforms with zero-flaw clips & auto AI labels",
+ "time_to_goal": "Priority #1 active tonight",
+ "next_step": "Rebuilding 8 unbroken real storm clips (real thunder or Granite Thunder music) + auto-refreshing Social Manager.",
+ "working_now": "Priority #1: Sun 27 Dec FB/IG (11:30 am) & YT (12:30 pm) booked; rebuilding 8 clean storm clips + 2 full Album 1 YouTube videos ready",
+ "next_up": "Approve clean clips in Social Manager and finish Redgum -> Granite Thunder profile cleanup when Album 1 Spotify link drops.",
+ "needs_zac": "Check the refreshed Approve tab in Social Manager once the 8 clean storm clips finish rebuilding.",
  "picture": "",
- "live_link": "",
+ "live_link": "zeus4127.github.io/social-manager/",
  "items": [
   {
-   "name": "Social Manager app",
+   "name": "Social Manager (App & Site)",
    "type": "app",
+   "score": 83,
+   "score_kind": "chk",
+   "stage": "live",
+   "score_words": "Website scored 83 (26 Dec). Auto-updating live feed + previews; v3.9 app upgrade ready.",
+   "state": "Live with 16 previews; auto-refreshes whenever new clips or bookings finish.",
+   "live_link": "zeus4127.github.io/social-manager/"
+  },
+  {
+   "name": "Granite Storms (@granitestorms)",
+   "type": "site",
    "score": null,
    "score_kind": "none",
    "stage": "live",
-   "score_words": "Not scored by the checkers yet.",
-   "state": "Website, write-back and phone app are live. The page shows the current posts.",
+   "score_words": "100% real QLD storms & lightning across FB, IG, TikTok, X, YouTube.",
+   "state": "Sun 27 Dec FB/IG (11:30 am) & YouTube (12:30 pm) scheduled live; Flash to Bang TikTok moved to 30 Dec 10:30 am; rebuilding 8 unbroken clips (thunder or music).",
+   "live_link": ""
+  },
+  {
+   "name": "Granite Thunder (@granitethundermusic)",
+   "type": "site",
+   "score": null,
+   "score_kind": "none",
+   "stage": "build",
+   "score_words": "Album 1 The Outlaw King launching now; honest AI craft tucked cleanly at bottom of bio.",
+   "state": "38-min Album 1 YouTube video & Glass in the Gravel full lyric video built & auto AI-tagged ($0 credits); 6 movie-grade Kling shot packs ready.",
    "live_link": ""
   }
  ],
- "score_history": [],
+ "score_history": [
+  {
+   "date": "2026-12-26",
+   "score": 83,
+   "what": "Social Manager website look check"
+  }
+ ],
  "report": [
   {
    "date": "2026-12-27",
-   "text": "Live feed refreshed with tonight's scheduled Facebook/Instagram/YouTube posts and 16 playable zero-flaw-checked previews. Auto-refresh now active whenever new clips finish."
+   "text": "Combined Granite Storms, Granite Thunder, and Social Manager into this one Social Media & Music card."
+  },
+  {
+   "date": "2026-12-27",
+   "text": "Scheduled today's Granite Storms Facebook/Instagram (11:30 am) and YouTube (12:30 pm), built 2 full Album 1 YouTube videos with auto AI tagging, and rebuilding 8 clean unbroken storm clips (thunder or music)."
   },
   {
    "date": "2026-12-26",
-   "text": "Posting times and post lengths agreed."
+   "text": "Posting times and post lengths agreed; Flash to Bang TikTok moved to 30 Dec 10:30 am."
   },
   {
    "date": "2026-12-25",
-   "text": "Live 7:20 pm: current posts on the page, and decisions kept private."
-  },
-  {
-   "date": "2026-12-25",
-   "text": "Safer Approve and Bin buttons and five fault fixes live."
-  },
-  {
-   "date": "2026-12-22",
-   "text": "Social Manager 3.6 live on the website and as the phone app: 30-day plan, song scores, faces test, What's new and Planned-for lines."
-  },
-  {
-   "date": "2026-12-21",
-   "text": "Website and write-back live 20 Dec. Phone app v3.2 built. Website look update on hold (your call)."
-  },
-  {
-   "date": "2026-12-20",
-   "text": "Social Manager app v2.0 built on the Track Edge app."
+   "text": "Live 7:20 pm: current posts on the page, and decisions kept private behind passcode."
   }
  ],
  "ideas": []
