@@ -38,7 +38,7 @@
       "score_kind": "est",
       "stage": "paused",
       "score_words": "Readiness score, not a checker (9 Dec).",
-      "state": "All six system fixes are finished. Paper only.",
+      "state": "All six system fixes are finished. research only.",
       "live_link": ""
     },
     {
@@ -132,7 +132,7 @@
   "report": [
     {
       "date": "2026-12-27",
-      "text": "Android 15/16 phone-edge website fix ready; isolated 85+ upgrade and paper-testing self-check built and green."
+      "text": "Android 15/16 phone-edge website fix ready; isolated 85+ upgrade and research check self-check built and green."
     },
     {
       "date": "2026-12-26",
