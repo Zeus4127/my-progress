@@ -1,1 +1,24 @@
-{"projects": ["social", "print", "travel", "mega", "shares", "track", "hill", "studio", "commander", "vibe", "bargain", "appfinder", "acreage", "survival", "games", "later", "pitch", "extras", "pitchsites", "system"]}
+{
+  "projects": [
+    "social",
+    "print",
+    "travel",
+    "mega",
+    "shares",
+    "track",
+    "hill",
+    "studio",
+    "commander",
+    "vibe",
+    "bargain",
+    "appfinder",
+    "acreage",
+    "survival",
+    "games",
+    "later",
+    "pitch",
+    "extras",
+    "pitchsites",
+    "system"
+  ]
+}

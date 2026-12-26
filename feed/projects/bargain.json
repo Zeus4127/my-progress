@@ -1,63 +1,63 @@
 {
- "id": "bargain",
- "name": "Bargain Finder",
- "about": "Used ute, caravan and trailer price checker",
- "stage": "live",
- "updated": "2026-12-27",
- "goal": "Not set yet",
- "time_to_goal": "Live now",
- "next_step": "Wait for Dell price sign-off on fix 13 & round 39, then build and phone-test app 6.6.5 once.",
- "working_now": "Fixing wrong live prices (Dell testing fix 13 & round 39 before building app 6.6.5)",
- "next_up": "Wait for Dell price sign-off on fix 13 & round 39, then build and phone-test app 6.6.5 once.",
- "needs_zac": "",
- "picture": "bargain-finder",
- "live_link": "zeus4127.github.io/bargain-finder",
- "items": [
-  {
-   "name": "Bargain Finder",
-   "type": "app",
-   "score": 61,
-   "score_kind": "chk",
-   "stage": "live",
-   "score_words": "64 and 61 (17 Dec, new look C)",
-   "state": "New look C live on all 8 pages, with safer offers and price warnings since 26 Dec. The phone app does not have these yet.",
-   "live_link": "zeus4127.github.io/bargain-finder"
-  }
- ],
- "score_history": [],
- "report": [
-  {
-   "date": "2026-12-27",
-   "text": "Fix 12 caught 3 remaining price issues; Dell is checking fix 13 & round 39 now before app 6.6.5 is built."
-  },
-  {
-   "date": "2026-12-26",
-   "text": "Live 5:51 pm: safer haggling offers, no made-up prices for rare factory cars, a warning where our price can read high, and My plan can be cleared. 238 past sales were removed, leaving 1,390."
-  },
-  {
-   "date": "2026-12-25",
-   "text": "Live 7:16 pm: correct Queensland stamp duty, and plain older cars are no longer priced like race cars."
-  },
-  {
-   "date": "2026-12-25",
-   "text": "Second small fix live, about 10 am: the example deals stay on the Deals board, \"Reselling it?\" opens with the ad you checked, and caravan lengths are checked."
-  },
-  {
-   "date": "2026-12-25",
-   "text": "Small fix live: caravan offers never go above the asking price, a $1 ad asks for the real price first, and \"walk away\" never goes above \"pay no more than\"."
-  },
-  {
-   "date": "2026-12-17",
-   "text": "New look C live on all 8 pages after approval. Scores 64 and 61, still under 80."
-  },
-  {
-   "date": "2026-12-07",
-   "text": "Moved to the Dell."
-  },
-  {
-   "date": "2026-11-25",
-   "text": "Round 2 scored 58 and 76. Redesign paused."
-  }
- ],
- "ideas": []
+  "id": "bargain",
+  "name": "Bargain Finder",
+  "about": "Used ute, caravan and trailer price checker",
+  "stage": "live",
+  "updated": "2026-12-27",
+  "goal": "Not set yet",
+  "time_to_goal": "Live now",
+  "next_step": "Wait for Dell price sign-off on fix 13 & round 39, then build and phone-test app 6.6.5 once.",
+  "working_now": "Fixing wrong live prices (Dell testing fix 13 & round 39 before building app 6.6.5)",
+  "next_up": "Wait for Dell price sign-off on fix 13 & round 39, then build and phone-test app 6.6.5 once.",
+  "needs_zac": "",
+  "picture": "bargain-finder",
+  "live_link": "zeus4127.github.io/bargain-finder",
+  "items": [
+    {
+      "name": "Bargain Finder",
+      "type": "app",
+      "score": 61,
+      "score_kind": "chk",
+      "stage": "live",
+      "score_words": "64 and 61 (17 Dec, new look C)",
+      "state": "New look C live on all 8 pages, with safer offers and price warnings since 26 Dec. The phone app does not have these yet.",
+      "live_link": "zeus4127.github.io/bargain-finder"
+    }
+  ],
+  "score_history": [],
+  "report": [
+    {
+      "date": "2026-12-27",
+      "text": "Fix 12 caught 3 remaining price issues; Dell is checking fix 13 & round 39 now before app 6.6.5 is built."
+    },
+    {
+      "date": "2026-12-26",
+      "text": "Live 5:51 pm: safer haggling offers, no made-up prices for rare factory cars, a warning where our price can read high, and My plan can be cleared. 238 past sales were removed, leaving 1,390."
+    },
+    {
+      "date": "2026-12-25",
+      "text": "Live 7:16 pm: correct Queensland stamp duty, and plain older cars are no longer priced like race cars."
+    },
+    {
+      "date": "2026-12-25",
+      "text": "Second small fix live, about 10 am: the example deals stay on the Deals board, \"Reselling it?\" opens with the ad you checked, and caravan lengths are checked."
+    },
+    {
+      "date": "2026-12-25",
+      "text": "Small fix live: caravan offers never go above the asking price, a $1 ad asks for the real price first, and \"walk away\" never goes above \"pay no more than\"."
+    },
+    {
+      "date": "2026-12-17",
+      "text": "New look C live on all 8 pages after approval. Scores 64 and 61, still under 80."
+    },
+    {
+      "date": "2026-12-07",
+      "text": "Moved to the Dell."
+    },
+    {
+      "date": "2026-11-25",
+      "text": "Round 2 scored 58 and 76. Redesign paused."
+    }
+  ],
+  "ideas": []
 }

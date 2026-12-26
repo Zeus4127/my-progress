@@ -1,207 +1,207 @@
 {
- "id": "print",
- "name": "Granite Belt 3D",
- "about": "Granite Belt 3D printing business · worked on by Antigravity",
- "stage": "live",
- "updated": "2026-12-27",
- "goal": "Grow the sell-legal catalogue and swap in our own 4K print photos as jobs come off the printer",
- "time_to_goal": "Website live now. Our own print photos get added as jobs come off the printer.",
- "next_step": "Finish Dell's final picture sweep by Sunday 9 pm and check overnight ZenFox print result.",
- "working_now": "Live 46,776 legal designs + 4 shop upgrades; Cloud Claude slicing ZenFox overnight print on X2D",
- "next_up": "Finish Dell's final picture sweep by Sunday 9 pm and check overnight ZenFox print result.",
- "needs_zac": "",
- "picture": "granite-belt-3d",
- "live_link": "https://zeus4127.github.io/granite-belt-3d/",
- "items": [
-  {
-   "name": "3D printing website",
-   "type": "site",
-   "score": 81,
-   "score_kind": "chk",
-   "stage": "live",
-   "score_words": "First look 86/100 (86, 86, 84), strict v2 81/100 (81, 81, 0 blockers) (18 Dec, live on main).",
-   "state": "New look live since 24 Dec, with 10,000 picked-out prints added on 25 Dec. Phone app v1.1.",
-   "live_link": "https://zeus4127.github.io/granite-belt-3d/"
-  },
-  {
-   "name": "Owner app",
-   "type": "app",
-   "score": 84,
-   "score_kind": "chk",
-   "stage": "build",
-   "score_words": "Strict checker: 84 on the look; Undo now added.",
-   "state": "Orders, print queue, plastic rolls and treasure hunt. Final look round.",
-   "live_link": ""
-  },
-  {
-   "name": "Design library",
-   "type": "system",
-   "score": null,
-   "score_kind": "none",
-   "stage": "live",
-   "score_words": "",
-   "state": "47,013 designs in total, in sections such as Foam TPU, Building bricks, Custom and local orders. Each card shows which slicer preset to use.",
-   "live_link": ""
-  }
- ],
- "score_history": [
-  {
-   "date": "2026-12-09",
-   "round": 1,
-   "strict": 71,
-   "first_look": 78
-  },
-  {
-   "date": "2026-12-09",
-   "round": 2,
-   "strict": 72,
-   "first_look": 76
-  },
-  {
-   "date": "2026-12-09",
-   "round": 3,
-   "strict": 75,
-   "first_look": 68
-  },
-  {
-   "date": "2026-12-09",
-   "round": 4,
-   "strict": 78,
-   "first_look": 76
-  },
-  {
-   "date": "2026-12-09",
-   "round": 5,
-   "strict": 82,
-   "first_look": 78
-  },
-  {
-   "date": "2026-12-09",
-   "round": 6,
-   "strict": 86,
-   "first_look": 74
-  },
-  {
-   "date": "2026-12-16",
-   "round": 7,
-   "strict": 80.5,
-   "first_look": 86
-  },
-  {
-   "date": "2026-12-17",
-   "round": 8,
-   "strict": 80.5,
-   "first_look": 84
-  }
- ],
- "report": [
-  {
-   "date": "2026-12-27",
-   "text": "Four shop upgrades and strict zero-borderline clean-up live (46,776 designs). Cloud Claude preparing ZenFox showroom print on X2D tonight; Dell finishing final photo check Sunday 9 pm."
-  },
-  {
-   "date": "2026-12-26",
-   "text": "Live 5:06 pm: the last shop clean-up is done, 47,013 designs in all."
-  },
-  {
-   "date": "2026-12-26",
-   "text": "Live 10:25 am: 28 designs taken off, and character, brand and real-person designs are now gift-only."
-  },
-  {
-   "date": "2026-12-25",
-   "text": "The new owner pages are live."
-  },
-  {
-   "date": "2026-12-25",
-   "text": "Live 10:27 am: 10,000 picked-out prints, tidier pages, and some items taken off or no longer for order."
-  },
-  {
-   "date": "2026-12-24",
-   "text": "New look live."
-  },
-  {
-   "date": "2026-12-23",
-   "text": "Done. Nothing more planned."
-  },
-  {
-   "date": "2026-12-22",
-   "text": "Live: 9,685 more designs from the Lenovo library, 48,247 in all. 56 weapon and smoking items removed on a last review."
-  },
-  {
-   "date": "2026-12-21",
-   "text": "Live: 4,500 more sellable designs (Temu, helmets, big builds, no guns) and 446 character items as gift-only, 38,562 in all. Home top tidied."
-  },
-  {
-   "date": "2026-12-21",
-   "text": "Live: 34,062 designs, character items now gift-only. Phone app v1.1 built. First look 86, strict 81."
-  },
-  {
-   "date": "2026-12-18",
-   "text": "Went live after approval: 48 designs per page on laptop (24 on phone), 30 MakerWorld EDC tactical utility knives (SPEC-CUT MK1, MK2, MK3 and more) leading Knives & field tools, and S25 Ultra APK handover written . Checks: first look 83, strict 88."
-  },
-  {
-   "date": "2026-12-18",
-   "text": "Added 30 MakerWorld EDC utility knives (SPEC-CUT MK1, MK2, MK3, Paracord, Kumiko, MHK-1, Safety Knife PRO and more) to Knives & field tools (removed credit-card covers and sink bridges), raised page length to 48 prints per page on laptop (24 on phone), and wrote the S25 Ultra APK handover . Checks passed: first look \"FIRST LOOK SCORE: 83/100\" (84, 83, 82), strict \"SCORE: 88/100\" (87, 89). Waiting for approval."
-  },
-  {
-   "date": "2026-12-18",
-   "text": "Went live after approval: 30,018 designs, 4 new sections (knives & field tools, collector wall display, stone & museum sculptures, beyond what 3D can do), 24 ways to browse, Gift only tags, Saved prints, Queensland filter. Checked live: 24 sections, collector tab and photo sheets all load."
-  },
-  {
-   "date": "2026-12-18",
-   "text": "Added 4 sections (knives & field tools, collector wall display, stone & museum sculptures, beyond what 3D can do), 24 ways to browse, 958 new designs, Queensland filter (39 items hidden). Also fixed a Show-all button that was broken on phones. Checks: first look \"FIRST LOOK SCORE: 86/100\", strict \"SCORE: 81.5/100\". Waiting for approval."
-  },
-  {
-   "date": "2026-12-18",
-   "text": "Added the 3-tab Featured Showpieces (Stone & Museum Sculptures incl. Stairway to the Mind & classical busts; Extreme 3D Builds incl. V8 engine, 36:1 turbine, Crystal Dragon & gauntlets; Legal Workshop & Field Handles) and Sell-legal and Gift-only badges across all 29,099 designs. Gate: 0 fails across all 11 pages. Checks passed: first look \"FIRST LOOK SCORE: 86/100\" (86, 86, 82), strict \"SCORE: 85.5/100\" (89, 82). Waiting for approval."
-  },
-  {
-   "date": "2026-12-18",
-   "text": "Part 1 ready for approval: 29,099 designs now wired (18,410 commercial + 10,689 Gift-only personal prints including sculptures, Grinch/seasonal, helmets, big builds, and Temu/viral gadgets), with a Gift-only sticker, Open file link (no bulk downloads), Save button on every card + Saved prints shortlist, and fixed single-arrow filters. Checks passed: first look \"FIRST LOOK SCORE: 84/100\" (84, 83, 84), strict \"SCORE: 85/100\" (84, 86)."
-  },
-  {
-   "date": "2026-12-17",
-   "text": "Fixed the double dropdown arrows and squished filter boxes at laptop widths, and wired 5,354 new commercial-sell Library-v5 designs (including Temu & viral clever gadgets and big builds) into the site (now 18,410 designs; searching china or temu returns 3,432 results). Checks passed: first look \"FIRST LOOK SCORE: 82/100\" (84, 82, 81), strict \"SCORE: 81/100\" (82, 80). Waiting for approval."
-  },
-  {
-   "date": "2026-12-17",
-   "text": "Option A catalogue look went live with real numbers (13,012 designs, 20 ways to browse, clean filter bar). Checks: first look \"FIRST LOOK: 78/100\", strict \"SCORE: 79.5/100\" (under 80, pushed anyway). The bigger library was not on the site yet."
-  },
-  {
-   "date": "2026-12-17",
-   "text": "Built and checked two 44,699-design catalogue & clean filter-bar options (eliminating the lone 17th orphan filter row, adding exciting mechanisms, viral gadgets, wearable helmets/masks, and Gift-only holiday prints). Option A checks: first look \"FIRST LOOK: 86/100\", strict \"SCORE: 80/100\" (middle of 78, 80, 85). Option B checks: first look \"FIRST LOOK: 86/100\", strict \"SCORE: 80.5/100\" (80 and 81). Beat live (\"SCORE: 69/100\") and won blind compares 2-0 each. Waiting for a pick."
-  },
-  {
-   "date": "2026-12-17",
-   "text": "Installed permanent Easy-Peel Supports presets for the Bambu Lab X2D in Bambu Studio so future PLA tree supports snap off cleanly in one piece. Website live after approval with 13,012 practical designs, Category/trade filters, and 466 Cinderwing3D Premium Models. Checks: first look \"FIRST LOOK SCORE: 84/100\" (home \"83/100\"), strict \"SCORE: 80.5/100\"."
-  },
-  {
-   "date": "2026-12-16",
-   "text": "Phase 2 redesign (Garden Concrete, Laser Engraving, Pre-Order, Quote Form and 2.3-screen Phone Catalogue) went live after approval. Checks: first look \"FIRST LOOK SCORE: 86/100\", strict \"SCORE: 80.5/100\"."
-  },
-  {
-   "date": "2026-12-11",
-   "text": "Website live with most-popular-first, 10 sorts, filters and forgiving search. Library now 44,636 designs with Foam TPU, brick and custom-order sections, plus 6 Bambu Studio presets. Owner app got Undo. Photo-to-figurine research done."
-  },
-  {
-   "date": "2026-12-10",
-   "text": "Catalogue v3 (10,000 proven designs) and all feature modules done and handed to Studio Hull. Weekly trend scan added."
-  },
-  {
-   "date": "2026-12-09",
-   "text": "Real free photos added. Strict 86 passes the 85 gate; first look 74."
-  },
-  {
-   "date": "2026-12-09",
-   "text": "Rebuild: strict 82, first look 78. Last big gap is real photos for the three ways to start."
-  }
- ],
- "ideas": [
-  "Open on a real printer scene or a rich 3D print in motion, not a flat grid.",
-  "Sell ready designs straight from the site, with prices per material.",
-  "Custom pet and people figurines from customer photos (Bambu MakerLab first, Meshy or Tripo Pro later).",
-  "Show-day animal figures and \"sold\" house models for local agents."
- ],
- "time": "18 Dec 2026, 2:26 AM AEDT",
- "status": "Live: 47,013 designs (26 Dec). Gifts only for now, character items tagged gift-only."
+  "id": "print",
+  "name": "Granite Belt 3D",
+  "about": "Granite Belt 3D printing business · active project",
+  "stage": "live",
+  "updated": "2026-12-27",
+  "goal": "Grow the sell-legal catalogue and swap in our own 4K print photos as jobs come off the printer",
+  "time_to_goal": "Website live now. Our own print photos get added as jobs come off the printer.",
+  "next_step": "Finish Dell's final picture sweep by Sunday 9 pm and check overnight current 3D print.",
+  "working_now": "Live 46,776 legal designs + 4 shop upgrades; 3D print queue running cleanly",
+  "next_up": "Finish Dell's final picture sweep by Sunday 9 pm and check overnight current 3D print.",
+  "needs_zac": "",
+  "picture": "granite-belt-3d",
+  "live_link": "https://zeus4127.github.io/granite-belt-3d/",
+  "items": [
+    {
+      "name": "3D printing website",
+      "type": "site",
+      "score": 81,
+      "score_kind": "chk",
+      "stage": "live",
+      "score_words": "First look 86/100 (86, 86, 84), strict v2 81/100 (81, 81, 0 blockers) (18 Dec, live on main).",
+      "state": "New look live since 24 Dec, with 10,000 picked-out prints added on 25 Dec. Phone app v1.1.",
+      "live_link": "https://zeus4127.github.io/granite-belt-3d/"
+    },
+    {
+      "name": "Owner app",
+      "type": "app",
+      "score": 84,
+      "score_kind": "chk",
+      "stage": "build",
+      "score_words": "Strict checker: 84 on the look; Undo now added.",
+      "state": "Orders, print queue, plastic rolls and treasure hunt. Final look round.",
+      "live_link": ""
+    },
+    {
+      "name": "Design library",
+      "type": "system",
+      "score": null,
+      "score_kind": "none",
+      "stage": "live",
+      "score_words": "",
+      "state": "46,776 designs in total, in sections such as Foam TPU, Building bricks, Custom and local orders. Each card shows which slicer preset to use.",
+      "live_link": ""
+    }
+  ],
+  "score_history": [
+    {
+      "date": "2026-12-09",
+      "round": 1,
+      "strict": 71,
+      "first_look": 78
+    },
+    {
+      "date": "2026-12-09",
+      "round": 2,
+      "strict": 72,
+      "first_look": 76
+    },
+    {
+      "date": "2026-12-09",
+      "round": 3,
+      "strict": 75,
+      "first_look": 68
+    },
+    {
+      "date": "2026-12-09",
+      "round": 4,
+      "strict": 78,
+      "first_look": 76
+    },
+    {
+      "date": "2026-12-09",
+      "round": 5,
+      "strict": 82,
+      "first_look": 78
+    },
+    {
+      "date": "2026-12-09",
+      "round": 6,
+      "strict": 86,
+      "first_look": 74
+    },
+    {
+      "date": "2026-12-16",
+      "round": 7,
+      "strict": 80.5,
+      "first_look": 86
+    },
+    {
+      "date": "2026-12-17",
+      "round": 8,
+      "strict": 80.5,
+      "first_look": 84
+    }
+  ],
+  "report": [
+    {
+      "date": "2026-12-27",
+      "text": "Four shop upgrades and strict zero-borderline clean-up live (46,776 designs). the check team preparing current 3D print; Dell finishing final photo check Sunday 9 pm."
+    },
+    {
+      "date": "2026-12-26",
+      "text": "Live 5:06 pm: the last shop clean-up is done, 46,776 designs in all."
+    },
+    {
+      "date": "2026-12-26",
+      "text": "Live 10:25 am: 28 designs taken off, and character, brand and real-person designs are now gift-only."
+    },
+    {
+      "date": "2026-12-25",
+      "text": "The new owner pages are live."
+    },
+    {
+      "date": "2026-12-25",
+      "text": "Live 10:27 am: 10,000 picked-out prints, tidier pages, and some items taken off or no longer for order."
+    },
+    {
+      "date": "2026-12-24",
+      "text": "New look live."
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Done. Nothing more planned."
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Live: 9,685 more designs from the Lenovo library, 48,247 in all. 56 weapon and smoking items removed on a last review."
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Live: 4,500 more sellable designs (Temu, helmets, big builds, no guns) and 446 character items as gift-only, 38,562 in all. Home top tidied."
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Live: 34,062 designs, character items now gift-only. Phone app v1.1 built. First look 86, strict 81."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Went live after approval: 48 designs per page on laptop (24 on phone), 30 MakerWorld EDC tactical utility knives (SPEC-CUT MK1, MK2, MK3 and more) leading Knives & field tools, and S25 Ultra APK handover written . Checks: first look 83, strict 88."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Added 30 MakerWorld EDC utility knives (SPEC-CUT MK1, MK2, MK3, Paracord, Kumiko, MHK-1, Safety Knife PRO and more) to Knives & field tools (removed credit-card covers and sink bridges), raised page length to 48 prints per page on laptop (24 on phone), and wrote the S25 Ultra APK handover . Checks passed: first look \"FIRST LOOK SCORE: 83/100\" (84, 83, 82), strict \"SCORE: 88/100\" (87, 89). Waiting for approval."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Went live after approval: 30,018 designs, 4 new sections (knives & field tools, collector wall display, stone & museum sculptures, beyond what 3D can do), 24 ways to browse, Gift only tags, Saved prints, Queensland filter. Checked live: 24 sections, collector tab and photo sheets all load."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Added 4 sections (knives & field tools, collector wall display, stone & museum sculptures, beyond what 3D can do), 24 ways to browse, 958 new designs, Queensland filter (39 items hidden). Also fixed a Show-all button that was broken on phones. Checks: first look \"FIRST LOOK SCORE: 86/100\", strict \"SCORE: 81.5/100\". Waiting for approval."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Added the 3-tab Featured Showpieces (Stone & Museum Sculptures incl. Stairway to the Mind & classical busts; Extreme 3D Builds incl. V8 engine, 36:1 turbine, Crystal Dragon & gauntlets; Legal Workshop & Field Handles) and Sell-legal and Gift-only badges across all 29,099 designs. Gate: 0 fails across all 11 pages. Checks passed: first look \"FIRST LOOK SCORE: 86/100\" (86, 86, 82), strict \"SCORE: 85.5/100\" (89, 82). Waiting for approval."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Part 1 ready for approval: 29,099 designs now wired (18,410 commercial + 10,689 Gift-only personal prints including sculptures, Grinch/seasonal, helmets, big builds, and Temu/viral gadgets), with a Gift-only sticker, Open file link (no bulk downloads), Save button on every card + Saved prints shortlist, and fixed single-arrow filters. Checks passed: first look \"FIRST LOOK SCORE: 84/100\" (84, 83, 84), strict \"SCORE: 85/100\" (84, 86)."
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Fixed the double dropdown arrows and squished filter boxes at laptop widths, and wired 5,354 new commercial-sell Library-v5 designs (including Temu & viral clever gadgets and big builds) into the site (now 18,410 designs; searching china or temu returns 3,432 results). Checks passed: first look \"FIRST LOOK SCORE: 82/100\" (84, 82, 81), strict \"SCORE: 81/100\" (82, 80). Waiting for approval."
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Option A catalogue look went live with real numbers (13,012 designs, 20 ways to browse, clean filter bar). Checks: first look \"FIRST LOOK: 78/100\", strict \"SCORE: 79.5/100\" (under 80, pushed anyway). The bigger library was not on the site yet."
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Built and checked two 44,699-design catalogue & clean filter-bar options (eliminating the lone 17th orphan filter row, adding exciting mechanisms, viral gadgets, wearable helmets/masks, and Gift-only holiday prints). Option A checks: first look \"FIRST LOOK: 86/100\", strict \"SCORE: 80/100\" (middle of 78, 80, 85). Option B checks: first look \"FIRST LOOK: 86/100\", strict \"SCORE: 80.5/100\" (80 and 81). Beat live (\"SCORE: 69/100\") and won blind compares 2-0 each. Waiting for a pick."
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Installed permanent Easy-Peel Supports presets for the Bambu Lab X2D in Bambu Studio so future PLA tree supports snap off cleanly in one piece. Website live after approval with 13,012 practical designs, Category/trade filters, and 466 Cinderwing3D Premium Models. Checks: first look \"FIRST LOOK SCORE: 84/100\" (home \"83/100\"), strict \"SCORE: 80.5/100\"."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Phase 2 redesign (Garden Concrete, Laser Engraving, Pre-Order, Quote Form and 2.3-screen Phone Catalogue) went live after approval. Checks: first look \"FIRST LOOK SCORE: 86/100\", strict \"SCORE: 80.5/100\"."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Website live with most-popular-first, 10 sorts, filters and forgiving search. Library now 44,636 designs with Foam TPU, brick and custom-order sections, plus 6 Bambu Studio presets. Owner app got Undo. Photo-to-figurine research done."
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Catalogue v3 (10,000 proven designs) and all feature modules done and handed to Studio Hull. Weekly trend scan added."
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Real free photos added. Strict 86 passes the 85 gate; first look 74."
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Rebuild: strict 82, first look 78. Last big gap is real photos for the three ways to start."
+    }
+  ],
+  "ideas": [
+    "Open on a real printer scene or a rich 3D print in motion, not a flat grid.",
+    "Sell ready designs straight from the site, with prices per material.",
+    "Custom pet and people figurines from customer photos (Bambu MakerLab first, Meshy or Tripo Pro later).",
+    "Show-day animal figures and \"sold\" house models for local agents."
+  ],
+  "time": "18 Dec 2026, 2:26 AM AEDT",
+  "status": "Live: 46,776 designs (26 Dec). Gifts only for now, character items tagged gift-only."
 }

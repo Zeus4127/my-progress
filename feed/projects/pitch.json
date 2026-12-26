@@ -1,53 +1,53 @@
 {
- "id": "pitch",
- "name": "Stanthorpe pitch kits",
- "about": "Finished-looking sites for local businesses, to pitch in person · worked on by the Dell's Claude",
- "stage": "build",
- "updated": "2026-12-23",
- "goal": "Every kit 80+ on both checks",
- "time_to_goal": "Not planned yet",
- "next_step": "Run the 3 Fable checks when you say so, then add passing kits to the private showroom after approval.",
- "working_now": "An earthworks business site is being checked and improved with the other pitch sites.",
- "next_up": "The Dell's Claude gives the 3 fixed kits their last check, then passing kits go to the private showroom after approval.",
- "needs_zac": "",
- "picture": "",
- "live_link": "",
- "items": [
-  {
-   "name": "Pitch kits",
-   "type": "site",
-   "score": 80,
-   "score_kind": "chk",
-   "stage": "build",
-   "score_words": "7 kits at 80 or over (17 Dec)",
-   "state": "8 kits built, handed to Studio Hull for the showroom page.",
-   "live_link": ""
-  },
-  {
-   "name": "Earthworks business site",
-   "type": "site",
-   "score": null,
-   "score_kind": "none",
-   "stage": "build",
-   "score_words": "Not scored yet",
-   "state": "Now handled with the other Stanthorpe pitch sites.",
-   "live_link": ""
-  }
- ],
- "score_history": [],
- "report": [
-  {
-   "date": "2026-12-22",
-   "text": "The 3 owed Fable checks were cancelled when Fable was turned off. They still need a last check."
-  },
-  {
-   "date": "2026-12-21",
-   "text": "3 kits fixed: 85 to 88 on the cheap check, last check still owed. Nothing live."
-  },
-  {
-   "date": "2026-12-17",
-   "text": "8 pitch kits built; 7 score 80 or over. Handed to Studio Hull."
-  }
- ],
- "ideas": []
+  "id": "pitch",
+  "name": "Stanthorpe pitch kits",
+  "about": "Finished-looking sites for local businesses, to pitch in person · worked on by the desktop checker",
+  "stage": "build",
+  "updated": "2026-12-23",
+  "goal": "Every kit 80+ on both checks",
+  "time_to_goal": "Not planned yet",
+  "next_step": "Run the 3 Fable checks when you say so, then add passing kits to the private showroom after approval.",
+  "working_now": "An earthworks business site is being checked and improved with the other pitch sites.",
+  "next_up": "the desktop checker gives the 3 fixed kits their last check, then passing kits go to the private showroom after approval.",
+  "needs_zac": "",
+  "picture": "",
+  "live_link": "",
+  "items": [
+    {
+      "name": "Pitch kits",
+      "type": "site",
+      "score": 80,
+      "score_kind": "chk",
+      "stage": "build",
+      "score_words": "7 kits at 80 or over (17 Dec)",
+      "state": "8 kits built, handed to Studio Hull for the showroom page.",
+      "live_link": ""
+    },
+    {
+      "name": "Earthworks business site",
+      "type": "site",
+      "score": null,
+      "score_kind": "none",
+      "stage": "build",
+      "score_words": "Not scored yet",
+      "state": "Now handled with the other Stanthorpe pitch sites.",
+      "live_link": ""
+    }
+  ],
+  "score_history": [],
+  "report": [
+    {
+      "date": "2026-12-22",
+      "text": "The 3 owed Fable checks were cancelled when Fable was turned off. They still need a last check."
+    },
+    {
+      "date": "2026-12-21",
+      "text": "3 kits fixed: 85 to 88 on the cheap check, last check still owed. Nothing live."
+    },
+    {
+      "date": "2026-12-17",
+      "text": "8 pitch kits built; 7 score 80 or over. Handed to Studio Hull."
+    }
+  ],
+  "ideas": []
 }

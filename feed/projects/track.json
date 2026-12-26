@@ -1,189 +1,189 @@
 {
- "id": "track",
- "name": "Track Edge",
- "about": "Racing site + Android app v5.8 · worked on by Antigravity",
- "stage": "live",
- "updated": "2026-12-27",
- "goal": "Keep the website and app easy to read and up to date",
- "time_to_goal": "Live now",
- "next_step": "Run Sunday morning phone test on app 6.1, then include website + app 6.1 on the morning approval list.",
- "needs_zac": "",
- "picture": "racing-app",
- "live_link": "zeus4127.github.io/racing-app",
- "items": [
-  {
-   "name": "Track Edge site + app",
-   "type": "app",
-   "score": 81,
-   "score_kind": "chk",
-   "stage": "live",
-   "score_words": "First look \"FIRST LOOK: 83/100\", strict \"SCORE: 81.5/100\" (\"SCORE: 80/100\", \"SCORE: 83/100\") (17 Dec).",
-   "state": "Live, updated every hour. A new version of the website went live on 24 Dec at 10:01 pm. Android app v5.8 went live on 22 Dec.",
-   "live_link": "zeus4127.github.io/racing-app"
-  }
- ],
- "score_history": [
-  {
-   "date": "2026-12-10",
-   "what": "Main card move + dogs chart (local, round 4)",
-   "first_look": 82,
-   "strict": 85
-  },
-  {
-   "date": "2026-12-10",
-   "what": "Dogs card redesign + main card move (local, round 9)",
-   "first_look": 90,
-   "strict": 91
-  },
-  {
-   "date": "2026-12-10",
-   "what": "Dogs chart follow-up (preview only, round 10, not passed)",
-   "first_look": 66,
-   "strict": 89
-  },
-  {
-   "date": "2026-12-11",
-   "what": "Races page with dogs and horses (preview, round 1)",
-   "first_look": 66,
-   "strict": 67
-  },
-  {
-   "date": "2026-12-11",
-   "what": "Races page with dogs and horses (preview, round 2)",
-   "first_look": 73,
-   "strict": 90
-  },
-  {
-   "date": "2026-12-11",
-   "what": "Races page with dogs and horses (preview, round 3)",
-   "first_look": 74,
-   "strict": 90
-  },
-  {
-   "date": "2026-12-11",
-   "what": "Races page and dogs panel (preview, round 1)",
-   "first_look": 84,
-   "strict": 77
-  },
-  {
-   "date": "2026-12-15",
-   "what": "Phone Today list + dark Missed label (preview, round 3)",
-   "first_look": 84,
-   "strict": 90
-  },
-  {
-   "date": "2026-12-17",
-   "what": "Option B Dogs vs Horses desk + rich emerald green look (live)",
-   "first_look": 83,
-   "strict": 81
-  }
- ],
- "report": [
-  {
-   "date": "2026-12-27",
-   "text": "Website 6.1 (85) and signed app 6.1 (88) with alert switches and paper-only notices queued for Sunday 7:28 am virtual phone test."
-  },
-  {
-   "date": "2026-12-24",
-   "text": "Live 10:01 pm: new version of the website."
-  },
-  {
-   "date": "2026-12-22",
-   "text": "Live 11:05 am: a new tests section and the rebuilt green Android app v5.8 are both live and checked."
-  },
-  {
-   "date": "2026-12-22",
-   "text": "New tests section built. Preview ready."
-  },
-  {
-   "date": "2026-12-20",
-   "text": "Live 1:51 pm: rebuilt and pushed green Android app v5.7 synced with the Option B emerald green website design, matching emerald status bars, built-in 7 am morning alert, and today's offline backup."
-  },
-  {
-   "date": "2026-12-17",
-   "text": "Live 4:52 pm: Option B Dogs vs Horses desk and rich green look are live on the website and inside the phone app, with time filters and a next-race top card, updated hourly. Checks: first look \"FIRST LOOK: 83/100\", strict \"SCORE: 81.5/100\"."
-  },
-  {
-   "date": "2026-12-15",
-   "text": "Handed to Antigravity. The site, phone app and nightly checks keep running by themselves. Claude answers small questions only."
-  },
-  {
-   "date": "2026-12-15",
-   "text": "Live 4:44 pm: the horses page shows today's races again (it was stuck on 12 Dec), and the 10-minute race feed is sending again."
-  },
-  {
-   "date": "2026-12-15",
-   "text": "Live 4:26 pm: phone Today list, darker label, laptop Show all (first look 84, strict 90). Found: the horses page has shown 12 Dec races since 12 Dec; fix ready."
-  },
-  {
-   "date": "2026-12-15",
-   "text": "Phone list and darker label fixed, not live yet (first look 84, strict 90). Nightly job checked and one small fault fixed."
-  },
-  {
-   "date": "2026-12-12",
-   "text": "Live 8:31 pm: main card fixes: Today tab goes back to Today, and horse detail stays open on refresh. Checks: first look 80, strict 82."
-  },
-  {
-   "date": "2026-12-12",
-   "text": "Live 7 pm: main card update, separate horses and dogs pages, quick look with race detail; app 5.5. Checks: first look 87, strict 80."
-  },
-  {
-   "date": "2026-12-12",
-   "text": "Horses and dogs pages live. Checked live at phone and laptop sizes, no errors."
-  },
-  {
-   "date": "2026-12-12",
-   "text": "Horses and dogs pages built and checked: first look 82, strict 85. Waiting for approval."
-  },
-  {
-   "date": "2026-12-12",
-   "text": "New nightly job built. New horses and dogs pages built, not live."
-  },
-  {
-   "date": "2026-12-11",
-   "text": "Paused for the night. The colour fix on the Today page works on a test phone. It still needs its second score, so it is not live yet."
-  },
-  {
-   "date": "2026-12-11",
-   "text": "New Races page and dogs panel are built but not live: first look 84, strict 77, and the pass mark is 80 from both. A colour fix on the Today page comes on Tuesday."
-  },
-  {
-   "date": "2026-12-11",
-   "text": "The new Races page is live on the site and in the new app (put live as it is, 74/100). Next dog and horse race, top 10 runners by name, every race, refreshed about every 10 minutes."
-  },
-  {
-   "date": "2026-12-11",
-   "text": "Races page finished its 3 rounds: first look 74, strict 90. Not a double pass, so it is not live yet."
-  },
-  {
-   "date": "2026-12-11",
-   "text": "New Android app v5.4 is live on the site, after approval. It opens the live site, so updates reach it by themselves. It installs beside the old one."
-  },
-  {
-   "date": "2026-12-11",
-   "text": "Races page round 1 scored: first look 66, strict 67. Not a pass. Rebuilt around the 10 best dogs and horses by name."
-  },
-  {
-   "date": "2026-12-11",
-   "text": "The nightly job is running live, with a 7 am message."
-  },
-  {
-   "date": "2026-12-11",
-   "text": "Testing work ran overnight."
-  },
-  {
-   "date": "2026-12-11",
-   "text": "Looked into when the daily list is set. Fix suggested. Nothing live changed."
-  },
-  {
-   "date": "2026-12-11",
-   "text": "11 Dec: reran an earlier test with the race history matched properly."
-  }
- ],
- "ideas": [
-  "Get a real checker score. It has only an old estimate.",
-  "A faster live feed."
- ],
- "working_now": "Quant paper suite green; website (85) and signed app 6.1 (88) queued for Sunday 7:28 am phone test",
- "next_up": "Run Sunday morning phone test on app 6.1, then include website + app 6.1 on the morning approval list."
+  "id": "track",
+  "name": "Track Edge",
+  "about": "Racing site + Android app v5.8 · active project",
+  "stage": "live",
+  "updated": "2026-12-27",
+  "goal": "Keep the website and app easy to read and up to date",
+  "time_to_goal": "Live now",
+  "next_step": "Run Sunday morning phone test on app 6.1, then include website + app 6.1 on the morning approval list.",
+  "needs_zac": "",
+  "picture": "racing-app",
+  "live_link": "zeus4127.github.io/racing-app",
+  "items": [
+    {
+      "name": "Track Edge site + app",
+      "type": "app",
+      "score": 81,
+      "score_kind": "chk",
+      "stage": "live",
+      "score_words": "First look \"FIRST LOOK: 83/100\", strict \"SCORE: 81.5/100\" (\"SCORE: 80/100\", \"SCORE: 83/100\") (17 Dec).",
+      "state": "Live, updated every hour. A new version of the website went live on 24 Dec at 10:01 pm. Android app v5.8 went live on 22 Dec.",
+      "live_link": "zeus4127.github.io/racing-app"
+    }
+  ],
+  "score_history": [
+    {
+      "date": "2026-12-10",
+      "what": "Main card move + dogs chart (local, round 4)",
+      "first_look": 82,
+      "strict": 85
+    },
+    {
+      "date": "2026-12-10",
+      "what": "Dogs card redesign + main card move (local, round 9)",
+      "first_look": 90,
+      "strict": 91
+    },
+    {
+      "date": "2026-12-10",
+      "what": "Dogs chart follow-up (preview only, round 10, not passed)",
+      "first_look": 66,
+      "strict": 89
+    },
+    {
+      "date": "2026-12-11",
+      "what": "Races page with dogs and horses (preview, round 1)",
+      "first_look": 66,
+      "strict": 67
+    },
+    {
+      "date": "2026-12-11",
+      "what": "Races page with dogs and horses (preview, round 2)",
+      "first_look": 73,
+      "strict": 90
+    },
+    {
+      "date": "2026-12-11",
+      "what": "Races page with dogs and horses (preview, round 3)",
+      "first_look": 74,
+      "strict": 90
+    },
+    {
+      "date": "2026-12-11",
+      "what": "Races page and dogs panel (preview, round 1)",
+      "first_look": 84,
+      "strict": 77
+    },
+    {
+      "date": "2026-12-15",
+      "what": "Phone Today list + dark Missed label (preview, round 3)",
+      "first_look": 84,
+      "strict": 90
+    },
+    {
+      "date": "2026-12-17",
+      "what": "Option B Dogs vs Horses desk + rich emerald green look (live)",
+      "first_look": 83,
+      "strict": 81
+    }
+  ],
+  "report": [
+    {
+      "date": "2026-12-27",
+      "text": "Website 6.1 (85) and signed app 6.1 (88) with alert switches and paper-only notices queued for Sunday 7:28 am virtual phone test."
+    },
+    {
+      "date": "2026-12-24",
+      "text": "Live 10:01 pm: new version of the website."
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Live 11:05 am: a new tests section and the rebuilt green Android app v5.8 are both live and checked."
+    },
+    {
+      "date": "2026-12-22",
+      "text": "New tests section built. Preview ready."
+    },
+    {
+      "date": "2026-12-20",
+      "text": "Live 1:51 pm: rebuilt and pushed green Android app v5.7 synced with the Option B emerald green website design, matching emerald status bars, built-in 7 am morning alert, and today's offline backup."
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Live 4:52 pm: Option B Dogs vs Horses desk and rich green look are live on the website and inside the phone app, with time filters and a next-race top card, updated hourly. Checks: first look \"FIRST LOOK: 83/100\", strict \"SCORE: 81.5/100\"."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Active maintenance. The site, phone app and nightly checks keep running by themselves. the team answers small questions only."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Live 4:44 pm: the horses page shows today's races again (it was stuck on 12 Dec), and the 10-minute race feed is sending again."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Live 4:26 pm: phone Today list, darker label, laptop Show all (first look 84, strict 90). Found: the horses page has shown 12 Dec races since 12 Dec; fix ready."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Phone list and darker label fixed, not live yet (first look 84, strict 90). Nightly job checked and one small fault fixed."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Live 8:31 pm: main card fixes: Today tab goes back to Today, and horse detail stays open on refresh. Checks: first look 80, strict 82."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Live 7 pm: main card update, separate horses and dogs pages, quick look with race detail; app 5.5. Checks: first look 87, strict 80."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Horses and dogs pages live. Checked live at phone and laptop sizes, no errors."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Horses and dogs pages built and checked: first look 82, strict 85. Waiting for approval."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "New nightly job built. New horses and dogs pages built, not live."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Paused for the night. The colour fix on the Today page works on a test phone. It still needs its second score, so it is not live yet."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "New Races page and dogs panel are built but not live: first look 84, strict 77, and the pass mark is 80 from both. A colour fix on the Today page comes on Tuesday."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "The new Races page is live on the site and in the new app (put live as it is, 74/100). Next dog and horse race, top 10 runners by name, every race, refreshed about every 10 minutes."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Races page finished its 3 rounds: first look 74, strict 90. Not a double pass, so it is not live yet."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "New Android app v5.4 is live on the site, after approval. It opens the live site, so updates reach it by themselves. It installs beside the old one."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Races page round 1 scored: first look 66, strict 67. Not a pass. Rebuilt around the 10 best dogs and horses by name."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "The nightly job is running live, with a 7 am message."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Testing work ran overnight."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Looked into when the daily list is set. Fix suggested. Nothing live changed."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "11 Dec: reran an earlier test with the race history matched properly."
+    }
+  ],
+  "ideas": [
+    "Get a real checker score. It has only an old estimate.",
+    "A faster live feed."
+  ],
+  "working_now": "Quant paper suite green; website (85) and signed app 6.1 (88) queued for Sunday 7:28 am phone test",
+  "next_up": "Run Sunday morning phone test on app 6.1, then include website + app 6.1 on the morning approval list."
 }

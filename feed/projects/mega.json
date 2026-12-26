@@ -1,127 +1,127 @@
 {
- "id": "mega",
- "name": "Mega Electrics",
- "about": "Electrician site + app",
- "stage": "live",
- "updated": "2026-12-27",
- "goal": "New 3D website to Level 5 at 80/100, then the app",
- "time_to_goal": "Website goal reached.",
- "next_step": "Sign app 2.59 in one sitting once the rest of the phone apps are ready together.",
- "working_now": "Live site 81 (done); app 2.59 (80) waiting for one-sitting signing later",
- "next_up": "Sign app 2.59 in one sitting once the rest of the phone apps are ready together.",
- "needs_zac": "",
- "picture": "mega-electrics",
- "live_link": "zeus4127.github.io/mega-electrics",
- "items": [
-  {
-   "name": "Mega Electrics v2.57 + app (older version)",
-   "type": "site",
-   "score": 90,
-   "score_kind": "chk",
-   "stage": "paused",
-   "score_words": "first-look \"IMPRESSED, 90/100\"; strict \"90/100. Verdict: SHOW\" (26 Nov, v2.57)",
-   "state": "Went live 7 Dec, 66 pages. Replaced by the 3D version and kept as a backup.",
-   "live_link": ""
-  },
-  {
-   "name": "Mega new 3D version",
-   "type": "site",
-   "score": 81,
-   "score_kind": "chk",
-   "stage": "live",
-   "score_words": "First look score: 84/100. Strict overseer score: 81/100 (15 Dec).",
-   "state": "New look live since 24 Dec, with wording fixes and a new staff demo on 25 Dec. The matching phone app, 2.58, is not out yet, so the site still offers 2.57.",
-   "live_link": "zeus4127.github.io/mega-electrics"
-  }
- ],
- "score_history": [
-  {
-   "date": "2026-11-26",
-   "score": 90,
-   "what": "live site"
-  },
-  {
-   "date": "2026-12-08",
-   "score": 76,
-   "what": "new 3D"
-  },
-  {
-   "date": "2026-12-15",
-   "score": 81,
-   "what": "cookies and newsletter update"
-  }
- ],
- "report": [
-  {
-   "date": "2026-12-27",
-   "text": "Live site 81 passed live recheck; app 2.59 (80) lined up for one-sitting signing with the full phone app batch."
-  },
-  {
-   "date": "2026-12-26",
-   "text": "Live: clearer newsletter and photo wording, and the Recent work cards stay in place."
-  },
-  {
-   "date": "2026-12-25",
-   "text": "Live 7:20 pm: honest photo labels and privacy wording, Call first on fault reports, and shorter feedback and checklist pages."
-  },
-  {
-   "date": "2026-12-25",
-   "text": "New staff demo pages live."
-  },
-  {
-   "date": "2026-12-24",
-   "text": "New look live on the website."
-  },
-  {
-   "date": "2026-12-23",
-   "text": "Done. Fault fixes are live (the quote Continue button works on the QLD, NSW and VIC pages, and the wording says 33 kV). The live site stays as it is."
-  },
-  {
-   "date": "2026-12-17",
-   "text": "Cookies, consent, newsletter and stats live since 15 Dec (first look 84, strict 81). Go-live plan for week of 11 Jan."
-  },
-  {
-   "date": "2026-12-15",
-   "text": "15 Dec: Cookies, consent boxes, newsletter, visitor stats and cookie policy pushed live. First look score: 84/100, Strict overseer score: 81/100. Then a small fix so Mega only clears its own saved files."
-  },
-  {
-   "date": "2026-12-09",
-   "text": "9 Dec: Prototype pushed live. Not checked yet. Old v2.57 kept as backup."
-  },
-  {
-   "date": "2026-12-09",
-   "text": "9 Dec: Kept the old site, added recent job cards and the 3D map. Redoing add-on before/afters; both checkers must give 90+ before they are shown."
-  },
-  {
-   "date": "2026-12-09",
-   "text": "Moved to its own Mega Electrics project."
-  },
-  {
-   "date": "2026-12-08",
-   "text": "Free check on the new 3D version failed: cut-off text, low-contrast words, overlap at tablet width."
-  },
-  {
-   "date": "2026-12-08",
-   "text": "New 3D version early first-look: 76/100."
-  },
-  {
-   "date": "2026-12-07",
-   "text": "Live site went up. 66 pages."
-  },
-  {
-   "date": "2026-11-26",
-   "text": "Live version scored 90 and 90."
-  }
- ],
- "ideas": [
-  "One menu bar on the first screen instead of three.",
-  "Run one 3D scene through the whole scroll, not a box halfway down.",
-  "A working quote tool, so the forms do something."
- ],
- "time": "2026-12-15T17:34:20+11:00",
- "status": "Live: cookies, consent boxes, newsletter, visitor stats and cookie policy (15 Dec)",
- "scores": [
-  "First look score: 84/100",
-  "Strict overseer score: 81/100"
- ]
+  "id": "mega",
+  "name": "Mega Electrics",
+  "about": "Electrician site + app",
+  "stage": "live",
+  "updated": "2026-12-27",
+  "goal": "New 3D website to Level 5 at 80/100, then the app",
+  "time_to_goal": "Website goal reached.",
+  "next_step": "Sign app 2.59 in one sitting once the rest of the phone apps are ready together.",
+  "working_now": "Live site 81 (done); app 2.59 (80) waiting for one-sitting signing later",
+  "next_up": "Sign app 2.59 in one sitting once the rest of the phone apps are ready together.",
+  "needs_zac": "",
+  "picture": "mega-electrics",
+  "live_link": "zeus4127.github.io/mega-electrics",
+  "items": [
+    {
+      "name": "Mega Electrics v2.57 + app (older version)",
+      "type": "site",
+      "score": 90,
+      "score_kind": "chk",
+      "stage": "paused",
+      "score_words": "first-look \"IMPRESSED, 90/100\"; strict \"90/100. Verdict: SHOW\" (26 Nov, v2.57)",
+      "state": "Went live 7 Dec, 66 pages. Replaced by the 3D version and kept as a backup.",
+      "live_link": ""
+    },
+    {
+      "name": "Mega new 3D version",
+      "type": "site",
+      "score": 81,
+      "score_kind": "chk",
+      "stage": "live",
+      "score_words": "First look score: 84/100. Strict overseer score: 81/100 (15 Dec).",
+      "state": "New look live since 24 Dec, with wording fixes and a new staff demo on 25 Dec. The matching phone app, 2.58, is not out yet, so the site still offers 2.57.",
+      "live_link": "zeus4127.github.io/mega-electrics"
+    }
+  ],
+  "score_history": [
+    {
+      "date": "2026-11-26",
+      "score": 90,
+      "what": "live site"
+    },
+    {
+      "date": "2026-12-08",
+      "score": 76,
+      "what": "new 3D"
+    },
+    {
+      "date": "2026-12-15",
+      "score": 81,
+      "what": "cookies and newsletter update"
+    }
+  ],
+  "report": [
+    {
+      "date": "2026-12-27",
+      "text": "Live site 81 passed live recheck; app 2.59 (80) lined up for one-sitting signing with the full phone app batch."
+    },
+    {
+      "date": "2026-12-26",
+      "text": "Live: clearer newsletter and photo wording, and the Recent work cards stay in place."
+    },
+    {
+      "date": "2026-12-25",
+      "text": "Live 7:20 pm: honest photo labels and privacy wording, Call first on fault reports, and shorter feedback and checklist pages."
+    },
+    {
+      "date": "2026-12-25",
+      "text": "New staff demo pages live."
+    },
+    {
+      "date": "2026-12-24",
+      "text": "New look live on the website."
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Done. Fault fixes are live (the quote Continue button works on the QLD, NSW and VIC pages, and the wording says 33 kV). The live site stays as it is."
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Cookies, consent, newsletter and stats live since 15 Dec (first look 84, strict 81). Go-live plan for week of 11 Jan."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "15 Dec: Cookies, consent boxes, newsletter, visitor stats and cookie policy pushed live. First look score: 84/100, Strict overseer score: 81/100. Then a small fix so Mega only clears its own saved files."
+    },
+    {
+      "date": "2026-12-09",
+      "text": "9 Dec: Prototype pushed live. Not checked yet. Old v2.57 kept as backup."
+    },
+    {
+      "date": "2026-12-09",
+      "text": "9 Dec: Kept the old site, added recent job cards and the 3D map. Redoing add-on before/afters; both checkers must give 90+ before they are shown."
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Moved to its own Mega Electrics project."
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Free check on the new 3D version failed: cut-off text, low-contrast words, overlap at tablet width."
+    },
+    {
+      "date": "2026-12-08",
+      "text": "New 3D version early first-look: 76/100."
+    },
+    {
+      "date": "2026-12-07",
+      "text": "Live site went up. 66 pages."
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Live version scored 90 and 90."
+    }
+  ],
+  "ideas": [
+    "One menu bar on the first screen instead of three.",
+    "Run one 3D scene through the whole scroll, not a box halfway down.",
+    "A working quote tool, so the forms do something."
+  ],
+  "time": "2026-12-15T17:34:20+11:00",
+  "status": "Live: cookies, consent boxes, newsletter, visitor stats and cookie policy (15 Dec)",
+  "scores": [
+    "First look score: 84/100",
+    "Strict overseer score: 81/100"
+  ]
 }
