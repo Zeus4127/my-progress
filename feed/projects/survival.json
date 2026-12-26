@@ -6,7 +6,7 @@
  "updated": "2026-12-26",
  "goal": "Five offline apps under 4 GB each, every page 90/100 from both checks",
  "time_to_goal": "Waiting on the new testing to be ready, then about 2 to 3 days of work",
- "next_step": "Build the next Android app so its safety advice matches the website.",
+ "next_step": "Put the website's look fixes live, once approved. They scored 82.",
  "working_now": "",
  "who": "Claude",
  "beat": "",
@@ -32,7 +32,7 @@
    "score_kind": "chk",
    "stage": "live",
    "score_words": "First look 87, strict 82",
-   "state": "Live. Meningitis, tick, generator, skin infection and compass fixes went live on 26 Dec.",
+   "state": "Live. Meningitis, tick, generator, skin infection and compass fixes went live on 26 Dec. The Android app it links to is now 4.23, with its own safety fixes.",
    "live_link": "zeus4127.github.io/survive-offline"
   },
   {
@@ -139,6 +139,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-26",
+   "text": "Survive Offline 4.23 for Android is public after approval. It replaces older first aid advice in 4.22. Look score 81. Tested on a phone emulator, not yet on a real phone."
+  },
   {
    "date": "2026-12-25",
    "text": "The bushfire-in-a-car advice is corrected and live after approval: vents and air conditioning off, and what each state says about the engine. The phone apps still need it."
