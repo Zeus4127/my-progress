@@ -3,13 +3,13 @@
  "name": "Granite Thunder",
  "about": "Music project (was Redgum Revival) · worked on by Antigravity",
  "stage": "build",
- "updated": "2026-12-22",
+ "updated": "2026-12-27",
  "goal": "Release songs with videos",
  "time_to_goal": "Not planned yet",
- "next_step": "Antigravity loads the 10 checked outlaw songs into Suno using the new song system, then makes the Kling clip for each.",
- "working_now": "Loading Album 4 outlaw songs into Suno.",
- "next_up": "Antigravity loads the 10 checked outlaw songs into Suno using the new song system, then makes the Kling clip for each.",
- "needs_zac": "Approve renaming the music accounts to Granite Thunder.",
+ "next_step": "Review both full YouTube music videos in Social Manager and green-light the 6 ultra-real movie-grade Kling shots.",
+ "working_now": "Priority #1: 38-min Album 1 YouTube video & Glass in the Gravel full lyric video built and auto AI-tagged ($0 credits)",
+ "next_up": "Review both full YouTube music videos in Social Manager and green-light the 6 ultra-real movie-grade Kling shots.",
+ "needs_zac": "Check the 2 ready Album 1 YouTube videos in Social Manager; old weak/static clips permanently binned.",
  "picture": "",
  "live_link": "",
  "items": [
@@ -26,6 +26,10 @@
  ],
  "score_history": [],
  "report": [
+  {
+   "date": "2026-12-27",
+   "text": "Built two full YouTube music videos at $0 credits (38-min The Outlaw King album + Glass in the Gravel official lyric video), added automatic AI disclosure tagging, audited all 32 existing clips, and wrote 6 movie-grade Kling shot packs."
+  },
   {
    "date": "2026-12-22",
    "text": "Master system built for songs, socials and clips. All 10 outlaw songs passed a fresh harsh checker, 86 to 88 out of 100. 30-day posting plan written and added to the Social Manager update. Six Album 2 and 3 songs rebuilt, five still need a re-check."

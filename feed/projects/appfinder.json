@@ -3,13 +3,13 @@
  "name": "App Finder",
  "about": "Site + app v1.22",
  "stage": "live",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "goal": "Keep daily scans running on the new look and phone app",
  "time_to_goal": "Live now",
- "next_step": "Daily scans keep running.",
- "working_now": "",
- "next_up": "Daily scans keep running.",
- "needs_zac": "",
+ "next_step": "Swap live Survive Offline button from 4.22 to 4.23, then phone-test app 1.23 after Sunday's scan.",
+ "working_now": "T3 Code leads: urgent Survive Offline 4.23 button swap ready; app 1.23 queued for Sunday morning phone test",
+ "next_up": "Swap live Survive Offline button from 4.22 to 4.23, then phone-test app 1.23 after Sunday's scan.",
+ "needs_zac": "Morning approval list includes the urgent Survive Offline 4.23 link fix.",
  "picture": "app-finder",
  "live_link": "zeus4127.github.io/App-finder",
  "items": [
@@ -33,6 +33,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-27",
+   "text": "Live site 83. Urgent Survive Offline 4.23 download-link fix ready; app 1.23 (81) queued for Sunday morning virtual phone check."
+  },
   {
    "date": "2026-12-26",
    "text": "Live: better Ask answers, Back returns where you were, a spelling hint in search, and three app downloads were taken off the site."

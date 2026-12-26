@@ -1,271 +1,267 @@
 {
-  "id": "travel",
-  "name": "Travel Hull",
-  "about": "Travel site + app",
-  "stage": "live",
-  "updated": "2026-12-26",
-  "goal": "Website to Level 5 at 80/100 from both checkers, then the app",
-  "time_to_goal": "The live site has reached its goal. The new look needs a new check.",
-  "next_step": "A new check of the new look, then the app.",
-  "needs_zac": "",
-  "picture": "travel-hull",
-  "live_link": "zeus4127.github.io/quiet-flights/travel-hull/",
-  "items": [
-    {
-      "name": "Travel Hull site + app",
-      "type": "app",
-      "score": 82,
-      "score_kind": "chk",
-      "stage": "live",
-      "score_words": "strict 83, first look 82 (17 Dec)",
-      "state": "New coastal magazine look live since 26 Dec. The score is from the older look, so it needs a new check.",
-      "live_link": "zeus4127.github.io/quiet-flights/travel-hull/"
-    }
-  ],
-  "score_history": [
-    {
-      "date": "2026-12-09",
-      "round": 1,
-      "overseer": {
-        "L1": 68,
-        "L2": 61,
-        "L3": 66
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "round": 2,
-      "overseer": {
-        "L1": 67,
-        "L2": 62,
-        "L3": 71
-      },
-      "first_look": {
-        "L1": 66,
-        "L2": 76,
-        "L3": 79
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "round": 3,
-      "overseer": {
-        "Postcards": 68
-      },
-      "first_look": {
-        "Postcards": 78
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "round": 4,
-      "overseer": {
-        "Postcards": 71
-      },
-      "first_look": {
-        "Postcards": 80
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "round": 5,
-      "overseer": {
-        "Fresh lower half": 76
-      },
-      "first_look": {
-        "Fresh lower half": 84
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "round": 6,
-      "overseer": {
-        "Fresh lower half": 63
-      },
-      "first_look": {
-        "Fresh lower half": 78
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "round": 7,
-      "overseer": {
-        "Working lower half": 74
-      },
-      "first_look": {
-        "Working lower half": 84
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "round": 8,
-      "overseer": {
-        "Working lower half": 74
-      },
-      "first_look": {
-        "Working lower half": 78
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "round": 9,
-      "overseer": {
-        "Working lower half": 74
-      },
-      "first_look": {
-        "Working lower half": 84
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "round": 10,
-      "overseer": {
-        "Working lower half": 79
-      },
-      "first_look": {
-        "Working lower half": 84
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "round": 11,
-      "overseer": {
-        "Pages": 74
-      },
-      "first_look": {
-        "Pages": 76
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "round": 12,
-      "overseer": {
-        "Pages": 73
-      },
-      "first_look": {
-        "Pages": 66
-      }
-    },
-    {
-      "date": "2026-12-17",
-      "round": 13,
-      "strict": 83,
-      "first_look": 82
-    }
-  ],
-  "report": [
-    {
-      "date": "2026-12-26",
-      "text": "Live: the new coastal magazine look across the whole site, with a country picker."
-    },
-    {
-      "date": "2026-12-26",
-      "text": "Government travel advice for every country, with local warnings for 12, is live."
-    },
-    {
-      "date": "2026-12-25",
-      "text": "Emergency numbers and entry facts corrected and live."
-    },
-    {
-      "date": "2026-12-25",
-      "text": "Coastal magazine look picked from new designs. Building it across the whole site on a copy."
-    },
-    {
-      "date": "2026-12-23",
-      "text": "Done. Nothing more planned."
-    },
-    {
-      "date": "2026-12-22",
-      "text": "New preview built with the 7 travel tools and 5 Granite Belt photos. Two rounds of fixes: first look 84, strict 82. Paused when usage ran low."
-    },
-    {
-      "date": "2026-12-17",
-      "text": "New version live after approval: strict 83, first look 82. Won 2 blind compares against the old site."
-    },
-    {
-      "date": "2026-12-15",
-      "text": "Granite Belt research checked: 11 mistakes fixed, including the farmers market being Friday not Saturday, Balancing Heart opening Tuesday, and the Christmas Farm being shut Mon and Tue. Data built with an 'open now' list, an 'Open Mon–Tue' filter, events by date and 3 day-trip loops. Unconfirmed places never show as open."
-    },
-    {
-      "date": "2026-12-11",
-      "text": "Level 5 data built and tested, not live yet: entry and passport rules for 21 countries (128 of 128 checks), coming-home duty-free and customs pack (15 of 15), plug and voltage check (29 of 29). They get wired in once Studio Hull's new pages exist. A weekly ideas scan was set up, then paused on request until the projects are done."
-    },
-    {
-      "date": "2026-12-10",
-      "text": "Pushed live: fa5ae6e (6:08 PM) makes the fly-in play by itself (any scroll, tap or key stops it). cfcfb86 (8:46 PM) makes it smoother: frames blend while moving and settle on a clean frame when still."
-    },
-    {
-      "date": "2026-12-10",
-      "text": "Pushed live at 4:33 PM: the fly-in uses the untouched original footage again, so the wing is the real one. The cut-out wing on a sunrise sky was dropped. Step headings are white so they read on the night sky."
-    },
-    {
-      "date": "2026-12-10",
-      "text": "Pushed live: quiet-month charts for Hobart, Gold Coast, Queenstown and Bangkok now use their most reliable route. Hobart and Gold Coast now show June as the quietest month, not January. Home page and Flights page hold the same figures."
-    },
-    {
-      "date": "2026-12-10",
-      "text": "7 traveller tools built and tested (16 of 16); emergency pack for 21 countries from Smartraveller (21 of 21 checks); 4 quiet-month routes moved to a more reliable home city, Waiting for approval."
-    },
-    {
-      "date": "2026-12-10",
-      "text": "Pushed live: wing fix plus overnight small fixes."
-    },
-    {
-      "date": "2026-12-10",
-      "text": "Overnight (no design): research on problems at every trip stage, style and budget added to the complaints list; rights and complaint path updated; 7 weak quiet-month routes now flagged; ETIAS date and a dead stats link fixed; '7 nights' cut-off fixed; click test extended to 5 more pages (all pass)."
-    },
-    {
-      "date": "2026-12-09",
-      "text": "Rounds 11-12 (pages): overseer 74 then 73, first look 76 then 66. Stop rule hit; design paused for Studio Hull's shared look. Plane wing fixed in preview."
-    },
-    {
-      "date": "2026-12-09",
-      "text": "Round 10 tighter restructure: overseer 79 (+5), first look 84."
-    },
-    {
-      "date": "2026-12-09",
-      "text": "Rounds 8-9: overseer 74 and 74, first look 78 and 84. Stop rule hit; tighter restructure proposed."
-    },
-    {
-      "date": "2026-12-09",
-      "text": "Rounds 6-7: everything in the new lower half wired to the real trip engine; complaints toolkit added; overseer 74, first look 84."
-    },
-    {
-      "date": "2026-12-09",
-      "text": "Round 5 fresh lower-half build: overseer 76 (+5), first look 84 (+4). Side-by-side live vs new videos made."
-    },
-    {
-      "date": "2026-12-09",
-      "text": "Rounds 3-4 on Postcards built from live: overseer 68 then 71, first look 78 then 80. Under 5 points gained twice, so a fresh lower-half build is proposed."
-    },
-    {
-      "date": "2026-12-09",
-      "text": "Round 2: strict overseer 67 / 62 / 71, first look 66 / 76 / 79. Postcards picked as base; deeper colours added; preview now opens with the live sunrise flight."
-    },
-    {
-      "date": "2026-12-09",
-      "text": "Put next in line for Level 3. Pages read, nothing changed yet."
-    },
-    {
-      "date": "2026-12-07",
-      "text": "Working copy moved to the Dell."
-    },
-    {
-      "date": "2026-11-28",
-      "text": "Batch 12 of fixes paused, not pushed."
-    },
-    {
-      "date": "2026-11-24",
-      "text": "First-look scored the round 2 sample 62/100."
-    }
-  ],
-  "ideas": [
-    "Change the live name from Quiet Flights to Travel Hull everywhere.",
-    "Add Travel Hull as a stop on the Studio Hull first screen."
-  ],
-  "time": "2026-12-15 21:30 Sydney",
-  "status": "Live, with the new coastal magazine look.",
-  "latest_scores": "Strict overseer round 12: \"Travel Hull pages v12: 73/100\". First look round 12: \"Travel Hull pages v12: 66/100\". Round 11: overseer \"74/100\", first look \"76/100\".",
-  "working_now": "",
-  "next_up": "A new check of the new look, then the app."
+ "id": "travel",
+ "name": "Travel Hull",
+ "about": "Travel site + app",
+ "stage": "live",
+ "updated": "2026-12-27",
+ "goal": "Website to Level 5 at 80/100 from both checkers, then the app",
+ "time_to_goal": "The live site has reached its goal. The new look needs a new check.",
+ "next_step": "Build and phone-test app 1.45 at 7:15 am Sunday, then list with fix 10.",
+ "needs_zac": "",
+ "picture": "travel-hull",
+ "live_link": "zeus4127.github.io/quiet-flights/travel-hull/",
+ "items": [
+  {
+   "name": "Travel Hull site + app",
+   "type": "app",
+   "score": 82,
+   "score_kind": "chk",
+   "stage": "live",
+   "score_words": "strict 83, first look 82 (17 Dec)",
+   "state": "New coastal magazine look live since 26 Dec. The score is from the older look, so it needs a new check.",
+   "live_link": "zeus4127.github.io/quiet-flights/travel-hull/"
+  }
+ ],
+ "score_history": [
+  {
+   "date": "2026-12-09",
+   "round": 1,
+   "overseer": {
+    "L1": 68,
+    "L2": 61,
+    "L3": 66
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "round": 2,
+   "overseer": {
+    "L1": 67,
+    "L2": 62,
+    "L3": 71
+   },
+   "first_look": {
+    "L1": 66,
+    "L2": 76,
+    "L3": 79
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "round": 3,
+   "overseer": {
+    "Postcards": 68
+   },
+   "first_look": {
+    "Postcards": 78
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "round": 4,
+   "overseer": {
+    "Postcards": 71
+   },
+   "first_look": {
+    "Postcards": 80
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "round": 5,
+   "overseer": {
+    "Fresh lower half": 76
+   },
+   "first_look": {
+    "Fresh lower half": 84
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "round": 6,
+   "overseer": {
+    "Fresh lower half": 63
+   },
+   "first_look": {
+    "Fresh lower half": 78
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "round": 7,
+   "overseer": {
+    "Working lower half": 74
+   },
+   "first_look": {
+    "Working lower half": 84
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "round": 8,
+   "overseer": {
+    "Working lower half": 74
+   },
+   "first_look": {
+    "Working lower half": 78
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "round": 9,
+   "overseer": {
+    "Working lower half": 74
+   },
+   "first_look": {
+    "Working lower half": 84
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "round": 10,
+   "overseer": {
+    "Working lower half": 79
+   },
+   "first_look": {
+    "Working lower half": 84
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "round": 11,
+   "overseer": {
+    "Pages": 74
+   },
+   "first_look": {
+    "Pages": 76
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "round": 12,
+   "overseer": {
+    "Pages": 73
+   },
+   "first_look": {
+    "Pages": 66
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "round": 13,
+   "strict": 83,
+   "first_look": 82
+  }
+ ],
+ "report": [
+  {
+   "date": "2026-12-27",
+   "text": "Live site 86 with Coastal look and Monday/Tuesday fix live. App 1.45 (82, bottom bar) scheduled to build Sunday 7:15 am."
+  },
+  {
+   "date": "2026-12-26",
+   "text": "Live: the new coastal magazine look across the whole site, with a country picker."
+  },
+  {
+   "date": "2026-12-26",
+   "text": "Government travel advice for every country, with local warnings for 12, is live."
+  },
+  {
+   "date": "2026-12-25",
+   "text": "Emergency numbers and entry facts corrected and live."
+  },
+  {
+   "date": "2026-12-25",
+   "text": "Coastal magazine look picked from new designs. Building it across the whole site on a copy."
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Done. Nothing more planned."
+  },
+  {
+   "date": "2026-12-22",
+   "text": "New preview built with the 7 travel tools and 5 Granite Belt photos. Two rounds of fixes: first look 84, strict 82. Paused when usage ran low."
+  },
+  {
+   "date": "2026-12-17",
+   "text": "New version live after approval: strict 83, first look 82. Won 2 blind compares against the old site."
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Granite Belt research checked: 11 mistakes fixed, including the farmers market being Friday not Saturday, Balancing Heart opening Tuesday, and the Christmas Farm being shut Mon and Tue. Data built with an 'open now' list, an 'Open Mon–Tue' filter, events by date and 3 day-trip loops. Unconfirmed places never show as open."
+  },
+  {
+   "date": "2026-12-11",
+   "text": "Level 5 data built and tested, not live yet: entry and passport rules for 21 countries (128 of 128 checks), coming-home duty-free and customs pack (15 of 15), plug and voltage check (29 of 29). They get wired in once Studio Hull's new pages exist. A weekly ideas scan was set up, then paused on request until the projects are done."
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Pushed live: fa5ae6e (6:08 PM) makes the fly-in play by itself (any scroll, tap or key stops it). cfcfb86 (8:46 PM) makes it smoother: frames blend while moving and settle on a clean frame when still."
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Pushed live at 4:33 PM: the fly-in uses the untouched original footage again, so the wing is the real one. The cut-out wing on a sunrise sky was dropped. Step headings are white so they read on the night sky."
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Pushed live: quiet-month charts for Hobart, Gold Coast, Queenstown and Bangkok now use their most reliable route. Hobart and Gold Coast now show June as the quietest month, not January. Home page and Flights page hold the same figures."
+  },
+  {
+   "date": "2026-12-10",
+   "text": "7 traveller tools built and tested (16 of 16); emergency pack for 21 countries from Smartraveller (21 of 21 checks); 4 quiet-month routes moved to a more reliable home city, Waiting for approval."
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Pushed live: wing fix plus overnight small fixes."
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Overnight (no design): research on problems at every trip stage, style and budget added to the complaints list; rights and complaint path updated; 7 weak quiet-month routes now flagged; ETIAS date and a dead stats link fixed; '7 nights' cut-off fixed; click test extended to 5 more pages (all pass)."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Rounds 11-12 (pages): overseer 74 then 73, first look 76 then 66. Stop rule hit; design paused for Studio Hull's shared look. Plane wing fixed in preview."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Round 10 tighter restructure: overseer 79 (+5), first look 84."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Rounds 8-9: overseer 74 and 74, first look 78 and 84. Stop rule hit; tighter restructure proposed."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Rounds 6-7: everything in the new lower half wired to the real trip engine; complaints toolkit added; overseer 74, first look 84."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Round 5 fresh lower-half build: overseer 76 (+5), first look 84 (+4). Side-by-side live vs new videos made."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Rounds 3-4 on Postcards built from live: overseer 68 then 71, first look 78 then 80. Under 5 points gained twice, so a fresh lower-half build is proposed."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Round 2: strict overseer 67 / 62 / 71, first look 66 / 76 / 79. Postcards picked as base; deeper colours added; preview now opens with the live sunrise flight."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Put next in line for Level 3. Pages read, nothing changed yet."
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Working copy moved to the Dell."
+  }
+ ],
+ "ideas": [
+  "Change the live name from Quiet Flights to Travel Hull everywhere.",
+  "Add Travel Hull as a stop on the Studio Hull first screen."
+ ],
+ "time": "2026-12-15 21:30 Sydney",
+ "status": "Live, with the new coastal magazine look.",
+ "latest_scores": "Strict overseer round 12: \"Travel Hull pages v12: 73/100\". First look round 12: \"Travel Hull pages v12: 66/100\". Round 11: overseer \"74/100\", first look \"76/100\".",
+ "working_now": "Live site 86 (Granite Belt Mon/Tue fix live); app 1.45 with bottom bar builds Sunday 7:15 am",
+ "next_up": "Build and phone-test app 1.45 at 7:15 am Sunday, then list with fix 10."
 }

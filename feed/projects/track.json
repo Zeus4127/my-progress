@@ -3,10 +3,10 @@
  "name": "Track Edge",
  "about": "Racing site + Android app v5.8 · worked on by Antigravity",
  "stage": "live",
- "updated": "2026-12-25",
+ "updated": "2026-12-27",
  "goal": "Keep the website and app easy to read and up to date",
  "time_to_goal": "Live now",
- "next_step": "Hourly updates and nightly checks keep running.",
+ "next_step": "Run Sunday morning phone test on app 6.1, then include website + app 6.1 on the morning approval list.",
  "needs_zac": "",
  "picture": "racing-app",
  "live_link": "zeus4127.github.io/racing-app",
@@ -79,6 +79,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-27",
+   "text": "Website 6.1 (85) and signed app 6.1 (88) with alert switches and paper-only notices queued for Sunday 7:28 am virtual phone test."
+  },
   {
    "date": "2026-12-24",
    "text": "Live 10:01 pm: new version of the website."
@@ -174,60 +178,12 @@
   {
    "date": "2026-12-11",
    "text": "11 Dec: reran an earlier test with the race history matched properly."
-  },
-  {
-   "date": "2026-12-11",
-   "text": "11 Dec: more testing on our own history. First night of the nightly job done."
-  },
-  {
-   "date": "2026-12-10",
-   "text": "10 Dec 4:35 pm: live site updated: today's progress sits right under the next race, and the dogs card is one big chart that follows your finger. Checks: first look 90, strict 91."
-  },
-  {
-   "date": "2026-12-10",
-   "text": "10 Dec: the horses card on the live site now shows a more honest row."
-  },
-  {
-   "date": "2026-12-10",
-   "text": "New panel live on the Today page (12:44 pm). Checkers: first look \"IMPRESSED, 91/100\", strict \"Score: 90/100\". Next: the main card and a proper dogs chart."
-  },
-  {
-   "date": "2026-12-10",
-   "text": "Records checked."
-  },
-  {
-   "date": "2026-12-10",
-   "text": "Overnight tests run."
-  },
-  {
-   "date": "2026-12-10",
-   "text": "All 11 jobs running, site updating hourly."
-  },
-  {
-   "date": "2026-12-09",
-   "text": "Full handover saved. Paused at the usage limit."
-  },
-  {
-   "date": "2026-12-09",
-   "text": "New look live on the website, with Design options."
-  },
-  {
-   "date": "2026-12-09",
-   "text": "New card being added to the app."
-  },
-  {
-   "date": "2026-12-08",
-   "text": "Level 2 look built as a private preview."
-  },
-  {
-   "date": "2026-12-08",
-   "text": "Level 1 look built."
   }
  ],
  "ideas": [
   "Get a real checker score. It has only an old estimate.",
   "A faster live feed."
  ],
- "working_now": "Website and app being checked and improved.",
- "next_up": "Keep the hourly updates and nightly checks running, then side-by-side pictures of live and new."
+ "working_now": "Quant paper suite green; website (85) and signed app 6.1 (88) queued for Sunday 7:28 am phone test",
+ "next_up": "Run Sunday morning phone test on app 6.1, then include website + app 6.1 on the morning approval list."
 }

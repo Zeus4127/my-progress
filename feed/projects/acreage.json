@@ -3,12 +3,12 @@
  "name": "Acreage Finder",
  "about": "Acreage Finder",
  "stage": "live",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "goal": "Not set yet",
  "time_to_goal": "Not planned yet",
- "next_step": "Nothing planned.",
- "working_now": "",
- "next_up": "Nothing planned.",
+ "next_step": "Verify after 7:15 am Sunday that all 2,195 NSW sales and Market pulse came back cleanly.",
+ "working_now": "Live site 86; 4:45 am Sunday auto-refresh scheduled to restore 2,195 NSW sales + Market pulse",
+ "next_up": "Verify after 7:15 am Sunday that all 2,195 NSW sales and Market pulse came back cleanly.",
  "needs_zac": "",
  "picture": "acreage",
  "live_link": "zeus4127.github.io/acreage-finder",
@@ -26,6 +26,10 @@
  ],
  "score_history": [],
  "report": [
+  {
+   "date": "2026-12-27",
+   "text": "Live site 86; waiting on Sunday 4:45 am automatic refresh to restore missing NSW sales, with hard-stop safety patch ready for morning approval."
+  },
   {
    "date": "2026-12-26",
    "text": "Live 5:31 pm: agents' contact details are off the site, and blocks with a catch now say \"Read the catch first\"."

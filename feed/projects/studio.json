@@ -3,12 +3,12 @@
  "name": "Studio Hull",
  "about": "Website company: site, owner consoles, client showroom · worked on by the Dell's Claude",
  "stage": "live",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "goal": "First screen and launch pages at 90/100, then go live",
  "time_to_goal": "The new pages are live. They need a new check.",
- "next_step": "A matching phone app.",
- "working_now": "",
- "next_up": "A matching phone app.",
+ "next_step": "Finish 3-minute repeat phone check on app 2.0 build 10, then list website round + app 2.0 together.",
+ "working_now": "Paused heavy test for Socials priority; website round (163 photo fixes) and app 2.0 (85) ready for Sunday recheck",
+ "next_up": "Finish 3-minute repeat phone check on app 2.0 build 10, then list website round + app 2.0 together.",
  "needs_zac": "",
  "picture": "hull-studio",
  "live_link": "zeus4127.github.io/hull-studio",
@@ -62,6 +62,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-27",
+   "text": "Website round with 163 sample photo fixes ready; app 2.0 build 10 (85) queued for quick Sunday repeat phone check. Heavy test paused overnight to keep RAM free for Socials."
+  },
   {
    "date": "2026-12-26",
    "text": "Live: Back in the price builder keeps your choices and the price, and the phone Customise button works."

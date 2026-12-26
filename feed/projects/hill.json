@@ -2,13 +2,13 @@
  "id": "hill",
  "name": "Hill View",
  "about": "Hill View site + app",
- "stage": "build",
- "updated": "2026-12-26",
+ "stage": "live",
+ "updated": "2026-12-27",
  "goal": "Website to 80+ from both checkers, then live after approval",
  "time_to_goal": "3 to 5 days of build",
- "next_step": "A phone app that matches the website.",
- "working_now": "",
- "next_up": "A phone app that matches the website.",
+ "next_step": "Finish 3D map Back-button timing check on app 2.17, then list site fixes + app 2.17 together.",
+ "working_now": "Live site 87; 4 site fixes and app 2.17 Back-button timing check queued for Sunday morning",
+ "next_up": "Finish 3D map Back-button timing check on app 2.17, then list site fixes + app 2.17 together.",
  "needs_zac": "",
  "picture": "hillview-refuge",
  "live_link": "zeus4127.github.io/hillview-refuge",
@@ -67,6 +67,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-27",
+   "text": "Four site fixes (Loading hang, 15 links, plain animal names) ready; app 2.17 Back-button timing check scheduled Sunday morning."
+  },
   {
    "date": "2026-12-26",
    "text": "Live: 161 checked nearby places, a walks map, photo credits and a better tablet menu."

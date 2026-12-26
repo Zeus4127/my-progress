@@ -3,15 +3,15 @@
  "name": "Survival apps",
  "about": "Five offline survival apps for Australia when help is gone, each just under 4 GB",
  "stage": "live",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "goal": "Five offline apps under 4 GB each, every page 90/100 from both checks",
  "time_to_goal": "Waiting on the new testing to be ready, then about 2 to 3 days of work",
- "next_step": "Put the website's look fixes live, once approved. They scored 82.",
- "working_now": "",
+ "next_step": "Put urgent safety11 website fixes live first, then look fixes (82) and AU+NZ edition.",
+ "working_now": "T3 Code leads: urgent safety11 website fix queued first for morning yes-push; 5 big apps held until signing matches phone",
  "who": "Claude",
  "beat": "",
- "next_up": "Fix the five big SK apps, once the December files are found.",
- "needs_zac": "Tell Claude where the December SK app files are: your phone or the Dell.",
+ "next_up": "Put urgent safety11 website fixes live first, then look fixes (82) and AU+NZ edition.",
+ "needs_zac": "Morning approval list will put urgent safety11 website fixes first.",
  "picture": "survive-offline",
  "live_link": "zeus4127.github.io/survive-offline",
  "items": [
@@ -139,6 +139,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-27",
+   "text": "Survive Offline app 4.23 live (81). Urgent safety11 website fix ready first; 5 big offline apps held until signing matches your phone's existing install."
+  },
   {
    "date": "2026-12-26",
    "text": "Survive Offline 4.23 for Android is public after approval. It replaces older first aid advice in 4.22. Look score 81. Tested on a phone emulator, not yet on a real phone."
