@@ -3,7 +3,7 @@
  "name": "Bargain Finder",
  "about": "Used ute, caravan and trailer price checker",
  "stage": "live",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "goal": "Not set yet",
  "time_to_goal": "Live now",
  "next_step": "Bring the phone app up to date with the website, once approved.",
@@ -20,12 +20,16 @@
    "score_kind": "chk",
    "stage": "live",
    "score_words": "64 and 61 (17 Dec, new look C)",
-   "state": "New look C live on all 8 pages, with price and duty fixes on 25 Dec. The phone app does not have these yet.",
+   "state": "New look C live on all 8 pages, with safer offers and price warnings since 26 Dec. The phone app does not have these yet.",
    "live_link": "zeus4127.github.io/bargain-finder"
   }
  ],
  "score_history": [],
  "report": [
+  {
+   "date": "2026-12-26",
+   "text": "Live 5:51 pm: safer haggling offers, no made-up prices for rare factory cars, a warning where our price can read high, and My plan can be cleared. 238 past sales were removed, leaving 1,390."
+  },
   {
    "date": "2026-12-25",
    "text": "Live 7:16 pm: correct Queensland stamp duty, and plain older cars are no longer priced like race cars."

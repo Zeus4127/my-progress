@@ -1,17 +1,12 @@
 [
  {
-  "project": "shares",
-  "when": "Now",
-  "text": "Shares/Crypto: pick website look A, B or C"
- },
- {
   "project": "travel",
-  "when": "Next",
+  "when": "Now",
   "text": "Travel Hull: bring the travel tools into the new live version"
  },
  {
   "project": "client",
-  "when": "Then",
+  "when": "Next",
   "text": "The earthworks site: mock-ups with the old colours back, for your pick"
  }
 ]

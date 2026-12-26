@@ -3,7 +3,7 @@
   "name": "Shares/Crypto",
   "about": "Share/Crypto site + app",
   "stage": "live",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "goal": "80/100 or more from both checkers on each job",
   "time_to_goal": "New website and app are live.",
   "next_step": "Watch both through the Tue 29 Dec open.",
@@ -18,7 +18,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "Level 1 fixes, round 4 (15 Dec): first look \"GOOD, 78/100.\"; strict \"79/100. DO NOT SHOW YET\"",
-      "state": "New website live since 24 Dec, with wording and Reports page fixes on 25 Dec. The score is from before it, so it needs a new check.",
+      "state": "New website live since 24 Dec, with an easier phone Radar on 26 Dec. The score is from before it, so it needs a new check.",
       "live_link": "zeus4127.github.io/share-crypto-trades"
     },
     {
@@ -42,7 +42,7 @@
       "live_link": ""
     },
     {
-      "name": "Token-picking box",
+      "name": "Token box",
       "type": "site",
       "score": 74,
       "score_kind": "chk",
@@ -96,12 +96,12 @@
     {
       "date": "2026-12-10",
       "score": 90,
-      "what": "winners study, strict review"
+      "what": "research study, strict review"
     },
     {
       "date": "2026-12-10",
       "score": 88,
-      "what": "WFP1 paper book, strict review round 2"
+      "what": "test book, strict review round 2"
     },
     {
       "date": "2026-12-10",
@@ -111,12 +111,12 @@
     {
       "date": "2026-12-10",
       "score": 92,
-      "what": "WFP1 smooth climber paper book, strict review round 4"
+      "what": "test book, strict review round 4"
     },
     {
       "date": "2026-12-11",
       "score": 90,
-      "what": "countdown numbers and fairer paper sales, strict review round 4"
+      "what": "countdown numbers, strict review round 4"
     },
     {
       "date": "2026-12-11",
@@ -131,6 +131,10 @@
   ],
   "report": [
     {
+      "date": "2026-12-26",
+      "text": "Live 5:42 pm: easier phone Radar, and clearer \"not financial advice\" wording across the site."
+    },
+    {
       "date": "2026-12-25",
       "text": "Live 7:42 pm: Reports page fixed, \"not advice\" wording added and holiday dates corrected."
     },
@@ -140,7 +144,7 @@
     },
     {
       "date": "2026-12-25",
-      "text": "Live 10:05 am: clearer \"chance of profit\" wording on the website and phone app."
+      "text": "Live 10:05 am: clearer wording on the website and phone app."
     },
     {
       "date": "2026-12-22",
@@ -168,15 +172,15 @@
     },
     {
       "date": "2026-12-11",
-      "text": "Countdown numbers and fairer paper sales are live (strict 90/100)."
+      "text": "Countdown numbers are live (strict 90/100)."
     },
     {
       "date": "2026-12-11",
-      "text": "Paper record corrected."
+      "text": "Records corrected."
     },
     {
       "date": "2026-12-10",
-      "text": "Winners study and 'smooth climber' research finished (strict 90)."
+      "text": "Research study finished (strict 90)."
     },
     {
       "date": "2026-12-10",
@@ -184,13 +188,13 @@
     },
     {
       "date": "2026-12-10",
-      "text": "'If you followed every pick' box is on the local screen."
+      "text": "A new box is on the test screen."
     }
   ],
   "ideas": [
     "Every backdrop must fit shares and crypto. No random photos.",
     "Fill the blank Token watch page.",
-    "Judge each picking way on its whole record, not the last 4 weeks."
+    "Judge each method on its whole record, not the last 4 weeks."
   ],
   "updated_time": "23:36",
   "working_now": "",

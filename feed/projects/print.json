@@ -3,12 +3,12 @@
   "name": "Granite Belt 3D",
   "about": "Granite Belt 3D printing business · worked on by Antigravity",
   "stage": "live",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "goal": "Grow the sell-legal catalogue and swap in our own 4K print photos as jobs come off the printer",
   "time_to_goal": "Website live now. Our own print photos get added as jobs come off the printer.",
-  "next_step": "Put the shop clean-up live once approved.",
-  "working_now": "A shop clean-up is finished on a copy, waiting for approval.",
-  "next_up": "Put the shop clean-up live once approved.",
+  "next_step": "Add our own print photos as jobs come off the printer.",
+  "working_now": "",
+  "next_up": "Add our own print photos as jobs come off the printer.",
   "needs_zac": "",
   "picture": "granite-belt-3d",
   "live_link": "https://zeus4127.github.io/granite-belt-3d/",
@@ -40,7 +40,7 @@
       "score_kind": "none",
       "stage": "live",
       "score_words": "",
-      "state": "47,348 designs in total, in sections such as Foam TPU, Building bricks, Custom and local orders. Each card shows which slicer preset to use.",
+      "state": "47,013 designs in total, in sections such as Foam TPU, Building bricks, Custom and local orders. Each card shows which slicer preset to use.",
       "live_link": ""
     }
   ],
@@ -95,6 +95,14 @@
     }
   ],
   "report": [
+    {
+      "date": "2026-12-26",
+      "text": "Live 5:06 pm: the last shop clean-up is done, 47,013 designs in all."
+    },
+    {
+      "date": "2026-12-26",
+      "text": "Live 10:25 am: 28 designs taken off, and character, brand and real-person designs are now gift-only."
+    },
     {
       "date": "2026-12-25",
       "text": "The new owner pages are live."
@@ -173,7 +181,7 @@
     },
     {
       "date": "2026-12-10",
-      "text": "Catalogue v3 (10,000 proven designs) and all feature modules done and handed to Studio Hull. Weekly trend scan added. Buy lists sent: X2D Combo, Bambu AU order, Officeworks mailers."
+      "text": "Catalogue v3 (10,000 proven designs) and all feature modules done and handed to Studio Hull. Weekly trend scan added."
     },
     {
       "date": "2026-12-09",
@@ -203,5 +211,5 @@
     "Show-day animal figures and \"sold\" house models for local agents."
   ],
   "time": "18 Dec 2026, 2:26 AM AEDT",
-  "status": "Live: 47,348 designs (25 Dec). Gifts only for now, character items tagged gift-only."
+  "status": "Live: 47,013 designs (26 Dec). Gifts only for now, character items tagged gift-only."
 }

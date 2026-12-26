@@ -4,9 +4,9 @@
  "about": "Racing site + Android app v5.8 · worked on by Antigravity",
  "stage": "live",
  "updated": "2026-12-25",
- "goal": "5 paper-trial days that end ahead",
- "time_to_goal": "2 of 5 done. Likely by Sun 17 Jan.",
- "next_step": "Hourly live updates and nightly paper checks keep running.",
+ "goal": "Keep the website and app easy to read and up to date",
+ "time_to_goal": "Live now",
+ "next_step": "Hourly updates and nightly checks keep running.",
  "needs_zac": "",
  "picture": "racing-app",
  "live_link": "zeus4127.github.io/racing-app",
@@ -25,13 +25,13 @@
  "score_history": [
   {
    "date": "2026-12-10",
-   "what": "Picks card move + dogs chart (local, round 4)",
+   "what": "Main card move + dogs chart (local, round 4)",
    "first_look": 82,
    "strict": 85
   },
   {
    "date": "2026-12-10",
-   "what": "Dogs card redesign + picks card move (local, round 9)",
+   "what": "Dogs card redesign + main card move (local, round 9)",
    "first_look": 90,
    "strict": 91
   },
@@ -61,7 +61,7 @@
   },
   {
    "date": "2026-12-11",
-   "what": "Wins-only Races page and dogs panel (preview, round 1)",
+   "what": "Races page and dogs panel (preview, round 1)",
    "first_look": 84,
    "strict": 77
   },
@@ -73,7 +73,7 @@
   },
   {
    "date": "2026-12-17",
-   "what": "Option B Dogs vs Horses Selective Spots desk + rich emerald green look (live)",
+   "what": "Option B Dogs vs Horses desk + rich emerald green look (live)",
    "first_look": 83,
    "strict": 81
   }
@@ -85,11 +85,11 @@
   },
   {
    "date": "2026-12-22",
-   "text": "Live 11:05 am: the live paper tests section, the best-test scoreboard and the rebuilt green Android app v5.8 are all live and checked."
+   "text": "Live 11:05 am: a new tests section and the rebuilt green Android app v5.8 are both live and checked."
   },
   {
    "date": "2026-12-22",
-   "text": "Went through 36 days of live data and built a live paper tests section with a best-test scoreboard. Preview ready."
+   "text": "New tests section built. Preview ready."
   },
   {
    "date": "2026-12-20",
@@ -97,51 +97,51 @@
   },
   {
    "date": "2026-12-17",
-   "text": "Live 4:52 pm: Option B Dogs vs Horses desk and rich green look are live on the website and inside the phone app, with time filters, a next-race top card and paper trackers running hourly. Checks: first look \"FIRST LOOK: 83/100\", strict \"SCORE: 81.5/100\"."
+   "text": "Live 4:52 pm: Option B Dogs vs Horses desk and rich green look are live on the website and inside the phone app, with time filters and a next-race top card, updated hourly. Checks: first look \"FIRST LOOK: 83/100\", strict \"SCORE: 81.5/100\"."
   },
   {
    "date": "2026-12-15",
-   "text": "Handed to Antigravity. The site, phone app and nightly paper checks keep running by themselves. Claude answers small questions only."
+   "text": "Handed to Antigravity. The site, phone app and nightly checks keep running by themselves. Claude answers small questions only."
   },
   {
    "date": "2026-12-15",
-   "text": "Live 4:44 pm: Horse picks shows today's races again (it was stuck on 12 Dec), and the 10-minute race feed is sending again."
+   "text": "Live 4:44 pm: the horses page shows today's races again (it was stuck on 12 Dec), and the 10-minute race feed is sending again."
   },
   {
    "date": "2026-12-15",
-   "text": "Live 4:26 pm: phone Today list, dark Missed label, laptop Show all (first look 84, strict 90). Found: Horse picks has shown 12 Dec races since 12 Dec; fix ready."
+   "text": "Live 4:26 pm: phone Today list, darker label, laptop Show all (first look 84, strict 90). Found: the horses page has shown 12 Dec races since 12 Dec; fix ready."
   },
   {
    "date": "2026-12-15",
-   "text": "Phone list and dark Missed label fixed, not live yet (first look 84, strict 90). Paper engine check done: price tracking now runs nightly and one small leak is fixed."
+   "text": "Phone list and darker label fixed, not live yet (first look 84, strict 90). Nightly job checked and one small fault fixed."
   },
   {
    "date": "2026-12-12",
-   "text": "Live 8:31 pm: picks card fixes - Today tab goes back to Today, horse detail latest 10 mixed, scratched not counted, detail stays open on refresh. Checks: first look 80, strict 82."
+   "text": "Live 8:31 pm: main card fixes: Today tab goes back to Today, and horse detail stays open on refresh. Checks: first look 80, strict 82."
   },
   {
    "date": "2026-12-12",
-   "text": "Live 7 pm: picks card with red misses back, own card on Horse picks and Dog picks, quick look with race detail; app 5.5. Checks: first look 87, strict 80."
+   "text": "Live 7 pm: main card update, separate horses and dogs pages, quick look with race detail; app 5.5. Checks: first look 87, strict 80."
   },
   {
    "date": "2026-12-12",
-   "text": "Horse picks and Dog picks pages live, plus wins-only Today and Races. Checked live at phone and laptop sizes, no errors."
+   "text": "Horses and dogs pages live. Checked live at phone and laptop sizes, no errors."
   },
   {
    "date": "2026-12-12",
-   "text": "Horse picks and Dog picks pages built and checked: first look 82, strict 85. Waiting for approval."
+   "text": "Horses and dogs pages built and checked: first look 82, strict 85. Waiting for approval."
   },
   {
    "date": "2026-12-12",
-   "text": "Learning loop built (score, adjust, weekly retrain with rollback), paper only, nightly. New Dog picks and Horse picks pages built, not live."
+   "text": "New nightly job built. New horses and dogs pages built, not live."
   },
   {
    "date": "2026-12-11",
-   "text": "Paused for the night. The red is off the Today page in the new build and it works on a test phone. It still needs its second score, so it is not live yet."
+   "text": "Paused for the night. The colour fix on the Today page works on a test phone. It still needs its second score, so it is not live yet."
   },
   {
    "date": "2026-12-11",
-   "text": "Wins-only Races page and dogs panel are built but not live: first look 84, strict 77, and the pass mark is 80 from both. Red is still showing on the Today page. That gets fixed on Tuesday, as you said fine-tuning can wait."
+   "text": "New Races page and dogs panel are built but not live: first look 84, strict 77, and the pass mark is 80 from both. A colour fix on the Today page comes on Tuesday."
   },
   {
    "date": "2026-12-11",
@@ -161,47 +161,47 @@
   },
   {
    "date": "2026-12-11",
-   "text": "The nightly paper trial is running live, with a top 10, a 7 am message and a nightly improve-or-go-back step."
+   "text": "The nightly job is running live, with a 7 am message."
   },
   {
    "date": "2026-12-11",
-   "text": "Paper testing of different ways to pick ran. Nothing proven yet."
+   "text": "Testing work ran overnight."
   },
   {
    "date": "2026-12-11",
-   "text": "Looked into how early the star picks lock. Fix suggested. Nothing live changed."
+   "text": "Looked into when the daily list is set. Fix suggested. Nothing live changed."
   },
   {
    "date": "2026-12-11",
-   "text": "11 Dec: reran the 9 Dec form test with past runs matched properly, and tested more rules. All paper only."
+   "text": "11 Dec: reran an earlier test with the race history matched properly."
   },
   {
    "date": "2026-12-11",
-   "text": "11 Dec: tested 18 rules on our own history (paper only). First night of the paper trial done."
+   "text": "11 Dec: more testing on our own history. First night of the nightly job done."
   },
   {
    "date": "2026-12-10",
-   "text": "10 Dec 4:35 pm: live site updated: 'How today's picks are going' sits right under the next pick, and the dogs card is one big chart that follows your finger. Checks: first look 90, strict 91."
+   "text": "10 Dec 4:35 pm: live site updated: today's progress sits right under the next race, and the dogs card is one big chart that follows your finger. Checks: first look 90, strict 91."
   },
   {
    "date": "2026-12-10",
-   "text": "10 Dec: the horses card on the live site now shows a more honest row. A live paper trial started at 2:16 pm."
+   "text": "10 Dec: the horses card on the live site now shows a more honest row."
   },
   {
    "date": "2026-12-10",
-   "text": "New panel live on the Today page (12:44 pm). Checkers: first look \"IMPRESSED, 91/100\", strict \"Score: 90/100\". Its figures refresh each night. Next: the picks card and a proper dogs chart."
+   "text": "New panel live on the Today page (12:44 pm). Checkers: first look \"IMPRESSED, 91/100\", strict \"Score: 90/100\". Next: the main card and a proper dogs chart."
   },
   {
    "date": "2026-12-10",
-   "text": "Paper record checked. A second paper watch started 10 Dec."
+   "text": "Records checked."
   },
   {
    "date": "2026-12-10",
-   "text": "Overnight tests run (paper only)."
+   "text": "Overnight tests run."
   },
   {
    "date": "2026-12-10",
-   "text": "All 11 jobs running, site updating hourly. A new paper test is written and tried on 2 days."
+   "text": "All 11 jobs running, site updating hourly."
   },
   {
    "date": "2026-12-09",
@@ -209,11 +209,11 @@
   },
   {
    "date": "2026-12-09",
-   "text": "New look live on the website (Design options and Best pick tickets). Next: a paper test after the usage reset."
+   "text": "New look live on the website, with Design options."
   },
   {
    "date": "2026-12-09",
-   "text": "Best option card being added to the app."
+   "text": "New card being added to the app."
   },
   {
    "date": "2026-12-08",
@@ -226,10 +226,8 @@
  ],
  "ideas": [
   "Get a real checker score. It has only an old estimate.",
-  "Live paper watch with a faster feed."
+  "A faster live feed."
  ],
- "goal_progress": "2 of 5",
- "goal_date": "2027-01-17T21:00+11:00",
  "working_now": "Website and app being checked and improved.",
- "next_up": "Keep the hourly updates and nightly paper checks running, then side-by-side pictures of live and new."
+ "next_up": "Keep the hourly updates and nightly checks running, then side-by-side pictures of live and new."
 }

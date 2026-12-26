@@ -3,7 +3,7 @@
  "name": "Mega Electrics",
  "about": "Electrician site + app",
  "stage": "live",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "goal": "New 3D website to Level 5 at 80/100, then the app",
  "time_to_goal": "Website goal reached.",
  "next_step": "Release the matching phone app, 2.58.",
@@ -52,6 +52,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-26",
+   "text": "Live: clearer newsletter and photo wording, and the Recent work cards stay in place."
+  },
   {
    "date": "2026-12-25",
    "text": "Live 7:20 pm: honest photo labels and privacy wording, Call first on fault reports, and shorter feedback and checklist pages."

@@ -3,12 +3,12 @@
  "name": "Social Manager",
  "about": "App to run all the socials in one place (built on the Track Edge app)",
  "stage": "live",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "goal": "Live on your phone, 80/100 from both checks",
  "time_to_goal": "Live now",
- "next_step": "Agree on posting times, then a website look update when it is its turn.",
- "working_now": "Checking how often to post and the best times.",
- "next_up": "Agree on posting times, then a website look update when it is its turn.",
+ "next_step": "A website look update when it is its turn.",
+ "working_now": "",
+ "next_up": "A website look update when it is its turn.",
  "needs_zac": "",
  "picture": "",
  "live_link": "",
@@ -26,6 +26,10 @@
  ],
  "score_history": [],
  "report": [
+  {
+   "date": "2026-12-26",
+   "text": "Posting times and post lengths agreed."
+  },
   {
    "date": "2026-12-25",
    "text": "Live 7:20 pm: current posts on the page, and decisions kept private."

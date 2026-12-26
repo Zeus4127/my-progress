@@ -3,12 +3,12 @@
  "name": "App Finder",
  "about": "Site + app v1.22",
  "stage": "live",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "goal": "Keep daily scans running on the new look and phone app",
  "time_to_goal": "Live now",
- "next_step": "Small fixes to Ask, Back and search are ready on a copy, waiting for approval.",
+ "next_step": "Daily scans keep running.",
  "working_now": "",
- "next_up": "Small fixes to Ask, Back and search are ready on a copy, waiting for approval.",
+ "next_up": "Daily scans keep running.",
  "needs_zac": "",
  "picture": "app-finder",
  "live_link": "zeus4127.github.io/App-finder",
@@ -20,7 +20,7 @@
    "score_kind": "chk",
    "stage": "live",
    "score_words": "Gold shelf Round 3 live (20 Dec): first look \"FIRST LOOK: 86/100\", automatic gate 342/342 pass (Round 2 strict was 78/100 before Round 3 fixes).",
-   "state": "New look live since 24 Dec. Better Ask answers, search and Large text live on 25 Dec, plus phone app 1.22. Scans run every day.",
+   "state": "New look live since 24 Dec. Better Ask answers, Back and search live on 26 Dec, plus phone app 1.22. Scans run every day.",
    "live_link": "zeus4127.github.io/App-finder"
   }
  ],
@@ -33,6 +33,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-26",
+   "text": "Live: better Ask answers, Back returns where you were, a spelling hint in search, and three app downloads were taken off the site."
+  },
   {
    "date": "2026-12-25",
    "text": "Live 7 pm: better Ask answers, search and Large text, and App Store links for the right country."

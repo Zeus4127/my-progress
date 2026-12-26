@@ -1,14 +1,14 @@
 {
  "id": "hill",
  "name": "Hill View",
- "about": "Hill View site + app (game is with Grok)",
+ "about": "Hill View site + app",
  "stage": "build",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "goal": "Website to 80+ from both checkers, then live after approval",
  "time_to_goal": "3 to 5 days of build",
- "next_step": "Put the nearby places fixes live once approved, then a phone app that matches the website.",
- "working_now": "Correcting the nearby places list on a copy.",
- "next_up": "Put the nearby places fixes live once approved, then a phone app that matches the website.",
+ "next_step": "A phone app that matches the website.",
+ "working_now": "",
+ "next_up": "A phone app that matches the website.",
  "needs_zac": "",
  "picture": "hillview-refuge",
  "live_link": "zeus4127.github.io/hillview-refuge",
@@ -20,7 +20,7 @@
    "score_kind": "chk",
    "stage": "live",
    "score_words": "3-page split, check 2: strict \"SCORE: 74/100\", first look \"GOOD 76/100\" (15 Dec). Best strict so far \"SCORE: 78/100\" (round 3). Live site: strict \"SCORE: 61/100\", first look \"GOOD 74/100\".",
-   "state": "Live. It now says bookings are not open yet. Phone app 2.16 is out and works with no signal, but shows some older wording than the website.",
+   "state": "Live. Bookings are not open yet. Phone app 2.16 is out and works with no signal, but shows some older wording than the website.",
    "live_link": "zeus4127.github.io/hillview-refuge"
   },
   {
@@ -67,6 +67,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-26",
+   "text": "Live: 161 checked nearby places, a walks map, photo credits and a better tablet menu."
+  },
   {
    "date": "2026-12-25",
    "text": "Live 7:25 pm: clear \"bookings are not open\" wording, a 7-night limit, a 3D map that relies on fewer outside websites, corrected nearby links, and phone app 2.16."

@@ -3,10 +3,10 @@
   "name": "Travel Hull",
   "about": "Travel site + app",
   "stage": "live",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "goal": "Website to Level 5 at 80/100 from both checkers, then the app",
-  "time_to_goal": "The live site has reached its goal. A new look is being built.",
-  "next_step": "Put travel safety advice for 12 countries live once approved, then show the new look beside the live site.",
+  "time_to_goal": "The live site has reached its goal. The new look needs a new check.",
+  "next_step": "A new check of the new look, then the app.",
   "needs_zac": "",
   "picture": "travel-hull",
   "live_link": "zeus4127.github.io/quiet-flights/travel-hull/",
@@ -18,7 +18,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "strict 83, first look 82 (17 Dec)",
-      "state": "New version live (was 21.5 before).",
+      "state": "New coastal magazine look live since 26 Dec. The score is from the older look, so it needs a new check.",
       "live_link": "zeus4127.github.io/quiet-flights/travel-hull/"
     }
   ],
@@ -155,6 +155,14 @@
   ],
   "report": [
     {
+      "date": "2026-12-26",
+      "text": "Live: the new coastal magazine look across the whole site, with a country picker."
+    },
+    {
+      "date": "2026-12-26",
+      "text": "Government travel advice for every country, with local warnings for 12, is live."
+    },
+    {
       "date": "2026-12-25",
       "text": "Emergency numbers and entry facts corrected and live."
     },
@@ -256,8 +264,8 @@
     "Add Travel Hull as a stop on the Studio Hull first screen."
   ],
   "time": "2026-12-15 21:30 Sydney",
-  "status": "Live. A new look is being built on a copy.",
+  "status": "Live, with the new coastal magazine look.",
   "latest_scores": "Strict overseer round 12: \"Travel Hull pages v12: 73/100\". First look round 12: \"Travel Hull pages v12: 66/100\". Round 11: overseer \"74/100\", first look \"76/100\".",
-  "working_now": "Building the new coastal magazine look on a copy.",
-  "next_up": "Put travel safety advice for 12 countries live once approved, then show the new look beside the live site."
+  "working_now": "",
+  "next_up": "A new check of the new look, then the app."
 }

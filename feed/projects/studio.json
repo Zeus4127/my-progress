@@ -3,12 +3,12 @@
  "name": "Studio Hull",
  "about": "Website company: site, owner consoles, client showroom · worked on by the Dell's Claude",
  "stage": "live",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "goal": "First screen and launch pages at 90/100, then go live",
  "time_to_goal": "The new pages are live. They need a new check.",
- "next_step": "A price builder Back button fix is ready on a copy, waiting for approval. Then a matching phone app.",
+ "next_step": "A matching phone app.",
  "working_now": "",
- "next_up": "A price builder Back button fix is ready on a copy, waiting for approval. Then a matching phone app.",
+ "next_up": "A matching phone app.",
  "needs_zac": "",
  "picture": "hull-studio",
  "live_link": "zeus4127.github.io/hull-studio",
@@ -62,6 +62,10 @@
   }
  ],
  "report": [
+  {
+   "date": "2026-12-26",
+   "text": "Live: Back in the price builder keeps your choices and the price, and the phone Customise button works."
+  },
   {
    "date": "2026-12-25",
    "text": "Live 7:25 pm: honest sample wording, fixed photo layouts, and the price builder now carries your picks into the project brief."
