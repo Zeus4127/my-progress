@@ -1,7 +1,6 @@
 {
- "at": "2026-12-26T08:30:03+11:00",
+ "at": "2026-12-26T11:30:03+11:00",
  "problems": [
-  "Public crypto calls check was skipped",
   "Nightly second copy failed"
  ]
 }
