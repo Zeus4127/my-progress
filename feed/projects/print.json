@@ -6,9 +6,9 @@
   "updated": "2026-12-27",
   "goal": "Grow the sell-legal catalogue and swap in our own 4K print photos as jobs come off the printer",
   "time_to_goal": "Website live now. Our own print photos get added as jobs come off the printer.",
-  "next_step": "Blind-score the client-side .STL 3D quote upgrade and add our own 4K print photos.",
-  "working_now": "Live 11e30c9 (46,764 designs, 12 removed); client-side .STL 3D quote upgrade built & visually verified.",
-  "next_up": "Blind-score the client-side .STL 3D quote upgrade and add our own 4K print photos.",
+  "next_step": "Blind-score .STL 3D quote upgrade, sign GB3D Owner App, and add our own 4K print photos.",
+  "working_now": "Live 11e30c9 (46,764 designs); .STL 3D quote upgrade & GB3D Owner App Android 15/16 web-bundle (90+) visually verified on disk.",
+  "next_up": "Blind-score .STL 3D quote upgrade, sign GB3D Owner App, and add our own 4K print photos.",
   "needs_zac": "",
   "picture": "granite-belt-3d",
   "live_link": "https://zeus4127.github.io/granite-belt-3d/",
@@ -30,7 +30,7 @@
       "score_kind": "chk",
       "stage": "build",
       "score_words": "Strict checker: 84 on the look; Undo now added.",
-      "state": "Orders, print queue, plastic rolls and treasure hunt. Final look round.",
+      "state": "Orders, print queue, plastic rolls and treasure hunt. GB3D Owner App Android 15/16 web-bundle (90+) visually verified on disk.",
       "live_link": ""
     },
     {
@@ -95,6 +95,10 @@
     }
   ],
   "report": [
+    {
+      "date": "2026-12-27",
+      "text": "GB3D Owner App Android 15/16 web-bundle (90+) visually verified on disk alongside the .STL 3D quote upgrade."
+    },
     {
       "date": "2026-12-27",
       "text": "Live 11e30c9 (46,764 designs, 12 removed). Client-side .STL 3D quote upgrade built & visually verified."
@@ -202,6 +206,6 @@
     "Custom pet and people figurines from customer photos (Bambu MakerLab first, Meshy or Tripo Pro later).",
     "Show-day animal figures and \"sold\" house models for local agents."
   ],
-  "time": "27 Dec 2026, 4:27 PM AEDT",
-  "status": "Live: 46,764 designs (27 Dec, 11e30c9). Client-side .STL 3D quote upgrade built & visually verified."
+  "time": "27 Dec 2026, 5:45 PM AEDT",
+  "status": "Live: 46,764 designs (27 Dec, 11e30c9). .STL 3D quote upgrade & GB3D Owner App Android 15/16 web-bundle (90+) visually verified on disk."
 }

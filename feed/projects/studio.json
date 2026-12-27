@@ -6,9 +6,9 @@
   "updated": "2026-12-27",
   "goal": "First screen and launch pages at 90/100, then go live",
   "time_to_goal": "The new pages are live. They need a new check.",
-  "next_step": "Queue Android app 2.0 build 10 and Price Builder fix for approval.",
-  "working_now": "Live 8960ccc (website round live); Android app 2.0 build 10 passed hidden phone test; Price Builder empty fix + photos verified.",
-  "next_up": "Queue Android app 2.0 build 10 and Price Builder fix for approval.",
+  "next_step": "Swap final 1 service photo, sign Android app 2.1, and queue Price Builder + photo refresh for approval.",
+  "working_now": "Live 8960ccc; 38 of 39 replacement service photos eye-checked & ready (222 web files); Android 15/16 app 2.1 web-bundle (90+) verified; $0 quote-delivery & AU Local SEO packs ready.",
+  "next_up": "Swap final 1 service photo, sign Android app 2.1, and queue Price Builder + photo refresh for approval.",
   "needs_zac": "",
   "picture": "hull-studio",
   "live_link": "zeus4127.github.io/hull-studio",
@@ -20,7 +20,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "round 8: first-look \"GOOD, 73/100. Fail.\"; strict \"DO NOT SHOW YET. Score 71/100\" (8 Dec)",
-      "state": "Live 8960ccc (website round live). Android app 2.0 build 10 passed hidden phone test; Price Builder empty fix + photos verified.",
+      "state": "Live 8960ccc. 38 of 39 replacement service photos eye-checked & ready (222 web files); Android 15/16 app 2.1 web-bundle (90+) verified; Price Builder fix, $0 quote-delivery & AU Local SEO packs ready.",
       "live_link": ""
     },
     {
@@ -62,6 +62,10 @@
     }
   ],
   "report": [
+    {
+      "date": "2026-12-27",
+      "text": "38 of 39 replacement service photos eye-checked & ready (222 web files); Android 15/16 app 2.1 web-bundle (90+) visually verified on disk; $0 quote-delivery & AU Local SEO packs ready."
+    },
     {
       "date": "2026-12-27",
       "text": "Live 8960ccc: website round live. Android app 2.0 build 10 passed hidden phone test; Price Builder empty fix + photos verified."

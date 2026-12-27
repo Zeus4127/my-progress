@@ -6,7 +6,7 @@
   "updated": "2026-12-27",
   "goal": "Website to Level 5 at 80/100 from both checkers, then the app",
   "time_to_goal": "The live site has reached its goal. The new look needs a new check.",
-  "next_step": "Build and phone-test app 1.45 at 7:15 am Sunday, then list with fix 10.",
+  "next_step": "Sign and phone-test Android app 1.46, then list for approval.",
   "needs_zac": "",
   "picture": "travel-hull",
   "live_link": "zeus4127.github.io/quiet-flights/travel-hull/",
@@ -18,7 +18,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "strict 83, first look 82 (17 Dec)",
-      "state": "New coastal magazine look live since 26 Dec. The score is from the older look, so it needs a new check.",
+      "state": "Coastal magazine look live (86, Mon/Tue fix live); Android 15/16 app 1.46 web-bundle (90+) visually verified on disk.",
       "live_link": "zeus4127.github.io/quiet-flights/travel-hull/"
     }
   ],
@@ -156,6 +156,10 @@
   "report": [
     {
       "date": "2026-12-27",
+      "text": "Android 15/16 app 1.46 web-bundle (90+) visually verified on disk."
+    },
+    {
+      "date": "2026-12-27",
       "text": "Live site 86 with Coastal look and Monday/Tuesday fix live. App 1.45 (82, bottom bar) scheduled to build Sunday 7:15 am."
     },
     {
@@ -262,6 +266,6 @@
   "time": "2026-12-15 21:30 Sydney",
   "status": "Live, with the new coastal magazine look.",
   "latest_scores": "Strict overseer round 12: \"Travel Hull pages v12: 73/100\". First look round 12: \"Travel Hull pages v12: 66/100\". Round 11: overseer \"74/100\", first look \"76/100\".",
-  "working_now": "Live site 86 (Granite Belt Mon/Tue fix live); app 1.45 with bottom bar builds Sunday 7:15 am",
-  "next_up": "Build and phone-test app 1.45 at 7:15 am Sunday, then list with fix 10."
+  "working_now": "Live coastal look (86, Mon/Tue fix live); Android 15/16 app 1.46 web-bundle (90+) visually verified on disk.",
+  "next_up": "Sign and phone-test Android app 1.46, then list for approval."
 }

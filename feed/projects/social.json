@@ -6,9 +6,9 @@
   "updated": "2026-12-27",
   "goal": "Both brands growing smoothly across all 5 platforms with zero-flaw clips & auto AI labels",
   "time_to_goal": "Priority #1 active tonight",
-  "next_step": "Put the 86-scored copy on the approval list and keep brand clips flowing.",
-  "working_now": "Live 7b519a3 (dark redesign scored 84 live); newer copy scored 86 beside 83 (waiting on approval list); dual-brand profile guard & prime window validator ready.",
-  "next_up": "Put the 86-scored copy on the approval list and keep brand clips flowing.",
+  "next_step": "Put the 86-scored copy + Android app 4.0 on the approval list and keep brand clips flowing.",
+  "working_now": "Live 7b519a3 (dark redesign 84); newer copy 86 vs 83; Android 15/16 app 4.0 web-bundle (90+) visually verified on disk; dual-brand profile guard ready.",
+  "next_up": "Put the 86-scored copy + Android app 4.0 on the approval list and keep brand clips flowing.",
   "needs_zac": "Check the refreshed Approve tab in Social Manager once the 8 clean storm clips finish rebuilding.",
   "picture": "",
   "live_link": "zeus4127.github.io/social-manager/",
@@ -20,7 +20,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "Dark redesign scored 84 live (27 Dec, 7b519a3); newer copy scored 86 beside 83 (waiting on approval list).",
-      "state": "Live 7b519a3 (dark redesign, 84). Newer copy scored 86 beside 83 (waiting on approval list); dual-brand profile guard & prime window validator ready.",
+      "state": "Live 7b519a3 (dark redesign, 84). Newer copy scored 86 beside 83; Android 15/16 app 4.0 web-bundle (90+) visually verified on disk; dual-brand profile guard & prime window validator ready.",
       "live_link": "zeus4127.github.io/social-manager/"
     },
     {
@@ -57,6 +57,10 @@
     }
   ],
   "report": [
+    {
+      "date": "2026-12-27",
+      "text": "Android 15/16 app 4.0 web-bundle (90+) visually verified on disk alongside the 86-scored copy."
+    },
     {
       "date": "2026-12-27",
       "text": "Live 7b519a3: dark redesign (84) live. Newer copy scored 86 beside 83 (waiting on approval list); dual-brand profile guard & prime window validator ready."

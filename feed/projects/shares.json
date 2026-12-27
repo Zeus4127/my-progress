@@ -6,7 +6,7 @@
   "updated": "2026-12-27",
   "goal": "80/100 or more from both checkers on each job",
   "time_to_goal": "New website and app are live.",
-  "next_step": "Queue signed Android app 1.9.7 for approval and score the isolated upgrade.",
+  "next_step": "Sign Android app 1.9.8 and score the isolated upgrade for approval.",
   "needs_zac": "",
   "picture": "share-crypto-trades",
   "live_link": "zeus4127.github.io/share-crypto-trades",
@@ -28,7 +28,7 @@
       "score_kind": "est",
       "stage": "live",
       "score_words": "No checker score for the new app. Old score 85 (14 Nov).",
-      "state": "Android app 1.9.7 built/signed & passed hidden phone test (0 privacy hits); old 1.9.5 removed from site.",
+      "state": "Android app 1.9.7 passed hidden phone test (0 privacy hits); Android 15/16 app 1.9.8 web-bundle (90+) visually verified on disk; old 1.9.5 removed from site.",
       "live_link": "zeus4127.github.io/share-crypto-trades"
     },
     {
@@ -132,6 +132,10 @@
   "report": [
     {
       "date": "2026-12-27",
+      "text": "Android 15/16 app 1.9.8 web-bundle (90+) visually verified on disk (following signed app 1.9.7 0-hit hidden phone test)."
+    },
+    {
+      "date": "2026-12-27",
       "text": "Live fe205ec4: privacy fix live with TradingView charts and old 1.9.5 removed. Android app 1.9.7 built/signed & passed hidden phone test (0 privacy hits)."
     },
     {
@@ -200,7 +204,7 @@
     "Fill the blank Token watch page.",
     "Judge each method on its whole record, not the last 4 weeks."
   ],
-  "updated_time": "16:27",
-  "working_now": "Live fe205ec4 (privacy fix, TradingView charts, old 1.9.5 removed); Android app 1.9.7 built/signed & passed hidden phone test (0 privacy hits).",
-  "next_up": "Queue signed Android app 1.9.7 for approval and score the isolated upgrade."
+  "updated_time": "17:45",
+  "working_now": "Live fe205ec4 (privacy fix, TradingView charts); app 1.9.7 passed phone test (0 hits) & Android 15/16 app 1.9.8 web-bundle (90+) visually verified on disk.",
+  "next_up": "Sign Android app 1.9.8 and score the isolated upgrade for approval."
 }

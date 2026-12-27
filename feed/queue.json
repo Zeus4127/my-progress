@@ -1,28 +1,28 @@
 [
   {
-    "id": "social",
+    "id": "extras",
     "w": "Now",
-    "t": "Social Manager dark redesign (84) live (7b519a3); newer copy scored 86 beside 83 (approval list)."
-  },
-  {
-    "id": "appfinder",
-    "w": "Now",
-    "t": "App Finder Survive Offline 4.23 + AU store names live (5a8b77e); new look 86 vs 82; app 1.23 tested 4/4."
-  },
-  {
-    "id": "shares",
-    "w": "Now",
-    "t": "Shares/Crypto privacy fix live (fe205ec4, TradingView charts); app 1.9.7 passed hidden phone test (0 hits)."
-  },
-  {
-    "id": "print",
-    "w": "Now",
-    "t": "Granite Belt 3D 46,764 designs live (11e30c9); client-side .STL 3D quote upgrade visually verified."
+    "t": "All 12 active Android apps have 90+ Android 15/16 web-bundles visually verified on disk; 10-site speed, image & accessibility audit + $0 quote-delivery & AU Local SEO packs ready."
   },
   {
     "id": "studio",
+    "w": "Now",
+    "t": "Studio Hull: 38 of 39 replacement service photos eye-checked & ready (222 web files); app 2.1 (90+ bundle) verified; Price Builder fix ready."
+  },
+  {
+    "id": "survival",
+    "w": "Now",
+    "t": "5 Big 1 GB+ Survival Apps: unified 90+ UI shell & safety kit ready (full 3.4–3.7 GB offline libraries intact); Survive 4.24 (90+ bundle) verified."
+  },
+  {
+    "id": "social",
+    "w": "Now",
+    "t": "Social Manager dark redesign (84) live; newer copy 86 vs 83 + Android app 4.0 (90+ bundle) verified for approval list."
+  },
+  {
+    "id": "appfinder",
     "w": "Next",
-    "t": "Studio Hull website round live (8960ccc); app 2.0 build 10 passed hidden phone test; Price Builder verified."
+    "t": "App Finder new look 86 vs 82 + Android app 1.24 verified; Granite Belt 3D .STL quote + Owner App (90+ bundle) verified."
   },
   {
     "id": "pitchsites",

@@ -6,9 +6,9 @@
   "updated": "2026-12-27",
   "goal": "Not set yet",
   "time_to_goal": "Live now",
-  "next_step": "Finish look round and bring the phone app up to date once approved.",
-  "working_now": "Live 8a5ef03 (small fix 15 live).",
-  "next_up": "Finish look round and bring the phone app up to date once approved.",
+  "next_step": "Sign Android app 6.6.5 and finish look round for approval.",
+  "working_now": "Live 8a5ef03 (small fix 15 live); Android 15/16 app 6.6.5 UI web-bundle (90+) visually verified on disk.",
+  "next_up": "Sign Android app 6.6.5 and finish look round for approval.",
   "needs_zac": "",
   "picture": "bargain-finder",
   "live_link": "zeus4127.github.io/bargain-finder",
@@ -20,12 +20,16 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "64 and 61 (17 Dec, new look C)",
-      "state": "New look C live on all 8 pages with small fix 15 live (8a5ef03). The phone app does not have these yet.",
+      "state": "New look C live on all 8 pages with small fix 15 live (8a5ef03). Android 15/16 app 6.6.5 UI web-bundle (90+) visually verified on disk.",
       "live_link": "zeus4127.github.io/bargain-finder"
     }
   ],
   "score_history": [],
   "report": [
+    {
+      "date": "2026-12-27",
+      "text": "Android 15/16 app 6.6.5 UI web-bundle (90+) visually verified on disk."
+    },
     {
       "date": "2026-12-27",
       "text": "Live 8a5ef03: small fix 15 live."

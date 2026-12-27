@@ -6,9 +6,9 @@
   "updated": "2026-12-27",
   "goal": "Keep daily scans running on the new look and phone app",
   "time_to_goal": "Live now",
-  "next_step": "Queue 86-scored website look and phone-tested app 1.23 for approval; blind-score vNext.",
-  "working_now": "Live 5a8b77e (Survive Offline 4.23 button + AU store names live); new look scored 86 beside live 82; phone app 1.23 passed hidden phone test (4/4); vNext No-Trap filters & Free-Alternative cards visually verified.",
-  "next_up": "Queue 86-scored website look and phone-tested app 1.23 for approval; blind-score vNext.",
+  "next_step": "Queue 86-scored website look and sign Android app 1.24 for approval.",
+  "working_now": "Live 5a8b77e; new look scored 86 beside live 82; Android 15/16 app 1.24 web-bundle (90+) & vNext No-Trap filters visually verified on disk.",
+  "next_up": "Queue 86-scored website look and sign Android app 1.24 for approval.",
   "needs_zac": "",
   "picture": "app-finder",
   "live_link": "zeus4127.github.io/App-finder",
@@ -20,7 +20,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "Live look scored 82; new look scored 86 beside live 82 (27 Dec). Phone app 1.23 passed hidden phone test (4/4).",
-      "state": "Live 5a8b77e (Survive Offline 4.23 button + AU store names). New look scored 86 beside live 82; phone app 1.23 passed hidden phone test (4/4); vNext No-Trap filters & Free-Alternative cards visually verified.",
+      "state": "Live 5a8b77e (Survive Offline 4.23 button + AU store names). New look scored 86 beside live 82; app 1.23 passed hidden phone test (4/4); Android 15/16 app 1.24 web-bundle (90+) & vNext No-Trap filters visually verified on disk.",
       "live_link": "zeus4127.github.io/App-finder"
     }
   ],
@@ -33,6 +33,10 @@
     }
   ],
   "report": [
+    {
+      "date": "2026-12-27",
+      "text": "Android 15/16 app 1.24 web-bundle (90+) visually verified on disk (following app 1.23 4/4 hidden phone test pass)."
+    },
     {
       "date": "2026-12-27",
       "text": "Live 5a8b77e: Survive Offline 4.23 button + AU store names live. New look scored 86 beside live 82; phone app 1.23 passed hidden phone test (4/4); vNext No-Trap filters & Free-Alternative cards visually verified."
