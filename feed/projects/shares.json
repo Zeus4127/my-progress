@@ -6,7 +6,7 @@
   "updated": "2026-12-27",
   "goal": "80/100 or more from both checkers on each job",
   "time_to_goal": "New website and app are live.",
-  "next_step": "Put Android 15/16 top-edge fix live on morning yes-push and score the isolated 85+ trial.",
+  "next_step": "Queue signed Android app 1.9.7 for approval and score the isolated upgrade.",
   "needs_zac": "",
   "picture": "share-crypto-trades",
   "live_link": "zeus4127.github.io/share-crypto-trades",
@@ -18,7 +18,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "Level 1 fixes, round 4 (15 Dec): first look \"GOOD, 78/100.\"; strict \"79/100. DO NOT SHOW YET\"",
-      "state": "New website live since 24 Dec, with an easier phone Radar on 26 Dec. The score is from before it, so it needs a new check.",
+      "state": "Live fe205ec4 (privacy fix, TradingView charts, old 1.9.5 removed).",
       "live_link": "zeus4127.github.io/share-crypto-trades"
     },
     {
@@ -28,7 +28,7 @@
       "score_kind": "est",
       "stage": "live",
       "score_words": "No checker score for the new app. Old score 85 (14 Nov).",
-      "state": "The short 4-tab phone app is live since 24 Dec.",
+      "state": "Android app 1.9.7 built/signed & passed hidden phone test (0 privacy hits); old 1.9.5 removed from site.",
       "live_link": "zeus4127.github.io/share-crypto-trades"
     },
     {
@@ -132,7 +132,7 @@
   "report": [
     {
       "date": "2026-12-27",
-      "text": "Android 15/16 phone-edge website fix ready; isolated 85+ upgrade and research check self-check built and green."
+      "text": "Live fe205ec4: privacy fix live with TradingView charts and old 1.9.5 removed. Android app 1.9.7 built/signed & passed hidden phone test (0 privacy hits)."
     },
     {
       "date": "2026-12-26",
@@ -200,7 +200,7 @@
     "Fill the blank Token watch page.",
     "Judge each method on its whole record, not the last 4 weeks."
   ],
-  "updated_time": "23:36",
-  "working_now": "Live site (82) and app 1.9.5 (87) running; Android 15/16 edge fix ready for morning list",
-  "next_up": "Put Android 15/16 top-edge fix live on morning yes-push and score the isolated 85+ trial."
+  "updated_time": "16:27",
+  "working_now": "Live fe205ec4 (privacy fix, TradingView charts, old 1.9.5 removed); Android app 1.9.7 built/signed & passed hidden phone test (0 privacy hits).",
+  "next_up": "Queue signed Android app 1.9.7 for approval and score the isolated upgrade."
 }

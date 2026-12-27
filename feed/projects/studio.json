@@ -6,9 +6,9 @@
   "updated": "2026-12-27",
   "goal": "First screen and launch pages at 90/100, then go live",
   "time_to_goal": "The new pages are live. They need a new check.",
-  "next_step": "Finish 3-minute repeat phone check on app 2.0 build 10, then list website round + app 2.0 together.",
-  "working_now": "Live 8960ccc (1,289 sample photos matched + 404/price builder fixes live); app 2.0 testing now.",
-  "next_up": "Finish app 2.0 test and score 90+ home fold upgrade.",
+  "next_step": "Queue Android app 2.0 build 10 and Price Builder fix for approval.",
+  "working_now": "Live 8960ccc (website round live); Android app 2.0 build 10 passed hidden phone test; Price Builder empty fix + photos verified.",
+  "next_up": "Queue Android app 2.0 build 10 and Price Builder fix for approval.",
   "needs_zac": "",
   "picture": "hull-studio",
   "live_link": "zeus4127.github.io/hull-studio",
@@ -20,7 +20,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "round 8: first-look \"GOOD, 73/100. Fail.\"; strict \"DO NOT SHOW YET. Score 71/100\" (8 Dec)",
-      "state": "Live since 24 and 25 Dec, with prices. The score is from an older version, so it needs a new check.",
+      "state": "Live 8960ccc (website round live). Android app 2.0 build 10 passed hidden phone test; Price Builder empty fix + photos verified.",
       "live_link": ""
     },
     {
@@ -64,7 +64,7 @@
   "report": [
     {
       "date": "2026-12-27",
-      "text": "Website round with 163 sample photo fixes ready; app 2.0 build 10 (85) queued for quick Sunday repeat phone check. Heavy test paused overnight to keep RAM free for Socials."
+      "text": "Live 8960ccc: website round live. Android app 2.0 build 10 passed hidden phone test; Price Builder empty fix + photos verified."
     },
     {
       "date": "2026-12-26",

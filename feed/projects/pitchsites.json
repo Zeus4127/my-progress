@@ -4,18 +4,28 @@
   "about": "Sample websites for Granite Belt businesses, to show what a better site could look like",
   "stage": "build",
   "type": "site",
-  "updated": "2026-12-23",
+  "updated": "2026-12-27",
   "goal": "Every sample site passes both checks at 85 or more",
   "time_to_goal": "Being re-checked now. Old scores are withdrawn. New scores to come",
-  "next_step": "Score every sample site again with the stricter check, then fix any that miss",
-  "working_now": "Re-checking 58 sample sites and their apps. Facts put right on 40 of them",
+  "next_step": "Run blind scoring on the 4-page flagship B2B site and finish re-checking the pitch library.",
+  "working_now": "Flagship B2B exporter site (program filter, export spec builder, QA pipeline lookup) visually verified across all 4 pages, ready for blind scoring.",
   "who": "the team",
   "beat": "",
-  "next_up": "Click-test every button and form, then update the pitch kit",
+  "next_up": "Run blind scoring on the 4-page flagship B2B site and finish re-checking the pitch library.",
   "needs_zac": "",
   "picture": "",
   "live_link": "",
   "items": [
+    {
+      "name": "Flagship B2B exporter site",
+      "type": "site",
+      "score": null,
+      "score_kind": "none",
+      "stage": "build",
+      "score_words": "Visually verified across all 4 pages; ready for blind scoring.",
+      "state": "Real interactive B2B platform (program filter, export spec builder, QA pipeline lookup) visually verified across all 4 pages, ready for blind scoring.",
+      "live_link": ""
+    },
     {
       "name": "Food and wine sites",
       "type": "site",
@@ -69,6 +79,10 @@
   ],
   "score_history": [],
   "report": [
+    {
+      "date": "2026-12-27",
+      "text": "Flagship B2B exporter site: real interactive B2B platform (program filter, export spec builder, QA pipeline lookup) visually verified across all 4 pages, ready for blind scoring."
+    },
     {
       "date": "2026-12-23",
       "text": "Old scores withdrawn. A stricter check found claims we could not back up. Facts were put right on 40 of 58 sample sites. New scores are still to come."

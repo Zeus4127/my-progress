@@ -6,9 +6,9 @@
   "updated": "2026-12-27",
   "goal": "Website to 80+ from both checkers, then live after approval",
   "time_to_goal": "3 to 5 days of build",
-  "next_step": "Finish 3D map Back-button timing check on app 2.17, then list site fixes + app 2.17 together.",
-  "working_now": "Live 61b0be6 (website fixes + Android app 2.17 live); 90+ fold-away Walks upgrade running.",
-  "next_up": "Score 90+ look upgrade.",
+  "next_step": "Blind-score the 1-tap Offline Bush Pack upgrade.",
+  "working_now": "Live 61b0be6 (website fixes + Android app 2.17 live); 1-tap Offline Bush Pack visually verified (53/53 offline assets).",
+  "next_up": "Blind-score the 1-tap Offline Bush Pack upgrade.",
   "needs_zac": "",
   "picture": "hillview-refuge",
   "live_link": "zeus4127.github.io/hillview-refuge",
@@ -20,7 +20,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "3-page split, check 2: strict \"SCORE: 74/100\", first look \"GOOD 76/100\" (15 Dec). Best strict so far \"SCORE: 78/100\" (round 3). Live site: strict \"SCORE: 61/100\", first look \"GOOD 74/100\".",
-      "state": "Live. Bookings are not open yet. Phone app 2.16 is out and works with no signal, but shows some older wording than the website.",
+      "state": "Live 61b0be6 (website fixes + Android app 2.17 live). Bookings are not open yet. 1-tap Offline Bush Pack visually verified (53/53 offline assets).",
       "live_link": "zeus4127.github.io/hillview-refuge"
     },
     {
@@ -69,7 +69,7 @@
   "report": [
     {
       "date": "2026-12-27",
-      "text": "Four site fixes (Loading hang, 15 links, plain animal names) ready; app 2.17 Back-button timing check scheduled Sunday morning."
+      "text": "Live 61b0be6: website fixes + Android app 2.17 live. 1-tap Offline Bush Pack visually verified (53/53 offline assets)."
     },
     {
       "date": "2026-12-26",
@@ -149,5 +149,5 @@
     "Finish the offline street map, Applethorpe to Tenterfield.",
     "Send game previews as small videos and stills in a private page so they open on the phone."
   ],
-  "updated_time": "8:10 PM Brisbane time"
+  "updated_time": "4:27 PM AEDT"
 }

@@ -1,32 +1,32 @@
 [
   {
-    "id": "studio",
-    "w": "Now",
-    "t": "Studio Hull website round live (8960ccc, 1,289 matched photos); app 2.0 testing queued."
-  },
-  {
     "id": "social",
     "w": "Now",
-    "t": "Social Manager dark redesign scored 84 vs live 81 (beats live); PIN-locked preview vault tested 12/12."
+    "t": "Social Manager dark redesign (84) live (7b519a3); newer copy scored 86 beside 83 (approval list)."
   },
   {
     "id": "appfinder",
     "w": "Now",
-    "t": "App Finder Survive 4.23 button live (5a8b77e); new website look scored 86 vs live 82."
+    "t": "App Finder Survive Offline 4.23 + AU store names live (5a8b77e); new look 86 vs 82; app 1.23 tested 4/4."
+  },
+  {
+    "id": "shares",
+    "w": "Now",
+    "t": "Shares/Crypto privacy fix live (fe205ec4, TradingView charts); app 1.9.7 passed hidden phone test (0 hits)."
   },
   {
     "id": "print",
     "w": "Now",
-    "t": "Granite Belt 3D 12 designs removed live (11e30c9, 46,764 total); next 7-design check underway."
+    "t": "Granite Belt 3D 46,764 designs live (11e30c9); client-side .STL 3D quote upgrade visually verified."
   },
   {
-    "id": "acreage",
+    "id": "studio",
     "w": "Next",
-    "t": "Acreage Finder patches 0010-0012 live (ad00799, 2,187 NSW sales back); patch 0013 ready."
+    "t": "Studio Hull website round live (8960ccc); app 2.0 build 10 passed hidden phone test; Price Builder verified."
   },
   {
-    "id": "hill",
+    "id": "pitchsites",
     "w": "Next",
-    "t": "Hill View website fixes + Android app 2.17 live (61b0be6)."
+    "t": "Flagship B2B exporter site (4 pages, filter, spec builder, QA lookup) visually verified, ready for blind scoring."
   }
 ]

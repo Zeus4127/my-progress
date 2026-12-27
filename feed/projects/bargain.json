@@ -6,9 +6,9 @@
   "updated": "2026-12-27",
   "goal": "Not set yet",
   "time_to_goal": "Live now",
-  "next_step": "Wait for Dell price sign-off on fix 13 & round 39, then build and phone-test app 6.6.5 once.",
-  "working_now": "Live 8a5ef03 (Dell-verified small price fix 15 live); Round 43 look being checked.",
-  "next_up": "Build app 6.6.5 after final check.",
+  "next_step": "Finish look round and bring the phone app up to date once approved.",
+  "working_now": "Live 8a5ef03 (small fix 15 live).",
+  "next_up": "Finish look round and bring the phone app up to date once approved.",
   "needs_zac": "",
   "picture": "bargain-finder",
   "live_link": "zeus4127.github.io/bargain-finder",
@@ -20,7 +20,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "64 and 61 (17 Dec, new look C)",
-      "state": "New look C live on all 8 pages, with safer offers and price warnings since 26 Dec. The phone app does not have these yet.",
+      "state": "New look C live on all 8 pages with small fix 15 live (8a5ef03). The phone app does not have these yet.",
       "live_link": "zeus4127.github.io/bargain-finder"
     }
   ],
@@ -28,7 +28,7 @@
   "report": [
     {
       "date": "2026-12-27",
-      "text": "Fix 12 caught 3 remaining price issues; Dell is checking fix 13 & round 39 now before app 6.6.5 is built."
+      "text": "Live 8a5ef03: small fix 15 live."
     },
     {
       "date": "2026-12-26",

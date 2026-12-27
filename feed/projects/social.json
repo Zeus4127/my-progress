@@ -6,9 +6,9 @@
   "updated": "2026-12-27",
   "goal": "Both brands growing smoothly across all 5 platforms with zero-flaw clips & auto AI labels",
   "time_to_goal": "Priority #1 active tonight",
-  "next_step": "Rebuilding 8 unbroken real storm clips (real thunder or Granite Thunder music) + auto-refreshing Social Manager.",
-  "working_now": "Live aff4916 (calendar synced, duplicate pulled, TikTok Red F-100 11:30 AM); Dark redesign scored 84 vs live 81 (beats live, 1-tap clean full-screen video) + PIN-lock vault tested 12/12.",
-  "next_up": "Push 84-scored dark redesign and PIN-lock previews on approval.",
+  "next_step": "Put the 86-scored copy on the approval list and keep brand clips flowing.",
+  "working_now": "Live 7b519a3 (dark redesign scored 84 live); newer copy scored 86 beside 83 (waiting on approval list); dual-brand profile guard & prime window validator ready.",
+  "next_up": "Put the 86-scored copy on the approval list and keep brand clips flowing.",
   "needs_zac": "Check the refreshed Approve tab in Social Manager once the 8 clean storm clips finish rebuilding.",
   "picture": "",
   "live_link": "zeus4127.github.io/social-manager/",
@@ -16,11 +16,11 @@
     {
       "name": "Social Manager (App & Site)",
       "type": "app",
-      "score": 83,
+      "score": 84,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "Website scored 83 (26 Dec). Auto-updating live feed + previews; v3.9 app upgrade ready.",
-      "state": "Live with 11 waiting previews; auto-refreshes whenever new clips or bookings finish.",
+      "score_words": "Dark redesign scored 84 live (27 Dec, 7b519a3); newer copy scored 86 beside 83 (waiting on approval list).",
+      "state": "Live 7b519a3 (dark redesign, 84). Newer copy scored 86 beside 83 (waiting on approval list); dual-brand profile guard & prime window validator ready.",
       "live_link": "zeus4127.github.io/social-manager/"
     },
     {
@@ -49,12 +49,17 @@
       "date": "2026-12-26",
       "score": 83,
       "what": "Social Manager website look check"
+    },
+    {
+      "date": "2026-12-27",
+      "score": 84,
+      "what": "Dark redesign live (7b519a3)"
     }
   ],
   "report": [
     {
       "date": "2026-12-27",
-      "text": "Combined Granite Storms, Granite Thunder, and Social Manager into this one Social Media & Music card."
+      "text": "Live 7b519a3: dark redesign (84) live. Newer copy scored 86 beside 83 (waiting on approval list); dual-brand profile guard & prime window validator ready."
     },
     {
       "date": "2026-12-27",

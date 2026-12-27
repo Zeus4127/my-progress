@@ -1,26 +1,26 @@
 {
   "id": "appfinder",
   "name": "App Finder",
-  "about": "Site + app v1.22",
+  "about": "Site + app v1.22 (v1.23 passed hidden phone test 4/4)",
   "stage": "live",
   "updated": "2026-12-27",
   "goal": "Keep daily scans running on the new look and phone app",
   "time_to_goal": "Live now",
-  "next_step": "Swap live Survive Offline button from 4.22 to 4.23, then phone-test app 1.23 after Sunday's scan.",
-  "working_now": "Live 5a8b77e (Survive 4.23 button live); new look scored 86 vs live 82 (ready for yes); app 1.23 testing now.",
-  "next_up": "Push 86-scored website look and phone-tested app 1.23.",
-  "needs_zac": "Morning approval list includes the urgent Survive Offline 4.23 link fix.",
+  "next_step": "Queue 86-scored website look and phone-tested app 1.23 for approval; blind-score vNext.",
+  "working_now": "Live 5a8b77e (Survive Offline 4.23 button + AU store names live); new look scored 86 beside live 82; phone app 1.23 passed hidden phone test (4/4); vNext No-Trap filters & Free-Alternative cards visually verified.",
+  "next_up": "Queue 86-scored website look and phone-tested app 1.23 for approval; blind-score vNext.",
+  "needs_zac": "",
   "picture": "app-finder",
   "live_link": "zeus4127.github.io/App-finder",
   "items": [
     {
       "name": "App Finder",
       "type": "app",
-      "score": 86,
+      "score": 82,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "Gold shelf Round 3 live (20 Dec): first look \"FIRST LOOK: 86/100\", automatic gate 342/342 pass (Round 2 strict was 78/100 before Round 3 fixes).",
-      "state": "New look live since 24 Dec. Better Ask answers, Back and search live on 26 Dec, plus phone app 1.22. Scans run every day.",
+      "score_words": "Live look scored 82; new look scored 86 beside live 82 (27 Dec). Phone app 1.23 passed hidden phone test (4/4).",
+      "state": "Live 5a8b77e (Survive Offline 4.23 button + AU store names). New look scored 86 beside live 82; phone app 1.23 passed hidden phone test (4/4); vNext No-Trap filters & Free-Alternative cards visually verified.",
       "live_link": "zeus4127.github.io/App-finder"
     }
   ],
@@ -35,7 +35,7 @@
   "report": [
     {
       "date": "2026-12-27",
-      "text": "Live site 83. Urgent Survive Offline 4.23 download-link fix ready; app 1.23 (81) queued for Sunday morning virtual phone check."
+      "text": "Live 5a8b77e: Survive Offline 4.23 button + AU store names live. New look scored 86 beside live 82; phone app 1.23 passed hidden phone test (4/4); vNext No-Trap filters & Free-Alternative cards visually verified."
     },
     {
       "date": "2026-12-26",
