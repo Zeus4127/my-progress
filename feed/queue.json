@@ -1,17 +1,32 @@
 [
   {
-    "project": "social",
-    "when": "Now",
-    "text": "Priority #1: Social Media & Music — rebuilding 8 clean unbroken storm clips + 2 full Album 1 YouTube videos ready"
+    "id": "studio",
+    "w": "Now",
+    "t": "Studio Hull website round live (8960ccc, 1,289 matched photos); app 2.0 testing queued."
   },
   {
-    "project": "survival",
-    "when": "Next",
-    "text": "Urgent safety11 website fix + App Finder Survive 4.23 button swap on 10 am list"
+    "id": "social",
+    "w": "Now",
+    "t": "Social Manager dark redesign scored 84 vs live 81 (beats live); PIN-locked preview vault tested 12/12."
   },
   {
-    "project": "track",
-    "when": "Morning",
-    "text": "Sunday 7:15–8:30 am phone tests (Track Edge 6.1, Travel Hull 1.45, Studio Hull 2.0, Hill View 2.17, App Finder 1.23)"
+    "id": "appfinder",
+    "w": "Now",
+    "t": "App Finder Survive 4.23 button live (5a8b77e); new website look scored 86 vs live 82."
+  },
+  {
+    "id": "print",
+    "w": "Now",
+    "t": "Granite Belt 3D 12 designs removed live (11e30c9, 46,764 total); next 7-design check underway."
+  },
+  {
+    "id": "acreage",
+    "w": "Next",
+    "t": "Acreage Finder patches 0010-0012 live (ad00799, 2,187 NSW sales back); patch 0013 ready."
+  },
+  {
+    "id": "hill",
+    "w": "Next",
+    "t": "Hill View website fixes + Android app 2.17 live (61b0be6)."
   }
 ]
