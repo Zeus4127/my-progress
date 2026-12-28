@@ -9,7 +9,6 @@
   "next_step": "Finish the Android app that matches the new look and test it on a phone.",
   "working_now": "The new look is live, with warnings on written-off cars and money owing. The matching Android app is being built and waits for a phone test.",
   "next_up": "Finish the Android app that matches the new look and test it on a phone.",
-  "needs_zac": "",
   "picture": "bargain-finder",
   "live_link": "zeus4127.github.io/bargain-finder",
   "items": [
@@ -44,7 +43,7 @@
     },
     {
       "date": "2026-12-25",
-      "text": "Small fix live: caravan offers never go above the asking price, a $1 ad asks for the real price first, and \"walk away\" never goes above \"pay no more than\"."
+      "text": "Small fix live: caravan offers never go above the asking price, a one-dollar placeholder ad asks for the real price first, and \"walk away\" never goes above \"pay no more than\"."
     },
     {
       "date": "2026-12-17",
@@ -59,5 +58,12 @@
       "text": "Round 2 scored 58 and 76. Redesign paused."
     }
   ],
-  "ideas": []
+  "ideas": [],
+  "needs_owner": "",
+  "ready_score": 94,
+  "metrics": {
+    "look": 80,
+    "gate": 95,
+    "biz": 85
+  }
 }

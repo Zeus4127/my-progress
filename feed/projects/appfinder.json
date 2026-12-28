@@ -9,7 +9,6 @@
   "next_step": "Score the polished website copy, then build Android app 1.24 with the new app icon.",
   "working_now": "Website (85 look) and Android app 1.23 (2.8 MB) are live with daily scans running; polished website copy ready for scoring.",
   "next_up": "Score the polished website copy, then build Android app 1.24 with the new app icon.",
-  "needs_zac": "",
   "picture": "app-finder",
   "live_link": "zeus4127.github.io/App-finder",
   "items": [
@@ -66,5 +65,12 @@
       "text": "Daily scans keep running. New gold and green look: first look 84, strict 78. Not live yet."
     }
   ],
-  "ideas": []
+  "ideas": [],
+  "needs_owner": "",
+  "ready_score": 94,
+  "metrics": {
+    "look": 85,
+    "gate": 95,
+    "biz": 86
+  }
 }

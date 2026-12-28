@@ -9,7 +9,6 @@
   "next_step": "Waiting for a final look check on the 3 updated pitch kits before adding passing kits to the client sample page.",
   "working_now": "",
   "next_up": "Waiting for a final look check on the 3 updated pitch kits before adding passing kits to the client sample page.",
-  "needs_zac": "",
   "picture": "",
   "live_link": "",
   "items": [
@@ -49,5 +48,12 @@
       "text": "8 pitch kits built; 7 score 80 or over. Handed to Studio Hull."
     }
   ],
-  "ideas": []
+  "ideas": [],
+  "needs_owner": "",
+  "ready_score": 90,
+  "metrics": {
+    "look": 80,
+    "gate": 95,
+    "biz": 80
+  }
 }

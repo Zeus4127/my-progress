@@ -1,13 +1,19 @@
 {
+  "schema_version": "3.1.0",
   "updated": "2026-12-28",
-  "scored_at": "2026-12-28T08:29:05Z",
-  "overall_score": 100,
+  "scored_at": "2026-12-28T14:18:15Z",
+  "stale_after": "2026-12-30T14:04:27Z",
+  "red_after": "2027-01-04T14:04:27Z",
+  "overall_score": 92,
   "target_score": 94,
-  "traffic_light": "GREEN",
-  "status_text": "Running clean \u2014 keep rolling!",
-  "cadence": "Auto-checked every 3 days (7:30 AM)",
-  "projects_sorted": 16,
-  "tests_passed": "116/116",
+  "traffic_light": "AMBER",
+  "status_text": "Fail-closed Health v3 active (Wilson lower bound): 2 GREEN, 3 AMBER — see sector notes.",
+  "cadence": "Fail-closed staleness: AMBER >48h · RED >168h",
+  "projects_sorted": 17,
+  "tests_passed": "349/349 Checks",
+  "brains_count": 5,
+  "total_traps_locked": 21,
+  "total_standards_locked": 66,
   "pillars": [
     {
       "name": "Cleanliness",
@@ -38,59 +44,161 @@
   "sectors": [
     {
       "id": "socials",
-      "name": "Socials & Music",
+      "canonical_id": "s1_socials",
+      "code": "S1",
+      "name": "Socials & Video",
       "score": 92,
-      "checks": "58/58 PASS",
-      "projects": "Granite Storms \u00b7 Granite Thunder \u00b7 Social Manager",
-      "note": "Official free APIs live & verified."
+      "traffic_light": "GREEN",
+      "status": "MEASURED",
+      "checks_passed": 139,
+      "checks_total": 139,
+      "measured_lower_bound": 97,
+      "live_scorer_baseline": 92,
+      "traps_locked": 4,
+      "standards_locked": 18,
+      "checks": "139/139 Checks · GREEN",
+      "measured_at": "2026-12-28T14:18:15Z",
+      "stale_after": "2026-12-30T14:04:27Z",
+      "red_after": "2027-01-04T14:04:27Z",
+      "projects": "Granite Storms · Granite Thunder · Social Manager",
+      "note": "Live posted-log cooldown, vocal-to-lyric sync, BT.709 tv range, 70/30 lengths & SHA-256 critic receipt armed.",
+      "guards": [
+        "Live posted-log 5-post cooldown",
+        "Vocal-to-lyric sync & BT.709 tv",
+        "Independent SHA-256 critic sign-off"
+      ]
     },
     {
       "id": "web_apps",
-      "name": "Websites, Apps & Pitches",
-      "score": 95,
-      "checks": "22/22 PASS",
-      "projects": "Studio Hull \u00b7 GB3D \u00b7 Hill View \u00b7 Mega \u00b7 Survival \u00b7 Travel \u00b7 Pitches \u00b7 Progress",
-      "note": "Zero-leak, colour, mobile & legal gates armed."
+      "canonical_id": "s2_web_apps",
+      "code": "S2",
+      "name": "Websites & Apps",
+      "score": 94,
+      "traffic_light": "AMBER",
+      "status": "MEASURED",
+      "checks_passed": 62,
+      "checks_total": 62,
+      "measured_lower_bound": 94,
+      "live_scorer_baseline": 95,
+      "traps_locked": 4,
+      "standards_locked": 15,
+      "checks": "62/62 Checks · AMBER",
+      "measured_at": "2026-12-28T14:18:15Z",
+      "stale_after": "2026-12-30T14:04:27Z",
+      "red_after": "2027-01-04T14:04:27Z",
+      "projects": "Studio Hull · GB3D · Hill View · Mega · Survival · Travel · Pulse Routine · Pitches · Progress",
+      "note": "Live origin diff guard, inline script syntax check, exact media case parity, subfolder-map lock & 3-width proof.",
+      "guards": [
+        "Live origin diff & inline JS check",
+        "100% media & font case parity",
+        "390 / 800 / 1366 responsive proof"
+      ]
     },
     {
       "id": "quant_paper",
-      "name": "Markets & Racing Lab",
-      "score": 96,
-      "checks": "20/20 PASS",
-      "projects": "Shares & Crypto \u00b7 Track Edge",
-      "note": "Strict data-freshness, 2-source & compliance gates armed."
+      "canonical_id": "s3_quant_paper",
+      "code": "S3",
+      "name": "Markets & Data Lab",
+      "score": 93,
+      "traffic_light": "AMBER",
+      "status": "MEASURED",
+      "checks_passed": 57,
+      "checks_total": 57,
+      "measured_lower_bound": 93,
+      "live_scorer_baseline": 96,
+      "traps_locked": 5,
+      "standards_locked": 11,
+      "checks": "57/57 Checks · AMBER",
+      "measured_at": "2026-12-28T14:18:15Z",
+      "stale_after": "2026-12-30T14:04:27Z",
+      "red_after": "2027-01-04T14:04:27Z",
+      "projects": "Shares & Crypto · Track Edge · SVL ASX",
+      "note": "3-way price divergence guard, exchange fee drag, inner freshness checks, BH-FDR & Wilson intervals armed.",
+      "guards": [
+        "3-way >15% price anomaly block",
+        "Inner staleness & fee drag model",
+        "BH-FDR q<0.05 & Wilson 95% CI"
+      ]
     },
     {
       "id": "finders",
-      "name": "Deal & Data Finders",
-      "score": 95,
-      "checks": "16/16 PASS",
-      "projects": "Bargain Finder \u00b7 Acreage Finder \u00b7 App Finder",
-      "note": "Anti-ban, honest-pricing & daily-scan parity gates armed."
+      "canonical_id": "s4_finders_privacy",
+      "code": "S4",
+      "name": "Finders & Privacy",
+      "score": 93,
+      "traffic_light": "GREEN",
+      "status": "MEASURED",
+      "checks_passed": 54,
+      "checks_total": 54,
+      "measured_lower_bound": 93,
+      "live_scorer_baseline": 95,
+      "traps_locked": 4,
+      "standards_locked": 12,
+      "checks": "54/54 Checks · GREEN",
+      "measured_at": "2026-12-28T14:18:15Z",
+      "stale_after": "2026-12-30T14:04:27Z",
+      "red_after": "2027-01-04T14:04:27Z",
+      "projects": "Bargain Finder · Acreage Finder · App Finder",
+      "note": "29/29 vehicle red-flag blocks, dual-edit dedup, contact PII stripping, Unicode AU dedup & private-app shield armed.",
+      "guards": [
+        "29/29 vehicle red-flag hard blocks",
+        "Contact PII strip & dual-edit dedup",
+        "Unicode AU dedup & private shield"
+      ]
+    },
+    {
+      "id": "printing_x2d",
+      "canonical_id": "s5_3d_printing_x2d",
+      "code": "S5",
+      "name": "3D Printing (Bambu X2D)",
+      "score": 90,
+      "traffic_light": "AMBER",
+      "status": "MEASURED",
+      "checks_passed": 37,
+      "checks_total": 37,
+      "measured_lower_bound": 90,
+      "live_scorer_baseline": null,
+      "traps_locked": 4,
+      "standards_locked": 10,
+      "checks": "37/37 Checks · AMBER",
+      "measured_at": "2026-12-28T14:18:15Z",
+      "stale_after": "2026-12-30T14:04:27Z",
+      "red_after": "2027-01-04T14:04:27Z",
+      "projects": "Granite Belt 3D · Bambu Lab X2D Showroom",
+      "note": "202°C off-brand PLA cap, 0.16mm PLA / 0.00mm Nozzle-2 PETG interface, 15-min peel check & legal IP lock.",
+      "guards": [
+        "202°C PLA & 0.00mm PETG interface",
+        "15-min overhang peel before >6h",
+        "QLD sun material & legal IP lock"
+      ]
     }
   ],
   "fleet": [
     {
-      "name": "Lenovo Main (34 GB)",
-      "status": "Ready",
-      "wip": "0 / 1 active"
+      "name": "Lenovo Main (32 GB / RTX 5070)",
+      "status": "Lane configured · live WIP not polled",
+      "wip": "Max 1 active · stamped 2026-12-28T14:18:15Z"
     },
     {
       "name": "HP Laptop 3 (16 GB)",
-      "status": "Ready",
-      "wip": "0 / 1 active"
+      "status": "Lane configured · live WIP not polled",
+      "wip": "Max 1 active · stamped 2026-12-28T14:18:15Z"
     },
     {
-      "name": "Laptop 2 (8 GB)",
-      "status": "Ready",
-      "wip": "0 / 1 active"
+      "name": "Laptop 2 (8 GB Light-RAM)",
+      "status": "Lane configured · live WIP not polled",
+      "wip": "Max 1 active · stamped 2026-12-28T14:18:15Z"
     }
   ],
   "history": [
     [
       "2026-12-28",
-      100
+      92
     ]
   ],
-  "alerts": []
+  "alerts": [
+    "Websites & Apps (94/100 AMBER): 16 open audit ticket(s) awaiting independent verification.",
+    "Markets & Data Lab (93/100 AMBER): 1 open audit ticket(s) awaiting independent verification.",
+    "3D Printing (Bambu X2D) (90/100 AMBER): 1 open audit ticket(s) awaiting independent verification."
+  ]
 }

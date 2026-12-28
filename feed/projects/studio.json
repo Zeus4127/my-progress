@@ -9,7 +9,6 @@
   "next_step": "Score the new live website, then build Android app 2.1 with the new app icon.",
   "working_now": "Website is live with new photos, photo credits and Compare Any 2 Levels. Android app 2.0 (88 MB) is live.",
   "next_up": "Score the new live website, then build Android app 2.1 with the new app icon.",
-  "needs_zac": "",
   "picture": "hull-studio",
   "live_link": "zeus4127.github.io/hull-studio",
   "items": [
@@ -115,5 +114,12 @@
     "Open on one big moving idea, not a stock photo with a template on top.",
     "Swap the soft room photos for sharp ones.",
     "Page-to-page transitions."
-  ]
+  ],
+  "needs_owner": "",
+  "ready_score": 95,
+  "metrics": {
+    "look": 83,
+    "gate": 95,
+    "biz": 86
+  }
 }

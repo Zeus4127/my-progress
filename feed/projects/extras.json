@@ -9,7 +9,6 @@
   "next_step": "Score the polished website copies, review the 19 new app icons, and build the next signed phone app batch.",
   "working_now": "My Progress shorter 82 layout and Survive Offline safer first aid are live; 19 new app icons are sliced and polished website copies are ready for scoring.",
   "next_up": "Score the polished website copies, review the 19 new app icons, and build the next signed phone app batch.",
-  "needs_zac": "",
   "picture": "",
   "live_link": "",
   "items": [
@@ -53,5 +52,12 @@
       "text": "Card deck website finished."
     }
   ],
-  "ideas": []
+  "ideas": [],
+  "needs_owner": "",
+  "ready_score": 95,
+  "metrics": {
+    "look": 82,
+    "gate": 95,
+    "biz": 90
+  }
 }

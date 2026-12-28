@@ -11,7 +11,6 @@
   "working_now": "Sample 4-page B2B exporter site rebuilt with full-width header, open product cards, and operations photos, ready for blind scoring.",
   "beat": "",
   "next_up": "Run blind scoring on the rebuilt 4-page exporter sample site and finish re-checking the pitch library.",
-  "needs_zac": "",
   "picture": "",
   "live_link": "",
   "items": [
@@ -121,5 +120,12 @@
   ],
   "ideas": [
     "A list of 300 more local businesses to pitch is growing"
-  ]
+  ],
+  "needs_owner": "",
+  "ready_score": 92,
+  "metrics": {
+    "look": 82,
+    "gate": 95,
+    "biz": 76
+  }
 }

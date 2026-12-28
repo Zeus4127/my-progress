@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-lE0XPRRsfGvbBqAOJPVWj8PphEg5IvjZSLViMj6zEmE='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
 <title>My Progress</title>
 <meta name="description" content="Private progress tracker for live sites, apps, games and system health. Honest checker scores, current work queue, and Design options.">
 <link rel="icon" href="data:,">
@@ -176,7 +177,7 @@ details.mp-fold>summary.mp-fsum::-webkit-details-marker{display:none}
  .mob-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 14px}
  .mcard{display:flex;flex-direction:column;justify-content:space-between;gap:6px;text-align:left;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,var(--panel2),var(--panel));box-shadow:var(--rim),0 10px 20px -16px #000;padding:11px 11px 10px;min-height:112px;min-width:0}
  .mcard .mr1{display:flex;align-items:center;justify-content:space-between;gap:6px}
- .mcard h4{font-weight:800;font-size:15px;line-height:1.15;margin:2px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .mcard h4{font-weight:800;font-size:15px;line-height:1.18;margin:2px 0 0;overflow-wrap:anywhere}
  .mcard .mbig{font:900 28px/1 var(--disp);font-stretch:var(--stretch);color:var(--k);font-variant-numeric:tabular-nums}
  .mcard .mst{font:700 11px/1.1 var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--k)}
  .mcard .mbar{display:block;height:6px;border-radius:4px;background:color-mix(in srgb,var(--ink) 16%,transparent);overflow:hidden;margin-top:2px}
@@ -409,6 +410,57 @@ div.th{display:grid;place-items:center;font:800 20px var(--disp);color:var(--k);
 .sh-lap b{display:block;font:800 max(14px,var(--min)) var(--disp);font-stretch:var(--stretch)}
 .sh-lap small{display:block;font:600 max(12px,var(--min)) var(--mono);color:var(--ok);margin-top:3px}
 .sh-alert{border:1px solid color-mix(in srgb,var(--mid) 55%,var(--line));border-left:4px solid var(--mid);background:color-mix(in srgb,var(--mid) 12%,var(--panel));border-radius:14px;padding:11px 13px;font-size:max(13.5px,var(--min));margin-top:8px}
+/* Top System Health Strip (Item C) + Honest Per-Card Live/Ready Badges & 3 Mini-Bars */
+.sh-topwrap{padding:10px 14px 4px;background:var(--deep);border-bottom:1px solid color-mix(in srgb,var(--line) 75%,transparent)}
+@media(min-width:860px){.sh-topwrap{padding:10px 44px 12px}}
+.sh-strip-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font:600 max(11px,var(--min)) var(--mono);color:var(--ink2)}
+.sh-strip-r{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-left:auto}
+.sh-lap-pill{font:700 max(11px,var(--min)) var(--mono);padding:3px 9px;border-radius:999px;border:1px solid color-mix(in srgb,var(--ok) 50%,var(--line));background:color-mix(in srgb,var(--ok) 12%,var(--deep));color:var(--ok);white-space:nowrap}
+.sh-pill-btn{display:inline-flex;align-items:center;gap:5px;font:700 max(11px,var(--min)) var(--mono);padding:4px 9px;min-height:32px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--deep) 78%,var(--panel));color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums;transition:border-color .15s,background .15s}
+.sh-pill-btn.g{border-color:color-mix(in srgb,var(--ok) 55%,var(--line));color:var(--ok)}
+.sh-pill-btn.m{border-color:color-mix(in srgb,var(--mid) 60%,var(--line));color:var(--mid)}
+.sh-pill-btn.b{border-color:color-mix(in srgb,var(--bad) 60%,var(--line));color:var(--bad)}
+.sh-pill-btn.on,.sh-pill-btn:hover{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 16%,var(--deep))}
+.sh-pill-btn small{font-size:.86em;opacity:.85;color:var(--ink2)}
+.sh-strip-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;width:100%;border:1px solid color-mix(in srgb,var(--ok) 48%,var(--line));border-left:4px solid var(--ok);border-radius:var(--r);background:linear-gradient(145deg,color-mix(in srgb,var(--ok) 12%,var(--panel2)),var(--panel));padding:10px 13px;box-shadow:var(--rim)}
+.sh-strip-bar.amb{border-color:color-mix(in srgb,var(--mid) 55%,var(--line));border-left-color:var(--mid);background:linear-gradient(145deg,color-mix(in srgb,var(--mid) 14%,var(--panel2)),var(--panel))}
+.sh-strip-bar.red{border-color:color-mix(in srgb,var(--bad) 55%,var(--line));border-left-color:var(--bad);background:linear-gradient(145deg,color-mix(in srgb,var(--bad) 14%,var(--panel2)),var(--panel))}
+.sh-strip-bar.amb .sh-score{color:var(--mid)}.sh-strip-bar.red .sh-score{color:var(--bad)}
+.sh-act-btn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--acc) 55%,var(--line));background:color-mix(in srgb,var(--acc) 14%,var(--deep));color:var(--acc);font:700 max(11.5px,var(--min)) var(--mono);letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.sh-act-btn:hover{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 22%,var(--deep))}
+.sh-act-btn.ghost{border-color:var(--line);background:color-mix(in srgb,var(--deep) 70%,var(--panel));color:var(--ink)}
+.sh-drawer{margin-top:10px;border:1px solid color-mix(in srgb,var(--acc) 40%,var(--line));border-radius:var(--r);background:color-mix(in srgb,var(--deep) 88%,var(--panel));padding:12px}
+.sh-drawer-hd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.sh-drawer-hd b{font:800 16px/1.2 var(--disp);font-stretch:var(--stretch)}
+.sh-drawer-hd span{font:600 max(11.5px,var(--min)) var(--mono);color:var(--ink2)}
+.sh-bgrid{display:grid;grid-template-columns:1fr;gap:9px}
+@media(min-width:680px){.sh-bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1120px){.sh-bgrid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.sh-bcard{border:1px solid var(--line);border-top:3px solid var(--k);border-radius:14px;background:linear-gradient(155deg,var(--panel2),var(--panel));padding:11px 12px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.sh-bcard.focus{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.sh-bcard-top{display:flex;align-items:flex-start;justify-content:space-between;gap:6px;min-height:58px}
+.sh-bcode{font:800 11px/1 var(--mono);letter-spacing:.08em;color:var(--acc);text-transform:uppercase}
+.sh-bcard h4{margin:0;font:800 15px/1.2 var(--disp);font-stretch:var(--stretch);color:var(--ink)}
+.sh-bnum{font:900 22px/1 var(--disp);font-stretch:var(--stretch);color:var(--k);font-variant-numeric:tabular-nums;white-space:nowrap}
+.sh-bmeta{display:flex;flex-wrap:wrap;gap:5px;font:700 11px/1.1 var(--mono);font-variant-numeric:tabular-nums}
+.sh-bmeta span{padding:2px 7px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--deep) 74%,var(--panel));color:var(--ink2)}
+.sh-bmeta span.hi{border-color:color-mix(in srgb,var(--k) 55%,var(--line));color:var(--k)}
+.sh-bnote{margin:0;font-size:12.5px;line-height:1.35;color:var(--ink2)}
+.sh-bguards{margin:2px 0 0;padding-left:15px;font-size:12px;line-height:1.35;color:var(--ink);display:grid;gap:2px}
+@media(max-width:700px){.sh-act-btn{min-height:44px;font-size:13px!important}.sh-pill-btn{min-height:38px;font-size:12.5px!important}}
+.po-badges{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:7px}
+.b-live{display:inline-flex;align-items:center;gap:5px;font:800 max(11.5px,var(--min)) var(--mono);padding:3px 9px;border-radius:999px;background:color-mix(in srgb,var(--k) 18%,var(--deep));border:1px solid color-mix(in srgb,var(--k) 60%,var(--line));color:var(--k);font-variant-numeric:tabular-nums;white-space:nowrap}
+.b-ready{display:inline-flex;align-items:center;gap:4px;font:700 max(11px,var(--min)) var(--mono);padding:3px 9px;border-radius:999px;background:color-mix(in srgb,var(--acc) 14%,var(--deep));border:1px dashed color-mix(in srgb,var(--acc) 65%,var(--line));color:var(--acc);font-variant-numeric:tabular-nums;white-space:nowrap}
+.po-bars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px;padding:8px 10px;border-radius:11px;background:color-mix(in srgb,var(--deep) 74%,var(--panel));border:1px solid color-mix(in srgb,var(--line) 65%,transparent)}
+.po-bar-i{display:flex;flex-direction:column;gap:4px;min-width:0}
+.po-bar-h{display:flex;align-items:baseline;justify-content:space-between;gap:4px;font:700 11px/1.1 var(--mono);color:var(--ink2);font-variant-numeric:tabular-nums}
+.po-bar-h b{color:var(--ink);font-weight:800}
+.po-bar-t{display:block;height:6px;border-radius:99px;background:color-mix(in srgb,var(--ink) 16%,transparent);overflow:hidden}
+.po-bar-t i{display:block;height:100%;border-radius:99px;background:var(--k)}
+.po-bar-i.g{--k:var(--ok)}.po-bar-i.m{--k:var(--mid)}.po-bar-i.b{--k:var(--bad)}.po-bar-i.n{--k:var(--none)}
+.mcard .mbadges{display:flex;flex-wrap:wrap;gap:4px;margin-top:2px}
+.mcard .b-live,.mcard .b-ready{font-size:11px!important;padding:2px 6px}
+@media(max-width:520px){.po-bars{grid-template-columns:1fr;gap:6px}}
 </style></head><body>
 <div id="app"></div>
 <div class="shade" id="shade" role="dialog" aria-modal="true" aria-label="Options"><div class="sheet" id="sheet"></div></div>
@@ -427,7 +479,11 @@ const TOPS={live:"Live sites",gauge:"Gauge",big:"Big number",ring:"Ring",compact
 const FONTS={wide:['Wide','"Archivo",system-ui,sans-serif',"-.02em","118%"],bold:['Bold','"Bricolage Grotesque",system-ui,sans-serif',"-.02em","100%"],serif:['Serif','"Fraunces",Georgia,serif',"-.01em","100%"],tall:['Tall','"Barlow Condensed","Arial Narrow",sans-serif',"0","100%"]};
 const DEF={bg:"#0f6170",acc:"#e2f25c",acc2:"#7df0d2",card:"solid",sc:"classic",top:"live",b:"wall",f:"wide",r:"round",z:"normal",m:"on",v6:1};
 let S={...DEF},PINS=[],LOOKS=[];
-try{const V=JSON.parse(localStorage.getItem("pa-design-v5")||"{}");S={...DEF,...V,v6:V.v6};if(!S.v6){S.top="live"}S.v6=1;LOOKS=JSON.parse(localStorage.getItem("pa-looks-v5")||"[]");PINS=JSON.parse(localStorage.getItem("pa-pins")||"[]")}catch(e){}
+const isHex6=v=>typeof v=="string"&&/^#[0-9a-f]{6}$/i.test(v);
+try{const V=JSON.parse(localStorage.getItem("pa-design-v5")||"{}");if(V&&typeof V=="object"&&!Array.isArray(V)){S={...DEF,...V,v6:V.v6};if(!isHex6(S.bg))S.bg=DEF.bg;if(!isHex6(S.acc))S.acc=DEF.acc;if(!isHex6(S.acc2))S.acc2=DEF.acc2;if(!S.v6){S.top="live"}S.v6=1}}catch(e){}
+const savedList=k=>{try{const v=JSON.parse(localStorage.getItem(k)||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}};
+LOOKS=savedList("pa-looks-v5").filter(l=>l&&typeof l=="object"&&!Array.isArray(l)&&["bg","acc","acc2"].every(k=>isHex6(l[k])));
+PINS=savedList("pa-pins").filter(x=>typeof x=="string");
 const R=document.documentElement,save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 function theme(){
  R.style.setProperty("--bg",S.bg);R.style.setProperty("--acc",S.acc);R.style.setProperty("--acc2",S.acc2);
@@ -445,8 +501,73 @@ const pc=(s,m=90)=>Math.min(100,Math.round(s/m*100));
 const num=v=>{const x=typeof v=="number"?v:parseFloat(v);return Number.isFinite(x)?x:null};
 const goalOf=o=>num(o.pass)||num((String(o.goal||"").match(/\b([6-9]\d)(?=\/100|\+| or more)|\bat ([6-9]\d)\b/)||[]).slice(1).find(Boolean));
 const pmOf=o=>goalOf(o)||90;
-const esc=t=>String(t==null?"":t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
-const host=u=>String(u||"").replace(/^(https?:\/\/)+/i,"").replace(/\/+$/,"");
+const esc=t=>String(t==null?"":t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/'/g,"&#39;").replace(/"/g,"&quot;");
+const host=u=>{const h=String(u||"").replace(/^(https?:\/\/)+/i,"").replace(/\/+$/,"");return /^[a-z0-9.-]+(?:\/[\w.~%\/-]*)?$/i.test(h)?h:""};
+const slug=v=>typeof v=="string"&&/^[\w-]+$/.test(v)?v:"";
+const VALID_LIGHTS=new Set(["GREEN","AMBER","RED","RED_AUTO_PAUSE","NOT CHECKED"]);
+const cleanLight=l=>{const s=String(l||"").toUpperCase().trim();return VALID_LIGHTS.has(s)?s:""};
+const CANON_BRAINS=[
+ {id:"socials",canonical_id:"s1_socials",code:"S1",name:"Socials & Video",traps_locked:4,standards_locked:18,projects:"Granite Storms · Granite Thunder · Social Manager",note:"Live posted-log cooldown, vocal-to-lyric sync, BT.709 tv range, 70/30 lengths & SHA-256 critic receipt armed.",guards:["Live posted-log 5-post cooldown","Vocal-to-lyric sync & BT.709 tv","Independent SHA-256 critic sign-off"]},
+ {id:"web_apps",canonical_id:"s2_web_apps",code:"S2",name:"Websites & Apps",traps_locked:4,standards_locked:15,projects:"Studio Hull · GB3D · Hill View · Mega · Survival · Travel · Pulse Routine · Pitches · Progress",note:"Live origin diff guard, inline script syntax check, exact media case parity, subfolder-map lock & 3-width proof.",guards:["Live origin diff & inline JS check","100% media & font case parity","390 / 800 / 1366 responsive proof"]},
+ {id:"quant_paper",canonical_id:"s3_quant_paper",code:"S3",name:"Markets & Data Lab",traps_locked:5,standards_locked:11,projects:"Shares & Crypto · Track Edge · SVL ASX",note:"3-way price divergence guard, exchange fee drag, inner freshness checks, BH-FDR & Wilson intervals armed.",guards:["3-way >15% price anomaly block","Inner staleness & fee drag model","BH-FDR q<0.05 & Wilson 95% CI"]},
+ {id:"finders",canonical_id:"s4_finders_privacy",code:"S4",name:"Finders & Privacy",traps_locked:4,standards_locked:12,projects:"Bargain Finder · Acreage Finder · App Finder",note:"29/29 vehicle red-flag blocks, dual-edit dedup, contact PII stripping, Unicode AU dedup & private-app shield armed.",guards:["29/29 vehicle red-flag hard blocks","Contact PII strip & dual-edit dedup","Unicode AU dedup & private shield"]},
+ {id:"printing_x2d",canonical_id:"s5_3d_printing_x2d",code:"S5",name:"3D Printing (Bambu X2D)",traps_locked:4,standards_locked:10,projects:"Granite Belt 3D · Bambu Lab X2D Showroom",note:"202°C off-brand PLA cap, 0.16mm PLA / 0.00mm Nozzle-2 PETG interface, 15-min peel check & legal IP lock.",guards:["202°C PLA & 0.00mm PETG interface","15-min overhang peel before >6h","QLD sun material & legal IP lock"]}
+];
+const matchCanon=s=>CANON_BRAINS.find(b=>s&&(b.id===s.id||b.canonical_id===s.id||b.canonical_id===s.canonical_id||b.id===s.sector_key));
+const cleanSectorRow=(raw,fb)=>{
+ const base=fb||{};
+ const r=raw&&typeof raw=="object"?raw:{};
+ const id=slug(r.id)||base.id||"";
+ const score=r.score===null?null:num(r.score);
+ const traps=num(r.traps_locked);
+ const stds=num(r.standards_locked);
+ const cp=num(r.checks_passed),ct=num(r.checks_total);
+ return{
+  ...base,
+  id,
+  canonical_id:slug(r.canonical_id)||base.canonical_id||id,
+  code:typeof r.code=="string"&&r.code.trim()?r.code.trim():(base.code||""),
+  name:typeof r.name=="string"&&r.name.trim()?r.name.trim():(base.name||id),
+  score,
+  traffic_light:cleanLight(r.traffic_light)||(score==null?"AMBER":score>=85?"GREEN":score>=75?"AMBER":"RED"),
+  status:typeof r.status=="string"?r.status:(score==null?"NOT_MEASURED":"MEASURED"),
+  checks_passed:cp,checks_total:ct,
+  traps_locked:traps!=null&&traps>0?traps:(base.traps_locked||0),
+  standards_locked:stds!=null&&stds>0?stds:(base.standards_locked||0),
+  checks:typeof r.checks=="string"&&r.checks.trim()?r.checks:(score==null?"Not measured":"Measured"),
+  measured_at:typeof r.measured_at=="string"?r.measured_at:"",
+  projects:typeof r.projects=="string"&&r.projects.trim()?r.projects:(base.projects||""),
+  note:typeof r.note=="string"&&r.note.trim()?r.note:(base.note||""),
+  guards:Array.isArray(r.guards)&&r.guards.length?r.guards.map(g=>String(g)):(base.guards||[])
+ };
+};
+const cleanHealth=h=>{
+ if(!h||typeof h!="object"||Array.isArray(h))return{};
+ const rawSecs=Array.isArray(h.sectors)?h.sectors.filter(s=>s&&typeof s=="object"):[];
+ const normSecs=rawSecs.length?CANON_BRAINS.map(cb=>{
+  const hit=rawSecs.find(s=>s.id===cb.id||s.id===cb.canonical_id||s.canonical_id===cb.canonical_id||s.sector_key===cb.id);
+  return hit?cleanSectorRow(hit,cb):cleanSectorRow({id:cb.id,canonical_id:cb.canonical_id,score:null,traffic_light:"AMBER",status:"NOT_MEASURED",checks:"Not measured"},cb);
+ }):[];
+ const overall=num(h.overall_score)??num(h.total_score);
+ return{
+  schema_version:typeof h.schema_version=="string"?h.schema_version:"",
+  updated:typeof h.updated=="string"?h.updated:"",
+  scored_at:typeof h.scored_at=="string"?h.scored_at:"",
+  stale_after:typeof h.stale_after=="string"?h.stale_after:"",
+  red_after:typeof h.red_after=="string"?h.red_after:"",
+  overall_score:overall,
+  target_score:num(h.target_score)??94,
+  traffic_light:cleanLight(h.traffic_light),
+  status_text:typeof h.status_text=="string"?h.status_text:"",
+  cadence:typeof h.cadence=="string"?h.cadence:"",
+  projects_sorted:num(h.projects_sorted)??0,
+  tests_passed:typeof h.tests_passed=="string"?h.tests_passed:"",
+  pillars:(Array.isArray(h.pillars)?h.pillars:[]).filter(p=>p&&typeof p=="object").map(p=>({name:String(p.name||""),score:num(p.score)??0,max:num(p.max)||20})),
+  sectors:normSecs,
+  fleet:(Array.isArray(h.fleet)?h.fleet:[]).filter(f=>f&&typeof f=="object").map(f=>({name:String(f.name||""),status:String(f.status||""),wip:String(f.wip||"")})),
+  alerts:(Array.isArray(h.alerts)?h.alerts:[]).map(a=>String(a))
+ };
+};
 const avg=a=>a.length?Math.round(a.reduce((x,y)=>x+y,0)/a.length):null;
 let ALL=[],SCORED=[],OVER=0,AT90=0,BUILD=0,NEED=[],NEWS=[],close=null;
 function recompute(){
@@ -463,7 +584,7 @@ function recompute(){
  close=pool.sort((a,b)=>(a.pm-a.s)-(b.pm-b.s)||b.s-a.s)[0]||null;
 }
 recompute();
-const day=d=>{if(!d)return"";const x=new Date(d+"T00:00:00");return Number.isNaN(x.getTime())?String(d):x.getDate()+" "+["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][x.getMonth()]};
+const day=d=>{if(!d)return"";const x=new Date(d+"T00:00:00");return Number.isNaN(x.getTime())?esc(d):x.getDate()+" "+["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][x.getMonth()]};
 const toGoal=p=>p.gs?"to goal":"to pass mark",pts=n=>n+(n==1?" point":" points"),IDEAN=()=>IDEAS.length+P.reduce((a,p)=>a+p.ideas.length,0);
 const kc=p=>p.pct==null?"n":p.pct>=100?"g":p.pct>=78?"m":"b";
 const scr=d=>d.s==null?"–":(d.k=="est"?"~":"")+d.s;
@@ -506,8 +627,36 @@ function gauge(v,m=90,gs=true){const L=Math.PI*104,a=Math.PI*(1-(v??0)/100);let 
  ${v==null?"":`<circle cx="${130+104*Math.cos(a)}" cy="${130-104*Math.sin(a)}" r="6" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>`}</svg>
  <div class="mid">${v==null?`<b class="gt">–</b>`:`<b class="gt" data-count="${v}">${v}<sup>%</sup></b>`}<span class="lbl">${v==null?"no score yet":gs?"to goal":"to pass"}</span></div><div class="ends"><span>START</span><span>${gs?"GOAL":"PASS"} · ${m}/100</span></div></div>`}
 const ageTag=p=>{const u=String(p.upd||"").slice(0,10);if(!u)return"";const d=Math.max(0,Math.round((Date.parse(DYN_TODAY)-Date.parse(u))/864e5));const w=(String(p.sub||"").match(/·\s*(?:worked on by\s*)?(.+)$/)||[])[1]||"";return `<div class="age ${d>3?"old":""}">${d==0?"Updated today":d==1?"Updated yesterday":"Updated "+d+" days ago"}${w?" · "+esc(w):""}</div>`};
-const poster=p=>{const k=kc(p),n=p.pct==null?0:Math.round(p.pct/100*24);return `<button class="po ${k}" data-go="p-${p.id}"><div class="po-top"><span class="st ${p.g}">${PINS.includes(p.id)?"★ Pinned · ":""}${SG[p.g]||p.g}${p.need?" · waiting on you":""}</span>${ageTag(p)}</div><div class="po-hd"><div class="po-meta"><h4>${esc(p.n)}</h4><div class="big">${p.pct==null?"–":p.pct+"%"}<small>${p.pct==null?"NO SCORE YET":p.pct>=100?(p.gs?"REACHED":"PASSED"):toGoal(p).toUpperCase()}</small></div></div>${p.i?`<div class="po-thumb"><img src="img/${p.i}.jpg" alt="" loading="lazy"></div>`:`<div class="po-thumb po-mono" aria-hidden="true">${esc(p.n[0])}</div>`}</div><div class="segs">${Array.from({length:24},(_,i)=>`<i class="${i<n?"on":""}"></i>`).join("")}</div><div class="nn">${p.need?`<div class="nr wait"><span class="nt"><b>Waiting</b>${esc(p.need)}</span></div>`:""}<div class="nr ${p.now?"on":"off"}"><span class="nt"><i></i><b>Now</b>${esc(p.now||"Nothing running")}</span></div><div class="nr"><span class="nt"><b>Next</b>${esc(p.nxt||p.next||"Not set")}</span></div></div><div class="ft">${p.pct!=null&&p.pct>=100?esc(p.eta):"Time to goal: "+esc(p.eta)}</div></button>`};
-const mcard=p=>{const k=kc(p);return `<button class="mcard ${k}" data-go="p-${p.id}"><div class="mr1"><span class="mst">${SG[p.g]||p.g}</span><span class="mbig">${p.pct==null?"–":p.pct+"%"}</span></div><h4>${esc(p.n)}</h4><span class="mbar"><i style="width:${p.pct??0}%"></i></span><span class="mnext">${esc(p.now||p.nxt||p.next||p.eta||"Open details")}</span></button>`};
+const liveScoreOf=p=>{
+ const liveIt=p.it.find(d=>d.g=="live"&&d.s!=null);
+ if(liveIt)return Math.round(liveIt.s);
+ const anyIt=p.it.find(d=>d.s!=null);
+ if(anyIt)return Math.round(anyIt.s);
+ if(p.id=="system"&&typeof SECTORS_HEALTH=="object"&&SECTORS_HEALTH){const v=num(SECTORS_HEALTH.overall_score)??num(SECTORS_HEALTH.total_score);return v==null?null:Math.round(v)}
+ return null;
+};
+const miniMetricsOf=p=>{
+ const ls=liveScoreOf(p);
+ const m=p.m&&typeof p.m=="object"?p.m:null;
+ const look=m&&num(m.look)!=null?Math.round(num(m.look)):ls;
+ const gate=m&&num(m.gate)!=null?Math.round(num(m.gate)):null;
+ const biz=m&&num(m.biz)!=null?Math.round(num(m.biz)):null;
+ return{look,gate,biz};
+};
+const barCls=v=>v==null?"n":v>=85?"g":v>=70?"m":"b";
+const miniBarsHtml=p=>{
+ const m=miniMetricsOf(p);
+ const rows=[["Look",m.look],["Gate",m.gate],["Biz",m.biz]];
+ return `<div class="po-bars" aria-label="Look, Safety and Tech Gate, and Business Readiness">${rows.map(([lbl,val])=>`<div class="po-bar-i ${barCls(val)}"><div class="po-bar-h"><span>${lbl}</span><b>${val==null?"–":val}</b></div><span class="po-bar-t"><i style="width:${val==null?0:Math.min(100,val)}%"></i></span></div>`).join("")}</div>`;
+};
+const cardBadgesHtml=p=>{
+ const ls=liveScoreOf(p);
+ const liveBadge=`<span class="b-live ${barCls(ls)}">${ls==null?"Live —":"Live "+ls+"/100"}</span>`;
+ const readyBadge=p.ready!=null?`<span class="b-ready" title="Staged upgrade ready for approval">Ready ${Math.round(p.ready)}/100</span>`:"";
+ return `<div class="po-badges">${liveBadge}${readyBadge}</div>`;
+};
+const poster=p=>{const k=kc(p),n=p.pct==null?0:Math.round(p.pct/100*24);return `<button class="po ${k}" data-go="p-${p.id}"><div class="po-top"><span class="st ${SG[p.g]?p.g:"idea"}">${PINS.includes(p.id)?"★ Pinned · ":""}${esc(SG[p.g]||p.g)}${p.need?" · waiting on you":""}</span>${ageTag(p)}</div><div class="po-hd"><div class="po-meta"><h4>${esc(p.n)}</h4>${cardBadgesHtml(p)}<div class="big">${p.pct==null?"–":p.pct+"%"}<small>${p.pct==null?"NO SCORE YET":p.pct>=100?(p.gs?"REACHED":"PASSED"):toGoal(p).toUpperCase()}</small></div></div>${p.i?`<div class="po-thumb"><img src="img/${p.i}.jpg" alt="" loading="lazy"></div>`:`<div class="po-thumb po-mono" aria-hidden="true">${esc(p.n[0])}</div>`}</div>${miniBarsHtml(p)}<div class="segs">${Array.from({length:24},(_,i)=>`<i class="${i<n?"on":""}"></i>`).join("")}</div><div class="nn">${p.need?`<div class="nr wait"><span class="nt"><b>Waiting</b>${esc(p.need)}</span></div>`:""}<div class="nr ${p.now?"on":"off"}"><span class="nt"><i></i><b>Now</b>${esc(p.now||"Nothing running")}</span></div><div class="nr"><span class="nt"><b>Next</b>${esc(p.nxt||p.next||"Not set")}</span></div></div><div class="ft">${p.pct!=null&&p.pct>=100?esc(p.eta):"Time to goal: "+esc(p.eta)}</div></button>`};
+const mcard=p=>{const k=kc(p),ls=liveScoreOf(p);return `<button class="mcard ${k}" data-go="p-${p.id}"><div class="mr1"><span class="mst">${esc(SG[p.g]||p.g)}</span><span class="mbig">${ls==null?"–":ls}<small style="font-size:.42em;opacity:.8">/100</small></span></div><h4>${esc(p.n)}</h4><div class="mbadges"><span class="b-live ${barCls(ls)}">${ls==null?"Live —":"Live "+ls}</span>${p.ready!=null?`<span class="b-ready">Ready ${Math.round(p.ready)}</span>`:""}</div><span class="mbar"><i style="width:${ls??0}%"></i></span><span class="mnext">${esc(p.now||p.nxt||p.next||p.eta||"Open details")}</span></button>`};
 const race=()=>`<div class="chart race"><div class="gh"><span>START</span><span>GOAL ▸</span></div>${P.filter(p=>p.pct!=null).sort((a,b)=>b.pct-a.pct).map(p=>`<button class="rr ${kc(p)}" data-go="p-${p.id}">${p.i?`<img src="img/${p.i}.jpg" alt="">`:`<span class="av">${esc(p.n[0])}</span>`}<span><span class="nm">${esc(p.n)}</span><span class="tr"><i data-w="${p.pct}"></i></span></span><b>${p.pct}%</b></button>`).join("")}</div>`;
 function stage(){const col={live:"var(--ok)",build:"var(--acc)",paused:"var(--mid)",idea:"var(--none)"},n=g=>ALL.filter(d=>d.g==g).length;
  return `<div class="chart"><span class="lbl" style="margin-bottom:8px">All ${ALL.length} by stage</span><div class="stage">${Object.keys(SG).map(g=>`<i style="flex:${n(g)};background:${col[g]}">${n(g)}</i>`).join("")}</div><div class="leg">${Object.keys(SG).map(g=>`<span><i style="background:${col[g]}"></i>${SG[g]}</span>`).join("")}</div>
@@ -524,7 +673,7 @@ function hist(p){if(!p.h||p.h.length<2)return"";const W=340,H=176,x0=46,x1=310,n
  <line x1="6" x2="${W-6}" y1="${Y(p.pm)}" y2="${Y(p.pm)}" stroke="var(--ok)" stroke-dasharray="5 5" stroke-width="1.5"/><text x="${W-6}" y="${Y(p.pm)-6}" text-anchor="end" style="fill:var(--ok)">PASS ${p.pm}</text>
  <path d="${d}L${ptsArr[ptsArr.length-1][0]} ${H-22}L${ptsArr[0][0]} ${H-22}Z" fill="url(#hg)"/><path class="ln" d="${d}" fill="none" stroke="url(#hl)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
  ${ptsArr.map((q,i)=>{const lab=i==n-1||(i%every==0&&n-1-i>=every);return`<circle cx="${q[0]}" cy="${q[1]}" r="${n>12?3.5:6}" fill="var(--bg)" stroke="var(--acc)" stroke-width="${n>12?2:3}"/>${lab?`<text x="${q[0]}" y="${q[1]+(p.h[i][1]>=72?22:-12)}" text-anchor="middle" style="font-size:max(13px,var(--min))">${p.h[i][1]}</text>`:""}`}).join("")}<text class="s" x="${x0-30}" y="${H-6}">${day(p.h[0][0])}</text><text class="s" x="${x1+14}" y="${H-6}" text-anchor="end">${day(p.h[n-1][0])}</text></svg></div></div></section>`}
-const row=(d,i)=>`<button class="row ${c(d.s,d.pm)}" data-go="p-${d.p.id}"><span class="rk">${i+1}</span>${d.i?`<img class="th" src="img/${d.i}.jpg" alt="">`:`<div class="th">${esc(d.n[0])}</div>`}<div class="mid"><h4>${esc(d.n)}</h4><span class="st ${d.g}">${SG[d.g]||d.g}</span><span class="tr"><i data-w="${d.s==null?0:pc(d.s,d.pm)}"></i></span></div><div class="scr">${scr(d)}<small>${d.s==null?"NO SCORE":d.s>=d.pm?"PASSED":(d.pm-d.s)+" TO GO"}</small></div></button>`;
+const row=(d,i)=>`<button class="row ${c(d.s,d.pm)}" data-go="p-${d.p.id}"><span class="rk">${i+1}</span>${d.i?`<img class="th" src="img/${d.i}.jpg" alt="">`:`<div class="th">${esc(d.n[0])}</div>`}<div class="mid"><h4>${esc(d.n)}</h4><span class="st ${SG[d.g]?d.g:"idea"}">${esc(SG[d.g]||d.g)}</span><span class="tr"><i data-w="${d.s==null?0:pc(d.s,d.pm)}"></i></span></div><div class="scr">${scr(d)}<small>${d.s==null?"NO SCORE":d.s>=d.pm?"PASSED":(d.pm-d.s)+" TO GO"}</small></div></button>`;
 const idea=x=>`<div class="idea"><div class="r1"><small>${day(x.d)} · ${esc(x.for)}</small><span class="tag ${x.s=="Done"?"g":x.s=="Sent"?"m":"b"}">${x.s=="Sent"?"Sent to builds":esc(x.s)}</span></div>${esc(x.t)}<br><small>From: ${esc(x.src)}</small></div>`;
 const summary=()=>`My progress, ${day(DYN_TODAY)}\n${OVER}% of the way to the goal overall.\n${AT90} of ${ALL.length} have passed.${close?` ${close.n} is closest at ${close.s}/${close.pm}.`:""}\n\nQuick jobs:\n${NEED.length?NEED.map(p=>"- "+p.need+" ("+p.n+")").join("\n"):"- None waiting"}\n\n${QUEUE[0]?"Queue #1: "+QUEUE[0].t+"\n":""}${QUEUE[1]?"Queue #2: "+QUEUE[1].t+"\n":""}\nBy project:\n${P.filter(p=>p.pct!=null).sort((a,b)=>b.pct-a.pct).map(p=>"- "+p.n+": "+p.pct+"%").join("\n")}`;
 /* ---------- views ---------- */
@@ -558,28 +707,80 @@ function wireTop(){const w=document.getElementById("swipe"),r=document.getElemen
  if(pick){const e=w.querySelector(`[data-sw="${pick}"]`);if(e)w.scrollLeft=e.offsetLeft-w.offsetLeft-(w.clientWidth-e.offsetWidth)/2}
  w.addEventListener("scroll",()=>{clearTimeout(t);t=setTimeout(()=>{if(!w.offsetWidth)return;const midX=w.getBoundingClientRect().left+w.clientWidth/2,e=[...w.children].sort((a,b)=>Math.abs(a.getBoundingClientRect().left+a.offsetWidth/2-midX)-Math.abs(b.getBoundingClientRect().left+b.offsetWidth/2-midX))[0];const cur=document.querySelector("[data-pick].on");if(e&&cur&&e.dataset.sw!=cur.dataset.pick)showPick(e.dataset.sw,"swipe")},110)},{passive:true});
  const ar=()=>{const [a,b]=document.querySelectorAll(".arr");if(a&&r){a.disabled=r.scrollLeft<8;b.disabled=r.scrollLeft>r.scrollWidth-r.clientWidth-8}};if(r){r.addEventListener("scroll",ar,{passive:true});ar()}}
-const scCls=v=>v>=85?"g":v>=65?"m":"b";
+const scCls=(v,lt)=>lt=="RED"||lt=="RED_AUTO_PAUSE"?"b":lt=="AMBER"?"m":v==null?"m":v>=85?"g":v>=65?"m":"b";
 const lightCls=l=>l=="GREEN"?"":l=="AMBER"?"amb":"red";
-const shShort=s=>({socials:"Socials",web_apps:"Web & Apps",quant_paper:"Markets",finders:"Finders"})[s.id]||String(s.name||"").split(/[\s,]+/)[0];
-const shHomeStrip=()=>{
- const h=typeof SECTORS_HEALTH=="object"&&SECTORS_HEALTH?SECTORS_HEALTH:null;
- if(!h)return"";
- const cls=lightCls(h.traffic_light);
- const pills=(h.sectors||[]).map(s=>`<span class="sh-pill ${scCls(s.score)}">${esc(shShort(s))} ${s.score}%</span>`).join("");
- return `<section class="full" style="margin-top:12px"><div class="pad"><button class="sh-strip ${cls}" data-go="p-system"><span class="sh-strip-l"><span class="sh-score">${h.overall_score}/100</span><span class="tag ${cls=="amb"?"m":cls=="red"?"b":"g"}">${esc(h.traffic_light)}</span><span class="sh-pills">${pills}</span></span><span class="sh-go">4-Sector Health ›</span></button></div></section>`;
+const worstLight=(...ls)=>{
+ const rank=x=>x=="GREEN"?0:x=="AMBER"?1:2;
+ let best="GREEN";
+ for(const x of ls){if(!x)continue;if(rank(x)>rank(best))best=x}
+ return best;
 };
+const healthFreshness=h=>{
+ const stamp=h.scored_at||h.updated||"";
+ const ts=Date.parse(stamp);
+ const hasData=num(h.overall_score)!=null||num(h.total_score)!=null;
+ if(!hasData&&!stamp)return{missing:true,stale:true,veryStale:false,ageDays:null,light:"AMBER",label:"NOT CHECKED"};
+ if(!Number.isFinite(ts))return{missing:!hasData,stale:true,veryStale:false,ageDays:null,light:"AMBER",label:hasData?"STALE · DATE UNKNOWN":"NOT CHECKED"};
+ const ageHrs=(Date.now()-ts)/36e5;
+ const ageDays=Math.max(0,Math.floor(ageHrs/24));
+ if(ageHrs>168)return{missing:false,stale:true,veryStale:true,ageDays,light:"RED",label:`RED · STALE (${ageDays}d old)`};
+ if(ageHrs>48)return{missing:false,stale:true,veryStale:false,ageDays,light:"AMBER",label:`STALE · AMBER (${Math.floor(ageHrs)}h old)`};
+ const baseLight=cleanLight(h.traffic_light)||"AMBER";
+ return{missing:!hasData,stale:false,veryStale:false,ageDays,light:baseLight,label:hasData?baseLight:"NOT CHECKED"};
+};
+const shShort=s=>({socials:"Socials",s1_socials:"Socials",web_apps:"Web & Apps",s2_web_apps:"Web & Apps",quant_paper:"Markets Lab",s3_quant_paper:"Markets Lab",finders:"Finders",s4_finders_privacy:"Finders",printing_x2d:"3D X2D",s5_3d_printing_x2d:"3D X2D"})[s.id]||String(s.name||"").split(/[\s,]+/)[0];
+let SH_OPEN=false,SH_FOCUS="";
+const fmtChecked=iso=>{
+ if(!iso)return"not checked";
+ try{const d=new Date(iso);if(Number.isNaN(d.getTime()))return esc(String(iso).slice(0,16));return d.toLocaleDateString("en-AU",{day:"numeric",month:"short"})+" "+d.toLocaleTimeString("en-AU",{hour:"numeric",minute:"2-digit"})}catch(e){return"not checked"}
+};
+const shTopStrip=()=>{
+ const rawH=typeof SECTORS_HEALTH=="object"&&SECTORS_HEALTH?SECTORS_HEALTH:null;
+ if(!rawH)return"";
+ const h=cleanHealth(rawH);
+ const fr=healthFreshness(h);
+ const rawScore=num(h.overall_score)??num(h.total_score);
+ const score=fr.veryStale||rawScore==null?"–":rawScore;
+ const cls=lightCls(fr.light);
+ const sectors=Array.isArray(h.sectors)?h.sectors:[];
+ const totalTraps=sectors.reduce((a,s)=>a+(Number(s.traps_locked)||0),0);
+ const pills=sectors.map(s=>{
+  const tr=Number(s.traps_locked)||0;
+  const scVal=num(s.score);
+  const scTxt=scVal==null?"–":String(scVal);
+  const on=SH_OPEN&&SH_FOCUS==s.id;
+  return `<button type="button" class="sh-pill-btn ${scCls(scVal,s.traffic_light)}${on?" on":""}" data-sh-focus="${esc(s.id)}" aria-expanded="${SH_OPEN}" title="${esc(s.name)}: ${scVal==null?"Not measured":scVal+"/100"} · ${tr} locked traps">${esc(shShort(s))} ${scTxt}${tr?` <small>· ${tr}T</small>`:""}</button>`;
+ }).join("");
+ const fleet=Array.isArray(h.fleet)?h.fleet:[];
+ const lapTxt=fleet.length?`${fleet.length} Lanes Configured`:"Fleet not polled";
+ const chkTxt=fmtChecked(h.scored_at||h.updated);
+ const drawer=SH_OPEN?`<div class="sh-drawer" id="shDrawer" role="region" aria-label="5 Separated Sector Brains Summary"><div class="sh-drawer-hd"><b>${sectors.length} Separated Sector Brains · Fail-Closed Gates</b><span>${totalTraps} permanent traps locked · zero cross-sector mixing</span></div><div class="sh-bgrid">${sectors.map((s,idx)=>{
+  const tr=Number(s.traps_locked)||0;
+  const st=Number(s.standards_locked)||0;
+  const scVal=num(s.score);
+  const guards=Array.isArray(s.guards)?s.guards:[];
+  return `<div class="sh-bcard ${scCls(scVal,s.traffic_light)}${SH_FOCUS==s.id?" focus":""}" data-brain-id="${esc(s.id)}"><div class="sh-bcard-top"><div><span class="sh-bcode">${esc(s.code||("S"+(idx+1)))} · ${esc(s.canonical_id||s.id)}</span><h4>${esc(s.name)}</h4></div><span class="sh-bnum">${scVal==null?"–":scVal}<small style="font-size:.46em;opacity:.8">${scVal==null?" N/M":"/100"}</small></span></div><span class="tr"><i data-w="${scVal==null?0:Math.min(100,scVal)}" style="width:${scVal==null?0:Math.min(100,scVal)}%"></i></span><div class="sh-bmeta"><span class="hi">${tr} traps locked</span>${st?`<span>${st} rules</span>`:""}<span>${esc(s.checks||"Not measured")}</span></div><p class="sh-bnote">${esc(s.note||"")}</p>${guards.length?`<ul class="sh-bguards">${guards.map(g=>`<li>${esc(g)}</li>`).join("")}</ul>`:""}</div>`;
+ }).join("")}</div></div>`:"";
+ return `<div class="sh-topwrap" role="region" aria-label="System Health and 5 Sector Brains"><div class="sh-strip-bar ${cls}"><span class="sh-strip-l"><span class="sh-score">Script Health ${score}/100</span><span class="tag ${cls=="amb"?"m":cls=="red"?"b":"g"}">${esc(fr.label)}</span><span class="sh-pills">${pills}</span></span><span class="sh-strip-r"><span class="sh-lap-pill">${esc(lapTxt)}</span><span class="sh-strip-meta"><span>${sectors.length} Brains · ${totalTraps} Traps</span><span style="white-space:nowrap">· ${esc(chkTxt)}</span></span><button type="button" class="sh-act-btn" data-sh-toggle aria-expanded="${SH_OPEN}" aria-controls="shDrawer">${sectors.length} Brains ${SH_OPEN?"▴":"▾"}</button><button type="button" class="sh-act-btn ghost" data-go="p-system">Health ›</button></span></div>${drawer}</div>`;
+};
+const shHomeStrip=()=>"";
 function shFullSections(){
- const h=typeof SECTORS_HEALTH=="object"&&SECTORS_HEALTH?SECTORS_HEALTH:null;
- if(!h)return"";
- const cls=lightCls(h.traffic_light),openAttr=MQ_WIDE.matches?" open":"";
- const cards=(h.sectors||[]).map(s=>`<div class="sh-card ${scCls(s.score)}"><div class="sh-card-top"><h4>${esc(s.name)}</h4><span class="sh-num">${s.score}%</span></div><div class="sh-sub">${esc(s.projects)}</div><span class="tr"><i data-w="${Math.min(100,s.score)}"></i></span><div class="sh-meta-row"><span class="tag ${scCls(s.score)}">${esc(s.checks)}</span><span class="lbl">${s.score>=85?"On target":"Ready to boost"}</span></div><p class="sh-note">${esc(s.note)}</p></div>`).join("");
+ const rawH=typeof SECTORS_HEALTH=="object"&&SECTORS_HEALTH?SECTORS_HEALTH:null;
+ if(!rawH)return"";
+ const h=cleanHealth(rawH);
+ const fr=healthFreshness(h);
+ const scoreTxt=fr.veryStale||h.overall_score==null?"–":String(h.overall_score);
+ const cls=lightCls(fr.light),openAttr=MQ_WIDE.matches?" open":"";
+ const sectors=Array.isArray(h.sectors)?h.sectors:[];
+ const totalTraps=sectors.reduce((a,s)=>a+(Number(s.traps_locked)||0),0);
+ const cards=sectors.map((s,idx)=>{const scVal=num(s.score);return `<div class="sh-card ${scCls(scVal,s.traffic_light)}"><div class="sh-card-top"><h4>${esc(s.code||("S"+(idx+1)))} · ${esc(s.name)}</h4><span class="sh-num">${scVal==null?"Not measured":scVal+"/100"}</span></div><div class="sh-sub">${esc(s.projects)}</div><span class="tr"><i data-w="${scVal==null?0:Math.min(100,scVal)}"></i></span><div class="sh-meta-row"><span class="tag ${scCls(scVal,s.traffic_light)}">${esc(s.checks)}</span><span class="lbl">${Number(s.traps_locked)||0} traps · ${Number(s.standards_locked)||0} rules</span></div><p class="sh-note">${esc(s.note)}</p></div>`}).join("");
  const pillars=(h.pillars||[]).map(pl=>`<div class="sh-prow ${scCls(Math.round(pl.score/pl.max*100))}"><span>${esc(pl.name)}</span><b>${pl.score}/${pl.max}</b><span class="tr"><i data-w="${Math.round(pl.score/pl.max*100)}"></i></span></div>`).join("");
- const fleet=(h.fleet||[]).map(f=>`<div class="sh-lap"><b>${esc(f.name)}</b><small>${esc(f.status)} · ${esc(f.wip)}</small></div>`).join("");
- const alerts=(h.alerts||[]).length?h.alerts.map(a=>`<div class="sh-alert">${esc(a)}</div>`).join(""):`<div class="empty-ok">All 4 sectors clean — running on target with zero drift alerts.</div>`;
+ const fleet=(h.fleet||[]).length?h.fleet.map(f=>`<div class="sh-lap"><b>${esc(f.name)}</b><small>${esc(f.status)} · ${esc(f.wip)}</small></div>`).join(""):`<div class="empty-ok">Live fleet WIP not polled yet.</div>`;
+ const alerts=(h.alerts||[]).length?h.alerts.map(a=>`<div class="sh-alert">${esc(a)}</div>`).join(""):`<div class="empty-ok">All ${sectors.length} separated sector brains clean (${totalTraps} permanent traps locked) — zero drift alerts.</div>`;
  const alertCount=(h.alerts||[]).length;
- return `<section class="full"><div class="sec" style="margin-top:10px"><h3>4-Sector Health Score (${h.overall_score}/100)</h3><span class="tag ${cls=="amb"?"m":cls=="red"?"b":"g"}">${esc(h.traffic_light)} · ${esc(h.tests_passed)}</span></div><div class="pad"><div class="sh-grid">${cards}</div><p class="note" style="margin:10px 2px 0;padding:0">${esc(h.cadence)} · ${h.projects_sorted} sorted projects · Target ${h.target_score}%+</p></div></section>
- <section><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>5-Part Drift Breakdown</b><small>${h.overall_score}/100 across 5 checks · tap to view</small></span><i aria-hidden="true"></i></summary><div class="sec"><h3>5-Part Drift Breakdown</h3><span>20 pts each</span></div><div class="pad"><div class="box sh-pillars">${pillars}</div></div></details></section>
- <section><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>3-Laptop Fleet &amp; Alerts</b><small>${(h.fleet||[]).length} laptops ready · ${alertCount} ${alertCount==1?"tip":"tips"}</small></span><i aria-hidden="true"></i></summary><div class="sec"><h3>3-Laptop Fleet &amp; Alerts</h3><span>1 job per laptop</span></div><div class="pad"><div class="sh-fleet">${fleet}</div>${alerts}</div></details></section>`;
+ return `<section class="full"><div class="sec" style="margin-top:10px"><h3>${sectors.length} Separated Sector Brains (${scoreTxt}/100)</h3><span class="tag ${cls=="amb"?"m":cls=="red"?"b":"g"}">${esc(fr.label)}${h.tests_passed?" · "+esc(h.tests_passed):""}</span></div><div class="pad"><div class="sh-grid">${cards}</div><p class="note" style="margin:10px 2px 0;padding:0">${esc(h.cadence||"Fail-closed staleness")} · ${h.projects_sorted} sorted projects · ${totalTraps} permanent traps locked · Target ${h.target_score}%+</p></div></section>
+ <section><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>5-Part Drift Breakdown</b><small>${scoreTxt}/100 fail-closed · tap to view</small></span><i aria-hidden="true"></i></summary><div class="sec"><h3>5-Part Drift Breakdown</h3><span>20 pts each</span></div><div class="pad"><div class="box sh-pillars">${pillars}</div></div></details></section>
+ <section><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>3-Laptop Hardware Lanes &amp; Alerts</b><small>${(h.fleet||[]).length} lanes configured · ${alertCount} ${alertCount==1?"notice":"notices"}</small></span><i aria-hidden="true"></i></summary><div class="sec"><h3>3-Laptop Hardware Lanes &amp; Alerts</h3><span>1 job per laptop · timestamped</span></div><div class="pad"><div class="sh-fleet">${fleet}</div>${alerts}</div></details></section>`;
 }
 function home(){
  const pinned=P.filter(p=>PINS.includes(p.id)),up=pinned.concat(P.filter(p=>!PINS.includes(p.id))).slice(0,Math.max(4,pinned.length));
@@ -596,7 +797,7 @@ function home(){
  const short=`${AT90} of ${ALL.length} have passed the score they aim for.${closeLine}`;
  const openAttr=MQ_WIDE.matches?" open":"";
  const newIdeas=IDEAS.filter(x=>x.s=="New");
- return topbar("","","home")+(S.top=="live"&&reelList().length?liveTop(short,moves):`<div class="hero h0">${wall()}${tops[S.top]||tops.gauge}</div>`)+`
+ return topbar("","","home")+shTopStrip()+(S.top=="live"&&reelList().length?liveTop(short,moves):`<div class="hero h0">${wall()}${tops[S.top]||tops.gauge}</div>`)+`
  <div class="cols">
  ${shHomeStrip()}
  <section><div class="sec" id="need"><h3>Waiting on you</h3><span>${NEED.length} ${NEED.length==1?"item":"items"} · tap to open</span></div>
@@ -681,7 +882,7 @@ function project(p){
  <section><div class="sec" style="margin-top:10px"><h3>Now</h3><span class="qpill ${p.now?"now":""}">${p.now?"<i></i>Active":"Idle"}</span></div><div class="pad"><div class="step nowstep ${p.now?"on":"off"}">${esc(p.now||"Nothing running right now.")}</div></div></section>
  <section><div class="sec" style="margin-top:10px"><h3>Next</h3><span class="qpill nxt">Queued</span></div><div class="pad"><div class="step nxtstep">${esc(p.nxt||p.next||"Not set yet.")}</div></div></section>
  ${p.it.length?`<section><div class="sec"><h3>What is in it</h3><span>${p.it.length} ${p.it.length>1?"things":"thing"}</span></div>
- <div class="pad"><div class="box">${p.it.map(d=>`<div class="it ${c(d.s,d.pm)}"><div class="r1"><h4>${esc(d.n)}</h4><span class="sc">${scr(d)}<small>/100</small></span></div><span class="st ${d.g}">${SG[d.g]||d.g} · ${d.s==null?"no score":d.s>=d.pm?"passed":(d.pm-d.s)+" points to go"} · ${d.k=="chk"?"checker score":d.k=="est"?"estimate":"not checked"}</span><span class="tr"><i data-w="${d.s==null?0:pc(d.s,d.pm)}"></i></span>${d.q&&d.q.trim()?`<div class="q"><span class="lbl">Score, word for word</span>${esc(d.q)}</div>`:""}<p>${esc(d.st)}</p>${d.u?`<a class="go" href="https://${d.u}/" target="_blank" rel="noopener noreferrer">Open the live site</a><div class="url">${esc(d.u)}</div>`:""}</div>`).join("")}</div></div></section>`:""}
+ <div class="pad"><div class="box">${p.it.map(d=>`<div class="it ${c(d.s,d.pm)}"><div class="r1"><h4>${esc(d.n)}</h4><span class="sc">${scr(d)}<small>/100</small></span></div><span class="st ${SG[d.g]?d.g:"idea"}">${esc(SG[d.g]||d.g)} · ${d.s==null?"no score":d.s>=d.pm?"passed":(d.pm-d.s)+" points to go"} · ${d.k=="chk"?"checker score":d.k=="est"?"estimate":"not checked"}</span><span class="tr"><i data-w="${d.s==null?0:pc(d.s,d.pm)}"></i></span>${d.q&&d.q.trim()?`<div class="q"><span class="lbl">Score, word for word</span>${esc(d.q)}</div>`:""}<p>${esc(d.st)}</p>${d.u?`<a class="go" href="https://${d.u}/" target="_blank" rel="noopener noreferrer">Open the live site</a><div class="url">${esc(d.u)}</div>`:""}</div>`).join("")}</div></div></section>`:""}
  ${hist(p)}
  ${p.id=="system"
   ?`<section><details class="mp-fold"${MQ_WIDE.matches?" open":""}><summary class="mp-fsum"><span><b>Daily checks log (${p.rep.length})</b><small>Newest first · live sites &amp; nightly jobs</small></span><i aria-hidden="true"></i></summary><div class="sec"><h3>Progress report</h3><span>Newest first</span></div>${p.rep.length?`<div class="tl">${p.rep.map(r=>`<div><small>${day(r[0]).toUpperCase()}</small>${esc(r[1])}</div>`).join("")}</div>`:`<p class="note" style="margin-top:0">No updates logged yet.</p>`}</details></section>${p.ideas.length?`<section><div class="sec"><h3>Ideas to make it better</h3></div><div class="pad">${p.ideas.map(t=>`<div class="idea">${esc(t)}</div>`).join("")}</div></section>`:""}`
@@ -734,6 +935,8 @@ addEventListener("hashchange",()=>{
 document.addEventListener("input",e=>{if(e.target.id=="find"){find=e.target.value;const r=document.getElementById("rows");if(r){r.innerHTML=list();grow()}}});
 document.addEventListener("click",e=>{
  const q=s=>e.target.closest(s);let t;
+ if(t=q("[data-sh-toggle]")){SH_OPEN=!SH_OPEN;if(!SH_OPEN)SH_FOCUS="";draw();return}
+ if(t=q("[data-sh-focus]")){const sid=t.dataset.shFocus;if(SH_OPEN&&SH_FOCUS==sid){SH_OPEN=false;SH_FOCUS=""}else{SH_OPEN=true;SH_FOCUS=sid}draw();return}
  if(t=q("summary.mp-fsum")){const d=t.parentElement;if(d&&d.tagName=="DETAILS"){d.dataset.ut="1";requestAnimationFrame(()=>{syncProjToggle();grow()})}return}
  if(t=q("[data-proj-all]")){const folds=[...document.querySelectorAll("details.proj-fold")];const openAll=!folds.every(d=>d.open);folds.forEach(d=>{d.open=openAll;d.dataset.ut="1"});syncProjToggle();requestAnimationFrame(grow);return}
  if(t=q("[data-set]")){const i=t.dataset.set.indexOf(":");S[t.dataset.set.slice(0,i)]=t.dataset.set.slice(i+1);theme();draw();opt()}
@@ -778,15 +981,36 @@ async function live(){
   const base="feed/";
   const list=await getJSON(base,"list.json");
   const files=await Promise.all(list.projects.map(id=>getJSON(base,"projects/"+id+".json").catch(()=>null)));
-  const NP=files.filter(Boolean).map(o=>({id:o.id,n:o.name||o.id,pm:pmOf(o),gs:!!goalOf(o),sub:o.about,g:["live","build","paused","idea"].includes(o.stage)?o.stage:o.stage=="active"?"build":"idea",goal:o.goal,eta:o.time_to_goal,next:o.next_step,now:o.working_now||"",nxt:o.next_up||o.next_step||"",need:o.needs_zac||"",i:o.picture||"",u:host(o.live_link),
-   it:(Array.isArray(o.items)?o.items:[]).map(d=>({n:d.name,t:d.type,s:num(d.score),k:d.score_kind,g:d.stage,q:d.score_words||"",st:d.state||"",u:host(d.live_link),i:o.picture||""})),
+  const NP=files.filter(o=>o&&slug(o.id)).map(o=>({id:slug(o.id),n:o.name||o.id,pm:pmOf(o),gs:!!goalOf(o),sub:o.about,g:["live","build","paused","idea"].includes(o.stage)?o.stage:o.stage=="active"?"build":"idea",goal:o.goal,eta:o.time_to_goal,next:o.next_step,now:o.working_now||"",nxt:o.next_up||o.next_step||"",need:o.needs_owner||o.needs_action||(Object.entries(o).find(([k,v])=>k.startsWith("needs_")&&v)||[])[1]||"",i:slug(o.picture),u:host(o.live_link),ready:num(o.ready_score),m:o.metrics&&typeof o.metrics=="object"?o.metrics:null,
+   it:(Array.isArray(o.items)?o.items:[]).map(d=>({n:d.name,t:d.type,s:num(d.score),k:d.score_kind,g:SG[d.stage]?d.stage:"idea",q:d.score_words||"",st:d.state||"",u:host(d.live_link),i:slug(o.picture)})),
    h:(Array.isArray(o.score_history)?o.score_history:[]).map(h=>{const v=[h.score,h.strict,h.overseer,h.first_look].flatMap(x=>x&&typeof x=="object"?Object.values(x):[x]).map(num).filter(x=>x!=null);return[h.date,num(h.score)??(v.length?Math.min(...v):null),h.what||(h.round?"Round "+h.round:"")]}).filter(h=>h[1]!=null).map((h,i,a)=>a.length>1&&String(a[0][0])>String(a[a.length-1][0])?a[a.length-1-i]:h).sort((x,y)=>String(x[0]).localeCompare(String(y[0]))),
    rep:(Array.isArray(o.report)?o.report:o.report?[{date:o.updated,text:String(o.report)}]:[]).map(r=>typeof r=="string"?[o.updated,r]:[r.date,r.text]),ideas:o.ideas||[],upd:o.updated}));
   if(!NP.length)return;
-  const ideas=await getJSON(base,"ideas.json").catch(()=>null),queue0=await getJSON(base,"queue.json").catch(()=>null),secH=await getJSON(base,"sectors_health.json").catch(()=>null);
-  if(secH&&typeof secH=="object"){window.SECTORS_HEALTH=secH}
+  const ideas=await getJSON(base,"ideas.json").catch(()=>null),queue0=await getJSON(base,"queue.json").catch(()=>null),secH=await getJSON(base,"sectors_health.json").catch(()=>null),sysV2=await getJSON(base,"system_health_v2.json").catch(()=>null);
+  if(secH&&typeof secH=="object"){window.SECTORS_HEALTH=cleanHealth(secH)}
+  if(sysV2&&typeof sysV2=="object"){
+   const cur=cleanHealth(window.SECTORS_HEALTH||{});
+   const ss=sysV2.sector_scores&&typeof sysV2.sector_scores=="object"?sysV2.sector_scores:{};
+   const curIsV3=String(cur.schema_version||"").startsWith("3.");
+   const curTs=Date.parse(cur.scored_at||"");
+   const v2Ts=Date.parse(sysV2.scored_at||"");
+   const v2IsNewer=Number.isFinite(v2Ts)&&(!Number.isFinite(curTs)||v2Ts>curTs);
+   const v2AgeHrs=Number.isFinite(v2Ts)?(Date.now()-v2Ts)/36e5:null;
+   const v2Stale=v2AgeHrs!=null&&v2AgeHrs>48;
+   const mergedSectors=(cur.sectors&&cur.sectors.length?cur.sectors:CANON_BRAINS.map(cb=>cleanSectorRow({id:cb.id,canonical_id:cb.canonical_id,score:null},cb))).map(s=>{
+    const v2Val=num(ss[s.id])??num(ss[s.canonical_id]);
+    const nextScore=(!curIsV3||v2IsNewer)&&(v2Val!=null)?v2Val:s.score;
+    return{...s,score:nextScore};
+   });
+   const mergedOverall=(!curIsV3||v2IsNewer)?(num(sysV2.total_score)??cur.overall_score):cur.overall_score;
+   const mergedLight=worstLight(cur.traffic_light||"AMBER",cleanLight(sysV2.traffic_light)||"GREEN");
+   const mergedStamp=v2Stale&&sysV2.scored_at?sysV2.scored_at:(v2IsNewer&&sysV2.scored_at?sysV2.scored_at:(cur.scored_at||sysV2.scored_at||""));
+   window.SECTORS_HEALTH=cleanHealth({...cur,scored_at:mergedStamp,overall_score:mergedOverall,traffic_light:mergedLight,status_text:cur.status_text||sysV2.action||"",projects_sorted:num(sysV2.projects_checked)??cur.projects_sorted,sectors:mergedSectors,fleet:cur.fleet&&cur.fleet.length?cur.fleet:(Array.isArray(sysV2.fleet)?sysV2.fleet:[])});
+  }
   const run=files.filter(o=>o&&o.working_now),nx=files.filter(o=>o&&!o.working_now&&o.next_up&&(o.stage=="build"||o.stage=="live")&&o.id!="system").sort((x,y)=>String(y.updated).localeCompare(String(x.updated)));
   const queue=run.length||nx.length?[...run.map(o=>({project:o.id,when:"Now",text:o.name+": "+o.working_now})),...nx.map(o=>({project:o.id,when:"Next",text:o.name+": "+o.next_up}))].slice(0,6):queue0;
+  const prevSys=P.find(x=>x.id=="system");
+  if(!NP.some(x=>x.id=="system")&&prevSys)NP.push(prevSys);
   P.length=0;NP.forEach(x=>P.push(x));
   if(ideas){IDEAS.length=0;ideas.forEach(x=>IDEAS.push({d:x.date,src:x.from,for:x.for,s:x.status,t:x.text}))}
   if(queue){QUEUE.length=0;queue.forEach(q=>QUEUE.push({id:q.project,w:q.when,t:q.text}))}

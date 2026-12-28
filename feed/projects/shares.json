@@ -7,7 +7,6 @@
   "goal": "80/100 or more from both checkers on each job",
   "time_to_goal": "New website and app are live.",
   "next_step": "Keep live site steady while scheduled updates run, then build Android app 1.9.8 with the new app icon.",
-  "needs_zac": "",
   "picture": "share-crypto-trades",
   "live_link": "zeus4127.github.io/share-crypto-trades",
   "items": [
@@ -202,5 +201,11 @@
   ],
   "updated_time": "21:38",
   "working_now": "Shorter Status page (85), TradingView charts, Android app 1.9.7, and SVL ASX 3.8 are all live; scheduled market updates keep running.",
-  "next_up": "Keep live site steady while scheduled updates run, then build Android app 1.9.8 with the new app icon."
+  "next_up": "Keep live site steady while scheduled updates run, then build Android app 1.9.8 with the new app icon.",
+  "needs_owner": "",
+  "metrics": {
+    "look": 85,
+    "gate": 96,
+    "biz": 86
+  }
 }

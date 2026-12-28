@@ -9,7 +9,6 @@
   "next_step": "Paused. Next it gets a keep or drop decision.",
   "working_now": "",
   "next_up": "Paused. Next it gets a keep or drop decision.",
-  "needs_zac": "",
   "picture": "",
   "live_link": "",
   "items": [
@@ -26,5 +25,11 @@
   ],
   "score_history": [],
   "report": [],
-  "ideas": []
+  "ideas": [],
+  "needs_owner": "",
+  "metrics": {
+    "look": 50,
+    "gate": 80,
+    "biz": 35
+  }
 }

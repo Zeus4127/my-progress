@@ -9,7 +9,6 @@
   "next_step": "Check the improved copy, then finish Android app 2.59.",
   "working_now": "3D website is live (81 look). An improved copy is waiting for a check.",
   "next_up": "Check the improved copy, then finish Android app 2.59.",
-  "needs_zac": "",
   "picture": "mega-electrics",
   "live_link": "zeus4127.github.io/mega-electrics",
   "items": [
@@ -123,5 +122,12 @@
   "scores": [
     "First look score: 84/100",
     "Strict overseer score: 81/100"
-  ]
+  ],
+  "needs_owner": "",
+  "ready_score": 94,
+  "metrics": {
+    "look": 81,
+    "gate": 95,
+    "biz": 82
+  }
 }

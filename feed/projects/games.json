@@ -9,7 +9,6 @@
   "next_step": "Paused. Next it gets ranked keep or drop, then the best one is worked up to 80.",
   "working_now": "",
   "next_up": "Paused. Next it gets ranked keep or drop, then the best one is worked up to 80.",
-  "needs_zac": "",
   "picture": "",
   "live_link": "",
   "items": [
@@ -31,5 +30,11 @@
       "text": "Backroads, Epochs of Conquest and Hive Breach added to the Our work wall."
     }
   ],
-  "ideas": []
+  "ideas": [],
+  "needs_owner": "",
+  "metrics": {
+    "look": 60,
+    "gate": 85,
+    "biz": 45
+  }
 }

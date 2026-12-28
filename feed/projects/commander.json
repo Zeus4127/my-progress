@@ -9,7 +9,6 @@
   "next_step": "Paused. Next it gets ranked keep or drop, then the best one is worked up to 80.",
   "working_now": "",
   "next_up": "Paused. Next it gets ranked keep or drop, then the best one is worked up to 80.",
-  "needs_zac": "",
   "picture": "commander",
   "live_link": "mtg-commander-deckbuilder-steel.vercel.app",
   "score": 90,
@@ -172,5 +171,11 @@
     "Tune the game log.",
     "Fewer, bigger checks per job to save usage.",
     "Cards page: when a shop refuses its product pages, use the price from the shop's own search."
-  ]
+  ],
+  "needs_owner": "",
+  "metrics": {
+    "look": 90,
+    "gate": 92,
+    "biz": 78
+  }
 }

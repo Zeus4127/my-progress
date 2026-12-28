@@ -9,7 +9,6 @@
   "next_step": "Score the polished Social Manager copy, finish Album 1 lyric videos, and review queued clips before any post goes out.",
   "working_now": "Dark Social Manager is live (85 look); polished website copy ready for scoring. Nothing posts without your send.",
   "next_up": "Score the polished Social Manager copy, finish Album 1 lyric videos, and review queued clips before any post goes out.",
-  "needs_zac": "",
   "picture": "",
   "live_link": "zeus4127.github.io/social-manager/",
   "items": [
@@ -70,5 +69,12 @@
       "text": "Live 7:20 pm: current posts on the page."
     }
   ],
-  "ideas": []
+  "ideas": [],
+  "needs_owner": "",
+  "ready_score": 92,
+  "metrics": {
+    "look": 85,
+    "gate": 92,
+    "biz": 84
+  }
 }

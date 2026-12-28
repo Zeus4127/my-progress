@@ -10,7 +10,6 @@
   "working_now": "Survival website (83 look) is live with safer first aid, automatic safer-copy updates for returning phones, and fixed heatstroke and low-blood-sugar search; Android app 4.23 is live.",
   "beat": "",
   "next_up": "Android app 4.25 is built and checked, waiting for approval. The five big offline apps are rebuilt after their safety fixes pass a check.",
-  "needs_zac": "",
   "picture": "survive-offline",
   "live_link": "zeus4127.github.io/survive-offline",
   "items": [
@@ -215,5 +214,6 @@
       "text": "Ready AU passed: 82 and 88."
     }
   ],
-  "ideas": []
+  "ideas": [],
+  "needs_owner": ""
 }

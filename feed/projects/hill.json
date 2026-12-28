@@ -9,7 +9,6 @@
   "next_step": "Score the polished website copy; Android app 2.18 waits until final map checks clear.",
   "working_now": "Website (87 look, bookings not open yet) and Android app 2.17 are live; polished website copy ready for scoring.",
   "next_up": "Score the polished website copy; Android app 2.18 waits until final map checks clear.",
-  "needs_zac": "",
   "picture": "hillview-refuge",
   "live_link": "zeus4127.github.io/hillview-refuge",
   "items": [
@@ -149,5 +148,12 @@
     "Finish the offline street map, Applethorpe to Tenterfield.",
     "Send game previews as small videos and stills in a private page so they open on the phone."
   ],
-  "updated_time": "9:38 PM AEDT"
+  "updated_time": "9:38 PM AEDT",
+  "needs_owner": "",
+  "ready_score": 94,
+  "metrics": {
+    "look": 87,
+    "gate": 95,
+    "biz": 84
+  }
 }

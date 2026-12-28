@@ -9,7 +9,6 @@
   "next_step": "Score the polished website copy, then build Android app 3.5 with the new app icon while daily scans keep running.",
   "working_now": "Website (88 look) is live with daily rural land scans running; polished website copy ready for scoring.",
   "next_up": "Score the polished website copy, then build Android app 3.5 with the new app icon while daily scans keep running.",
-  "needs_zac": "",
   "picture": "acreage",
   "live_link": "zeus4127.github.io/acreage-finder",
   "items": [
@@ -43,5 +42,12 @@
       "text": "The approved new look's 3 files never arrived, so it isn't live. Live site and daily data unchanged."
     }
   ],
-  "ideas": []
+  "ideas": [],
+  "needs_owner": "",
+  "ready_score": 95,
+  "metrics": {
+    "look": 88,
+    "gate": 95,
+    "biz": 88
+  }
 }

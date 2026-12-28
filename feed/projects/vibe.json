@@ -9,7 +9,6 @@
   "next_step": "Paused. Next it gets ranked keep or drop, then the best one is worked up to 80.",
   "working_now": "",
   "next_up": "Paused. Next it gets ranked keep or drop, then the best one is worked up to 80.",
-  "needs_zac": "",
   "picture": "wavessa",
   "live_link": "",
   "items": [
@@ -51,5 +50,11 @@
       "text": "Vibe app passed: both checks 90."
     }
   ],
-  "ideas": []
+  "ideas": [],
+  "needs_owner": "",
+  "metrics": {
+    "look": 90,
+    "gate": 90,
+    "biz": 70
+  }
 }

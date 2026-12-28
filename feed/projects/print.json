@@ -9,7 +9,6 @@
   "next_step": "Score the polished website copy, update the Owner App with its new icon, and add our own 4K print photos as jobs come off the printer.",
   "working_now": "46,669 designs live (95 designs removed, 159 marked Gift only, hand-picked wall updated); polished website copy ready for scoring.",
   "next_up": "Score the polished website copy, update the Owner App with its new icon, and add our own 4K print photos as jobs come off the printer.",
-  "needs_zac": "",
   "picture": "granite-belt-3d",
   "live_link": "https://zeus4127.github.io/granite-belt-3d/",
   "items": [
@@ -203,5 +202,12 @@
     "Show-day animal figures and \"sold\" house models for local agents."
   ],
   "time": "27 Dec 2026, 9:38 PM AEDT",
-  "status": "Live: 46,669 designs; polished website copy ready for scoring."
+  "status": "Live: 46,669 designs; polished website copy ready for scoring.",
+  "needs_owner": "",
+  "ready_score": 95,
+  "metrics": {
+    "look": 82,
+    "gate": 95,
+    "biz": 88
+  }
 }
