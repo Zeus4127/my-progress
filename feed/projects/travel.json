@@ -3,10 +3,10 @@
   "name": "Travel Hull",
   "about": "Travel site + app",
   "stage": "live",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "goal": "Website to Level 5 at 80/100 from both checkers, then the app",
-  "time_to_goal": "The live site has reached its goal. The new look needs a new check.",
-  "next_step": "Sign and phone-test Android app 1.46, then list for approval.",
+  "time_to_goal": "Website goal reached. Next is Android app 1.46.",
+  "next_step": "Score the polished website copy, then build Android app 1.46 with the updated numbers and new icon.",
   "needs_zac": "",
   "picture": "travel-hull",
   "live_link": "zeus4127.github.io/quiet-flights/travel-hull/",
@@ -14,11 +14,11 @@
     {
       "name": "Travel Hull site + app",
       "type": "app",
-      "score": 82,
+      "score": 85,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "strict 83, first look 82 (17 Dec)",
-      "state": "Coastal magazine look live (86, Mon/Tue fix live); Android 15/16 app 1.46 web-bundle (90+) visually verified on disk.",
+      "score_words": "Live coastal look scored 85 in blind check (27 Dec); Android app 1.45 and updated emergency numbers live.",
+      "state": "Coastal website, Android app 1.45 (89 MB, with bottom bar), and updated emergency numbers (including Bali, Cook Islands, Thailand, South Africa and Fiji) are all live. Polished website copy ready for scoring.",
       "live_link": "zeus4127.github.io/quiet-flights/travel-hull/"
     }
   ],
@@ -155,12 +155,8 @@
   ],
   "report": [
     {
-      "date": "2026-12-27",
-      "text": "Android 15/16 app 1.46 web-bundle (90+) visually verified on disk."
-    },
-    {
-      "date": "2026-12-27",
-      "text": "Live site 86 with Coastal look and Monday/Tuesday fix live. App 1.45 (82, bottom bar) scheduled to build Sunday 7:15 am."
+      "date": "2026-12-28",
+      "text": "Updated emergency numbers across 9 countries are live on the website and trip tools, alongside Android app 1.45 (89 MB, with bottom bar). Polished website copy ready for scoring and Android app 1.46 lined up next."
     },
     {
       "date": "2026-12-26",
@@ -200,7 +196,7 @@
     },
     {
       "date": "2026-12-10",
-      "text": "Pushed live: fa5ae6e (6:08 PM) makes the fly-in play by itself (any scroll, tap or key stops it). cfcfb86 (8:46 PM) makes it smoother: frames blend while moving and settle on a clean frame when still."
+      "text": "Pushed live: the 6:08 PM update makes the fly-in play by itself (any scroll, tap or key stops it). the 8:46 PM update makes it smoother: frames blend while moving and settle on a clean frame when still."
     },
     {
       "date": "2026-12-10",
@@ -256,16 +252,16 @@
     },
     {
       "date": "2026-12-07",
-      "text": "Working copy moved to the Dell."
+      "text": "Working copy moved to the main build setup."
     }
   ],
   "ideas": [
     "Change the live name from Quiet Flights to Travel Hull everywhere.",
     "Add Travel Hull as a stop on the Studio Hull first screen."
   ],
-  "time": "2026-12-15 21:30 Sydney",
-  "status": "Live, with the new coastal magazine look.",
+  "time": "27 Dec 2026, 9:38 PM AEDT",
+  "status": "Live: coastal magazine look, Android app 1.45, and updated emergency numbers.",
   "latest_scores": "Strict overseer round 12: \"Travel Hull pages v12: 73/100\". First look round 12: \"Travel Hull pages v12: 66/100\". Round 11: overseer \"74/100\", first look \"76/100\".",
-  "working_now": "Live coastal look (86, Mon/Tue fix live); Android 15/16 app 1.46 web-bundle (90+) visually verified on disk.",
-  "next_up": "Sign and phone-test Android app 1.46, then list for approval."
+  "working_now": "Coastal website (85 look), Android app 1.45 (89 MB, with bottom bar), and updated emergency numbers across 9 countries are all live; polished website copy ready for scoring.",
+  "next_up": "Score the polished website copy, then build Android app 1.46 with the updated numbers and new icon."
 }

@@ -3,12 +3,12 @@
   "name": "Bargain Finder",
   "about": "Used ute, caravan and trailer price checker",
   "stage": "live",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "goal": "Not set yet",
   "time_to_goal": "Live now",
-  "next_step": "Sign Android app 6.6.5 and finish look round for approval.",
-  "working_now": "Live 8a5ef03 (small fix 15 live); Android 15/16 app 6.6.5 UI web-bundle (90+) visually verified on disk.",
-  "next_up": "Sign Android app 6.6.5 and finish look round for approval.",
+  "next_step": "Finish the Android app that matches the new look and test it on a phone.",
+  "working_now": "The new look is live, with warnings on written-off cars and money owing. The matching Android app is being built and waits for a phone test.",
+  "next_up": "Finish the Android app that matches the new look and test it on a phone.",
   "needs_zac": "",
   "picture": "bargain-finder",
   "live_link": "zeus4127.github.io/bargain-finder",
@@ -16,23 +16,19 @@
     {
       "name": "Bargain Finder",
       "type": "app",
-      "score": 61,
-      "score_kind": "chk",
+      "score": null,
+      "score_kind": "none",
       "stage": "live",
-      "score_words": "64 and 61 (17 Dec, new look C)",
-      "state": "New look C live on all 8 pages with small fix 15 live (8a5ef03). Android 15/16 app 6.6.5 UI web-bundle (90+) visually verified on disk.",
+      "score_words": "The look before this one scored 80 (27 Dec). The new look hasn't been scored since it went live.",
+      "state": "The new look is live, with warnings on written-off cars and money owing. The matching Android app is being built and waits for a phone test.",
       "live_link": "zeus4127.github.io/bargain-finder"
     }
   ],
   "score_history": [],
   "report": [
     {
-      "date": "2026-12-27",
-      "text": "Android 15/16 app 6.6.5 UI web-bundle (90+) visually verified on disk."
-    },
-    {
-      "date": "2026-12-27",
-      "text": "Live 8a5ef03: small fix 15 live."
+      "date": "2026-12-28",
+      "text": "Live 28 Dec, about 10:10 am: the new look, with warnings on written-off cars and money owing. The matching Android app is still being built."
     },
     {
       "date": "2026-12-26",
@@ -56,7 +52,7 @@
     },
     {
       "date": "2026-12-07",
-      "text": "Moved to the Dell."
+      "text": "Moved to the main build setup."
     },
     {
       "date": "2026-11-25",

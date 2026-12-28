@@ -1,14 +1,14 @@
 {
   "id": "studio",
   "name": "Studio Hull",
-  "about": "Website company: site, owner consoles, client showroom · worked on by the desktop checker",
+  "about": "Website company: site, owner consoles and client samples",
   "stage": "live",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "goal": "First screen and launch pages at 90/100, then go live",
   "time_to_goal": "The new pages are live. They need a new check.",
-  "next_step": "Swap final 1 service photo, sign Android app 2.1, and queue Price Builder + photo refresh for approval.",
-  "working_now": "Live 8960ccc; 38 of 39 replacement service photos eye-checked & ready (222 web files); Android 15/16 app 2.1 web-bundle (90+) verified; $0 quote-delivery & AU Local SEO packs ready.",
-  "next_up": "Swap final 1 service photo, sign Android app 2.1, and queue Price Builder + photo refresh for approval.",
+  "next_step": "Score the new live website, then build Android app 2.1 with the new app icon.",
+  "working_now": "Website is live with new photos, photo credits and Compare Any 2 Levels. Android app 2.0 (88 MB) is live.",
+  "next_up": "Score the new live website, then build Android app 2.1 with the new app icon.",
   "needs_zac": "",
   "picture": "hull-studio",
   "live_link": "zeus4127.github.io/hull-studio",
@@ -16,12 +16,12 @@
     {
       "name": "Studio Hull launch pages",
       "type": "site",
-      "score": 71,
+      "score": 83,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "round 8: first-look \"GOOD, 73/100. Fail.\"; strict \"DO NOT SHOW YET. Score 71/100\" (8 Dec)",
-      "state": "Live 8960ccc. 38 of 39 replacement service photos eye-checked & ready (222 web files); Android 15/16 app 2.1 web-bundle (90+) verified; Price Builder fix, $0 quote-delivery & AU Local SEO packs ready.",
-      "live_link": ""
+      "score_words": "The site before today's photos scored 83 (27 Dec); the new one isn't scored yet. Android app 2.0 is live.",
+      "state": "Website is live with new photos, photo credits and Compare Any 2 Levels. Android app 2.0 (88 MB) is live.",
+      "live_link": "zeus4127.github.io/hull-studio"
     },
     {
       "name": "Studio Hull old live site",
@@ -31,7 +31,7 @@
       "stage": "paused",
       "score_words": "No strict score for the live one.",
       "state": "Replaced by the new pages on 24 Dec.",
-      "live_link": "zeus4127.github.io/hull-studio"
+      "live_link": ""
     },
     {
       "name": "Studio Hull first screen",
@@ -63,12 +63,8 @@
   ],
   "report": [
     {
-      "date": "2026-12-27",
-      "text": "38 of 39 replacement service photos eye-checked & ready (222 web files); Android 15/16 app 2.1 web-bundle (90+) visually verified on disk; $0 quote-delivery & AU Local SEO packs ready."
-    },
-    {
-      "date": "2026-12-27",
-      "text": "Live 8960ccc: website round live. Android app 2.0 build 10 passed hidden phone test; Price Builder empty fix + photos verified."
+      "date": "2026-12-28",
+      "text": "Live 28 Dec, about 10:10 am: new photos, photo credits and Compare Any 2 Levels."
     },
     {
       "date": "2026-12-26",
@@ -84,7 +80,7 @@
     },
     {
       "date": "2026-12-22",
-      "text": "Granite owner console went live on 21 Dec (sample data only, hidden from Google)."
+      "text": "Granite owner console went live on 21 Dec with sample data only."
     },
     {
       "date": "2026-12-22",
@@ -96,7 +92,7 @@
     },
     {
       "date": "2026-12-17",
-      "text": "Private showroom page finished. Owner consoles all pass 80: Studio 88/84, Mega 84/85, Granite 80.5/84."
+      "text": "Client sample page finished. Owner consoles all pass 80: Studio 88/84, Mega 84/85, Granite 80.5/84."
     },
     {
       "date": "2026-12-09",

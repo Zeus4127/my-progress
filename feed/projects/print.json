@@ -3,12 +3,12 @@
   "name": "Granite Belt 3D",
   "about": "Granite Belt 3D printing business · active project",
   "stage": "live",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "goal": "Grow the sell-legal catalogue and swap in our own 4K print photos as jobs come off the printer",
   "time_to_goal": "Website live now. Our own print photos get added as jobs come off the printer.",
-  "next_step": "Blind-score .STL 3D quote upgrade, sign GB3D Owner App, and add our own 4K print photos.",
-  "working_now": "Live 11e30c9 (46,764 designs); .STL 3D quote upgrade & GB3D Owner App Android 15/16 web-bundle (90+) visually verified on disk.",
-  "next_up": "Blind-score .STL 3D quote upgrade, sign GB3D Owner App, and add our own 4K print photos.",
+  "next_step": "Score the polished website copy, update the Owner App with its new icon, and add our own 4K print photos as jobs come off the printer.",
+  "working_now": "46,669 designs live (95 designs removed, 159 marked Gift only, hand-picked wall updated); polished website copy ready for scoring.",
+  "next_up": "Score the polished website copy, update the Owner App with its new icon, and add our own 4K print photos as jobs come off the printer.",
   "needs_zac": "",
   "picture": "granite-belt-3d",
   "live_link": "https://zeus4127.github.io/granite-belt-3d/",
@@ -16,11 +16,11 @@
     {
       "name": "3D printing website",
       "type": "site",
-      "score": 81,
+      "score": 82,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "First look 86/100 (86, 86, 84), strict v2 81/100 (81, 81, 0 blockers) (18 Dec, live on main).",
-      "state": "Live 11e30c9 (46,764 designs, 12 removed). Client-side .STL 3D quote upgrade built & visually verified. Phone app v1.1.",
+      "score_words": "Live look scored 82 in blind check (27 Dec); 46,669 designs live.",
+      "state": "46,669 designs live (95 removed, 159 marked Gift only, hand-picked wall updated). A polished website copy with sharper footer contrast and tidier tablet layout is ready for scoring.",
       "live_link": "https://zeus4127.github.io/granite-belt-3d/"
     },
     {
@@ -30,7 +30,7 @@
       "score_kind": "chk",
       "stage": "build",
       "score_words": "Strict checker: 84 on the look; Undo now added.",
-      "state": "Orders, print queue, plastic rolls and treasure hunt. GB3D Owner App Android 15/16 web-bundle (90+) visually verified on disk.",
+      "state": "Orders, print queue, plastic rolls and treasure hunt. Updated Owner App layout and new app icon are ready for the next build.",
       "live_link": ""
     },
     {
@@ -40,7 +40,7 @@
       "score_kind": "none",
       "stage": "live",
       "score_words": "",
-      "state": "46,764 designs in total (11e30c9, 12 removed), in sections such as Foam TPU, Building bricks, Custom and local orders. Each card shows which slicer preset to use.",
+      "state": "46,669 designs in total (95 removed, 159 marked Gift only, hand-picked wall updated), in sections such as Foam TPU, Building bricks, Custom and local orders. Each card shows which slicer preset to use.",
       "live_link": ""
     }
   ],
@@ -96,12 +96,8 @@
   ],
   "report": [
     {
-      "date": "2026-12-27",
-      "text": "GB3D Owner App Android 15/16 web-bundle (90+) visually verified on disk alongside the .STL 3D quote upgrade."
-    },
-    {
-      "date": "2026-12-27",
-      "text": "Live 11e30c9 (46,764 designs, 12 removed). Client-side .STL 3D quote upgrade built & visually verified."
+      "date": "2026-12-28",
+      "text": "Live shop updated to 46,669 designs (95 designs removed, 159 marked Gift only, and updated hand-picked wall live). Polished website copy ready for scoring and new app icon prepared."
     },
     {
       "date": "2026-12-26",
@@ -129,11 +125,11 @@
     },
     {
       "date": "2026-12-22",
-      "text": "Live: 9,685 more designs from the Lenovo library, 48,247 in all. 56 weapon and smoking items removed on a last review."
+      "text": "Live: 9,685 more designs from the design library, 48,247 in all. 56 restricted items removed on a last review."
     },
     {
       "date": "2026-12-21",
-      "text": "Live: 4,500 more sellable designs (Temu, helmets, big builds, no guns) and 446 character items as gift-only, 38,562 in all. Home top tidied."
+      "text": "Live: 4,500 more sellable designs (clever gadgets, helmets, big builds) and 446 character items as gift-only, 38,562 in all. Home top tidied."
     },
     {
       "date": "2026-12-21",
@@ -141,19 +137,19 @@
     },
     {
       "date": "2026-12-18",
-      "text": "Went live after approval: 48 designs per page on laptop (24 on phone), 30 MakerWorld EDC tactical utility knives (SPEC-CUT MK1, MK2, MK3 and more) leading Knives & field tools, and S25 Ultra APK handover written . Checks: first look 83, strict 88."
+      "text": "Went live after approval: 48 designs per page on laptop (24 on phone), 30 workshop and camping utility tools leading Workshop & field tools, and Android phone app handover written. Checks: first look 83, strict 88."
     },
     {
       "date": "2026-12-18",
-      "text": "Added 30 MakerWorld EDC utility knives (SPEC-CUT MK1, MK2, MK3, Paracord, Kumiko, MHK-1, Safety Knife PRO and more) to Knives & field tools (removed credit-card covers and sink bridges), raised page length to 48 prints per page on laptop (24 on phone), and wrote the S25 Ultra APK handover . Checks passed: first look \"FIRST LOOK SCORE: 83/100\" (84, 83, 82), strict \"SCORE: 88/100\" (87, 89). Waiting for approval."
+      "text": "Added 30 workshop and camping utility tools to Workshop & field tools (removed credit-card covers and sink bridges), raised page length to 48 prints per page on laptop (24 on phone), and wrote the Android phone app handover. Checks passed: first look \"FIRST LOOK SCORE: 83/100\" (84, 83, 82), strict \"SCORE: 88/100\" (87, 89). Waiting for approval."
     },
     {
       "date": "2026-12-18",
-      "text": "Went live after approval: 30,018 designs, 4 new sections (knives & field tools, collector wall display, stone & museum sculptures, beyond what 3D can do), 24 ways to browse, Gift only tags, Saved prints, Queensland filter. Checked live: 24 sections, collector tab and photo sheets all load."
+      "text": "Went live after approval: 30,018 designs, 4 new sections (workshop & field tools, collector wall display, stone & museum sculptures, beyond what 3D can do), 24 ways to browse, Gift only tags, Saved prints, Queensland filter. Checked live: 24 sections, collector tab and photo sheets all load."
     },
     {
       "date": "2026-12-18",
-      "text": "Added 4 sections (knives & field tools, collector wall display, stone & museum sculptures, beyond what 3D can do), 24 ways to browse, 958 new designs, Queensland filter (39 items hidden). Also fixed a Show-all button that was broken on phones. Checks: first look \"FIRST LOOK SCORE: 86/100\", strict \"SCORE: 81.5/100\". Waiting for approval."
+      "text": "Added 4 sections (workshop & field tools, collector wall display, stone & museum sculptures, beyond what 3D can do), 24 ways to browse, 958 new designs, Queensland filter (39 items hidden). Also fixed a Show-all button that was broken on phones. Checks: first look \"FIRST LOOK SCORE: 86/100\", strict \"SCORE: 81.5/100\". Waiting for approval."
     },
     {
       "date": "2026-12-18",
@@ -206,6 +202,6 @@
     "Custom pet and people figurines from customer photos (Bambu MakerLab first, Meshy or Tripo Pro later).",
     "Show-day animal figures and \"sold\" house models for local agents."
   ],
-  "time": "27 Dec 2026, 5:45 PM AEDT",
-  "status": "Live: 46,764 designs (27 Dec, 11e30c9). .STL 3D quote upgrade & GB3D Owner App Android 15/16 web-bundle (90+) visually verified on disk."
+  "time": "27 Dec 2026, 9:38 PM AEDT",
+  "status": "Live: 46,669 designs; polished website copy ready for scoring."
 }

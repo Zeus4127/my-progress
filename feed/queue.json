@@ -1,32 +1,32 @@
 [
   {
-    "id": "extras",
-    "w": "Now",
-    "t": "All 12 active Android apps have 90+ Android 15/16 web-bundles visually verified on disk; 10-site speed, image & accessibility audit + $0 quote-delivery & AU Local SEO packs ready."
+    "project": "social",
+    "when": "Now",
+    "text": "Social Media & Music: Dark Social Manager is live (85 look); polished website copy ready for scoring. Nothing posts without your send."
   },
   {
-    "id": "studio",
-    "w": "Now",
-    "t": "Studio Hull: 38 of 39 replacement service photos eye-checked & ready (222 web files); app 2.1 (90+ bundle) verified; Price Builder fix ready."
+    "project": "print",
+    "when": "Now",
+    "text": "Granite Belt 3D: 46,669 designs live (95 designs removed, 159 marked Gift only, hand-picked wall updated); polished website copy ready for scoring."
   },
   {
-    "id": "survival",
-    "w": "Now",
-    "t": "5 Big 1 GB+ Survival Apps: unified 90+ UI shell & safety kit ready (full 3.4–3.7 GB offline libraries intact); Survive 4.24 (90+ bundle) verified."
+    "project": "travel",
+    "when": "Now",
+    "text": "Travel Hull: Coastal website (85 look), Android app 1.45 (89 MB, with bottom bar), and updated emergency numbers across 9 countries are all live; polished website copy ready for scoring."
   },
   {
-    "id": "social",
-    "w": "Now",
-    "t": "Social Manager dark redesign (84) live; newer copy 86 vs 83 + Android app 4.0 (90+ bundle) verified for approval list."
+    "project": "mega",
+    "when": "Now",
+    "text": "Mega Electrics: 3D website is live (81 look). An improved copy is waiting for a check."
   },
   {
-    "id": "appfinder",
-    "w": "Next",
-    "t": "App Finder new look 86 vs 82 + Android app 1.24 verified; Granite Belt 3D .STL quote + Owner App (90+ bundle) verified."
+    "project": "shares",
+    "when": "Now",
+    "text": "Shares/Crypto: Shorter Status page (85), TradingView charts, Android app 1.9.7, and SVL ASX 3.8 are all live; scheduled market updates keep running."
   },
   {
-    "id": "pitchsites",
-    "w": "Next",
-    "t": "Flagship B2B exporter site (4 pages, filter, spec builder, QA lookup) visually verified, ready for blind scoring."
+    "project": "track",
+    "when": "Now",
+    "text": "Track Edge: Website (87 look) and Android app 6.1 are live with hourly race updates; polished website copy ready for scoring."
   }
 ]

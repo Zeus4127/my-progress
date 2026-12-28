@@ -3,12 +3,12 @@
   "name": "Hill View",
   "about": "Hill View site + app",
   "stage": "live",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "goal": "Website to 80+ from both checkers, then live after approval",
   "time_to_goal": "3 to 5 days of build",
-  "next_step": "Blind-score the 1-tap Offline Bush Pack and sign Android app 2.18.",
-  "working_now": "Live 61b0be6 (website + app 2.17 live); 1-tap Offline Bush Pack (53/53) & Android 15/16 app 2.18 web-bundle (90+) visually verified on disk.",
-  "next_up": "Blind-score the 1-tap Offline Bush Pack and sign Android app 2.18.",
+  "next_step": "Score the polished website copy; Android app 2.18 waits until final map checks clear.",
+  "working_now": "Website (87 look, bookings not open yet) and Android app 2.17 are live; polished website copy ready for scoring.",
+  "next_up": "Score the polished website copy; Android app 2.18 waits until final map checks clear.",
   "needs_zac": "",
   "picture": "hillview-refuge",
   "live_link": "zeus4127.github.io/hillview-refuge",
@@ -16,11 +16,11 @@
     {
       "name": "Hill View live site",
       "type": "site",
-      "score": 74,
+      "score": 87,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "3-page split, check 2: strict \"SCORE: 74/100\", first look \"GOOD 76/100\" (15 Dec). Best strict so far \"SCORE: 78/100\" (round 3). Live site: strict \"SCORE: 61/100\", first look \"GOOD 74/100\".",
-      "state": "Live 61b0be6 (website fixes + Android app 2.17 live). Bookings are not open yet. 1-tap Offline Bush Pack (53/53 offline assets) & Android 15/16 app 2.18 web-bundle (90+) visually verified on disk.",
+      "score_words": "Live look scored 87 in blind check (27 Dec); Android app 2.17 live.",
+      "state": "Website and Android app 2.17 are live (bookings are not open yet). Polished website copy (all Wildlife and Nearby photos open, booking bar on Screen 1, tidy half-screen footer) is ready for scoring.",
       "live_link": "zeus4127.github.io/hillview-refuge"
     },
     {
@@ -68,12 +68,8 @@
   ],
   "report": [
     {
-      "date": "2026-12-27",
-      "text": "Android 15/16 app 2.18 web-bundle (90+) visually verified on disk alongside the 1-tap Offline Bush Pack (53/53 offline assets)."
-    },
-    {
-      "date": "2026-12-27",
-      "text": "Live 61b0be6: website fixes + Android app 2.17 live. 1-tap Offline Bush Pack visually verified (53/53 offline assets)."
+      "date": "2026-12-28",
+      "text": "Live website scored 87 in blind check with Android app 2.17 live (bookings not open yet). Polished website copy is ready for scoring and the new app icon is sliced; app 2.18 waits until final checks clear."
     },
     {
       "date": "2026-12-26",
@@ -89,7 +85,7 @@
     },
     {
       "date": "2026-12-17",
-      "text": "Website parked until the other sites reach 80 (best strict 78). Grok is working on the game."
+      "text": "Website parked until the other sites reach 80 (best strict 78). Game work is paused for now."
     },
     {
       "date": "2026-12-15",
@@ -101,11 +97,11 @@
     },
     {
       "date": "2026-12-09",
-      "text": "Jarvis now working on the game"
+      "text": "Game work picked up separately."
     },
     {
       "date": "2026-12-09",
-      "text": "Game handed over to Jarvis."
+      "text": "Game work moved to its own track."
     },
     {
       "date": "2026-12-09",
@@ -153,5 +149,5 @@
     "Finish the offline street map, Applethorpe to Tenterfield.",
     "Send game previews as small videos and stills in a private page so they open on the phone."
   ],
-  "updated_time": "5:45 PM AEDT"
+  "updated_time": "9:38 PM AEDT"
 }
