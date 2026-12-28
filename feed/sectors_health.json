@@ -1,0 +1,98 @@
+{
+  "updated": "2026-12-28",
+  "scored_at": "2026-12-28T06:31:26Z",
+  "overall_score": 94,
+  "target_score": 94,
+  "traffic_light": "GREEN",
+  "status_text": "Running clean \u2014 keep rolling!",
+  "cadence": "Auto-checked every 3 days (7:30 AM)",
+  "projects_sorted": 16,
+  "tests_passed": "116/116",
+  "pillars": [
+    {
+      "name": "Cleanliness",
+      "score": 20,
+      "max": 20
+    },
+    {
+      "name": "Research & Gates",
+      "score": 20,
+      "max": 20
+    },
+    {
+      "name": "Zero Repeat Bugs",
+      "score": 20,
+      "max": 20
+    },
+    {
+      "name": "API & Live Health",
+      "score": 14,
+      "max": 20
+    },
+    {
+      "name": "Focus (1 Job / Laptop)",
+      "score": 20,
+      "max": 20
+    }
+  ],
+  "sectors": [
+    {
+      "id": "socials",
+      "name": "Socials & Music",
+      "score": 82,
+      "checks": "58/58 PASS",
+      "projects": "Granite Storms \u00b7 Granite Thunder \u00b7 Social Manager",
+      "note": "All gates passing; ready for 5-min Meta API sign-in."
+    },
+    {
+      "id": "web_apps",
+      "name": "Websites, Apps & Pitches",
+      "score": 95,
+      "checks": "22/22 PASS",
+      "projects": "Studio Hull \u00b7 GB3D \u00b7 Hill View \u00b7 Mega \u00b7 Survival \u00b7 Travel \u00b7 Pitches \u00b7 Progress",
+      "note": "Zero-leak, colour, mobile & legal gates armed."
+    },
+    {
+      "id": "quant_paper",
+      "name": "Markets & Racing Lab",
+      "score": 96,
+      "checks": "20/20 PASS",
+      "projects": "Shares & Crypto \u00b7 Track Edge",
+      "note": "Strict data-freshness, 2-source & compliance gates armed."
+    },
+    {
+      "id": "finders",
+      "name": "Deal & Data Finders",
+      "score": 95,
+      "checks": "16/16 PASS",
+      "projects": "Bargain Finder \u00b7 Acreage Finder \u00b7 App Finder",
+      "note": "Anti-ban, honest-pricing & daily-scan parity gates armed."
+    }
+  ],
+  "fleet": [
+    {
+      "name": "Lenovo Main (34 GB)",
+      "status": "Ready",
+      "wip": "0 / 1 active"
+    },
+    {
+      "name": "HP Laptop 3 (16 GB)",
+      "status": "Ready",
+      "wip": "0 / 1 active"
+    },
+    {
+      "name": "Laptop 2 (8 GB)",
+      "status": "Ready",
+      "wip": "0 / 1 active"
+    }
+  ],
+  "history": [
+    [
+      "2026-12-28",
+      94
+    ]
+  ],
+  "alerts": [
+    "Socials & Music (82%): Ready for 5-min free Meta sign-in to unlock automatic Facebook & Instagram Reels."
+  ]
+}
