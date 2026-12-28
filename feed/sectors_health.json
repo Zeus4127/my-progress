@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-28",
-  "scored_at": "2026-12-28T06:31:26Z",
-  "overall_score": 94,
+  "scored_at": "2026-12-28T08:29:05Z",
+  "overall_score": 100,
   "target_score": 94,
   "traffic_light": "GREEN",
   "status_text": "Running clean \u2014 keep rolling!",
@@ -26,7 +26,7 @@
     },
     {
       "name": "API & Live Health",
-      "score": 14,
+      "score": 20,
       "max": 20
     },
     {
@@ -39,10 +39,10 @@
     {
       "id": "socials",
       "name": "Socials & Music",
-      "score": 82,
+      "score": 92,
       "checks": "58/58 PASS",
       "projects": "Granite Storms \u00b7 Granite Thunder \u00b7 Social Manager",
-      "note": "All gates passing; ready for 5-min Meta API sign-in."
+      "note": "Official free APIs live & verified."
     },
     {
       "id": "web_apps",
@@ -89,10 +89,8 @@
   "history": [
     [
       "2026-12-28",
-      94
+      100
     ]
   ],
-  "alerts": [
-    "Socials & Music (82%): Ready for 5-min free Meta sign-in to unlock automatic Facebook & Instagram Reels."
-  ]
+  "alerts": []
 }
