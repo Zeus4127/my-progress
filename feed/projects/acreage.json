@@ -3,23 +3,23 @@
   "name": "Acreage Finder",
   "about": "Acreage Finder",
   "stage": "live",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "goal": "Not set yet",
   "time_to_goal": "Not planned yet",
-  "next_step": "Score the polished website copy, then build Android app 3.5 with the new app icon while daily scans keep running.",
-  "working_now": "Website (88 look) is live with daily rural land scans running; polished website copy ready for scoring.",
-  "next_up": "Score the polished website copy, then build Android app 3.5 with the new app icon while daily scans keep running.",
+  "next_step": "Build Android app 3.5 to match the new website.",
+  "working_now": "The website (89 look) and Android app 3.4 are live with daily rural land scans running.",
+  "next_up": "Build Android app 3.5 to match the new website.",
   "picture": "acreage",
   "live_link": "zeus4127.github.io/acreage-finder",
   "items": [
     {
       "name": "Acreage Finder",
       "type": "app",
-      "score": 88,
+      "score": 89,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "Live look scored 88 in blind check (27 Dec).",
-      "state": "Website is live with daily rural property scans running. Polished website copy (keeping phone map price tags visible and trimming Home to about 2.5 screens) is ready for scoring.",
+      "score_words": "Live website scored 89.",
+      "state": "The website and Android app 3.4 are live with daily rural land scans running.",
       "live_link": "zeus4127.github.io/acreage-finder"
     }
   ],
@@ -46,7 +46,7 @@
   "needs_owner": "",
   "ready_score": 95,
   "metrics": {
-    "look": 88,
+    "look": 89,
     "gate": 95,
     "biz": 88
   }

@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-lE0XPRRsfGvbBqAOJPVWj8PphEg5IvjZSLViMj6zEmE='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-s6YVeCEyWWzTSsz1Rsb2mePxop0AXOTOSPMmfxmNwMw='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
 <title>My Progress</title>
 <meta name="description" content="Private progress tracker for live sites, apps, games and system health. Honest checker scores, current work queue, and Design options.">
 <link rel="icon" href="data:,">
@@ -201,10 +201,10 @@ details.mp-fold>summary.mp-fsum::-webkit-details-marker{display:none}
 }
 /* everything */
 .find{display:flex;gap:8px;margin:0 14px 10px}
-.find input{flex:1;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 13px;min-height:44px}
+.find input{flex:1;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 13px;min-height:48px}
 .find input::placeholder{color:var(--ink2)}
 .segc{display:flex;margin:0 14px 10px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel)}
-.segc button{flex:1;border:0;background:none;padding:9px 4px;font-weight:600;font-size:max(13px,var(--min));min-height:44px;color:var(--ink2);min-width:0}
+.segc button{flex:1;border:0;background:none;padding:9px 4px;font-weight:600;font-size:max(13px,var(--min));min-height:48px;color:var(--ink2);min-width:0}
 .segc button.on{background:var(--panel2);color:var(--acc);box-shadow:inset 0 -2px 0 var(--acc)}
 .rows{display:grid;gap:9px;margin:0 14px}
 .row{display:grid;grid-template-columns:24px 50px 1fr auto;gap:10px;align-items:center;width:100%;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:10px 12px 10px 8px;text-align:left;transition:border-color .15s}
@@ -850,13 +850,23 @@ function projects(){
   +(inactive.length?`<details class="mp-fold proj-fold"><summary class="mp-fsum"><span><b>Paused &amp; not started (${inactive.length})</b><small>${esc(previewNames(inactive))}</small></span><i aria-hidden="true"></i></summary><div class="posters">${inactive.map(poster).join("")}</div></details>`:"")
   +tabs("projects");
 }
+let allMode="clean";
+function cleanItems(){
+ return P.filter(p=>p.id!="system"&&p.it.length&&(p.g=="live"||p.g=="build")).map(p=>{
+  const primary=p.it.find(d=>d.g=="live"&&d.s!=null)||p.it.find(d=>d.s!=null)||p.it[0];
+  return {n:p.n,t:primary.t,s:p.m&&p.m.look!=null?p.m.look:primary.s,k:primary.k,g:p.g,q:primary.q,st:p.now||primary.st,u:p.u||primary.u,i:p.i||primary.i,p:p,pm:p.pm};
+ });
+}
 function list(){
- let L=ALL.filter(d=>(filt=="all"||(filt=="new"?d.g=="idea":d.t==filt))&&(!find||(d.n+" "+d.p.n).toLowerCase().includes(find.toLowerCase())));
+ const base=allMode=="clean"?cleanItems():ALL;
+ let L=base.filter(d=>(filt=="all"||(filt=="new"?d.g=="idea":d.t==filt))&&(!find||(d.n+" "+d.p.n).toLowerCase().includes(find.toLowerCase())));
  L.sort(sort=="score"?(a,b)=>(b.s??-1)-(a.s??-1):sort=="work"?(a,b)=>(a.s??999)-(b.s??999):(a,b)=>a.n.localeCompare(b.n));
  return L.length?L.map(row).join(""):`<p class="note" style="margin:6px 2px">Nothing matches "${esc(find)}".</p>`;
 }
 function everything(){
- return topbar("","","all")+`<div class="sec" style="margin-top:8px"><h3>Everything</h3><span>${ALL.length} sites, apps and games</span></div>
+ const cl=cleanItems();
+ return topbar("","","all")+`<div class="sec" style="margin-top:8px"><h3>Everything</h3><span>${allMode=="clean"?`${cl.length} active projects`:`${ALL.length} sites, apps and games`}</span></div>
+ <div class="segc" role="group" aria-label="View density">${[["clean",`Clean ${cl.length}-row view`],["full",`All ${ALL.length} items`]].map(m=>`<button data-am="${m[0]}" class="${allMode==m[0]?"on":""}">${m[1]}</button>`).join("")}</div>
  <div class="find"><input id="find" type="search" placeholder="Search by name" aria-label="Search by name" value="${esc(find)}"></div>
  <div class="segc" role="group" aria-label="Sort">${[["score","Best first"],["work","Needs most work"],["az","A to Z"]].map(s=>`<button data-sort="${s[0]}" class="${sort==s[0]?"on":""}">${s[1]}</button>`).join("")}</div>
  <div class="segc" role="group" aria-label="Type">${F.map(f=>`<button data-f="${f[0]}" class="${filt==f[0]?"on":""}">${f[1]}</button>`).join("")}</div>
@@ -953,6 +963,7 @@ document.addEventListener("click",e=>{
  else if(t=q("[data-f]")){filt=t.dataset.f;draw()}
  else if(t=q("[data-pick]"))showPick(t.dataset.pick);
  else if(t=q("[data-arr]")){const r=document.getElementById("reel");if(r)r.scrollBy({left:t.dataset.arr*(r.clientWidth-240),behavior:calm()})}
+ else if(t=q("[data-am]")){allMode=t.dataset.am;draw()}
  else if(t=q("[data-sort]")){sort=t.dataset.sort;draw()}
  else if(t=q("[data-sc]")){
   const el=document.getElementById(t.dataset.sc);

@@ -1,19 +1,19 @@
 {
   "id": "vibe",
-  "name": "Vibe",
-  "about": "Vibe private app, Wavessa cafe, VibeArcade · parked",
+  "name": "Parked apps",
+  "about": "Private app, Wavessa cafe, VibeArcade · parked",
   "stage": "paused",
   "updated": "2026-12-17",
-  "goal": "Vibe is at 90. Wavessa and VibeArcade have no goal set.",
-  "time_to_goal": "Vibe reached. The others are not planned yet.",
+  "goal": "The private app is at 90. Wavessa and VibeArcade have no goal set.",
+  "time_to_goal": "The private app got there. The others are not planned yet.",
   "next_step": "Paused. Next it gets ranked keep or drop, then the best one is worked up to 80.",
-  "working_now": "",
+  "working_now": "Paused for now.",
   "next_up": "Paused. Next it gets ranked keep or drop, then the best one is worked up to 80.",
   "picture": "wavessa",
   "live_link": "",
   "items": [
     {
-      "name": "Vibe private app",
+      "name": "Private app",
       "type": "app",
       "score": 90,
       "score_kind": "chk",
@@ -47,7 +47,7 @@
   "report": [
     {
       "date": "2026-11-28",
-      "text": "Vibe app passed: both checks 90."
+      "text": "Private app passed: both checks 90."
     }
   ],
   "ideas": [],

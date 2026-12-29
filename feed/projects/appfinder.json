@@ -3,23 +3,23 @@
   "name": "App Finder",
   "about": "Website + Android app 1.23 live (2.8 MB, daily scans running)",
   "stage": "live",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "goal": "Keep daily scans running on the new look and phone app",
   "time_to_goal": "Live now",
-  "next_step": "Score the polished website copy, then build Android app 1.24 with the new app icon.",
-  "working_now": "Website (85 look) and Android app 1.23 (2.8 MB) are live with daily scans running; polished website copy ready for scoring.",
-  "next_up": "Score the polished website copy, then build Android app 1.24 with the new app icon.",
+  "next_step": "Add quick filters for truly free, no ads and works offline, then build Android app 1.24.",
+  "working_now": "The website (96 look) and Android app 1.23 are live with daily scans running.",
+  "next_up": "Add quick filters for truly free, no ads and works offline, then build Android app 1.24.",
   "picture": "app-finder",
   "live_link": "zeus4127.github.io/App-finder",
   "items": [
     {
       "name": "App Finder",
       "type": "app",
-      "score": 85,
+      "score": 96,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "Live look scored 85 in blind check (27 Dec); Android app 1.23 live (2.8 MB).",
-      "state": "Website and Android app 1.23 (2.8 MB) are live with daily scans running. A polished website copy with cleaner badge spacing and top bar layout is ready for scoring.",
+      "score_words": "Live website scored 96.",
+      "state": "The website and Android app 1.23 are live with daily scans running.",
       "live_link": "zeus4127.github.io/App-finder"
     }
   ],
@@ -69,7 +69,7 @@
   "needs_owner": "",
   "ready_score": 94,
   "metrics": {
-    "look": 85,
+    "look": 96,
     "gate": 95,
     "biz": 86
   }

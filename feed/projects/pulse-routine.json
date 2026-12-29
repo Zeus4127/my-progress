@@ -1,14 +1,14 @@
 {
   "id": "pulse-routine",
-  "name": "Pulse Routine (Vibe)",
-  "about": "Personal, family & friends companion app for the Vibe frequency device · active Android app",
+  "name": "Pulse Routine",
+  "about": "Private phone app for daily routines",
   "stage": "live",
   "updated": "2026-12-28",
-  "goal": "60 Settings Explorer & Deep Plain-English Guide at 90+ with zero-data-loss in-place update",
-  "time_to_goal": "Staged for Android 90+ UX wave",
-  "next_step": "Audit current UI and stage 60 Settings Explorer & Deep Plain-English Guide (Routines in secondary tab) + calm intensity-0 tip.",
-  "working_now": "Android v1.9.35 live in daily use; 60 Settings Explorer & Deep Plain-English Guide + calm intensity-0 reminder locked for next 90+ wave.",
-  "next_up": "Lead with 60 Settings Explorer & Plain-English Guide (keep Routines in a secondary tab) and sign in-place update with zero data loss.",
+  "goal": "A clear plain-English guide to all 60 settings, with no saved data lost in updates",
+  "time_to_goal": "Settings guide is in. Now in daily use.",
+  "next_step": "Use the new settings guide day to day, then fix anything that feels unclear.",
+  "working_now": "Android app 1.9.35 is in daily use, now with a plain-English guide to all 60 settings.",
+  "next_up": "Use the new settings guide day to day, then fix anything that feels unclear.",
   "needs_owner": "",
   "picture": "",
   "live_link": "",
@@ -20,13 +20,13 @@
   },
   "items": [
     {
-      "name": "Pulse Routine (Vibe) Android App",
+      "name": "Pulse Routine Android App",
       "type": "app",
       "score": 88,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "v1.9.35 active in daily use; 90+ Settings Explorer upgrade locked for next wave.",
-      "state": "Personal, family & friends only. Next wave leads with the 60 Settings Explorer & Deep Plain-English Guide plus a calm intensity-0 reminder.",
+      "score_words": "Version 1.9.35, in daily use.",
+      "state": "In daily use, with a searchable plain-English guide to all 60 settings.",
       "live_link": ""
     }
   ],
@@ -34,13 +34,13 @@
     {
       "date": "2026-12-28",
       "score": 88,
-      "what": "Verified active on device (v1.9.35); 60 Settings Explorer wave locked"
+      "what": "App 1.9.35 checked in daily use"
     }
   ],
   "report": [
     {
       "date": "2026-12-28",
-      "text": "Added as active Project #17 (separate from parked Wavessa and VibeArcade). Locked UX priority: 60 Settings Explorer & Deep Plain-English Guide first, Routines in secondary tab, plus a calm intensity-0 tip."
+      "text": "Settings guide added to the app. Saved data carried over with nothing lost."
     }
   ],
   "ideas": [

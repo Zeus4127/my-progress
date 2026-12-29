@@ -1,13 +1,13 @@
 {
   "id": "games",
   "name": "Games",
-  "about": "Epochs of Conquest, Backroads, Last Island, Hive Breach · parked",
+  "about": "Epochs of Conquest, Last Island, Hive Breach and one more · parked",
   "stage": "paused",
   "updated": "2026-12-17",
   "goal": "Not set yet",
   "time_to_goal": "Not planned yet",
   "next_step": "Paused. Next it gets ranked keep or drop, then the best one is worked up to 80.",
-  "working_now": "",
+  "working_now": "Paused for now.",
   "next_up": "Paused. Next it gets ranked keep or drop, then the best one is worked up to 80.",
   "picture": "",
   "live_link": "",
@@ -27,7 +27,7 @@
   "report": [
     {
       "date": "2026-12-09",
-      "text": "Backroads, Epochs of Conquest and Hive Breach added to the Our work wall."
+      "text": "Epochs of Conquest, Hive Breach and one more game added to the Our work wall."
     }
   ],
   "ideas": [],

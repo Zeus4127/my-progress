@@ -16,45 +16,5 @@
     "api_and_live_health": 20,
     "focus_wip": 20
   },
-  "projects_checked": 17,
-  "hygiene_issues": [],
-  "sector_suites_all_pass": true,
-  "sector_suites": {
-    "sector1_socials_media": {
-      "pass": true,
-      "summary": " | OK",
-      "tests": 19
-    },
-    "sector1_socials_api": {
-      "pass": true,
-      "summary": " | OK",
-      "tests": 19
-    },
-    "sector1_socials_pro_editor": {
-      "pass": true,
-      "summary": " | OK",
-      "tests": 57
-    },
-    "sector2_web_apps": {
-      "pass": true,
-      "summary": " | OK",
-      "tests": 22
-    },
-    "sector3_quant_paper": {
-      "pass": true,
-      "summary": " | OK",
-      "tests": 20
-    },
-    "sector4_finders": {
-      "pass": true,
-      "summary": " | OK",
-      "tests": 16
-    }
-  },
-  "socials_known_bad": {
-    "pass": true,
-    "summary": " | SUMMARY: 22/22 PASS in 99s  (100% PASS - all known-good pass, all known-bad caught) | SAFETY: chrome=0 posts=0 credits=0 network=0 live_pushes=0"
-  },
-  "notes": [],
-  "api_tokens_wired": true
+  "projects_checked": 17
 }

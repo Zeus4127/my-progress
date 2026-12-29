@@ -3,21 +3,21 @@
   "name": "Travel Hull",
   "about": "Travel site + app",
   "stage": "live",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "goal": "Website to Level 5 at 80/100 from both checkers, then the app",
   "time_to_goal": "Website goal reached. Next is Android app 1.46.",
-  "next_step": "Score the polished website copy, then build Android app 1.46 with the updated numbers and new icon.",
+  "next_step": "Build Android app 1.46 with the new Airport Mode pack.",
   "picture": "travel-hull",
   "live_link": "zeus4127.github.io/quiet-flights/travel-hull/",
   "items": [
     {
       "name": "Travel Hull site + app",
       "type": "app",
-      "score": 85,
+      "score": 88,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "Live coastal look scored 85 in blind check (27 Dec); Android app 1.45 and updated emergency numbers live.",
-      "state": "Coastal website, Android app 1.45 (89 MB, with bottom bar), and updated emergency numbers (including Bali, Cook Islands, Thailand, South Africa and Fiji) are all live. Polished website copy ready for scoring.",
+      "score_words": "Live website scored 88.",
+      "state": "The coastal website and Android app 1.45 are live, with updated emergency numbers for 9 countries.",
       "live_link": "zeus4127.github.io/quiet-flights/travel-hull/"
     }
   ],
@@ -187,7 +187,7 @@
     },
     {
       "date": "2026-12-15",
-      "text": "Granite Belt research checked: 11 mistakes fixed, including the farmers market being Friday not Saturday, Balancing Heart opening Tuesday, and the Christmas Farm being shut Mon and Tue. Data built with an 'open now' list, an 'Open Mon–Tue' filter, events by date and 3 day-trip loops. Unconfirmed places never show as open."
+      "text": "Granite Belt research checked: 11 mistakes fixed, including the farmers market being Friday not Saturday, one winery opening Tuesday, and the Christmas Farm being shut Mon and Tue. Data built with an 'open now' list, an 'Open Mon–Tue' filter, events by date and 3 day-trip loops. Unconfirmed places never show as open."
     },
     {
       "date": "2026-12-11",
@@ -259,14 +259,14 @@
     "Add Travel Hull as a stop on the Studio Hull first screen."
   ],
   "time": "27 Dec 2026, 9:38 PM AEDT",
-  "status": "Live: coastal magazine look, Android app 1.45, and updated emergency numbers.",
+  "status": "The coastal website (88 look) and Android app 1.45 are live, with emergency numbers for 9 countries.",
   "latest_scores": "Strict overseer round 12: \"Travel Hull pages v12: 73/100\". First look round 12: \"Travel Hull pages v12: 66/100\". Round 11: overseer \"74/100\", first look \"76/100\".",
-  "working_now": "Coastal website (85 look), Android app 1.45 (89 MB, with bottom bar), and updated emergency numbers across 9 countries are all live; polished website copy ready for scoring.",
-  "next_up": "Score the polished website copy, then build Android app 1.46 with the updated numbers and new icon.",
+  "working_now": "The coastal website (88 look) and Android app 1.45 are live, with emergency numbers for 9 countries.",
+  "next_up": "Build Android app 1.46 with the new Airport Mode pack.",
   "needs_owner": "",
   "ready_score": 95,
   "metrics": {
-    "look": 85,
+    "look": 88,
     "gate": 95,
     "biz": 86
   }

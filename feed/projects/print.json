@@ -3,23 +3,23 @@
   "name": "Granite Belt 3D",
   "about": "Granite Belt 3D printing business · active project",
   "stage": "live",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "goal": "Grow the sell-legal catalogue and swap in our own 4K print photos as jobs come off the printer",
   "time_to_goal": "Website live now. Our own print photos get added as jobs come off the printer.",
-  "next_step": "Score the polished website copy, update the Owner App with its new icon, and add our own 4K print photos as jobs come off the printer.",
-  "working_now": "46,669 designs live (95 designs removed, 159 marked Gift only, hand-picked wall updated); polished website copy ready for scoring.",
-  "next_up": "Score the polished website copy, update the Owner App with its new icon, and add our own 4K print photos as jobs come off the printer.",
+  "next_step": "Add our own 4K print photos as jobs come off the printer, and bring the phone app up to date with the new shop.",
+  "working_now": "The new shop layout is live (87 look): bigger pictures, full design names, a size guide and a quote bag. 46,255 designs are live.",
+  "next_up": "Add our own 4K print photos as jobs come off the printer, and bring the phone app up to date with the new shop.",
   "picture": "granite-belt-3d",
   "live_link": "https://zeus4127.github.io/granite-belt-3d/",
   "items": [
     {
       "name": "3D printing website",
       "type": "site",
-      "score": 82,
+      "score": 87,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "Live look scored 82 in blind check (27 Dec); 46,669 designs live.",
-      "state": "46,669 designs live (95 removed, 159 marked Gift only, hand-picked wall updated). A polished website copy with sharper footer contrast and tidier tablet layout is ready for scoring.",
+      "score_words": "Live website scored 87.",
+      "state": "The new shop layout is live, with 46,255 designs, bigger pictures, full design names, a size guide and a quote bag.",
       "live_link": "https://zeus4127.github.io/granite-belt-3d/"
     },
     {
@@ -39,7 +39,7 @@
       "score_kind": "none",
       "stage": "live",
       "score_words": "",
-      "state": "46,669 designs in total (95 removed, 159 marked Gift only, hand-picked wall updated), in sections such as Foam TPU, Building bricks, Custom and local orders. Each card shows which slicer preset to use.",
+      "state": "46,255 designs in total, in sections such as Foam TPU, Building bricks, Custom and local orders. Each card shows which slicer preset to use.",
       "live_link": ""
     }
   ],
@@ -202,11 +202,11 @@
     "Show-day animal figures and \"sold\" house models for local agents."
   ],
   "time": "27 Dec 2026, 9:38 PM AEDT",
-  "status": "Live: 46,669 designs; polished website copy ready for scoring.",
+  "status": "The new shop layout is live (87 look): bigger pictures, full design names, a size guide and a quote bag. 46,255 designs are live.",
   "needs_owner": "",
   "ready_score": 95,
   "metrics": {
-    "look": 82,
+    "look": 87,
     "gate": 95,
     "biz": 88
   }

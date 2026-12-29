@@ -175,17 +175,17 @@
   ],
   "fleet": [
     {
-      "name": "Lenovo Main (32 GB / RTX 5070)",
+      "name": "Main computer",
       "status": "Lane configured · live WIP not polled",
       "wip": "Max 1 active · stamped 2026-12-28T14:18:15Z"
     },
     {
-      "name": "HP Laptop 3 (16 GB)",
+      "name": "Second computer",
       "status": "Lane configured · live WIP not polled",
       "wip": "Max 1 active · stamped 2026-12-28T14:18:15Z"
     },
     {
-      "name": "Laptop 2 (8 GB Light-RAM)",
+      "name": "Third computer",
       "status": "Lane configured · live WIP not polled",
       "wip": "Max 1 active · stamped 2026-12-28T14:18:15Z"
     }
