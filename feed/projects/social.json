@@ -3,11 +3,11 @@
   "name": "Social Media & Music",
   "about": "Social Manager app + Granite Storms (@granitestorms) & Granite Thunder (@granitethundermusic) across all 5 platforms",
   "stage": "live",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "goal": "Both brands growing smoothly across all 5 platforms with zero-flaw clips & auto AI labels",
   "time_to_goal": "Ongoing",
   "next_step": "Finish the Album 1 lyric videos and review the queued clips before any post goes out.",
-  "working_now": "The dark Social Manager is live (84 look). Nothing posts without your send.",
+  "working_now": "The dark Social Manager is live (91 look). Nothing posts without your send.",
   "next_up": "Finish the Album 1 lyric videos and review the queued clips before any post goes out.",
   "picture": "",
   "live_link": "zeus4127.github.io/social-manager/",
@@ -15,10 +15,10 @@
     {
       "name": "Social Manager (App & Site)",
       "type": "app",
-      "score": 84,
+      "score": 91,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "Live look scored 84.",
+      "score_words": "Live look scored 91.",
       "state": "The dark Social Manager is live. A tidier version with clearer sound labels is being checked.",
       "live_link": "zeus4127.github.io/social-manager/"
     },
@@ -73,7 +73,7 @@
   "needs_owner": "",
   "ready_score": 92,
   "metrics": {
-    "look": 84,
+    "look": 91,
     "gate": 92,
     "biz": 84
   }

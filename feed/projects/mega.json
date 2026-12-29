@@ -7,7 +7,7 @@
   "goal": "New 3D website to Level 5 at 80/100, then the app",
   "time_to_goal": "Website goal reached.",
   "next_step": "Build a fresh Android app to match the new website. The app on the site is still version 2.57.",
-  "working_now": "The improved 3D website is live (88 look), with map and menu fixes, one-tap calling and a simple four-step quote form.",
+  "working_now": "The improved 3D website is live (93 look), with map and menu fixes, one-tap calling and a simple four-step quote form.",
   "next_up": "Build a fresh Android app to match the new website. The app on the site is still version 2.57.",
   "picture": "mega-electrics",
   "live_link": "zeus4127.github.io/mega-electrics",
@@ -25,10 +25,10 @@
     {
       "name": "Mega new 3D version",
       "type": "site",
-      "score": 88,
+      "score": 93,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "Live website scored 88.",
+      "score_words": "Live website scored 93.",
       "state": "The improved 3D website is live, with map and menu fixes, one-tap calling and a simple four-step quote form.",
       "live_link": "zeus4127.github.io/mega-electrics"
     }
@@ -118,7 +118,7 @@
     "A working quote tool, so the forms do something."
   ],
   "time": "27 Dec 2026, 9:38 PM AEDT",
-  "status": "The improved 3D website is live (88 look), with map and menu fixes, one-tap calling and a simple four-step quote form.",
+  "status": "The improved 3D website is live (93 look), with map and menu fixes, one-tap calling and a simple four-step quote form.",
   "scores": [
     "First look score: 84/100",
     "Strict overseer score: 81/100"
@@ -126,7 +126,7 @@
   "needs_owner": "",
   "ready_score": 94,
   "metrics": {
-    "look": 88,
+    "look": 93,
     "gate": 95,
     "biz": 82
   }

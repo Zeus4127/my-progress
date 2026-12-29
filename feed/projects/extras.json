@@ -3,7 +3,7 @@
   "name": "Other work",
   "about": "Smaller jobs",
   "stage": "live",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "goal": "Not set yet",
   "time_to_goal": "Not planned yet",
   "next_step": "Score the polished website copies, review the 19 new app icons, and build the next signed phone app batch.",
@@ -15,10 +15,10 @@
     {
       "name": "My Progress site + app",
       "type": "app",
-      "score": 82,
+      "score": 90,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "Shorter 82 layout live on phone and laptop (27 Dec).",
+      "score_words": "Live look scored 90.",
       "state": "Shorter 82 layout is live on phone and laptop, with 19 new app icons sliced and polished website copies ready for scoring across active sites.",
       "live_link": "zeus4127.github.io/my-progress"
     },
@@ -56,7 +56,7 @@
   "needs_owner": "",
   "ready_score": 95,
   "metrics": {
-    "look": 82,
+    "look": 90,
     "gate": 95,
     "biz": 90
   }
