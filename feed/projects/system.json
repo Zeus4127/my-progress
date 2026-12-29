@@ -9,7 +9,7 @@
  "next_step": "Keeps checking by itself.",
  "working_now": "",
  "next_up": "Keeps checking by itself.",
- "needs_zac": "Nightly second copy is switched off.",
+ "needs_zac": "Passport drive is not connected; Nightly second copy is switched off.",
  "picture": "",
  "live_link": "",
  "items": [],
@@ -41,7 +41,7 @@
   },
   {
    "date": "2026-12-29",
-   "text": "Lenovo jobs: Nightly second copy is switched off"
+   "text": "Lenovo jobs: Passport drive is not connected; Nightly second copy is switched off"
   },
   {
    "date": "2026-12-27",
