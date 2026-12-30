@@ -9,7 +9,7 @@
  "next_step": "Keeps checking by itself.",
  "working_now": "",
  "next_up": "Keeps checking by itself.",
- "needs_zac": "Shares morning reader failed; Nightly second copy is switched off.",
+ "needs_owner": "Shares morning reader failed; Nightly second copy is switched off.",
  "picture": "",
  "live_link": "",
  "items": [],
@@ -21,7 +21,7 @@
   },
   {
    "date": "2026-12-30",
-   "text": "Lenovo: Awake and publishing."
+   "text": "Main computer: Awake and publishing."
   },
   {
    "date": "2026-12-30",
@@ -41,11 +41,11 @@
   },
   {
    "date": "2026-12-30",
-   "text": "Lenovo jobs: Shares morning reader failed; Nightly second copy is switched off"
+   "text": "Main computer jobs: Shares morning reader failed; Nightly second copy is switched off"
   },
   {
    "date": "2026-12-27",
-   "text": "Overall: needs a look: Lenovo jobs."
+   "text": "Overall: needs a look: Main computer jobs."
   },
   {
    "date": "2026-12-26",
@@ -53,7 +53,7 @@
   },
   {
    "date": "2026-12-24",
-   "text": "Earlier: needed a look: Lenovo jobs."
+   "text": "Earlier: needed a look: Main computer jobs."
   },
   {
    "date": "2026-12-24",

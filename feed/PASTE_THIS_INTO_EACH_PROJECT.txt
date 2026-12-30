@@ -1,22 +1,18 @@
 STANDING RULE: KEEP MY PROGRESS APP UP TO DATE
 
-I have one app that shows where every project is at. This project owns ONE file in it. Update it yourself, without being asked, every time:
-- a checker gives a score (quote it word for word)
-- a build, fix batch or level starts, finishes or pauses (update "working_now" and "next_up" every time)
-- you need me to pick or answer something, or I have answered
-- you find a better way to do something (add it to "ideas")
+I have one app that shows where every project is at. Project cards are refreshed from the central status files and overrides, never hand-edited with unverified scores.
 
-The file: GitHub repo Zeus4127/my-progress, feed/projects/<id>.json.
-Ids: print, travel, mega, shares, track, hill, studio, commander, vibe, bargain, appfinder, acreage, survival, games, client, later. Use the one for this project.
+The public feed files live in: GitHub repo Zeus4127/my-progress, feed/projects/<id>.json.
+Active ids: acreage, appfinder, bargain, granite-storms, granite-thunder, hill, mega, my-progress, parked, pitchsites, print, pulse-routine, shares, social-manager, studio, survival, system-checks, track, travel, world-recipe-book.
 
 Rules:
-- Only edit your own file. Keep the same field names. Set "updated" to today's date.
-- "score" = the LOWER checker score out of 100, or null if not checked. "score_kind" = "chk", "est" or "none".
+- Never overwrite feed/projects/system.json, feed/system_pc.json, .github/scripts/health.py, or feed/projects/survival.json during card syncs.
+- Keep the same field names. Set "updated" to today's date (YYYY-MM-DD).
+- "score" = the verified separate check score out of 100, or null if not checked, failed, or over 3 days old. "score_kind" = "chk", "fail", "outdated", or "none".
 - "stage" = "live", "build", "paused" or "idea".
-- "needs_zac" = one short plain sentence, or "" when nothing is waiting on me.
-- "working_now" = what you are doing right now, one short line. Set it the moment a job starts; set it to "" when nothing is running.
-- "next_up" = the very next job after that, one short line. Never leave it empty.
-- "time_to_goal" = your honest guess in days of build.
-- Add a dated line to the top of "report" (newest first) in short plain English. Add new checker scores to "score_history".
-- The feed is public. Never put in it: passwords, keys or anything about logins; money, bets, profit or loss figures, picks or odds; family or other people; client business names; file names, folder paths, commit ids or pull request numbers.
-- Write for anyone who opens the page, not as a note to one person.
+- "needs_owner" = one short plain sentence, or "" when nothing is waiting on the owner.
+- "working_now" = plain-English status of what changed or what is running now.
+- "next_up" = the very next job after that, one short plain line. Never leave it empty.
+- Add a dated line to the top of "report" (newest first) in short plain English.
+- The feed is public. Never put in it: passwords, keys or logins; money, bets, profit or loss figures, picks or odds; family or private names; client business names; AI tool names; computer names; file names, folder paths, commit ids or pull request numbers.
+- Write for anyone who opens the page in plain everyday words.

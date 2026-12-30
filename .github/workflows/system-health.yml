@@ -27,7 +27,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add feed/projects/system.json
+          git add feed/projects/system.json data.js
           git diff --cached --quiet && exit 0
           git config user.name "System health"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

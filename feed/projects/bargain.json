@@ -8,9 +8,9 @@
   "checked_at": "2026-12-30T10:22:00+11:00",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Live website passed.",
-  "next_step": "Keep live checks up to date.",
-  "working_now": "Live website: passed, 90 out of 100, checked 30 Dec.",
-  "next_up": "Keep live checks up to date.",
+  "next_step": "Install the passed phone app update when your phone is plugged in and finish large-text fixes.",
+  "working_now": "Live website passed at 90 out of 100, checked 30 Dec.",
+  "next_up": "Install the passed phone app update when your phone is plugged in and finish large-text fixes.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "bargain-finder",
@@ -23,7 +23,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "Live website: passed, 90 out of 100, checked 30 Dec.",
-      "state": "Live website: passed, 90 out of 100, checked 30 Dec.",
+      "state": "Live website passed at 90 out of 100, checked 30 Dec.",
       "live_link": "zeus4127.github.io/bargain-finder"
     }
   ],
@@ -37,7 +37,7 @@
   "report": [
     {
       "date": "2026-12-30",
-      "text": "Live website: passed, 90 out of 100, checked 30 Dec."
+      "text": "Live website passed at 90 out of 100, checked 30 Dec."
     }
   ],
   "ideas": [],

@@ -8,11 +8,11 @@
   "checked_at": "2026-12-30T10:59:00+11:00",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Live website passed.",
-  "next_step": "Bring the check report here to confirm.",
-  "working_now": "Live website: passed, 91 out of 100, checked 30 Dec. Checked on another laptop, not confirmed here.",
-  "next_up": "Bring the check report here to confirm.",
-  "needs_owner": "",
-  "say_to_approve": "",
+  "next_step": "Publish the update once approved.",
+  "working_now": "Live website passed at 91 out of 100, checked 30 Dec. New update passed at 95 out of 100 and is ready to go live.",
+  "next_up": "Publish the update once approved.",
+  "needs_owner": "Update passed at 95 out of 100 and is ready to go live. Type: yes push: Acreage privacy fix",
+  "say_to_approve": "yes push: Acreage privacy fix",
   "picture": "acreage",
   "live_link": "zeus4127.github.io/acreage-finder",
   "items": [
@@ -23,7 +23,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "Live website: passed, 91 out of 100, checked 30 Dec.",
-      "state": "Live website: passed, 91 out of 100, checked 30 Dec. Checked on another laptop, not confirmed here.",
+      "state": "Live website passed at 91 out of 100, checked 30 Dec. New update passed at 95 out of 100 and is ready to go live.",
       "live_link": "zeus4127.github.io/acreage-finder"
     }
   ],
@@ -37,15 +37,15 @@
   "report": [
     {
       "date": "2026-12-30",
-      "text": "Live website: passed, 91 out of 100, checked 30 Dec."
+      "text": "Ready update: Update passed at 95 out of 100 and is ready to go live."
     },
     {
       "date": "2026-12-30",
-      "text": "Checked on another laptop, not confirmed here."
+      "text": "Live website passed at 91 out of 100, checked 30 Dec. New update passed at 95 out of 100 and is ready to go live."
     }
   ],
   "ideas": [],
-  "ready_score": null,
+  "ready_score": 95,
   "metrics": {
     "look": 91,
     "gate": 91

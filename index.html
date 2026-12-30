@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6RJ5C0C/GItMoM0PjR6Trcfp8cjeLt9Q+2lNlIe9L8M='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ZbC97en/hyccQH5Zh3eNVZXrYxRiz9YbBFDm6Eiyw/8='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
 <title>My Progress</title>
 <meta name="description" content="Private progress tracker for live sites, apps, games and system health. Honest checker scores, current work queue, and Design options.">
 <link rel="icon" href="data:,">
@@ -384,11 +384,11 @@ div.th{display:grid;place-items:center;font:800 20px var(--disp);color:var(--k);
  .strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;overflow:visible;padding:0}.nw{width:auto;padding:16px}.act{padding:18px 20px}.act b{font-size:18px}.qs b{font-size:18px}
  .note{padding:0 44px}
  .lh{display:grid;grid-template-columns:minmax(0,37fr) minmax(0,63fr);padding-bottom:26px}
- .lh .say{padding:26px 26px 22px 44px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+ .lh .say{padding:20px 26px 18px 44px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
  .lh .dt{font-size:18px}
- .lh h1{font-size:clamp(52px,6.15vw,108px);line-height:.98;margin-top:10px}
- .lh .sum{font-size:20px;margin-top:18px}
- .lh .jump{margin:0;gap:10px}.lh .jump button{padding:14px 16px;min-height:112px;font-size:18px}.lh .jump b{font-size:clamp(30px,2.45vw,40px)}.lh .jump button:after{right:12px;top:10px}
+ .lh h1{font-size:clamp(48px,5.6vw,96px);line-height:.96;margin-top:8px}
+ .lh .sum{font-size:18px;margin-top:12px}
+ .lh .jump{margin:0;gap:10px}.lh .jump button{padding:12px 14px;min-height:92px;font-size:17px}.lh .jump b{font-size:clamp(28px,2.3vw,38px)}.lh .jump button:after{right:12px;top:10px}
  .stg{margin:24px 44px 0 0;padding:12px;border-radius:18px;align-self:start}
  .swipe{display:none}.big1{display:block;border-radius:10px;overflow:hidden;aspect-ratio:2.2/1;background:var(--panel)}
  .big1 img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;animation:sw .28s ease-out}@keyframes sw{from{opacity:0;transform:translateX(18px)}}
@@ -580,7 +580,7 @@ const VALID_LIGHTS=new Set(["GREEN","AMBER","RED","RED_AUTO_PAUSE","NOT CHECKED"
 const cleanLight=l=>{const s=String(l||"").toUpperCase().trim();return VALID_LIGHTS.has(s)?s:""};
 const CANON_BRAINS=[
  {id:"socials",canonical_id:"s1_socials",code:"S1",name:"Socials & Video",projects:"Granite Storms · Granite Thunder · Social Manager",note:"Checks post cooldowns, clip audio sync, video colour standards, and separate review sign-off.",guards:["Post cooldown checks","Audio sync & video standards","Separate reviewer sign-off"]},
- {id:"web_apps",canonical_id:"s2_web_apps",code:"S2",name:"Websites & Apps",projects:"Studio Hull · GB3D · Hill View · Mega · Survival · Travel · Pulse · Pitches · Progress · Recipes",note:"Checks privacy rules, working links, offline pages, and phone, tablet, and laptop layouts.",guards:["Privacy & zero-leak checks","Working links & offline pages","Phone, tablet & laptop layouts"]},
+ {id:"web_apps",canonical_id:"s2_web_apps",code:"S2",name:"Websites & Apps",projects:"Studio Hull · GB3D · Hill View · Survival · Travel · Pulse · Pitches · Progress · Recipes",note:"Checks privacy rules, working links, offline pages, and phone, tablet, and wide-screen layouts.",guards:["Privacy & zero-leak checks","Working links & offline pages","Phone, tablet & wide-screen layouts"]},
  {id:"quant_paper",canonical_id:"s3_quant_paper",code:"S3",name:"Markets & Data",projects:"Shares & Crypto · Track Edge",note:"Checks price feeds from multiple sources, data freshness, and honest sample-size rules.",guards:["Multi-source price sanity","Freshness & fee checks","Honest sample-size limits"]},
  {id:"finders",canonical_id:"s4_finders_privacy",code:"S4",name:"Finders & Privacy",projects:"Bargain Finder · Acreage Finder · App Finder",note:"Checks vehicle red-flag blocks, contact detail stripping, duplicate removal, and private-app hiding.",guards:["Vehicle red-flag blocks","Contact detail stripping","Duplicate & private-app checks"]},
  {id:"printing_x2d",canonical_id:"s5_3d_printing_x2d",code:"S5",name:"3D Printing",projects:"Granite Belt 3D",note:"No separate automated health score runs for 3D printing yet — shown honestly as not checked.",guards:["Selling-licence checks","Safe outdoor plastic rules","Real print photo checks"]}
@@ -660,6 +660,12 @@ const liveFailLine=()=>{
  const shown=LIVE_FAILS.slice(0,6).map(p=>p.n).join(", ");
  const more=LIVE_FAILS.length>6?` + ${LIVE_FAILS.length-6} more`:"";
  return ` ${LIVE_FAILS.length} not passed: ${shown}${more}.`;
+};
+const waitingLine=()=>{
+ if(!NEED.length)return"";
+ const shown=NEED.slice(0,5).map(p=>p.n).join(", ");
+ const more=NEED.length>5?` + ${NEED.length-5} more`:"";
+ return ` Waiting on your yes: ${shown}${more}.`;
 };
 function recompute(){
  P.forEach(p=>{const s=p.it.filter(d=>d.s!=null&&d.k!="fail");p.pm=p.pm||90;p.pct=avg(s.map(d=>pc(d.s,p.pm)));p.it.forEach(d=>{d.p=p;d.pm=p.pm})});
@@ -797,7 +803,7 @@ const topbar=(back,extra,active)=>{
   :"";
  return `<div class="wip">${esc(wipTxt)}</div>${warnBanner}<div class="top">${back?`<button class="back" data-go="${back}">‹ Back</button><b></b>${menu(cur)}${extra||""}`:`<button class="logo" data-go="home" aria-label="Home"></button><b>Progress</b>${menu(cur)}<span class="chip ${chipCls}"><i class="dot"></i>${esc(chipTxt)}</span>`}</div>`;
 };
-const WALL=["mega-electrics","racing-app","hillview-refuge","quiet-flights","hull-studio","share-crypto-trades","vibearcade","bargain-finder","survive-offline","wavessa","app-finder","backbone-live"];
+const WALL=["world-recipe-book","racing-app","hillview-refuge","quiet-flights","hull-studio","share-crypto-trades","vibearcade","bargain-finder","survive-offline","wavessa","app-finder","backbone-live"];
 const wall=()=>`<div class="wall"><div class="gr">${WALL.concat(WALL.slice(0,4)).map(w=>`<img src="img/${w}.jpg" alt="">`).join("")}</div></div>`;
 function gauge(v,m=90,gs=true){const L=Math.PI*104,a=Math.PI*(1-(v??0)/100);let t="";
  for(let i=0;i<=20;i++){const A=Math.PI*(1-i/20),r1=i%5?84:80;t+=`<line x1="${130+r1*Math.cos(A)}" y1="${130-r1*Math.sin(A)}" x2="${130+90*Math.cos(A)}" y2="${130-90*Math.sin(A)}" stroke="var(--ink)" stroke-opacity="${i%5?.22:.55}" stroke-width="${i%5?1:2}"/>`}
@@ -894,13 +900,13 @@ const summary=()=>`My progress, ${day(DYN_TODAY)}\n${AT90} of ${ALL.length} live
 /* ---------- views ---------- */
 let filt="all",sort="score",find="";
 /* ---------- first screen: the live sites themselves ---------- */
-const SHOT="print travel mega shares track hill studio commander bargain appfinder acreage survival".split(" ");
+const SHOT="print travel shares track hill studio bargain appfinder acreage survival world-recipe-book".split(" ");
 let pick="";
 const reelList=()=>{const L=P.filter(p=>SHOT.includes(p.id));return L.filter(p=>PINS.includes(p.id)).concat(L.filter(p=>!PINS.includes(p.id)))};
 const linkOf=p=>p.u||(p.it.find(d=>d.u)||{}).u||"";
 const pctOf=p=>p.pct==null?"":`<b>${p.pct}%</b>`;
 const siteAttrs=p=>linkOf(p)?`href="https://${linkOf(p)}/" target="_blank" rel="noopener noreferrer"`:`href="#p-${p.id}"`;
-const bigPart=p=>`<img src="img/live/${p.id}-l.webp" alt="${esc(p.n)} on a laptop">`;
+const bigPart=p=>`<img src="img/live/${p.id}-l.webp" alt="${esc(p.n)} wide preview">`;
 const capPart=p=>`<div><h2>${esc(p.n)}</h2><div class="bits"><span>${esc(cardStateTxt(p))}</span>${p.pct==null?"":`<span class="bar"><i style="width:${p.pct}%"></i></span><span>${p.pct>=100?(p.gs?"Goal reached":"Passed"):p.pct+"% "+toGoal(p)}</span>`}</div><p><b>${p.now?"Now":"Next"}:</b> ${esc(p.now||p.nxt||"Nothing planned.")}</p></div><div class="two">${linkOf(p)?`<a class="main" ${siteAttrs(p)}>Open it</a>`:""}<button data-go="p-${p.id}">See progress</button></div>`;
 function liveTop(verdict,moves){const L=reelList(),p=L.find(x=>x.id==pick)||L[0];if(!p)return"";const liveProj=P.filter(x=>x.g=="live"&&x.id!="system").length,buildProj=P.filter(x=>x.g=="build").length;requestAnimationFrame(wireTop);
  return `<div class="lh"><div class="say"><div><div class="dt">All your work · ${sydHeaderDate(Date.now())}</div>
@@ -1023,7 +1029,7 @@ function home(){
   big:`<div class="in"><div>${eye}<div class="bigp gt" data-count="${OVER}">${OVER}<sup>%</sup></div><div class="segs">${Array.from({length:30},(_,i)=>`<i class="${i<Math.round(OVER*.3)?"on":""}"></i>`).join("")}</div><p class="line1">${verdict}</p></div><div><h1 style="font-size:30px">${NEED.length} quick ${NEED.length==1?"job":"jobs"} waiting.</h1>${quick}</div></div>`,
   ring:`<div class="in"><div>${eye}<h1><em>${AT90} of ${ALL.length}</em> passed.<span>${NEED.length} quick ${NEED.length==1?"job":"jobs"} waiting.</span></h1>${quick}</div><div class="gl"><div class="ringb"><svg viewBox="0 0 200 200"><defs><linearGradient id="rg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="var(--acc)"/><stop offset="1" stop-color="var(--acc2)"/></linearGradient></defs><circle cx="100" cy="100" r="84" fill="none" stroke="var(--ink)" stroke-opacity=".1" stroke-width="18"/><circle class="val" cx="100" cy="100" r="84" fill="none" stroke="url(#rg)" stroke-width="18" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C}" data-o="${C*(1-OVER/100)}"/></svg><div class="mid"><b class="gt" data-count="${OVER}">${OVER}<sup style="font-size:.4em">%</sup></b><span class="lbl">passed</span></div></div><p>${verdict}</p></div></div>`,
   compact:`<div>${eye}<h1 style="font-size:28px"><em>${AT90} of ${ALL.length}</em> passed. <span style="display:inline">${NEED.length} quick ${NEED.length==1?"job":"jobs"} waiting.</span></h1><p class="line1">${verdict}</p>${quick}</div>`};
- const short=`${AT90} of ${ALL.length} live projects passed.${failLine||closeLine}`;
+ const short=`${AT90} of ${ALL.length} live projects passed.${failLine||closeLine}${esc(waitingLine())}`;
  const openAttr=MQ_WIDE.matches?" open":"";
  const newIdeas=IDEAS.filter(x=>x.s=="New");
  const waitHtml=NEED.length?NEED.map(p=>{const cmd=sayCmdOf(p);return `<button class="act" data-go="p-${p.id}"><span><b>${esc(p.n)}</b><small>${esc(waitBodyOf(p))}</small>${cmd?`<span class="act-cmd">Type: ${esc(cmd)}</span>`:""}</span><i>›</i></button>`}).join(""):`<div class="empty-ok">All clear — nothing waiting on you right now.</div>`;
@@ -1255,7 +1261,7 @@ async function live(){
     const v2Val=num(ss[s.id])??num(ss[s.canonical_id]);
     const nextScore=(v2IsNewer||s.score==null)&&(v2Val!=null)?v2Val:s.score;
     const nextLight=nextScore==null?"AMBER":nextScore>=85?"GREEN":nextScore>=75?"AMBER":"RED";
-    const nextChecks=nextScore==null?"Not checked yet":nextLight=="GREEN"?"Pass":nextLight=="AMBER"?"Needs attention":"Failing checks";
+    const nextChecks=(s.checks_passed!=null&&s.checks_total!=null)?`${s.checks_passed}/${s.checks_total} tests pass`:(nextScore==null?"Not checked yet":nextLight=="GREEN"?"Pass":nextLight=="AMBER"?"Needs attention":"Failing checks");
     return{...s,score:nextScore,traffic_light:nextLight,checks:nextChecks};
    });
    const mergedOverall=v2IsNewer?(num(sysV2.total_score)??cur.overall_score):(cur.overall_score??num(sysV2.total_score));
@@ -1284,6 +1290,9 @@ async function live(){
 addEventListener("offline",()=>{FEED_STATE.status="offline";draw()});
 addEventListener("online",()=>{live()});
 theme();draw();live();setInterval(live,5*60*1000);
+if("serviceWorker" in navigator&&location.protocol!=="file:"){
+ addEventListener("load",()=>{navigator.serviceWorker.register("./sw.js").catch(()=>{})},{once:true});
+}
 if(location.protocol!=="file:"&&navigator.onLine!==false){
  addEventListener("load",()=>{
   const fl=document.createElement("link");

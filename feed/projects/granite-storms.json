@@ -4,17 +4,17 @@
   "about": "Live channel",
   "stage": "live",
   "pass": 85,
-  "updated": "2026-12-29",
-  "checked_at": "2026-12-29T19:42:14+11:00",
+  "updated": "2026-12-30",
+  "checked_at": "",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Needs a passing live channel check.",
-  "next_step": "Fix the new clip and run a new check.",
-  "working_now": "Not checked yet. New clip: not passed, 68 out of 100, checked 29 Dec.",
-  "next_up": "Fix the new clip and run a new check.",
-  "needs_owner": "",
-  "say_to_approve": "",
+  "next_step": "Approve the sunset clip caption before 11 am Thursday and keep new clips passing checks.",
+  "working_now": "Latest storm clips are public on Facebook and YouTube. Channel has not had a separate check yet.",
+  "next_up": "Approve the sunset clip caption before 11 am Thursday and keep new clips passing checks.",
+  "needs_owner": "Sunset clip passed at 87 out of 100 — reply before 11 am Thursday to change the caption from Coming soon to Out now and allow one timer on the main computer for Instagram (not booked yet). Type: yes push: sunset clip Out now",
+  "say_to_approve": "yes push: sunset clip Out now",
   "picture": "",
-  "live_link": "",
+  "live_link": "zeus4127.github.io/social-manager",
   "items": [
     {
       "name": "Granite Storms live channel",
@@ -23,19 +23,23 @@
       "score_kind": "none",
       "stage": "live",
       "score_words": "Not checked yet.",
-      "state": "Not checked yet. New clip: not passed, 68 out of 100, checked 29 Dec.",
-      "live_link": ""
+      "state": "Latest storm clips are public on Facebook and YouTube. Channel has not had a separate check yet.",
+      "live_link": "zeus4127.github.io/social-manager"
     }
   ],
   "score_history": [],
   "report": [
     {
-      "date": "2026-12-29",
-      "text": "New clip: not passed, 68 out of 100, checked 29 Dec."
+      "date": "2026-12-30",
+      "text": "Ready update: Sunset clip passed at 87 out of 100 — reply before 11 am Thursday to change the caption from Coming soon to Out now and allow one timer on the main computer for Instagram (not booked yet)."
+    },
+    {
+      "date": "2026-12-30",
+      "text": "Latest storm clips are public on Facebook and YouTube. Channel has not had a separate check yet."
     }
   ],
   "ideas": [],
-  "ready_score": null,
+  "ready_score": 87,
   "metrics": {
     "look": null,
     "gate": 55

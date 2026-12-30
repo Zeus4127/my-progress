@@ -1,7 +1,37 @@
 [
   {
+    "project": "print",
+    "when": "Needs fix",
+    "text": "Granite Belt 3D: Live website did not pass at 82 out of 100, checked 30 Dec. Clean-up build scored 84 out of 100 (not a pass)."
+  },
+  {
     "project": "travel",
     "when": "Needs fix",
-    "text": "Travel Hull & Quiet Flights: Live website: not passed, checked 29 Dec. New data: not passed, 89 out of 100, checked 30 Dec."
+    "text": "Travel Hull & Quiet Flights: Live website did not pass at 66 out of 100, checked 30 Dec. New fixes passed at 94 out of 100 and are ready to go live."
+  },
+  {
+    "project": "acreage",
+    "when": "Ready",
+    "text": "Acreage Finder: Update passed at 95 out of 100 and is ready to go live. Type: yes push: Acreage privacy fix"
+  },
+  {
+    "project": "appfinder",
+    "when": "Ready",
+    "text": "App Finder: Update passed at 93 out of 100 (tested with a copy of the real daily scan) and is ready to go live. Type: yes push: App Finder fixes"
+  },
+  {
+    "project": "travel",
+    "when": "Ready",
+    "text": "Travel Hull & Quiet Flights: Update passed at 94 out of 100 (removes some routes and old bid prices that were not reliable) and is ready to go live. Type: yes push: Travel Hull fixes"
+  },
+  {
+    "project": "granite-storms",
+    "when": "Ready",
+    "text": "Granite Storms: Sunset clip passed at 87 out of 100 — reply before 11 am Thursday to change the caption from Coming soon to Out now and allow one timer on the main computer for Instagram (not booked yet). Type: yes push: sunset clip Out now"
+  },
+  {
+    "project": "shares",
+    "when": "Next",
+    "text": "Shares & Crypto: Finish and pass the private filter inside the publishing tool, then publish."
   }
 ]

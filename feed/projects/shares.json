@@ -5,12 +5,12 @@
   "stage": "live",
   "pass": 85,
   "updated": "2026-12-30",
-  "checked_at": "2026-12-30T00:45:00+11:00",
+  "checked_at": "",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Needs a passing live website check.",
-  "next_step": "Bring the check report here to confirm.",
-  "working_now": "Not checked yet. Checked on another laptop, not confirmed here.",
-  "next_up": "Bring the check report here to confirm.",
+  "next_step": "Finish and pass the private filter inside the publishing tool, then publish.",
+  "working_now": "Live website has not had a separate check yet. Latest private filter check scored 67 out of 100 (not a pass); rebuilding the filter inside the publishing tool.",
+  "next_up": "Finish and pass the private filter inside the publishing tool, then publish.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "share-crypto-trades",
@@ -23,7 +23,7 @@
       "score_kind": "none",
       "stage": "live",
       "score_words": "Not checked yet.",
-      "state": "Not checked yet. Checked on another laptop, not confirmed here.",
+      "state": "Live website has not had a separate check yet. Latest private filter check scored 67 out of 100 (not a pass); rebuilding the filter inside the publishing tool.",
       "live_link": "zeus4127.github.io/share-crypto-trades"
     }
   ],
@@ -31,7 +31,7 @@
   "report": [
     {
       "date": "2026-12-30",
-      "text": "Checked on another laptop, not confirmed here."
+      "text": "Live website has not had a separate check yet. Latest private filter check scored 67 out of 100 (not a pass); rebuilding the filter inside the publishing tool."
     }
   ],
   "ideas": [],

@@ -4,13 +4,13 @@
   "about": "Live app",
   "stage": "live",
   "pass": 85,
-  "updated": "2026-12-28",
-  "checked_at": "2026-12-28T21:44:28+11:00",
+  "updated": "2026-12-30",
+  "checked_at": "",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Needs a passing live app check.",
-  "next_step": "Run a separate check on the live app.",
-  "working_now": "Not checked yet. Earlier app check: passed, 93 out of 100, checked 28 Dec.",
-  "next_up": "Run a separate check on the live app.",
+  "next_step": "Run a separate check on the live phone app.",
+  "working_now": "Current phone app build has not had a separate check yet.",
+  "next_up": "Run a separate check on the live phone app.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "",
@@ -23,15 +23,15 @@
       "score_kind": "none",
       "stage": "live",
       "score_words": "Not checked yet.",
-      "state": "Not checked yet. Earlier app check: passed, 93 out of 100, checked 28 Dec.",
+      "state": "Current phone app build has not had a separate check yet.",
       "live_link": ""
     }
   ],
   "score_history": [],
   "report": [
     {
-      "date": "2026-12-28",
-      "text": "Earlier app check: passed, 93 out of 100, checked 28 Dec."
+      "date": "2026-12-30",
+      "text": "Current phone app build has not had a separate check yet."
     }
   ],
   "ideas": [],

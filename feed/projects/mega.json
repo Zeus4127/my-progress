@@ -1,57 +1,32 @@
 {
   "id": "mega",
   "name": "Mega Electrics",
-  "about": "Live website",
-  "stage": "live",
+  "about": "Private prototype",
+  "stage": "build",
   "pass": 85,
-  "updated": "2026-12-30",
-  "checked_at": "2026-12-30T07:57:34+11:00",
+  "updated": "2026-12-29",
+  "checked_at": "",
   "goal": "Pass a separate check at 85/100 or more",
-  "time_to_goal": "Live website passed.",
-  "next_step": "Demo is ready to show; real use not passed (85 out of 100).",
-  "working_now": "Live website: passed, 93 out of 100, checked 29 Dec. New demo: ready to show, 99 out of 100, checked 30 Dec. New real use: not passed, 85 out of 100, checked 30 Dec.",
-  "next_up": "Demo is ready to show; real use not passed (85 out of 100).",
+  "time_to_goal": "Private prototype — not for public launch.",
+  "next_step": "Keep private until approved.",
+  "working_now": "Private prototype only — kept private and off the public launch list.",
+  "next_up": "Keep private until approved.",
   "needs_owner": "",
   "say_to_approve": "",
-  "picture": "mega-electrics",
-  "live_link": "zeus4127.github.io/mega-electrics",
-  "items": [
-    {
-      "name": "Mega Electrics live website",
-      "type": "site",
-      "score": 93,
-      "score_kind": "chk",
-      "stage": "live",
-      "score_words": "Live website: passed, 93 out of 100, checked 29 Dec.",
-      "state": "Live website: passed, 93 out of 100, checked 29 Dec. New demo: ready to show, 99 out of 100, checked 30 Dec. New real use: not passed, 85 out of 100, checked 30 Dec.",
-      "live_link": "zeus4127.github.io/mega-electrics"
-    }
-  ],
-  "score_history": [
-    {
-      "date": "2026-12-29",
-      "score": 93,
-      "what": "Live website check"
-    }
-  ],
+  "picture": "",
+  "live_link": "",
+  "items": [],
+  "score_history": [],
   "report": [
     {
-      "date": "2026-12-30",
-      "text": "New real use: not passed, 85 out of 100, checked 30 Dec."
-    },
-    {
-      "date": "2026-12-30",
-      "text": "New demo: ready to show, 99 out of 100, checked 30 Dec."
-    },
-    {
       "date": "2026-12-29",
-      "text": "Live website: passed, 93 out of 100, checked 29 Dec."
+      "text": "Private prototype only — kept private and off the public launch list."
     }
   ],
   "ideas": [],
   "ready_score": null,
   "metrics": {
-    "look": 93,
+    "look": null,
     "gate": 77
   }
 }

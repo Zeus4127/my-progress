@@ -4,13 +4,13 @@
   "about": "Not live yet",
   "stage": "build",
   "pass": 85,
-  "updated": "2026-12-29",
-  "checked_at": "2026-12-29T20:05:28+11:00",
+  "updated": "2026-12-30",
+  "checked_at": "",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Not live yet.",
-  "next_step": "Fix the new demo and run a new check.",
-  "working_now": "Not live yet. New demo: not passed, 62 out of 100, checked 29 Dec.",
-  "next_up": "Fix the new demo and run a new check.",
+  "next_step": "Improve demo quality checks before use.",
+  "working_now": "Offline demo builds only, not published online.",
+  "next_up": "Improve demo quality checks before use.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "",
@@ -19,8 +19,8 @@
   "score_history": [],
   "report": [
     {
-      "date": "2026-12-29",
-      "text": "New demo: not passed, 62 out of 100, checked 29 Dec."
+      "date": "2026-12-30",
+      "text": "Offline demo builds only, not published online."
     }
   ],
   "ideas": [],
