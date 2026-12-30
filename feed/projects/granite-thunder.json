@@ -8,9 +8,9 @@
   "checked_at": "",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Needs a passing live channel check.",
-  "next_step": "Keep upcoming clips passing separate checks before posting.",
-  "working_now": "Album 1, The Outlaw King (9 songs), is out on Apple Music and Deezer. Channel has not had a separate check yet.",
-  "next_up": "Keep upcoming clips passing separate checks before posting.",
+  "next_step": "Run a fresh separate check to confirm.",
+  "working_now": "Not checked yet — needs a fresh check to confirm (last date 30 Dec).",
+  "next_up": "Run a fresh separate check to confirm.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "",
@@ -23,7 +23,7 @@
       "score_kind": "none",
       "stage": "live",
       "score_words": "Not checked yet.",
-      "state": "Album 1, The Outlaw King (9 songs), is out on Apple Music and Deezer. Channel has not had a separate check yet.",
+      "state": "Not checked yet — needs a fresh check to confirm (last date 30 Dec).",
       "live_link": "zeus4127.github.io/social-manager"
     }
   ],
@@ -31,7 +31,7 @@
   "report": [
     {
       "date": "2026-12-30",
-      "text": "Album 1, The Outlaw King (9 songs), is out on Apple Music and Deezer. Channel has not had a separate check yet."
+      "text": "Not checked yet — needs a fresh check to confirm (last date 30 Dec)."
     }
   ],
   "ideas": [],

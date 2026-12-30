@@ -8,11 +8,11 @@
   "checked_at": "",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Needs a passing live channel check.",
-  "next_step": "Approve the sunset clip caption before 11 am Thursday and keep new clips passing checks.",
-  "working_now": "Latest storm clips are public on Facebook and YouTube. Channel has not had a separate check yet.",
-  "next_up": "Approve the sunset clip caption before 11 am Thursday and keep new clips passing checks.",
-  "needs_owner": "Sunset clip passed at 87 out of 100 — reply before 11 am Thursday to change the caption from Coming soon to Out now and allow one timer on the main computer for Instagram (not booked yet). Type: yes push: sunset clip Out now",
-  "say_to_approve": "yes push: sunset clip Out now",
+  "next_step": "Run a fresh separate check to confirm.",
+  "working_now": "Not checked yet — needs a fresh check to confirm (last date 30 Dec).",
+  "next_up": "Run a fresh separate check to confirm.",
+  "needs_owner": "",
+  "say_to_approve": "",
   "picture": "",
   "live_link": "zeus4127.github.io/social-manager",
   "items": [
@@ -23,7 +23,7 @@
       "score_kind": "none",
       "stage": "live",
       "score_words": "Not checked yet.",
-      "state": "Latest storm clips are public on Facebook and YouTube. Channel has not had a separate check yet.",
+      "state": "Not checked yet — needs a fresh check to confirm (last date 30 Dec).",
       "live_link": "zeus4127.github.io/social-manager"
     }
   ],
@@ -31,15 +31,11 @@
   "report": [
     {
       "date": "2026-12-30",
-      "text": "Ready update: Sunset clip passed at 87 out of 100 — reply before 11 am Thursday to change the caption from Coming soon to Out now and allow one timer on the main computer for Instagram (not booked yet)."
-    },
-    {
-      "date": "2026-12-30",
-      "text": "Latest storm clips are public on Facebook and YouTube. Channel has not had a separate check yet."
+      "text": "Not checked yet — needs a fresh check to confirm (last date 30 Dec)."
     }
   ],
   "ideas": [],
-  "ready_score": 87,
+  "ready_score": null,
   "metrics": {
     "look": null,
     "gate": 55

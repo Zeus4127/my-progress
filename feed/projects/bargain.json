@@ -5,11 +5,11 @@
   "stage": "live",
   "pass": 85,
   "updated": "2026-12-30",
-  "checked_at": "2026-12-30T10:22:00+11:00",
+  "checked_at": "",
   "goal": "Pass a separate check at 85/100 or more",
-  "time_to_goal": "Live website passed.",
+  "time_to_goal": "Needs a passing live website check.",
   "next_step": "Install the passed phone app update when your phone is plugged in and finish large-text fixes.",
-  "working_now": "Live website passed at 90 out of 100, checked 30 Dec.",
+  "working_now": "Not checked yet.",
   "next_up": "Install the passed phone app update when your phone is plugged in and finish large-text fixes.",
   "needs_owner": "",
   "say_to_approve": "",
@@ -19,31 +19,25 @@
     {
       "name": "Bargain Finder live website",
       "type": "app",
-      "score": 90,
-      "score_kind": "chk",
+      "score": null,
+      "score_kind": "none",
       "stage": "live",
-      "score_words": "Live website: passed, 90 out of 100, checked 30 Dec.",
-      "state": "Live website passed at 90 out of 100, checked 30 Dec.",
+      "score_words": "Not checked yet.",
+      "state": "Not checked yet.",
       "live_link": "zeus4127.github.io/bargain-finder"
     }
   ],
-  "score_history": [
-    {
-      "date": "2026-12-30",
-      "score": 90,
-      "what": "Live website check"
-    }
-  ],
+  "score_history": [],
   "report": [
     {
       "date": "2026-12-30",
-      "text": "Live website passed at 90 out of 100, checked 30 Dec."
+      "text": "Not checked yet."
     }
   ],
   "ideas": [],
   "ready_score": null,
   "metrics": {
-    "look": 90,
+    "look": null,
     "gate": 91
   }
 }

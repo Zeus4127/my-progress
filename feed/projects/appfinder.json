@@ -5,49 +5,45 @@
   "stage": "live",
   "pass": 85,
   "updated": "2026-12-30",
-  "checked_at": "2026-12-30T12:03:00+11:00",
+  "checked_at": "2026-12-30T16:56:17+11:00",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Live website passed.",
-  "next_step": "Publish the update once approved.",
-  "working_now": "Live website passed at 91 out of 100, checked 30 Dec. New update passed at 93 out of 100 and is ready to go live.",
-  "next_up": "Publish the update once approved.",
-  "needs_owner": "Update passed at 93 out of 100 (tested with a copy of the real daily scan) and is ready to go live. Type: yes push: App Finder fixes",
-  "say_to_approve": "yes push: App Finder fixes",
+  "next_step": "Keep live checks up to date.",
+  "working_now": "Live website passed at 88 out of 100, checked 30 Dec.",
+  "next_up": "Keep live checks up to date.",
+  "needs_owner": "",
+  "say_to_approve": "",
   "picture": "app-finder",
   "live_link": "zeus4127.github.io/App-finder",
   "items": [
     {
       "name": "App Finder live website",
       "type": "app",
-      "score": 91,
+      "score": 88,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "Live website: passed, 91 out of 100, checked 30 Dec.",
-      "state": "Live website passed at 91 out of 100, checked 30 Dec. New update passed at 93 out of 100 and is ready to go live.",
+      "score_words": "Live website: passed, 88 out of 100, checked 30 Dec.",
+      "state": "Live website passed at 88 out of 100, checked 30 Dec.",
       "live_link": "zeus4127.github.io/App-finder"
     }
   ],
   "score_history": [
     {
       "date": "2026-12-30",
-      "score": 91,
+      "score": 88,
       "what": "Live website check"
     }
   ],
   "report": [
     {
       "date": "2026-12-30",
-      "text": "Ready update: Update passed at 93 out of 100 (tested with a copy of the real daily scan) and is ready to go live."
-    },
-    {
-      "date": "2026-12-30",
-      "text": "Live website passed at 91 out of 100, checked 30 Dec. New update passed at 93 out of 100 and is ready to go live."
+      "text": "Live website passed at 88 out of 100, checked 30 Dec."
     }
   ],
   "ideas": [],
-  "ready_score": 93,
+  "ready_score": null,
   "metrics": {
-    "look": 91,
+    "look": 88,
     "gate": 91
   }
 }
