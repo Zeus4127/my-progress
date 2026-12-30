@@ -1,125 +1,53 @@
 {
   "id": "studio",
   "name": "Studio Hull",
-  "about": "Website company: site, owner consoles and client samples",
+  "about": "Live website",
   "stage": "live",
-  "updated": "2026-12-28",
-  "goal": "First screen and launch pages at 90/100, then go live",
-  "time_to_goal": "The new pages are live. They need a new check.",
-  "next_step": "Score the new live website, then build Android app 2.1 with the new app icon.",
-  "working_now": "Website is live with new photos, photo credits and Compare Any 2 Levels. Android app 2.0 (88 MB) is live.",
-  "next_up": "Score the new live website, then build Android app 2.1 with the new app icon.",
+  "pass": 85,
+  "updated": "2026-12-30",
+  "checked_at": "2026-12-30T10:22:00+11:00",
+  "goal": "Pass a separate check at 85/100 or more",
+  "time_to_goal": "Live website passed.",
+  "next_step": "Keep live checks up to date.",
+  "working_now": "Live website: passed, 96 out of 100, checked 30 Dec. Earlier website check: passed, 92 out of 100, checked 30 Dec.",
+  "next_up": "Keep live checks up to date.",
+  "needs_owner": "",
+  "say_to_approve": "",
   "picture": "hull-studio",
   "live_link": "zeus4127.github.io/hull-studio",
   "items": [
     {
-      "name": "Studio Hull launch pages",
+      "name": "Studio Hull live website",
       "type": "site",
-      "score": 83,
+      "score": 96,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "The site before today's photos scored 83 (27 Dec); the new one isn't scored yet. Android app 2.0 is live.",
-      "state": "Website is live with new photos, photo credits and Compare Any 2 Levels. Android app 2.0 (88 MB) is live.",
+      "score_words": "Live website: passed, 96 out of 100, checked 30 Dec.",
+      "state": "Live website: passed, 96 out of 100, checked 30 Dec. Earlier website check: passed, 92 out of 100, checked 30 Dec.",
       "live_link": "zeus4127.github.io/hull-studio"
-    },
-    {
-      "name": "Studio Hull old live site",
-      "type": "site",
-      "score": 70,
-      "score_kind": "est",
-      "stage": "paused",
-      "score_words": "No strict score for the live one.",
-      "state": "Replaced by the new pages on 24 Dec.",
-      "live_link": ""
-    },
-    {
-      "name": "Studio Hull first screen",
-      "type": "site",
-      "score": 66,
-      "score_kind": "chk",
-      "stage": "paused",
-      "score_words": "run C2g: \"OKAY 66/100 (fail)\" (5 Dec, early look only; strict reviewer never run)",
-      "state": "Paused 8 Dec. 8 stops.",
-      "live_link": ""
     }
   ],
   "score_history": [
     {
-      "date": "2026-11-23",
-      "score": 79,
-      "what": "old version"
-    },
-    {
-      "date": "2026-12-05",
-      "score": 66,
-      "what": "first screen"
-    },
-    {
-      "date": "2026-12-08",
-      "score": 71,
-      "what": "launch pages"
+      "date": "2026-12-30",
+      "score": 96,
+      "what": "Live website check"
     }
   ],
   "report": [
     {
-      "date": "2026-12-28",
-      "text": "Live 28 Dec, about 10:10 am: new photos, photo credits and Compare Any 2 Levels."
+      "date": "2026-12-30",
+      "text": "Live website: passed, 96 out of 100, checked 30 Dec."
     },
     {
-      "date": "2026-12-26",
-      "text": "Live: Back in the price builder keeps your choices and the price, and the phone Customise button works."
-    },
-    {
-      "date": "2026-12-25",
-      "text": "Live 7:25 pm: honest sample wording, fixed photo layouts, and the price builder now carries your picks into the project brief."
-    },
-    {
-      "date": "2026-12-25",
-      "text": "New pages with prices, and new owner pages for Mega Electrics and Granite Belt 3D, are live."
-    },
-    {
-      "date": "2026-12-22",
-      "text": "Granite owner console went live on 21 Dec with sample data only."
-    },
-    {
-      "date": "2026-12-22",
-      "text": "Home page rebuilt from launch pages option A. It passed the gate with 0 faults but was stopped before scoring when usage moved to Social Manager and My Progress."
-    },
-    {
-      "date": "2026-12-21",
-      "text": "Granite console fixed over 3 more rounds, now strict 80.5 (81, 80) and first look 86 (88, 86, 86). 3 rough options each for the earthworks site and the launch pages, waiting for a pick."
-    },
-    {
-      "date": "2026-12-17",
-      "text": "Client sample page finished. Owner consoles all pass 80: Studio 88/84, Mega 84/85, Granite 80.5/84."
-    },
-    {
-      "date": "2026-12-09",
-      "text": "Quick wall of all 14 sites, apps and games built for the Our work page."
-    },
-    {
-      "date": "2026-12-08",
-      "text": "Paused so each company's own website comes first."
-    },
-    {
-      "date": "2026-12-08",
-      "text": "Launch pages round 8 scored 73 and 71."
-    },
-    {
-      "date": "2026-12-05",
-      "text": "First screen run C2g scored 66."
+      "date": "2026-12-30",
+      "text": "Earlier website check: passed, 92 out of 100, checked 30 Dec."
     }
   ],
-  "ideas": [
-    "Open on one big moving idea, not a stock photo with a template on top.",
-    "Swap the soft room photos for sharp ones.",
-    "Page-to-page transitions."
-  ],
-  "needs_owner": "",
-  "ready_score": 95,
+  "ideas": [],
+  "ready_score": null,
   "metrics": {
-    "look": 83,
-    "gate": 95,
-    "biz": 86
+    "look": 96,
+    "gate": 77
   }
 }

@@ -1,53 +1,53 @@
 {
   "id": "acreage",
   "name": "Acreage Finder",
-  "about": "Acreage Finder",
+  "about": "Live website",
   "stage": "live",
-  "updated": "2026-12-29",
-  "goal": "Not set yet",
-  "time_to_goal": "Not planned yet",
-  "next_step": "Build Android app 3.5 to match the new website.",
-  "working_now": "The website (89 look) and Android app 3.4 are live with daily rural land scans running.",
-  "next_up": "Build Android app 3.5 to match the new website.",
+  "pass": 85,
+  "updated": "2026-12-30",
+  "checked_at": "2026-12-30T10:59:00+11:00",
+  "goal": "Pass a separate check at 85/100 or more",
+  "time_to_goal": "Live website passed.",
+  "next_step": "Bring the check report here to confirm.",
+  "working_now": "Live website: passed, 91 out of 100, checked 30 Dec. Checked on another laptop, not confirmed here.",
+  "next_up": "Bring the check report here to confirm.",
+  "needs_owner": "",
+  "say_to_approve": "",
   "picture": "acreage",
   "live_link": "zeus4127.github.io/acreage-finder",
   "items": [
     {
-      "name": "Acreage Finder",
+      "name": "Acreage Finder live website",
       "type": "app",
-      "score": 89,
+      "score": 91,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "Live website scored 89.",
-      "state": "The website and Android app 3.4 are live with daily rural land scans running.",
+      "score_words": "Live website: passed, 91 out of 100, checked 30 Dec.",
+      "state": "Live website: passed, 91 out of 100, checked 30 Dec. Checked on another laptop, not confirmed here.",
       "live_link": "zeus4127.github.io/acreage-finder"
     }
   ],
-  "score_history": [],
+  "score_history": [
+    {
+      "date": "2026-12-30",
+      "score": 91,
+      "what": "Live website check"
+    }
+  ],
   "report": [
     {
-      "date": "2026-12-28",
-      "text": "Live website scored 88 in blind check with daily rural land scans running. Polished website copy is ready for scoring and the new app icon is sliced."
+      "date": "2026-12-30",
+      "text": "Live website: passed, 91 out of 100, checked 30 Dec."
     },
     {
-      "date": "2026-12-26",
-      "text": "Live 5:31 pm: blocks with a catch now say 'Read the catch first'."
-    },
-    {
-      "date": "2026-12-23",
-      "text": "New design is live."
-    },
-    {
-      "date": "2026-12-17",
-      "text": "The approved new look's 3 files never arrived, so it isn't live. Live site and daily data unchanged."
+      "date": "2026-12-30",
+      "text": "Checked on another laptop, not confirmed here."
     }
   ],
   "ideas": [],
-  "needs_owner": "",
-  "ready_score": 95,
+  "ready_score": null,
   "metrics": {
-    "look": 89,
-    "gate": 95,
-    "biz": 88
+    "look": 91,
+    "gate": 91
   }
 }

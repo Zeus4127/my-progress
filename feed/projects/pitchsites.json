@@ -1,131 +1,32 @@
 {
   "id": "pitchsites",
-  "name": "Granite Belt pitch sites",
-  "about": "Sample websites for Granite Belt businesses, to show what a better site could look like",
+  "name": "Local Business Pitch Sites",
+  "about": "Not live yet",
   "stage": "build",
-  "type": "site",
-  "updated": "2026-12-28",
-  "goal": "Every sample site passes both checks at 85 or more",
-  "time_to_goal": "Being re-checked now. Old scores are withdrawn. New scores to come",
-  "next_step": "Run blind scoring on the rebuilt 4-page exporter sample site and finish re-checking the pitch library.",
-  "working_now": "Sample 4-page B2B exporter site rebuilt with full-width header, open product cards, and operations photos, ready for blind scoring.",
-  "beat": "",
-  "next_up": "Run blind scoring on the rebuilt 4-page exporter sample site and finish re-checking the pitch library.",
+  "pass": 85,
+  "updated": "2026-12-29",
+  "checked_at": "2026-12-29T20:05:28+11:00",
+  "goal": "Pass a separate check at 85/100 or more",
+  "time_to_goal": "Not live yet.",
+  "next_step": "Fix the new demo and run a new check.",
+  "working_now": "Not live yet. New demo: not passed, 62 out of 100, checked 29 Dec.",
+  "next_up": "Fix the new demo and run a new check.",
+  "needs_owner": "",
+  "say_to_approve": "",
   "picture": "",
   "live_link": "",
-  "items": [
-    {
-      "name": "Flagship B2B exporter site",
-      "type": "site",
-      "score": null,
-      "score_kind": "none",
-      "stage": "build",
-      "score_words": "Rebuilt across all 4 pages with full-width header and operations photos; ready for fresh blind scoring.",
-      "state": "Interactive 4-page B2B exporter sample site (product comparison, spec builder, QA lookup, operations showcase) rebuilt and ready for fresh blind scoring.",
-      "live_link": ""
-    },
-    {
-      "name": "Food and wine sites",
-      "type": "site",
-      "score": null,
-      "score_kind": "none",
-      "stage": "build",
-      "score_words": "Old score withdrawn. Being re-checked",
-      "state": "Being re-checked. Not live. Not ready to show owners yet",
-      "live_link": ""
-    },
-    {
-      "name": "Stay and tourism sites",
-      "type": "site",
-      "score": null,
-      "score_kind": "none",
-      "stage": "build",
-      "score_words": "Old score withdrawn. Being re-checked",
-      "state": "Being re-checked. Not live. Not ready to show owners yet",
-      "live_link": ""
-    },
-    {
-      "name": "Trade, shop and service sites",
-      "type": "site",
-      "score": null,
-      "score_kind": "none",
-      "stage": "build",
-      "score_words": "Old score withdrawn. Being re-checked",
-      "state": "Being re-checked. Not live. Not ready to show owners yet",
-      "live_link": ""
-    },
-    {
-      "name": "Bigger winery sites",
-      "type": "site",
-      "score": null,
-      "score_kind": "none",
-      "stage": "build",
-      "score_words": "Old score withdrawn. Being re-checked",
-      "state": "Being re-checked. Not live. Not ready to show owners yet",
-      "live_link": ""
-    },
-    {
-      "name": "Sample apps",
-      "type": "app",
-      "score": null,
-      "score_kind": "none",
-      "stage": "build",
-      "score_words": "Old score withdrawn. Being re-checked",
-      "state": "Being re-checked. Not live. Not ready to show owners yet",
-      "live_link": ""
-    }
-  ],
+  "items": [],
   "score_history": [],
   "report": [
     {
-      "date": "2026-12-28",
-      "text": "Rebuilt the 4-page B2B exporter sample site with a full-width header, open product cards, and authentic operations photos; ready for fresh blind scoring."
-    },
-    {
-      "date": "2026-12-23",
-      "text": "Old scores withdrawn. A stricter check found claims we could not back up. Facts were put right on 40 of 58 sample sites. New scores are still to come."
-    },
-    {
-      "date": "2026-12-22",
-      "text": "Earlier result, since withdrawn: Four bigger winery sites all passed (88 to 96). 17 sample apps passed the first app check (91 to 96); their Android files are being built."
-    },
-    {
-      "date": "2026-12-22",
-      "text": "Earlier result, since withdrawn: We changed how sites are checked so it marks real problems, not stock photos that owners will replace. 16 of 17 sample sites now pass 85. One is at 84."
-    },
-    {
-      "date": "2026-12-22",
-      "text": "Earlier result, since withdrawn: Food and wine sites were rebuilt: best 77, then 74, 64, 63 and 58. None reached 85, so all five are parked to come back to later."
-    },
-    {
-      "date": "2026-12-22",
-      "text": "Earlier result, since withdrawn: Food and wine sites were re-checked with a tougher first look and dropped to 55 to 58. Each is being rebuilt with its own design."
-    },
-    {
-      "date": "2026-12-22",
-      "text": "Earlier result, since withdrawn: Trade and shop sites finished their last round: best 82, none at 85. Paused until the owners' own photos arrive."
-    },
-    {
-      "date": "2026-12-22",
-      "text": "Earlier result, since withdrawn: Trade and shop sites moved up: best 84, three more at 80 to 83. The top three get one more photo pass to reach 85."
-    },
-    {
-      "date": "2026-12-22",
-      "text": "Earlier result, since withdrawn: Stays and tourism sites finished their last check round: best 80, none at 85. These six are paused until the owners' own photos arrive."
-    },
-    {
-      "date": "2026-12-22",
-      "text": "Earlier result, since withdrawn: About 20 sample sites built across food and wine, stays and tourism, and trades and shops. Best is 80, none at 85 yet. Main holdup is good photos of rooms, food and shopfronts; the sites use free photos marked as stand-ins."
+      "date": "2026-12-29",
+      "text": "New demo: not passed, 62 out of 100, checked 29 Dec."
     }
   ],
-  "ideas": [
-    "A list of 300 more local businesses to pitch is growing"
-  ],
-  "needs_owner": "",
-  "ready_score": 92,
+  "ideas": [],
+  "ready_score": null,
   "metrics": {
-    "look": 82,
-    "gate": 95,
-    "biz": 76
+    "look": null,
+    "gate": 77
   }
 }

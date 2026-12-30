@@ -1,49 +1,43 @@
 {
   "id": "pulse-routine",
   "name": "Pulse Routine",
-  "about": "Private phone app for daily routines",
+  "about": "Live app",
   "stage": "live",
+  "pass": 85,
   "updated": "2026-12-28",
-  "goal": "A clear plain-English guide to all 60 settings, with no saved data lost in updates",
-  "time_to_goal": "Settings guide is in. Now in daily use.",
-  "next_step": "Use the new settings guide day to day, then fix anything that feels unclear.",
-  "working_now": "Android app 1.9.35 is in daily use, now with a plain-English guide to all 60 settings.",
-  "next_up": "Use the new settings guide day to day, then fix anything that feels unclear.",
+  "checked_at": "2026-12-28T21:44:28+11:00",
+  "goal": "Pass a separate check at 85/100 or more",
+  "time_to_goal": "Needs a passing live app check.",
+  "next_step": "Run a separate check on the live app.",
+  "working_now": "Not checked yet. Earlier app check: passed, 93 out of 100, checked 28 Dec.",
+  "next_up": "Run a separate check on the live app.",
   "needs_owner": "",
+  "say_to_approve": "",
   "picture": "",
   "live_link": "",
-  "ready_score": 95,
-  "metrics": {
-    "look": 88,
-    "gate": 95,
-    "biz": 84
-  },
   "items": [
     {
-      "name": "Pulse Routine Android App",
+      "name": "Pulse Routine live app",
       "type": "app",
-      "score": 88,
-      "score_kind": "chk",
+      "score": null,
+      "score_kind": "none",
       "stage": "live",
-      "score_words": "Version 1.9.35, in daily use.",
-      "state": "In daily use, with a searchable plain-English guide to all 60 settings.",
+      "score_words": "Not checked yet.",
+      "state": "Not checked yet. Earlier app check: passed, 93 out of 100, checked 28 Dec.",
       "live_link": ""
     }
   ],
-  "score_history": [
-    {
-      "date": "2026-12-28",
-      "score": 88,
-      "what": "App 1.9.35 checked in daily use"
-    }
-  ],
+  "score_history": [],
   "report": [
     {
       "date": "2026-12-28",
-      "text": "Settings guide added to the app. Saved data carried over with nothing lost."
+      "text": "Earlier app check: passed, 93 out of 100, checked 28 Dec."
     }
   ],
-  "ideas": [
-    "Lead with searchable 60 Settings Explorer & plain-English descriptions with practical tips and combos."
-  ]
+  "ideas": [],
+  "ready_score": null,
+  "metrics": {
+    "look": null,
+    "gate": 77
+  }
 }

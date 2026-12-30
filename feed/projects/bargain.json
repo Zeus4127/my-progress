@@ -1,69 +1,49 @@
 {
   "id": "bargain",
   "name": "Bargain Finder",
-  "about": "Used ute, caravan and trailer price checker",
+  "about": "Live website",
   "stage": "live",
-  "updated": "2026-12-29",
-  "goal": "Not set yet",
-  "time_to_goal": "Live now",
-  "next_step": "Add a one-tap verdict on each deal, with a polite message ready to copy.",
-  "working_now": "The new website (92 look) and Android app 6.6.9 are live, with warnings on written-off cars and money owing.",
-  "next_up": "Add a one-tap verdict on each deal, with a polite message ready to copy.",
+  "pass": 85,
+  "updated": "2026-12-30",
+  "checked_at": "2026-12-30T10:22:00+11:00",
+  "goal": "Pass a separate check at 85/100 or more",
+  "time_to_goal": "Live website passed.",
+  "next_step": "Keep live checks up to date.",
+  "working_now": "Live website: passed, 90 out of 100, checked 30 Dec.",
+  "next_up": "Keep live checks up to date.",
+  "needs_owner": "",
+  "say_to_approve": "",
   "picture": "bargain-finder",
   "live_link": "zeus4127.github.io/bargain-finder",
   "items": [
     {
-      "name": "Bargain Finder",
+      "name": "Bargain Finder live website",
       "type": "app",
-      "score": 92,
+      "score": 90,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "Live website scored 92.",
-      "state": "The new look is live on the website and in Android app 6.6.9, with warnings on written-off cars and money owing.",
+      "score_words": "Live website: passed, 90 out of 100, checked 30 Dec.",
+      "state": "Live website: passed, 90 out of 100, checked 30 Dec.",
       "live_link": "zeus4127.github.io/bargain-finder"
     }
   ],
-  "score_history": [],
+  "score_history": [
+    {
+      "date": "2026-12-30",
+      "score": 90,
+      "what": "Live website check"
+    }
+  ],
   "report": [
     {
-      "date": "2026-12-28",
-      "text": "Live 28 Dec, about 10:10 am: the new look, with warnings on written-off cars and money owing. The matching Android app is still being built."
-    },
-    {
-      "date": "2026-12-26",
-      "text": "Live 5:51 pm: safer haggling offers, no made-up prices for rare factory cars, a warning where our price can read high, and My plan can be cleared. 238 past sales were removed, leaving 1,390."
-    },
-    {
-      "date": "2026-12-25",
-      "text": "Live 7:16 pm: correct Queensland stamp duty, and plain older cars are no longer priced like race cars."
-    },
-    {
-      "date": "2026-12-25",
-      "text": "Second small fix live, about 10 am: the example deals stay on the Deals board, \"Reselling it?\" opens with the ad you checked, and caravan lengths are checked."
-    },
-    {
-      "date": "2026-12-25",
-      "text": "Small fix live: caravan offers never go above the asking price, a one-dollar placeholder ad asks for the real price first, and \"walk away\" never goes above \"pay no more than\"."
-    },
-    {
-      "date": "2026-12-17",
-      "text": "New look C live on all 8 pages after approval. Scores 64 and 61, still under 80."
-    },
-    {
-      "date": "2026-12-07",
-      "text": "Moved to the main build setup."
-    },
-    {
-      "date": "2026-11-25",
-      "text": "Round 2 scored 58 and 76. Redesign paused."
+      "date": "2026-12-30",
+      "text": "Live website: passed, 90 out of 100, checked 30 Dec."
     }
   ],
   "ideas": [],
-  "needs_owner": "",
-  "ready_score": 94,
+  "ready_score": null,
   "metrics": {
-    "look": 92,
-    "gate": 95,
-    "biz": 85
+    "look": 90,
+    "gate": 91
   }
 }

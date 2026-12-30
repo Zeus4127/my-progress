@@ -1,0 +1,32 @@
+{
+  "id": "system-checks",
+  "name": "System checks",
+  "about": "Local system checks",
+  "stage": "build",
+  "pass": 85,
+  "updated": "2026-12-30",
+  "checked_at": "2026-12-30T03:18:00+11:00",
+  "goal": "Pass a separate check at 85/100 or more",
+  "time_to_goal": "Handled by the system update.",
+  "next_step": "Handled by the system update.",
+  "working_now": "Local system checks. New system checks: passed, 96 out of 100, checked 30 Dec.",
+  "next_up": "Handled by the system update.",
+  "needs_owner": "",
+  "say_to_approve": "",
+  "picture": "",
+  "live_link": "",
+  "items": [],
+  "score_history": [],
+  "report": [
+    {
+      "date": "2026-12-30",
+      "text": "New system checks: passed, 96 out of 100, checked 30 Dec."
+    }
+  ],
+  "ideas": [],
+  "ready_score": 96,
+  "metrics": {
+    "look": null,
+    "gate": null
+  }
+}

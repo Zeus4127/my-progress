@@ -1,0 +1,53 @@
+{
+  "id": "world-recipe-book",
+  "name": "World Recipe Book",
+  "about": "Live app",
+  "stage": "live",
+  "pass": 85,
+  "updated": "2026-12-30",
+  "checked_at": "2026-12-30T10:22:00+11:00",
+  "goal": "Pass a separate check at 85/100 or more",
+  "time_to_goal": "Live app passed.",
+  "next_step": "Keep live checks up to date.",
+  "working_now": "Live app: passed, 96 out of 100, checked 30 Dec. Earlier app check: passed, 96 out of 100, checked 30 Dec.",
+  "next_up": "Keep live checks up to date.",
+  "needs_owner": "",
+  "say_to_approve": "",
+  "picture": "",
+  "live_link": "",
+  "items": [
+    {
+      "name": "World Recipe Book live app",
+      "type": "app",
+      "score": 96,
+      "score_kind": "chk",
+      "stage": "live",
+      "score_words": "Live app: passed, 96 out of 100, checked 30 Dec.",
+      "state": "Live app: passed, 96 out of 100, checked 30 Dec. Earlier app check: passed, 96 out of 100, checked 30 Dec.",
+      "live_link": ""
+    }
+  ],
+  "score_history": [
+    {
+      "date": "2026-12-30",
+      "score": 96,
+      "what": "Live app check"
+    }
+  ],
+  "report": [
+    {
+      "date": "2026-12-30",
+      "text": "Live app: passed, 96 out of 100, checked 30 Dec."
+    },
+    {
+      "date": "2026-12-30",
+      "text": "Earlier app check: passed, 96 out of 100, checked 30 Dec."
+    }
+  ],
+  "ideas": [],
+  "ready_score": null,
+  "metrics": {
+    "look": 96,
+    "gate": 77
+  }
+}

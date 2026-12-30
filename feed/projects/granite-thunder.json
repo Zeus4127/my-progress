@@ -1,0 +1,43 @@
+{
+  "id": "granite-thunder",
+  "name": "Granite Thunder",
+  "about": "Live channel",
+  "stage": "live",
+  "pass": 85,
+  "updated": "2026-12-29",
+  "checked_at": "2026-12-29T19:42:14+11:00",
+  "goal": "Pass a separate check at 85/100 or more",
+  "time_to_goal": "Needs a passing live channel check.",
+  "next_step": "Fix the new clip and run a new check.",
+  "working_now": "Not checked yet. New clip: not passed, 82 out of 100, checked 29 Dec.",
+  "next_up": "Fix the new clip and run a new check.",
+  "needs_owner": "",
+  "say_to_approve": "",
+  "picture": "",
+  "live_link": "",
+  "items": [
+    {
+      "name": "Granite Thunder live channel",
+      "type": "channel",
+      "score": null,
+      "score_kind": "none",
+      "stage": "live",
+      "score_words": "Not checked yet.",
+      "state": "Not checked yet. New clip: not passed, 82 out of 100, checked 29 Dec.",
+      "live_link": ""
+    }
+  ],
+  "score_history": [],
+  "report": [
+    {
+      "date": "2026-12-29",
+      "text": "New clip: not passed, 82 out of 100, checked 29 Dec."
+    }
+  ],
+  "ideas": [],
+  "ready_score": null,
+  "metrics": {
+    "look": null,
+    "gate": 55
+  }
+}

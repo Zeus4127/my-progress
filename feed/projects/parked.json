@@ -1,0 +1,32 @@
+{
+  "id": "parked",
+  "name": "Parked projects",
+  "about": "Older side projects on hold",
+  "stage": "paused",
+  "pass": 85,
+  "updated": "2026-12-30",
+  "checked_at": "2026-12-30T11:22:49+11:00",
+  "goal": "On hold until restarted",
+  "time_to_goal": "Parked.",
+  "next_step": "On hold until you decide to restart or retire them.",
+  "working_now": "Parked for now: Commander Deckbuilder, Browser games, Wavessa, VibeArcade, Discount Finder, and Private app. Not counted in live totals.",
+  "next_up": "On hold until you decide to restart or retire them.",
+  "needs_owner": "",
+  "say_to_approve": "",
+  "picture": "",
+  "live_link": "",
+  "items": [],
+  "score_history": [],
+  "report": [
+    {
+      "date": "2026-12-30",
+      "text": "Parked for now: Commander Deckbuilder, Browser games, Wavessa, VibeArcade, Discount Finder, and Private app. Not counted in live totals."
+    }
+  ],
+  "ideas": [],
+  "ready_score": null,
+  "metrics": {
+    "look": null,
+    "gate": null
+  }
+}

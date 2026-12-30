@@ -1,159 +1,49 @@
 {
   "id": "hill",
-  "name": "Hill View",
-  "about": "Hill View site + app",
+  "name": "Hill View Refuge",
+  "about": "Live website",
   "stage": "live",
-  "updated": "2026-12-29",
-  "goal": "Website to 80+ from both checkers, then live after approval",
-  "time_to_goal": "3 to 5 days of build",
-  "next_step": "Score the polished website copy; Android app 2.18 waits until final map checks clear.",
-  "working_now": "Website (95 look, bookings not open yet) and Android app 2.17 are live; polished website copy ready for scoring.",
-  "next_up": "Score the polished website copy; Android app 2.18 waits until final map checks clear.",
+  "pass": 85,
+  "updated": "2026-12-30",
+  "checked_at": "2026-12-30T10:59:00+11:00",
+  "goal": "Pass a separate check at 85/100 or more",
+  "time_to_goal": "Live website passed.",
+  "next_step": "Keep live checks up to date.",
+  "working_now": "Live website: passed, 93 out of 100, checked 30 Dec.",
+  "next_up": "Keep live checks up to date.",
+  "needs_owner": "",
+  "say_to_approve": "",
   "picture": "hillview-refuge",
   "live_link": "zeus4127.github.io/hillview-refuge",
   "items": [
     {
-      "name": "Hill View live site",
+      "name": "Hill View Refuge live website",
       "type": "site",
-      "score": 95,
+      "score": 93,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "Live website scored 95.",
-      "state": "Website and Android app 2.17 are live (bookings are not open yet). Polished website copy (all Wildlife and Nearby photos open, booking bar on Screen 1, tidy half-screen footer) is ready for scoring.",
+      "score_words": "Live website: passed, 93 out of 100, checked 30 Dec.",
+      "state": "Live website: passed, 93 out of 100, checked 30 Dec.",
       "live_link": "zeus4127.github.io/hillview-refuge"
-    },
-    {
-      "name": "Hill View upgrade (Levels 1 to 3)",
-      "type": "site",
-      "score": 63,
-      "score_kind": "chk",
-      "stage": "build",
-      "score_words": "round 2: first-look \"Verdict: OKAY, 63/100.\"; strict \"Score: 69/100\", \"DO NOT SHOW YET\" (8 Dec)",
-      "state": "Round 3 fixes built. Third check not finished.",
-      "live_link": ""
-    },
-    {
-      "name": "Hill View game",
-      "type": "game",
-      "score": null,
-      "score_kind": "none",
-      "stage": "paused",
-      "score_words": "No checker score. Old score 95 on 14 Nov, before the strict checkers.",
-      "state": "Left as it is for now. The Hill View site still links to it.",
-      "live_link": "zeus4127.github.io/hillview-game-play"
     }
   ],
   "score_history": [
     {
-      "date": "2026-11-24",
-      "score": 66,
-      "what": "live site"
-    },
-    {
-      "date": "2026-12-08",
-      "score": 63,
-      "what": "upgrade"
-    },
-    {
-      "date": "2026-12-15",
-      "score": 74,
-      "what": "site polish round 4"
-    },
-    {
-      "date": "2026-12-15",
-      "score": 74,
-      "what": "site split check 2"
+      "date": "2026-12-30",
+      "score": 93,
+      "what": "Live website check"
     }
   ],
   "report": [
     {
-      "date": "2026-12-28",
-      "text": "Live website scored 87 in blind check with Android app 2.17 live (bookings not open yet). Polished website copy is ready for scoring and the new app icon is sliced; app 2.18 waits until final checks clear."
-    },
-    {
-      "date": "2026-12-26",
-      "text": "Live: 161 checked nearby places, a walks map, photo credits and a better tablet menu."
-    },
-    {
-      "date": "2026-12-25",
-      "text": "Live 7:25 pm: clear \"bookings are not open\" wording, a 7-night limit, a 3D map that relies on fewer outside websites, corrected nearby links, and phone app 2.16."
-    },
-    {
-      "date": "2026-12-24",
-      "text": "Animal filter and smoother tab scrolling live."
-    },
-    {
-      "date": "2026-12-17",
-      "text": "Website parked until the other sites reach 80 (best strict 78). Game work is paused for now."
-    },
-    {
-      "date": "2026-12-15",
-      "text": "Split the site into homepage, species page and nearby page. Two checks: strict 74 and 74, first look 76 and 76. Not at 80. Asked you: rebuild or push."
-    },
-    {
-      "date": "2026-12-15",
-      "text": "Site polish rounds 1 to 4: strict 70, 73, 78, 74; first look 72, 76, 70, 74. Not at 80 yet. Asked you to choose next step."
-    },
-    {
-      "date": "2026-12-09",
-      "text": "Game work picked up separately."
-    },
-    {
-      "date": "2026-12-09",
-      "text": "Game work moved to its own track."
-    },
-    {
-      "date": "2026-12-09",
-      "text": "Paused at 92% weekly usage (stop line is 95%). The game is live and saved. The next batch (map look, speed, checkers) starts after the reset on 14 Dec."
-    },
-    {
-      "date": "2026-12-09",
-      "text": "Game live on its own website (zeus4127.github.io/hillview-game-play), linked from the Hill View site. Loads in the browser; first load is a big download (about 440 MB)."
-    },
-    {
-      "date": "2026-12-09",
-      "text": "Game paused to save usage. Web build made but too big for the website (361 MB); models need shrinking before it can go up."
-    },
-    {
-      "date": "2026-12-09",
-      "text": "Game: fixing the last things before the checkers: grassy hills and trees around the dams, softer boulder lichen, plain grey-brown kangaroos, no orange dirt."
-    },
-    {
-      "date": "2026-12-09",
-      "text": "Game made clear: haze cut, deeper blue sky, sharper picture. Dams now have natural shorelines with coves and rushes. Video sent (work in progress, not checked)."
-    },
-    {
-      "date": "2026-12-09",
-      "text": "Moved to its own Hill View project."
-    },
-    {
-      "date": "2026-12-08",
-      "text": "Round 3 fixes built. The check stopped at a usage limit."
-    },
-    {
-      "date": "2026-12-08",
-      "text": "Upgrade round 2 scored 63 and 69."
-    },
-    {
-      "date": "2026-12-08",
-      "text": "Level 2 motion built."
-    },
-    {
-      "date": "2026-11-24",
-      "text": "Live site scored 86 and 66."
+      "date": "2026-12-30",
+      "text": "Live website: passed, 93 out of 100, checked 30 Dec."
     }
   ],
-  "ideas": [
-    "A real domain and a test booking.",
-    "Finish the offline street map, Applethorpe to Tenterfield.",
-    "Send game previews as small videos and stills in a private page so they open on the phone."
-  ],
-  "updated_time": "9:38 PM AEDT",
-  "needs_owner": "",
-  "ready_score": 94,
+  "ideas": [],
+  "ready_score": null,
   "metrics": {
-    "look": 95,
-    "gate": 95,
-    "biz": 84
+    "look": 93,
+    "gate": 77
   }
 }

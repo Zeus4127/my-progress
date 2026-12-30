@@ -2,24 +2,25 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-CzA2AZZluiHQXzgx6Eq8PgH6r4N5xXelZcoPoacLUt8='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6RJ5C0C/GItMoM0PjR6Trcfp8cjeLt9Q+2lNlIe9L8M='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
 <title>My Progress</title>
 <meta name="description" content="Private progress tracker for live sites, apps, games and system health. Honest checker scores, current work queue, and Design options.">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Barlow+Condensed:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Public+Sans:wght@400;500;600&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <style>
-/* Approved Lagoon + Lime look ("Live sites" first screen). Phone stays <=3.2 screens with compact 2-col project grid & fold drawers; wide windows become a full 2-column dashboard. */
-:root{--bg:#0f6170;--acc:#e2f25c;--acc2:#7df0d2;--ink:#ffffff;--panel:color-mix(in srgb,var(--bg) 84%,#fff);--panel2:color-mix(in srgb,var(--bg) 74%,#fff);--line:color-mix(in srgb,var(--bg) 56%,#fff);--ink2:color-mix(in srgb,var(--ink) 86%,var(--bg));--deep:color-mix(in srgb,var(--bg) 70%,#000);--accink:color-mix(in srgb,var(--acc) 14%,#000);--ok:#8df5b5;--mid:#ffd76a;--bad:#ffa187;--none:color-mix(in srgb,var(--ink) 62%,var(--bg));
+/* Approved masculine mid-tone Denim + Tan default ("Live sites" first screen). Phone stays compact with 2-col project grid & fold drawers; tablet & wide windows use clean 2-column grids. */
+:root{--bg:#2f5072;--acc:#e3b778;--acc2:#b9d0e6;--ink:#ffffff;--panel:color-mix(in srgb,var(--bg) 82%,#000);--panel2:color-mix(in srgb,var(--bg) 70%,#000);--line:color-mix(in srgb,var(--bg) 56%,#fff);--ink2:color-mix(in srgb,var(--ink) 92%,var(--bg));--deep:color-mix(in srgb,var(--bg) 58%,#000);--accink:color-mix(in srgb,var(--acc) 10%,#000);--ok:#8df5b5;--mid:#ffd76a;--bad:#ffa187;--none:#c8d3dc;
 --disp:"Archivo",system-ui,sans-serif;--stretch:118%;--mono:"JetBrains Mono",ui-monospace,monospace;--body:"Public Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;--r:18px;--fs:15px;--track:-.02em;--min:14px;color-scheme:dark;
 --grad:linear-gradient(100deg,var(--acc),var(--acc2));--rim:inset 0 1px 0 color-mix(in srgb,var(--ink) 14%,transparent)}
-[data-card="lift"]{--panel:color-mix(in srgb,var(--bg) 74%,#fff);--panel2:color-mix(in srgb,var(--bg) 64%,#fff);--line:color-mix(in srgb,var(--bg) 50%,#fff)}
-[data-card="deep"]{--panel:color-mix(in srgb,var(--bg) 78%,#000);--panel2:color-mix(in srgb,var(--bg) 62%,#000);--line:color-mix(in srgb,var(--bg) 70%,#fff)}
-[data-card="tint"]{--panel:color-mix(in srgb,var(--bg) 88%,var(--acc));--panel2:color-mix(in srgb,var(--bg) 79%,var(--acc));--line:color-mix(in srgb,var(--bg) 62%,var(--acc))}
-[data-card="two"]{--panel:color-mix(in srgb,var(--bg) 88%,var(--acc2));--panel2:color-mix(in srgb,var(--bg) 79%,var(--acc2));--line:color-mix(in srgb,var(--bg) 62%,var(--acc2))}
+[data-card="lift"]{--panel:color-mix(in srgb,var(--bg) 92%,#000);--panel2:color-mix(in srgb,var(--bg) 84%,#000);--line:color-mix(in srgb,var(--bg) 48%,#fff)}
+[data-card="deep"]{--panel:color-mix(in srgb,var(--bg) 66%,#000);--panel2:color-mix(in srgb,var(--bg) 52%,#000);--line:color-mix(in srgb,var(--bg) 66%,#fff)}
+[data-card="tint"]{--panel:color-mix(in srgb,var(--deep) 88%,var(--acc));--panel2:color-mix(in srgb,var(--deep) 80%,var(--acc));--line:color-mix(in srgb,var(--bg) 58%,var(--acc))}
+[data-card="two"]{--panel:color-mix(in srgb,var(--deep) 88%,var(--acc2));--panel2:color-mix(in srgb,var(--deep) 80%,var(--acc2));--line:color-mix(in srgb,var(--bg) 58%,var(--acc2))}
 *{box-sizing:border-box}html,body{margin:0;height:100%;overflow-x:clip}
 body{background:color-mix(in srgb,var(--bg) 70%,#000);color:var(--ink);font:var(--fs)/1.5 var(--body);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 button{cursor:pointer;font:inherit;color:inherit}a{color:inherit}input{font:inherit;color:inherit}
-button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 h1,h2,h3,h4,.d{font-family:var(--disp);font-stretch:var(--stretch);letter-spacing:var(--track)}
 #app{max-width:430px;margin:0 auto;background:radial-gradient(90% 40% at 100% 0,color-mix(in srgb,var(--acc2) 38%,transparent),transparent),radial-gradient(70% 30% at 0 38%,color-mix(in srgb,var(--acc) 16%,transparent),transparent),linear-gradient(180deg,var(--bg),color-mix(in srgb,var(--bg) 82%,#000));min-height:100%;position:relative;padding-bottom:96px;overflow-x:clip}
 .wip{background:var(--deep);color:var(--ink2);font:700 max(10.5px,var(--min)) var(--mono);letter-spacing:.04em;padding:5px 12px;text-align:center}
@@ -28,8 +29,13 @@ h1,h2,h3,h4,.d{font-family:var(--disp);font-stretch:var(--stretch);letter-spacin
 .logo::before{content:"";position:absolute;inset:-6px}
 .logo::after{content:"";width:18px;height:18px;border-radius:50%;background:var(--bg)}
 .top>b{font:800 17px var(--disp);font-stretch:var(--stretch);margin-right:auto}
-.chip{display:inline-flex;align-items:center;gap:6px;font:500 max(11.5px,var(--min)) var(--mono);border:1px solid var(--line);background:color-mix(in srgb,var(--bg) 60%,transparent);border-radius:999px;padding:5px 10px;white-space:nowrap}
-.dot{width:7px;height:7px;border-radius:50%;background:var(--acc);animation:pulse 2s infinite}
+.chip{display:inline-flex;align-items:center;gap:6px;font:600 max(11.5px,var(--min)) var(--mono);border:1px solid var(--line);background:var(--deep);color:var(--ink);border-radius:999px;padding:5px 10px;white-space:nowrap}
+.chip.stale{border-color:var(--mid);color:var(--mid)}
+.chip.err{border-color:var(--bad);color:var(--bad)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--ok);animation:pulse 2s infinite}
+.chip.stale .dot{background:var(--mid);animation:none}
+.chip.err .dot{background:var(--bad);animation:none}
+.feed-warn{background:color-mix(in srgb,var(--mid) 14%,var(--deep));border-bottom:1px solid color-mix(in srgb,var(--mid) 55%,var(--line));color:var(--ink);font:600 max(12.5px,var(--min))/1.35 var(--body);padding:7px 16px;text-align:center}
 @keyframes pulse{0%{box-shadow:0 0 0 0 var(--acc)}70%{box-shadow:0 0 0 7px transparent}100%{box-shadow:0 0 0 0 transparent}}
 @keyframes pulse-live{0%{box-shadow:0 0 0 0 #2fbf7180}70%{box-shadow:0 0 0 6px #2fbf7100}100%{box-shadow:0 0 0 0 #2fbf7100}}
 .back,.pin{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-weight:600;font-size:max(13.5px,var(--min));min-height:44px;transition:background .15s,border-color .15s,transform .15s}
@@ -75,7 +81,25 @@ h1 span{color:var(--ink2);display:block}
 .pad{margin:0 14px}
 .act{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;width:100%;text-align:left;border:0;background:var(--grad);color:var(--accink);border-radius:var(--r);padding:14px 16px;margin-bottom:8px;box-shadow:0 16px 26px -18px color-mix(in srgb,var(--acc) 70%,#000);transition:transform .16s ease,box-shadow .16s ease}
 button.act:hover{transform:translateY(-1px);box-shadow:0 20px 32px -18px color-mix(in srgb,var(--acc) 85%,#000)}
-.act b{display:block;font-weight:700;font-size:16px}.act small{font-size:max(13px,var(--min));opacity:.85}.act i{font-style:normal;font-size:22px;width:34px;height:34px;border-radius:50%;background:var(--accink);color:var(--acct,var(--acc));display:grid;place-items:center;flex-shrink:0}
+.act b{display:block;font-weight:700;font-size:16px}.act small{display:block;font-size:max(13px,var(--min));opacity:.88;margin-top:2px}.act i{font-style:normal;font-size:22px;width:34px;height:34px;border-radius:50%;background:var(--accink);color:var(--acct,var(--acc));display:grid;place-items:center;flex-shrink:0}
+.act-cmd{display:inline-block;margin-top:7px;padding:4px 9px;border-radius:8px;background:var(--accink);color:var(--acct,var(--acc));font:700 max(12px,var(--min))/1.25 var(--mono);letter-spacing:.01em;word-break:break-word}
+.act-cmd.sel{user-select:all}
+.sys-notice{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;width:100%;text-align:left;border:1px solid var(--line);border-left:3px solid var(--mid);background:var(--panel);color:var(--ink);border-radius:var(--r);padding:11px 14px;margin-top:8px;min-height:48px;transition:border-color .15s}
+.sys-notice:hover{border-color:color-mix(in srgb,var(--mid) 70%,var(--line))}
+.sys-notice .sn-lbl{display:block;font:700 max(10.5px,var(--min)) var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:2px}
+.sys-notice b{display:block;font-weight:600;font-size:max(14px,var(--min));color:var(--ink)}
+.sys-notice i{font-style:normal;font-size:20px;color:var(--ink2)}
+.step.notice-step{border-color:var(--line);border-left:4px solid var(--mid);background:var(--panel)}
+.fail-list{display:grid;gap:8px}
+@media(min-width:700px){.fail-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1120px){.fail-list{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.fail-chip{display:grid;grid-template-columns:10px 1fr auto;gap:10px;align-items:center;width:100%;text-align:left;border:1px solid color-mix(in srgb,var(--bad) 42%,var(--line));border-left:3px solid var(--bad);background:var(--panel);color:var(--ink);border-radius:14px;padding:10px 13px;min-height:48px;transition:border-color .15s}
+.fail-chip:hover{border-color:var(--bad)}
+.fail-chip .fc-dot{width:8px;height:8px;border-radius:50%;background:var(--bad)}
+.fail-chip b{display:block;font:700 max(14.5px,var(--min))/1.2 var(--disp);font-stretch:var(--stretch);color:var(--ink)}
+.fail-chip small{display:block;font:500 max(12.5px,var(--min))/1.25 var(--body);color:var(--ink2);margin-top:2px}
+.fail-chip i{font-style:normal;font-size:20px;color:var(--ink2)}
+.qpill.paused{border-color:color-mix(in srgb,var(--mid) 55%,transparent);background:color-mix(in srgb,var(--mid) 12%,var(--deep));color:var(--mid)}
 .empty-ok{border:1px solid color-mix(in srgb,var(--ok) 45%,var(--line));background:color-mix(in srgb,var(--ok) 10%,var(--panel));border-radius:var(--r);padding:12px 14px;font-size:max(14px,var(--min));color:var(--ink)}
 .queue{border:1px solid var(--line);background:linear-gradient(155deg,var(--panel2),var(--panel));box-shadow:var(--rim),0 24px 40px -30px #000;border-radius:calc(var(--r) + 4px);padding:8px 14px}
 .qs{display:grid;grid-template-columns:36px 1fr;gap:12px;width:100%;text-align:left;background:none;border:0;padding:12px 10px;border-radius:12px;position:relative;transition:background .15s,opacity .15s;min-height:48px}
@@ -98,11 +122,13 @@ button.act:hover{transform:translateY(-1px);box-shadow:0 20px 32px -18px color-m
 .nw .nwt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;padding:0;line-height:1.36;max-height:2.72em;color:var(--ink2)}
 .st{display:inline-flex;align-items:center;gap:6px;font:700 max(10.5px,var(--min)) var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);padding:3px 9px;border-radius:999px;border:1px solid color-mix(in srgb,var(--line) 85%,transparent);background:color-mix(in srgb,var(--deep) 58%,transparent);line-height:1.2;max-width:100%}
 .st.live{color:var(--ok);border-color:color-mix(in srgb,var(--ok) 48%,transparent);background:color-mix(in srgb,var(--ok) 12%,var(--deep))}
+.st.fail{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 55%,transparent);background:color-mix(in srgb,var(--bad) 14%,var(--deep))}
+.st.warn{color:var(--mid);border-color:color-mix(in srgb,var(--mid) 50%,transparent);background:color-mix(in srgb,var(--mid) 12%,var(--deep))}
 .st.build{color:var(--acct,var(--acc));border-color:color-mix(in srgb,var(--acc) 50%,transparent);background:color-mix(in srgb,var(--acc) 12%,var(--deep))}
 .st.paused{color:var(--mid);border-color:color-mix(in srgb,var(--mid) 45%,transparent);background:color-mix(in srgb,var(--mid) 10%,var(--deep))}
 .st.idea{color:var(--ink2)}
 .g{--k:var(--ok)}.m{--k:var(--mid)}.b{--k:var(--bad)}.n{--k:var(--none)}
-.tag{font:700 max(10.5px,var(--min)) var(--mono);letter-spacing:.06em;border-radius:999px;padding:3px 9px;border:1px solid var(--k,currentColor);color:var(--k,inherit);white-space:nowrap;text-transform:uppercase;font-variant-numeric:tabular-nums}
+.tag{font:700 max(10.5px,var(--min)) var(--mono);letter-spacing:.06em;border-radius:999px;padding:3px 9px;border:1px solid var(--k,currentColor);background:var(--deep);color:var(--k,inherit);white-space:nowrap;text-transform:uppercase;font-variant-numeric:tabular-nums}
 /* charts */
 .chart{border:1px solid var(--line);border-radius:calc(var(--r) + 4px);padding:14px;background:color-mix(in srgb,var(--deep) 86%,transparent);box-shadow:0 24px 40px -30px #000}
 .chart svg{display:block;width:100%;overflow:visible}
@@ -118,7 +144,7 @@ button.act:hover{transform:translateY(-1px);box-shadow:0 20px 32px -18px color-m
 .tr i::after{content:"";position:absolute;right:-3px;top:-3px;width:16px;height:16px;border-radius:50%;background:var(--k);border:3px solid var(--panel);box-shadow:0 0 10px var(--k)}
 .rr>b{font:800 16px var(--disp);text-align:right;color:var(--k);font-variant-numeric:tabular-nums}
 .stage{display:flex;gap:3px;height:34px;border-radius:10px;overflow:hidden}
-.stage i{display:grid;place-items:center;font:800 max(14px,var(--min)) var(--disp);font-style:normal;color:var(--bg);min-width:26px}
+.stage i{display:grid;place-items:center;font:800 max(14px,var(--min)) var(--disp);font-style:normal;color:#0b1115;min-width:26px}
 .leg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:max(12.5px,var(--min));color:var(--ink2)}
 .leg i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:6px}
 .dotp{animation:pop .5s backwards cubic-bezier(.2,1.6,.4,1);transform-box:fill-box;transform-origin:center}
@@ -140,7 +166,7 @@ button.act:hover{transform:translateY(-1px);box-shadow:0 20px 32px -18px color-m
 .po-thumb.po-mono{display:grid;place-items:center;font:900 28px/1 var(--disp);font-stretch:var(--stretch);color:var(--k);background:linear-gradient(145deg,color-mix(in srgb,var(--k) 18%,var(--deep)),var(--deep));border-color:color-mix(in srgb,var(--k) 45%,var(--line))}
 .po .ft{font-size:max(12.5px,var(--min));color:var(--ink2);margin-top:auto;padding-top:9px}
 .po .age{font:600 max(10.5px,var(--min)) var(--mono);letter-spacing:.03em;text-transform:uppercase;color:var(--ink2);margin:0}
-.po .age.old{color:#ffc46b}
+.po .age.old{color:var(--mid);background:var(--deep);padding:2px 8px;border-radius:999px;border:1px solid color-mix(in srgb,var(--mid) 55%,var(--line))}
 .po .age.old:before{content:"● "}
 .po .nn{display:grid;gap:6px;margin-top:10px;max-width:100%;font-size:max(12.5px,var(--min))}
 .po .nn .nr{background:color-mix(in srgb,var(--deep) 78%,var(--panel));border:1px solid color-mix(in srgb,var(--line) 70%,transparent);border-left:3px solid color-mix(in srgb,var(--acc2) 60%,transparent);border-radius:10px;padding:7px 10px;color:var(--ink)}
@@ -148,6 +174,8 @@ button.act:hover{transform:translateY(-1px);box-shadow:0 20px 32px -18px color-m
 .po .nn .nr.off{border-left-color:var(--line);color:var(--ink2)}
 .po .nn .nr.wait{border-left-color:var(--mid);background:color-mix(in srgb,var(--mid) 14%,var(--deep));color:var(--ink)}
 .po .nn .nt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;padding:0;margin:0;line-height:1.36;max-height:2.72em}
+.po .nn .nr.wait .nt{display:block;-webkit-line-clamp:unset;max-height:none;overflow:visible}
+.po .nn .nr-cmd{display:inline-block;margin-top:4px;padding:2px 7px;border-radius:6px;background:var(--deep);border:1px solid color-mix(in srgb,var(--mid) 55%,var(--line));color:var(--mid);font:700 max(11px,var(--min))/1.25 var(--mono)}
 .po .nn b{font:700 max(10.5px,var(--min)) var(--mono);letter-spacing:.08em;text-transform:uppercase;margin-right:7px;color:var(--acct2,var(--acc2))}
 .po .nn .on b{color:#9ff7c4}
 .po .nn .wait b{color:var(--mid)}
@@ -367,14 +395,31 @@ div.th{display:grid;place-items:center;font:800 20px var(--disp);color:var(--k);
  .cap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 28px;padding:14px 8px 4px 10px;align-items:center}
  .cap h2{font-size:28px}.cap .bits{font-size:18px;flex-wrap:nowrap}.cap .bar{max-width:300px;height:12px}.cap p{font-size:17px}
  .cap .two{margin:0;width:330px}
- .lrow{grid-column:1/-1;min-width:0;padding:24px 112px 0 44px}
- .reel{gap:16px;padding:5px;margin:-5px;scroll-padding:0 5px;scroll-snap-type:x mandatory}
+ .lrow{grid-column:1/-1;min-width:0;padding:24px 116px 0 44px;overflow:hidden}
+ .reel{gap:16px;padding:5px 2px;margin:0;scroll-padding:0 5px;scroll-snap-type:x mandatory}
  .reel button{flex-basis:calc((100% - 80px)/6);font-size:17px}.reel b{font-size:26px}
  .reel button:hover img{filter:brightness(1.08)}
  .arr{display:grid;place-items:center;position:absolute;right:44px;width:50px;height:50px;border-radius:50%;border:0;background:var(--accink);color:var(--acct,var(--acc));font:800 26px/1 var(--body)}
  .arr.r{top:24px}.arr.l{top:84px}.arr[disabled]{opacity:.3}
 }
-@media(min-width:860px) and (max-width:1199px){.menu{margin-left:12px}.menu button{padding:0 11px}.lh .say{padding-left:30px}.lh .jump{grid-template-columns:1fr}.lh .jump button{min-height:54px;display:flex;align-items:center;gap:12px;padding:4px 14px}.lh .jump b{font-size:26px;min-width:38px}.lh .jump button:after{top:auto}.cap{display:block}.cap .two{width:auto;margin-top:12px}.stg{margin-right:30px}.lrow{padding-left:30px;padding-right:96px}.reel button{flex-basis:calc((100% - 48px)/4)}.arr{right:30px}}
+@media(min-width:700px) and (max-width:859px){
+ #app{max-width:100%}
+ .top{padding:12px 24px}
+ .sh-topwrap{padding:8px 24px}
+ .lh{padding-bottom:18px}
+ .lh .say{padding:14px 24px 10px}
+ .stg{margin:0 24px;border-radius:16px}
+ .reel{padding:12px 24px 0}
+ .cols{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;padding:0 24px;align-items:start}
+ .cols>section.full{grid-column:1/-1}
+ .sec{margin:20px 24px 10px}.cols .sec{margin:20px 0 10px}
+ .pad{margin:0 24px}.cols .pad{margin:0}
+ .posters{margin:0 24px;grid-template-columns:1fr 1fr}.cols .posters{margin:0}
+ .rows{margin:0 24px;grid-template-columns:1fr 1fr}.cols .rows{margin:0}
+ .find,.segc{margin-inline:24px}
+ .tabs{max-width:520px}
+}
+@media(min-width:860px) and (max-width:1199px){.menu{margin-left:12px}.menu button{padding:0 11px}.lh .say{padding-left:30px}.lh .jump{grid-template-columns:1fr}.lh .jump button{min-height:54px;display:flex;align-items:center;gap:12px;padding:4px 14px}.lh .jump b{font-size:26px;min-width:38px}.lh .jump button:after{top:auto}.cap{display:block}.cap .two{width:auto;margin-top:12px}.stg{margin-right:30px}.lrow{padding-left:30px;padding-right:104px}.reel button{flex-basis:calc((100% - 48px)/4)}.arr{right:30px}}
 @media(min-width:1250px){.cols.c3{grid-template-columns:1fr 1fr 1fr}}
 @media(min-width:1561px){#app{max-width:1720px}}
 /* 4-Sector System Health panel (inherits all Design Options tokens) */
@@ -409,49 +454,58 @@ div.th{display:grid;place-items:center;font:800 20px var(--disp);color:var(--k);
 .sh-lap{border:1px solid var(--line);border-radius:14px;background:color-mix(in srgb,var(--deep) 74%,var(--panel));padding:10px 12px}
 .sh-lap b{display:block;font:800 max(14px,var(--min)) var(--disp);font-stretch:var(--stretch)}
 .sh-lap small{display:block;font:600 max(12px,var(--min)) var(--mono);color:var(--ok);margin-top:3px}
-.sh-alert{border:1px solid color-mix(in srgb,var(--mid) 55%,var(--line));border-left:4px solid var(--mid);background:color-mix(in srgb,var(--mid) 12%,var(--panel));border-radius:14px;padding:11px 13px;font-size:max(13.5px,var(--min));margin-top:8px}
-/* Top System Health Strip (Item C) + Honest Per-Card Live/Ready Badges & 3 Mini-Bars */
-.sh-topwrap{padding:10px 14px 4px;background:var(--deep);border-bottom:1px solid color-mix(in srgb,var(--line) 75%,transparent)}
+.sh-alert{border:1px solid color-mix(in srgb,var(--mid) 55%,var(--line));border-left:4px solid var(--mid);background:color-mix(in srgb,var(--deep) 88%,var(--panel));border-radius:14px;padding:11px 13px;font-size:max(13.5px,var(--min));color:var(--ink);margin-top:8px}
+.sh-alert.red{border-color:color-mix(in srgb,var(--bad) 60%,var(--line));border-left-color:var(--bad)}
+/* Top System Health Strip + Honest Per-Card Badges & Mini-Bars */
+.sh-topwrap{padding:8px 14px;background:var(--deep);border-bottom:1px solid color-mix(in srgb,var(--line) 75%,transparent)}
 @media(min-width:860px){.sh-topwrap{padding:10px 44px 12px}}
 .sh-strip-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font:600 max(11px,var(--min)) var(--mono);color:var(--ink2)}
 .sh-strip-r{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-left:auto}
-.sh-lap-pill{font:700 max(11px,var(--min)) var(--mono);padding:3px 9px;border-radius:999px;border:1px solid color-mix(in srgb,var(--ok) 50%,var(--line));background:color-mix(in srgb,var(--ok) 12%,var(--deep));color:var(--ok);white-space:nowrap}
-.sh-pill-btn{display:inline-flex;align-items:center;gap:5px;font:700 max(11px,var(--min)) var(--mono);padding:4px 9px;min-height:32px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--deep) 78%,var(--panel));color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums;transition:border-color .15s,background .15s}
+.sh-lap-pill{font:700 max(11px,var(--min)) var(--mono);padding:3px 9px;border-radius:999px;border:1px solid color-mix(in srgb,var(--ok) 50%,var(--line));background:var(--deep);color:var(--ok);white-space:nowrap}
+.sh-pill-btn{display:inline-flex;align-items:center;gap:5px;font:700 max(11px,var(--min)) var(--mono);padding:6px 12px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--deep);color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums;transition:border-color .15s,background .15s}
 .sh-pill-btn.g{border-color:color-mix(in srgb,var(--ok) 55%,var(--line));color:var(--ok)}
 .sh-pill-btn.m{border-color:color-mix(in srgb,var(--mid) 60%,var(--line));color:var(--mid)}
 .sh-pill-btn.b{border-color:color-mix(in srgb,var(--bad) 60%,var(--line));color:var(--bad)}
 .sh-pill-btn.on,.sh-pill-btn:hover{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 16%,var(--deep))}
-.sh-pill-btn small{font-size:.86em;opacity:.85;color:var(--ink2)}
-.sh-strip-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;width:100%;border:1px solid color-mix(in srgb,var(--ok) 48%,var(--line));border-left:4px solid var(--ok);border-radius:var(--r);background:linear-gradient(145deg,color-mix(in srgb,var(--ok) 12%,var(--panel2)),var(--panel));padding:10px 13px;box-shadow:var(--rim)}
-.sh-strip-bar.amb{border-color:color-mix(in srgb,var(--mid) 55%,var(--line));border-left-color:var(--mid);background:linear-gradient(145deg,color-mix(in srgb,var(--mid) 14%,var(--panel2)),var(--panel))}
-.sh-strip-bar.red{border-color:color-mix(in srgb,var(--bad) 55%,var(--line));border-left-color:var(--bad);background:linear-gradient(145deg,color-mix(in srgb,var(--bad) 14%,var(--panel2)),var(--panel))}
+.sh-pill-btn small{font-size:.86em;opacity:.9;color:var(--ink2)}
+.sh-strip-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 10px;width:100%;border:1px solid color-mix(in srgb,var(--ok) 48%,var(--line));border-left:4px solid var(--ok);border-radius:var(--r);background:var(--panel);padding:9px 13px;box-shadow:var(--rim)}
+.sh-strip-bar.amb{border-color:color-mix(in srgb,var(--mid) 55%,var(--line));border-left-color:var(--mid);background:var(--panel)}
+.sh-strip-bar.red{border-color:color-mix(in srgb,var(--bad) 60%,var(--line));border-left-color:var(--bad);background:var(--panel)}
 .sh-strip-bar.amb .sh-score{color:var(--mid)}.sh-strip-bar.red .sh-score{color:var(--bad)}
-.sh-act-btn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--acc) 55%,var(--line));background:color-mix(in srgb,var(--acc) 14%,var(--deep));color:var(--acct,var(--acc));font:700 max(11.5px,var(--min)) var(--mono);letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
-.sh-act-btn:hover{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 22%,var(--deep))}
-.sh-act-btn.ghost{border-color:var(--line);background:color-mix(in srgb,var(--deep) 70%,var(--panel));color:var(--ink)}
-.sh-drawer{margin-top:10px;border:1px solid color-mix(in srgb,var(--acc) 40%,var(--line));border-radius:var(--r);background:color-mix(in srgb,var(--deep) 88%,var(--panel));padding:12px}
+.sh-act-btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--acc) 55%,var(--line));background:var(--deep);color:var(--acct,var(--acc));font:700 max(11.5px,var(--min)) var(--mono);letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.sh-act-btn:hover{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 18%,var(--deep))}
+.sh-act-btn.ghost{border-color:var(--line);background:var(--deep);color:var(--ink)}
+.sh-drawer{margin-top:10px;border:1px solid color-mix(in srgb,var(--acc) 40%,var(--line));border-radius:var(--r);background:var(--deep);padding:12px}
 .sh-drawer-hd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
 .sh-drawer-hd b{font:800 16px/1.2 var(--disp);font-stretch:var(--stretch)}
 .sh-drawer-hd span{font:600 max(11.5px,var(--min)) var(--mono);color:var(--ink2)}
+.sh-reasons{display:grid;gap:6px;margin-bottom:10px}
 .sh-bgrid{display:grid;grid-template-columns:1fr;gap:9px}
 @media(min-width:680px){.sh-bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:1120px){.sh-bgrid{grid-template-columns:repeat(5,minmax(0,1fr))}}
-.sh-bcard{border:1px solid var(--line);border-top:3px solid var(--k);border-radius:14px;background:linear-gradient(155deg,var(--panel2),var(--panel));padding:11px 12px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.sh-bcard{border:1px solid var(--line);border-top:3px solid var(--k);border-radius:14px;background:var(--panel);padding:11px 12px;display:flex;flex-direction:column;gap:6px;min-width:0}
 .sh-bcard.focus{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
-.sh-bcard-top{display:flex;align-items:flex-start;justify-content:space-between;gap:6px;min-height:58px}
+.sh-bcard-top{display:flex;align-items:flex-start;justify-content:space-between;gap:6px;min-height:46px}
 .sh-bcode{font:800 11px/1 var(--mono);letter-spacing:.08em;color:var(--acct,var(--acc));text-transform:uppercase}
 .sh-bcard h4{margin:0;font:800 15px/1.2 var(--disp);font-stretch:var(--stretch);color:var(--ink)}
 .sh-bnum{font:900 22px/1 var(--disp);font-stretch:var(--stretch);color:var(--k);font-variant-numeric:tabular-nums;white-space:nowrap}
 .sh-bmeta{display:flex;flex-wrap:wrap;gap:5px;font:700 11px/1.1 var(--mono);font-variant-numeric:tabular-nums}
-.sh-bmeta span{padding:2px 7px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--deep) 74%,var(--panel));color:var(--ink2)}
+.sh-bmeta span{padding:2px 7px;border-radius:999px;border:1px solid var(--line);background:var(--deep);color:var(--ink2)}
 .sh-bmeta span.hi{border-color:color-mix(in srgb,var(--k) 55%,var(--line));color:var(--k)}
 .sh-bnote{margin:0;font-size:12.5px;line-height:1.35;color:var(--ink2)}
 .sh-bguards{margin:2px 0 0;padding-left:15px;font-size:12px;line-height:1.35;color:var(--ink);display:grid;gap:2px}
-@media(max-width:700px){.sh-act-btn{min-height:44px;font-size:13px!important}.sh-pill-btn{min-height:38px;font-size:12.5px!important}}
+@media(max-width:700px){
+ .sh-strip-bar{padding:8px 10px;gap:6px}
+ .sh-pills,.sh-strip-meta{display:none}
+ .sh-score{font-size:18px}
+ .sh-strip-r{width:100%;margin-left:0;justify-content:space-between}
+ .sh-act-btn{min-height:44px;font-size:13px!important;flex:1;justify-content:center}
+ .sh-pill-btn{min-height:44px;font-size:12.5px!important}
+}
 .po-badges{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:7px}
-.b-live{display:inline-flex;align-items:center;gap:5px;font:800 max(11.5px,var(--min)) var(--mono);padding:3px 9px;border-radius:999px;background:color-mix(in srgb,var(--k) 18%,var(--deep));border:1px solid color-mix(in srgb,var(--k) 60%,var(--line));color:var(--k);font-variant-numeric:tabular-nums;white-space:nowrap}
-.b-ready{display:inline-flex;align-items:center;gap:4px;font:700 max(11px,var(--min)) var(--mono);padding:3px 9px;border-radius:999px;background:color-mix(in srgb,var(--acc) 14%,var(--deep));border:1px dashed color-mix(in srgb,var(--acc) 65%,var(--line));color:var(--acct,var(--acc));font-variant-numeric:tabular-nums;white-space:nowrap}
-.po-bars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px;padding:8px 10px;border-radius:11px;background:color-mix(in srgb,var(--deep) 74%,var(--panel));border:1px solid color-mix(in srgb,var(--line) 65%,transparent)}
+.b-live{display:inline-flex;align-items:center;gap:5px;font:800 max(11.5px,var(--min)) var(--mono);padding:3px 9px;border-radius:999px;background:var(--deep);border:1px solid color-mix(in srgb,var(--k) 60%,var(--line));color:var(--k);font-variant-numeric:tabular-nums;white-space:nowrap}
+.b-ready{display:inline-flex;align-items:center;gap:4px;font:700 max(11px,var(--min)) var(--mono);padding:3px 9px;border-radius:999px;background:var(--deep);border:1px dashed color-mix(in srgb,var(--acc) 65%,var(--line));color:var(--acct,var(--acc));font-variant-numeric:tabular-nums;white-space:normal;line-height:1.25}
+.po-bars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px;padding:8px 10px;border-radius:11px;background:var(--deep);border:1px solid color-mix(in srgb,var(--line) 65%,transparent)}
 .po-bar-i{display:flex;flex-direction:column;gap:4px;min-width:0}
 .po-bar-h{display:flex;align-items:baseline;justify-content:space-between;gap:4px;font:700 11px/1.1 var(--mono);color:var(--ink2);font-variant-numeric:tabular-nums}
 .po-bar-h b{color:var(--ink);font-weight:800}
@@ -466,18 +520,32 @@ div.th{display:grid;place-items:center;font:800 20px var(--disp);color:var(--k);
 <div class="shade" id="shade" role="dialog" aria-modal="true" aria-label="Options"><div class="sheet" id="sheet"></div></div>
 <script src="data.js"></script>
 <script>
-/* ---------- dynamic today fallback (never hardcoded) ---------- */
-const _DT_NOW=new Date();
-const DYN_TODAY=typeof TODAY==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(TODAY)?TODAY:new Date(_DT_NOW.getTime()-_DT_NOW.getTimezoneOffset()*6e4).toISOString().slice(0,10);
-const DYN_SNAP=_DT_NOW.toLocaleDateString("en-AU",{day:"numeric",month:"short"});
-/* ---------- themes (Lagoon + Lime default; zero banned pairs) ---------- */
+/* ---------- defensive globals, agreed schema & ONE shared Sydney clock ---------- */
+if(typeof P==="undefined")window.P=[];
+if(typeof IDEAS==="undefined")window.IDEAS=[];
+if(typeof QUEUE==="undefined")window.QUEUE=[];
+if(typeof SECTORS_HEALTH==="undefined")window.SECTORS_HEALTH=null;
+const normIdea=x=>x&&typeof x=="object"?{d:x.d??x.date??"",src:x.src??x.from??"",for:x.for??"",s:x.s??x.status??"",t:x.t??x.text??""}:null;
+const normQueue=q=>q&&typeof q=="object"?{id:q.id??q.project??"",w:q.w??q.when??"",t:q.t??q.text??""}:null;
+{const ni=IDEAS.map(normIdea).filter(Boolean);IDEAS.length=0;ni.forEach(x=>IDEAS.push(x));const nq=QUEUE.map(normQueue).filter(Boolean);QUEUE.length=0;nq.forEach(x=>QUEUE.push(x))}
+const SYD_TZ="Australia/Sydney";
+const sydDay=ms=>{try{return new Intl.DateTimeFormat("en-CA",{timeZone:SYD_TZ,year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(ms))}catch(e){return new Date(ms+11*36e5).toISOString().slice(0,10)}};
+const sydShortDate=ms=>{try{return new Intl.DateTimeFormat("en-AU",{timeZone:SYD_TZ,day:"numeric",month:"short"}).format(new Date(ms))}catch(e){return new Date(ms).toLocaleDateString("en-AU",{day:"numeric",month:"short"})}};
+const sydHeaderDate=ms=>{try{return new Intl.DateTimeFormat("en-AU",{timeZone:SYD_TZ,weekday:"short",day:"numeric",month:"short"}).format(new Date(ms))}catch(e){return new Date(ms).toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short"})}};
+const sydTime=ms=>{try{return new Intl.DateTimeFormat("en-AU",{timeZone:SYD_TZ,day:"numeric",month:"short",hour:"numeric",minute:"2-digit"}).format(new Date(ms))}catch(e){return sydShortDate(ms)}};
+const NOW_DAY=()=>sydDay(Date.now());
+const DATA_TODAY=typeof TODAY==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(TODAY)?TODAY:NOW_DAY();
+const DATA_SNAP=typeof SNAP==="string"&&SNAP.trim()?SNAP.trim():new Date(DATA_TODAY+"T00:00:00Z").toLocaleDateString("en-AU",{timeZone:"UTC",day:"numeric",month:"short"});
+const DYN_TODAY=DATA_TODAY;
+let FEED_STATE={status:location.protocol==="file:"?"local":(navigator.onLine===false?"offline":"init"),failed:[],loadedAt:null,note:""};
+/* ---------- themes (Denim + Tan mid-tone default for first visits; saved themes stay) ---------- */
 const BGS=[["Denim", "#2f5072"], ["Steel blue", "#40606f"], ["Slate", "#414b57"], ["Forest", "#2a5545"], ["Petrol", "#215664"], ["Navy", "#234372"], ["Saddle leather", "#654a35"], ["Olive", "#4c5437"], ["Oxblood", "#63332e"], ["Stone grey", "#50565d"], ["Gunmetal", "#2b323a"], ["Charcoal", "#2b2b2a"]];
 const ACS=[["Tan", "#e3b778"], ["White", "#f1f4f7"], ["Burnt orange", "#ee9a50"], ["Orange", "#ee8449"], ["Brass", "#d9b95f"], ["Copper", "#dd9f62"], ["Silver", "#cfd8e2"], ["Cream", "#ecd9b8"], ["Khaki", "#c9cf92"], ["Stone", "#d8d1c7"], ["Ice blue", "#b0d8f2"], ["Steel blue", "#79b6de"]];
 const TH={denim:["Denim + tan", "#2f5072", "#e3b778", "#b9d0e6"],steel:["Steel blue + white", "#40606f", "#f1f4f7", "#c3dbe6"],slate:["Slate + burnt orange", "#414b57", "#ee9a50", "#cdd5de"],forest:["Forest + brass", "#2a5545", "#d9b95f", "#b3d1c1"],petrol:["Petrol + copper", "#215664", "#dd9f62", "#b0d3da"],royal:["Navy + silver", "#234372", "#cfd8e2", "#9fc3ea"],saddle:["Saddle leather + cream", "#654a35", "#ecd9b8", "#e3b98a"],olive:["Olive + khaki", "#4c5437", "#c9cf92", "#e0d6b4"],oxblood:["Oxblood + stone", "#63332e", "#d8d1c7", "#e0b48f"],stone:["Stone grey + ice blue", "#50565d", "#b0d8f2", "#dde2e7"],gunmetal:["Gunmetal + steel blue", "#2b323a", "#79b6de", "#c3ccd6"],charcoal:["Charcoal + orange", "#2b2b2a", "#ee8449", "#cdd2d8"]};
 const SCS={classic:["Mint, sun, coral","#8df5b5","#ffd76a","#ffa187"],hot:["Lime, amber, red","#e2f25c","#ffb347","#ff6f5c"],cool:["Ice, sand, rust","#a8d8ff","#f0d9a8","#f0a27f"],one:["One colour","var(--acc)","color-mix(in srgb,var(--acc) 62%,var(--ink2))","color-mix(in srgb,var(--acc) 30%,var(--ink2))"]};
 const TOPS={live:"Live sites",gauge:"Gauge",big:"Big number",ring:"Ring",compact:"Compact"};
 const FONTS={wide:['Wide','"Archivo",system-ui,sans-serif',"-.02em","118%"],bold:['Bold','"Bricolage Grotesque",system-ui,sans-serif',"-.02em","100%"],serif:['Serif','"Fraunces",Georgia,serif',"-.01em","100%"],tall:['Tall','"Barlow Condensed","Arial Narrow",sans-serif',"0","100%"]};
-const DEF={bg:"#0f6170",acc:"#e2f25c",acc2:"#7df0d2",card:"solid",sc:"classic",top:"live",b:"wall",f:"wide",r:"round",z:"normal",m:"on",v6:1};
+const DEF={bg:"#2f5072",acc:"#e3b778",acc2:"#b9d0e6",card:"solid",sc:"classic",top:"live",b:"wall",f:"wide",r:"round",z:"normal",m:"on",v6:1};
 let S={...DEF},PINS=[],LOOKS=[];
 const isHex6=v=>typeof v=="string"&&/^#[0-9a-f]{6}$/i.test(v);
 try{const V=JSON.parse(localStorage.getItem("pa-design-v5")||"{}");if(V&&typeof V=="object"&&!Array.isArray(V)){S={...DEF,...V,v6:V.v6};if(!isHex6(S.bg))S.bg=DEF.bg;if(!isHex6(S.acc))S.acc=DEF.acc;if(!isHex6(S.acc2))S.acc2=DEF.acc2;if(!S.v6){S.top="live"}S.v6=1}}catch(e){}
@@ -487,11 +555,11 @@ PINS=savedList("pa-pins").filter(x=>typeof x=="string");
 const R=document.documentElement,save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 /* small accent text: lighten only as far as needed to read on the panels */
 const hx=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),mixW=(c,t)=>c.map(v=>v*(1-t)+255*t),lumi=c=>{const v=c.map(x=>{x/=255;return x<=.04045?x/12.92:((x+.055)/1.055)**2.4});return .2126*v[0]+.7152*v[1]+.0722*v[2]};
-const readable=(acc,bg)=>{const p=lumi(mixW(hx(bg),.26))+.05;let t=0,c=hx(acc);while(t<.7&&(lumi(c)+.05)/p<4.5){t+=.05;c=mixW(hx(acc),t)}return `rgb(${c.map(Math.round).join(",")})`};
+const readable=(acc,bg)=>{if(!isHex6(acc)||!isHex6(bg))return acc;const p=lumi(hx(bg))+.05;let t=0,c=hx(acc);while(t<1&&(lumi(c)+.05)/p<4.8){t=Math.min(1,t+.05);c=mixW(hx(acc),t)}return `rgb(${c.map(Math.round).join(",")})`};
 function theme(){
  R.style.setProperty("--acct",readable(S.acc,S.bg));R.style.setProperty("--acct2",readable(S.acc2,S.bg));
  R.style.setProperty("--bg",S.bg);R.style.setProperty("--acc",S.acc);R.style.setProperty("--acc2",S.acc2);
- const k=SCS[S.sc]||SCS.classic;["ok","mid","bad"].forEach((n,i)=>R.style.setProperty("--"+n,k[i+1]));
+ const k=SCS[S.sc]||SCS.classic;["ok","mid","bad"].forEach((n,i)=>{const col=k[i+1];R.style.setProperty("--"+n,isHex6(col)?readable(col,S.bg):col)});
  const f=FONTS[S.f]||FONTS.wide;R.style.setProperty("--disp",f[1]);R.style.setProperty("--track",f[2]);R.style.setProperty("--stretch",f[3]);
  R.style.setProperty("--r",S.r=="sharp"?"6px":S.r=="soft"?"12px":"18px");R.style.setProperty("--fs",S.z=="large"?"17px":"15px");
  R.dataset.b=S.b;R.dataset.card=S.card;document.body.classList.toggle("nomo",S.m=="off");save("pa-design-v5",S);
@@ -499,7 +567,7 @@ function theme(){
 let LIVEAT=null;
 /* ---------- numbers & derived state ---------- */
 const SG={live:"Live",build:"Being built",paused:"Paused",idea:"Not started"};
-const F=[["all","All"],["site","Websites"],["app","Apps"],["game","Games"],["new","Not started"]];
+const F=[["all","All"],["site","Websites"],["app","Apps"],["channel","Channels"],["new","Not started"]];
 const c=(s,m=90)=>s==null?"n":s>=m?"g":s>=m-20?"m":"b";
 const pc=(s,m=90)=>Math.min(100,Math.round(s/m*100));
 const num=v=>{const x=typeof v=="number"?v:parseFloat(v);return Number.isFinite(x)?x:null};
@@ -511,11 +579,11 @@ const slug=v=>typeof v=="string"&&/^[\w-]+$/.test(v)?v:"";
 const VALID_LIGHTS=new Set(["GREEN","AMBER","RED","RED_AUTO_PAUSE","NOT CHECKED"]);
 const cleanLight=l=>{const s=String(l||"").toUpperCase().trim();return VALID_LIGHTS.has(s)?s:""};
 const CANON_BRAINS=[
- {id:"socials",canonical_id:"s1_socials",code:"S1",name:"Socials & Video",traps_locked:4,standards_locked:18,projects:"Granite Storms · Granite Thunder · Social Manager",note:"Live posted-log cooldown, vocal-to-lyric sync, BT.709 tv range, 70/30 lengths & SHA-256 critic receipt armed.",guards:["Live posted-log 5-post cooldown","Vocal-to-lyric sync & BT.709 tv","Independent SHA-256 critic sign-off"]},
- {id:"web_apps",canonical_id:"s2_web_apps",code:"S2",name:"Websites & Apps",traps_locked:4,standards_locked:15,projects:"Studio Hull · GB3D · Hill View · Mega · Survival · Travel · Pulse Routine · Pitches · Progress",note:"Live origin diff guard, inline script syntax check, exact media case parity, subfolder-map lock & 3-width proof.",guards:["Live origin diff & inline JS check","100% media & font case parity","390 / 800 / 1366 responsive proof"]},
- {id:"quant_paper",canonical_id:"s3_quant_paper",code:"S3",name:"Markets & Data Lab",traps_locked:5,standards_locked:11,projects:"Shares & Crypto · Track Edge · SVL ASX",note:"3-way price divergence guard, exchange fee drag, inner freshness checks, BH-FDR & Wilson intervals armed.",guards:["3-way >15% price anomaly block","Inner staleness & fee drag model","BH-FDR q<0.05 & Wilson 95% CI"]},
- {id:"finders",canonical_id:"s4_finders_privacy",code:"S4",name:"Finders & Privacy",traps_locked:4,standards_locked:12,projects:"Bargain Finder · Acreage Finder · App Finder",note:"29/29 vehicle red-flag blocks, dual-edit dedup, contact PII stripping, Unicode AU dedup & private-app shield armed.",guards:["29/29 vehicle red-flag hard blocks","Contact PII strip & dual-edit dedup","Unicode AU dedup & private shield"]},
- {id:"printing_x2d",canonical_id:"s5_3d_printing_x2d",code:"S5",name:"3D Printing (Bambu X2D)",traps_locked:4,standards_locked:10,projects:"Granite Belt 3D · Bambu Lab X2D Showroom",note:"202°C off-brand PLA cap, 0.16mm PLA / 0.00mm Nozzle-2 PETG interface, 15-min peel check & legal IP lock.",guards:["202°C PLA & 0.00mm PETG interface","15-min overhang peel before >6h","QLD sun material & legal IP lock"]}
+ {id:"socials",canonical_id:"s1_socials",code:"S1",name:"Socials & Video",projects:"Granite Storms · Granite Thunder · Social Manager",note:"Checks post cooldowns, clip audio sync, video colour standards, and separate review sign-off.",guards:["Post cooldown checks","Audio sync & video standards","Separate reviewer sign-off"]},
+ {id:"web_apps",canonical_id:"s2_web_apps",code:"S2",name:"Websites & Apps",projects:"Studio Hull · GB3D · Hill View · Mega · Survival · Travel · Pulse · Pitches · Progress · Recipes",note:"Checks privacy rules, working links, offline pages, and phone, tablet, and laptop layouts.",guards:["Privacy & zero-leak checks","Working links & offline pages","Phone, tablet & laptop layouts"]},
+ {id:"quant_paper",canonical_id:"s3_quant_paper",code:"S3",name:"Markets & Data",projects:"Shares & Crypto · Track Edge",note:"Checks price feeds from multiple sources, data freshness, and honest sample-size rules.",guards:["Multi-source price sanity","Freshness & fee checks","Honest sample-size limits"]},
+ {id:"finders",canonical_id:"s4_finders_privacy",code:"S4",name:"Finders & Privacy",projects:"Bargain Finder · Acreage Finder · App Finder",note:"Checks vehicle red-flag blocks, contact detail stripping, duplicate removal, and private-app hiding.",guards:["Vehicle red-flag blocks","Contact detail stripping","Duplicate & private-app checks"]},
+ {id:"printing_x2d",canonical_id:"s5_3d_printing_x2d",code:"S5",name:"3D Printing",projects:"Granite Belt 3D",note:"No separate automated health score runs for 3D printing yet — shown honestly as not checked.",guards:["Selling-licence checks","Safe outdoor plastic rules","Real print photo checks"]}
 ];
 const matchCanon=s=>CANON_BRAINS.find(b=>s&&(b.id===s.id||b.canonical_id===s.id||b.canonical_id===s.canonical_id||b.id===s.sector_key));
 const cleanSectorRow=(raw,fb)=>{
@@ -573,15 +641,36 @@ const cleanHealth=h=>{
  };
 };
 const avg=a=>a.length?Math.round(a.reduce((x,y)=>x+y,0)/a.length):null;
-let ALL=[],SCORED=[],OVER=0,AT90=0,BUILD=0,NEED=[],NEWS=[],close=null;
+const isLiveFail=p=>!!(p&&p.g=="live"&&(p.it.some(d=>d.k=="fail")||/^live [^:]+:\s*not passed/i.test(p.now||"")));
+const failScoreOf=p=>{const d=p&&p.it.find(x=>x.k=="fail"&&x.fs!=null);return d?Math.round(d.fs):null};
+const isLiveOutdated=p=>!!(p&&p.g=="live"&&p.it.some(d=>d.k=="outdated"));
+const cardStateCls=p=>isLiveFail(p)?"fail":isLiveOutdated(p)?"warn":(p.g=="live"&&liveScoreOf(p)==null?"idea":(SG[p.g]?p.g:"idea"));
+const cardStateTxt=p=>isLiveFail(p)?"Live · Not passed":(p.id=="parked"?"Parked":(SG[p.g]||p.g));
+let ALL=[],SCORED=[],OVER=0,AT90=0,BUILD=0,NEED=[],NOTICES=[],LIVE_FAILS=[],NEWS=[],close=null;
+const userProjects=()=>P.filter(x=>x.id!="system");
+const sayCmdOf=p=>{
+ if(!p||p.id=="system")return"";
+ if(p.say&&String(p.say).trim())return String(p.say).trim();
+ const m=String(p.need||"").match(/\btype:\s*(yes push:[^.\n]+)/i);
+ return m?m[1].trim():"";
+};
+const waitBodyOf=p=>String(p&&p.need||"").trim().replace(/\s*Type:\s*yes push:.*$/i,"").trim();
+const liveFailLine=()=>{
+ if(!LIVE_FAILS.length)return"";
+ const shown=LIVE_FAILS.slice(0,6).map(p=>p.n).join(", ");
+ const more=LIVE_FAILS.length>6?` + ${LIVE_FAILS.length-6} more`:"";
+ return ` ${LIVE_FAILS.length} not passed: ${shown}${more}.`;
+};
 function recompute(){
- P.forEach(p=>{const s=p.it.filter(d=>d.s!=null);p.pm=p.pm||90;p.pct=avg(s.map(d=>pc(d.s,p.pm)));p.it.forEach(d=>{d.p=p;d.pm=p.pm})});
+ P.forEach(p=>{const s=p.it.filter(d=>d.s!=null&&d.k!="fail");p.pm=p.pm||90;p.pct=avg(s.map(d=>pc(d.s,p.pm)));p.it.forEach(d=>{d.p=p;d.pm=p.pm})});
  ALL=P.flatMap(p=>p.it);
- SCORED=ALL.filter(d=>d.s!=null);
- OVER=avg(SCORED.map(d=>pc(d.s,d.pm)))??0;
- AT90=ALL.filter(d=>d.s!=null&&d.s>=d.pm).length;
- BUILD=ALL.filter(d=>d.g=="build").length;
- NEED=P.filter(p=>p.need);
+ SCORED=ALL.filter(d=>d.s!=null&&d.k!="fail");
+ AT90=ALL.filter(d=>d.s!=null&&d.s>=d.pm&&d.k!="fail").length;
+ OVER=ALL.length?Math.round(AT90/ALL.length*100):0;
+ BUILD=P.filter(p=>p.g=="build").length;
+ NEED=P.filter(p=>p.need&&p.id!="system");
+ NOTICES=P.filter(p=>p.need&&p.id=="system");
+ LIVE_FAILS=P.filter(p=>isLiveFail(p)).sort((a,b)=>a.n.localeCompare(b.n));
  NEWS=P.filter(p=>p.id!="system").flatMap(p=>p.rep.map(r=>({d:r[0],t:r[1],p}))).sort((a,b)=>String(b.d).localeCompare(String(a.d)));
  const activeBelow=SCORED.filter(d=>d.s<d.pm&&(d.g=="live"||d.g=="build"));
  const pool=activeBelow.length?activeBelow:SCORED.filter(d=>d.s<d.pm);
@@ -590,7 +679,7 @@ function recompute(){
 recompute();
 const day=d=>{if(!d)return"";const x=new Date(d+"T00:00:00");return Number.isNaN(x.getTime())?esc(d):x.getDate()+" "+["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][x.getMonth()]};
 const toGoal=p=>p.gs?"to goal":"to pass mark",pts=n=>n+(n==1?" point":" points"),IDEAN=()=>IDEAS.length+P.reduce((a,p)=>a+p.ideas.length,0);
-const kc=p=>p.pct==null?"n":p.pct>=100?"g":p.pct>=78?"m":"b";
+const kc=p=>isLiveFail(p)?"b":p.pct==null?"n":p.pct>=100?"g":p.pct>=78?"m":"b";
 const scr=d=>d.s==null?"–":(d.k=="est"?"~":"")+d.s;
 function grow(){requestAnimationFrame(()=>requestAnimationFrame(()=>{document.querySelectorAll(".tr i").forEach(b=>b.style.width=b.dataset.w+"%");document.querySelectorAll(".gauge .val,.ringb .val").forEach(v=>v.style.strokeDashoffset=v.dataset.o);
  document.querySelectorAll("[data-count]").forEach(e=>{const to=+e.dataset.count;if(S.m=="off"){e.firstChild.nodeValue=to;return}const t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/1200);e.firstChild.nodeValue=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0)})}))}
@@ -601,7 +690,7 @@ function syncProjToggle(){
  if(!btn)return;
  const folds=[...document.querySelectorAll("details.proj-fold")];
  const allOpen=folds.length>0&&folds.every(d=>d.open);
- btn.textContent=allOpen?"Fold extra":`Show all ${P.length}`;
+ btn.textContent=allOpen?"Fold extra":`Show all ${userProjects().length}`;
  btn.setAttribute("aria-expanded",String(allOpen));
 }
 function syncFolds(){
@@ -620,7 +709,94 @@ const ic={home:'<path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-
 const tabs=v=>`<div class="tabs">${[["home","Home"],["projects","Projects"],["all","Everything"],["ideas","Ideas"],["design","Design"]].map(t=>`<button class="${v==t[0]?"on":""}" ${t[0]=="design"?"data-opt":`data-go="${t[0]}"`}><svg viewBox="0 0 24 24">${ic[t[0]]}</svg>${t[1]}${t[0]=="home"&&NEED.length?`<em>${NEED.length}</em>`:""}</button>`).join("")}</div>`;
 const MENU=[["home","Home"],["projects","Projects"],["all","Everything"],["ideas","Ideas"],["design","Design"]];
 const menu=active=>`<nav class="menu" aria-label="Main navigation">${MENU.map(t=>`<button class="${active==t[0]?"on":""}" ${t[0]=="design"?"data-opt":`data-go="${t[0]}"`}>${t[1]}${t[0]=="home"&&NEED.length?`<i>${NEED.length}</i>`:""}</button>`).join("")}</nav>`;
-const topbar=(back,extra,active)=>{const cur=active||(location.hash||"#home").slice(1);return `<div class="wip">MY PROGRESS · ${LIVEAT?"live feed":"updated "+DYN_SNAP}</div><div class="top">${back?`<button class="back" data-go="${back}">‹ Back</button><b></b>${menu(cur)}${extra||""}`:`<button class="logo" data-go="home" aria-label="Home"></button><b>Progress</b>${menu(cur)}<span class="chip"><i class="dot"></i>${LIVEAT?"Live · "+LIVEAT.toLocaleTimeString([],{hour:"numeric",minute:"2-digit"}):DYN_SNAP}</span>`}</div>`};
+const fmtAgeShort=hrs=>{if(hrs==null||!Number.isFinite(hrs))return"date unknown";const h=Math.max(0,Math.floor(hrs));if(h<1)return"under 1h old";if(h<48)return h+"h old";return Math.floor(h/24)+"d old"};
+const parseFullIso=raw=>{const s=String(raw||"").trim();if(!s||!s.includes("T"))return NaN;return Date.parse(s)};
+const sharedCheckClock=(hObj)=>{
+ const now=Date.now(),todaySyd=sydDay(now);
+ const h=hObj||(typeof SECTORS_HEALTH=="object"&&SECTORS_HEALTH?SECTORS_HEALTH:null);
+ const hTs=h?parseFullIso(h.scored_at):NaN;
+ if(Number.isFinite(hTs)){
+  const ageHrs=Math.max(0,(now-hTs)/36e5),ageDays=Math.floor(ageHrs/24);
+  return{now,todaySyd,hasTs:true,ts:hTs,checkDaySyd:sydDay(hTs),checkDayUtc:String(h.scored_at).slice(0,10),hrs:ageHrs,ageHrs,ageDays,stale:ageHrs>24,veryStale:ageHrs>168,amberOld:ageHrs>72,ageText:fmtAgeShort(ageHrs),dateLabel:sydShortDate(hTs),timeLabel:sydTime(hTs)};
+ }
+ const projDates=P.filter(x=>x.id!="system"&&x.upd).map(x=>String(x.upd).trim()).sort().reverse();
+ const latest=projDates[0]||DATA_TODAY;
+ const u=latest.slice(0,10);
+ const d=Math.round((Date.parse(todaySyd+"T00:00:00Z")-Date.parse(u+"T00:00:00Z"))/864e5);
+ const days=Number.isFinite(d)?Math.max(0,d):null;
+ const ageHrs=days==null?null:days*24;
+ return{now,todaySyd,hasTs:false,ts:NaN,checkDaySyd:u,checkDayUtc:u,hrs:ageHrs,ageHrs,ageDays:days,stale:days==null||days>1,veryStale:days!=null&&days>7,amberOld:days!=null&&days>3,ageText:ageHrs==null?"date unknown":(days==0?"today":fmtAgeShort(ageHrs)),dateLabel:u?day(u):DATA_SNAP,timeLabel:u?day(u):DATA_SNAP};
+};
+const cardAgeInfo=p=>{
+ const clk=sharedCheckClock();
+ const fullRaw=String(p&&(p.ca||p.upd)||"").trim();
+ const fullTs=parseFullIso(fullRaw);
+ if(Number.isFinite(fullTs)){
+  const hrs=Math.max(0,(clk.now-fullTs)/36e5),days=Math.floor(hrs/24);
+  const stale=hrs>24,amberOld=hrs>72;
+  const label=stale?(hrs<48?`Updated ${Math.floor(hrs)}h ago`:`Updated ${days} days ago`):(sydDay(fullTs)===clk.todaySyd?"Updated today":"Updated yesterday");
+  return{stale,amberOld,days,hrs,short:fmtAgeShort(hrs),label};
+ }
+ const raw=String(p&&p.upd||"").trim();
+ if(!raw)return{stale:true,amberOld:true,days:null,hrs:null,short:"date unknown",label:"Date unknown"};
+ const u=raw.slice(0,10);
+ if(clk.hasTs&&(u===clk.checkDaySyd||u===clk.checkDayUtc)){
+  const hrs=clk.ageHrs,days=clk.ageDays;
+  const label=clk.stale?(hrs<48?`Updated ${Math.floor(hrs)}h ago`:`Updated ${days} days ago`):(clk.checkDaySyd===clk.todaySyd?"Updated today":"Updated yesterday");
+  return{stale:clk.stale,amberOld:clk.amberOld,days,hrs,short:clk.ageText,label};
+ }
+ const d=Math.round((Date.parse(clk.todaySyd+"T00:00:00Z")-Date.parse(u+"T00:00:00Z"))/864e5);
+ if(!Number.isFinite(d))return{stale:true,amberOld:true,days:null,hrs:null,short:"date unknown",label:"Date unknown"};
+ const days=Math.max(0,d);
+ if(days>1)return{stale:true,amberOld:days>3,days,hrs:days*24,short:days+"d old",label:`Updated ${days} days ago`};
+ if(days==1)return{stale:false,amberOld:false,days:1,hrs:12,short:"1d old",label:"Updated yesterday"};
+ return{stale:false,amberOld:false,days:0,hrs:0,short:"today",label:"Updated today"};
+};
+const dataAgeInfo=()=>sharedCheckClock();
+const topbar=(back,extra,active)=>{
+ const cur=active||(location.hash||"#home").slice(1);
+ const age=dataAgeInfo();
+ const st=FEED_STATE.status;
+ const isOffline=st==="offline"||navigator.onLine===false;
+ const isErr=st==="error"||st==="partial";
+ const isFreshLive=st==="ok"&&!age.stale&&!isOffline;
+ let wipTxt,chipCls="",chipTxt;
+ if(isOffline){
+  wipTxt=`MY PROGRESS · offline copy · ${age.stale?age.ageText:"from "+age.dateLabel}`;
+  chipCls="err";
+  chipTxt=age.stale?`Offline · ${age.ageText}`:`Offline · ${age.dateLabel}`;
+ }else if(st==="error"){
+  wipTxt=`MY PROGRESS · built-in copy · ${age.stale?age.ageText:"from "+age.dateLabel}`;
+  chipCls="err";
+  chipTxt=age.stale?`Saved · ${age.ageText}`:`Saved · ${age.dateLabel}`;
+ }else if(age.stale){
+  wipTxt=`MY PROGRESS · data ${age.ageText} (not live)`;
+  chipCls=age.veryStale?"err":"stale";
+  chipTxt=`Data ${age.ageText}`;
+ }else if(isFreshLive){
+  wipTxt=`MY PROGRESS · checked ${age.dateLabel}`;
+  chipCls="";
+  chipTxt=`Fresh · ${age.dateLabel}`;
+ }else if(st==="partial"){
+  wipTxt=`MY PROGRESS · partial feed · ${age.dateLabel}`;
+  chipCls="stale";
+  chipTxt=`Partial · ${age.dateLabel}`;
+ }else{
+  wipTxt=`MY PROGRESS · updated ${age.dateLabel}`;
+  chipCls=st==="local"?"":"stale";
+  chipTxt=st==="local"?`Saved · ${age.dateLabel}`:`Updated ${age.dateLabel}`;
+ }
+ const warnBanner=isOffline
+  ?`<div class="feed-warn" role="status">Offline — showing the saved copy from ${esc(age.dateLabel)}${age.stale?" ("+esc(age.ageText)+")":""}.</div>`
+  :st==="error"
+  ?`<div class="feed-warn" role="status">Live feed files could not load — showing the built-in copy from ${esc(age.dateLabel)}${age.stale?" ("+esc(age.ageText)+")":""}.</div>`
+  :st==="partial"
+  ?`<div class="feed-warn" role="status">${FEED_STATE.failed.length} project ${FEED_STATE.failed.length==1?"file":"files"} could not load — kept from the built-in copy.</div>`
+  :age.stale
+  ?`<div class="feed-warn" role="status">Data is ${esc(age.ageText)} (last updated ${esc(age.dateLabel)}) — not live right now.</div>`
+  :"";
+ return `<div class="wip">${esc(wipTxt)}</div>${warnBanner}<div class="top">${back?`<button class="back" data-go="${back}">‹ Back</button><b></b>${menu(cur)}${extra||""}`:`<button class="logo" data-go="home" aria-label="Home"></button><b>Progress</b>${menu(cur)}<span class="chip ${chipCls}"><i class="dot"></i>${esc(chipTxt)}</span>`}</div>`;
+};
 const WALL=["mega-electrics","racing-app","hillview-refuge","quiet-flights","hull-studio","share-crypto-trades","vibearcade","bargain-finder","survive-offline","wavessa","app-finder","backbone-live"];
 const wall=()=>`<div class="wall"><div class="gr">${WALL.concat(WALL.slice(0,4)).map(w=>`<img src="img/${w}.jpg" alt="">`).join("")}</div></div>`;
 function gauge(v,m=90,gs=true){const L=Math.PI*104,a=Math.PI*(1-(v??0)/100);let t="";
@@ -630,19 +806,31 @@ function gauge(v,m=90,gs=true){const L=Math.PI*104,a=Math.PI*(1-(v??0)/100);let 
  <path class="val" d="M26 130A104 104 0 0 1 234 130" fill="none" stroke="url(#gg)" stroke-width="16" stroke-linecap="round" stroke-dasharray="${L}" stroke-dashoffset="${L}" data-o="${L*(1-(v??0)/100)}"/>
  ${v==null?"":`<circle cx="${130+104*Math.cos(a)}" cy="${130-104*Math.sin(a)}" r="6" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>`}</svg>
  <div class="mid">${v==null?`<b class="gt">–</b>`:`<b class="gt" data-count="${v}">${v}<sup>%</sup></b>`}<span class="lbl">${v==null?"no score yet":gs?"to goal":"to pass"}</span></div><div class="ends"><span>START</span><span>${gs?"GOAL":"PASS"} · ${m}/100</span></div></div>`}
-const ageTag=p=>{const u=String(p.upd||"").slice(0,10);if(!u)return"";const d=Math.max(0,Math.round((Date.parse(DYN_TODAY)-Date.parse(u))/864e5));const w=(String(p.sub||"").match(/·\s*(?:worked on by\s*)?(.+)$/)||[])[1]||"";return `<div class="age ${d>3?"old":""}">${d==0?"Updated today":d==1?"Updated yesterday":"Updated "+d+" days ago"}${w?" · "+esc(w):""}</div>`};
-const liveScoreOf=p=>{
- const liveIt=p.it.find(d=>d.g=="live"&&d.s!=null);
- if(liveIt)return Math.round(liveIt.s);
- const anyIt=p.it.find(d=>d.s!=null);
- if(anyIt)return Math.round(anyIt.s);
- if(p.id=="system"&&typeof SECTORS_HEALTH=="object"&&SECTORS_HEALTH){const v=num(SECTORS_HEALTH.overall_score)??num(SECTORS_HEALTH.total_score);return v==null?null:Math.round(v)}
- return null;
+const ageTag=p=>{
+ const ai=cardAgeInfo(p);
+ const w=(String(p.sub||"").match(/·\s*(?:worked on by\s*)?(.+)$/)||[])[1]||"";
+ return `<div class="age ${ai.amberOld?"old":""}">${esc(ai.label)}${w?" · "+esc(w):""}</div>`;
 };
+/* ONE score rule: only a verified check of the live version shows as live; unreleased scores say "new version, not live yet". */
+const scoreInfoOf=p=>{
+ if(p.id=="system"){
+  const h=typeof SECTORS_HEALTH=="object"&&SECTORS_HEALTH?SECTORS_HEALTH:null;
+  const v=h?(num(h.overall_score)??num(h.total_score)):null;
+  return{live:v==null?null:Math.round(v),unreleased:null,paused:null};
+ }
+ const liveIt=p.g=="live"?p.it.find(d=>d.g=="live"&&d.s!=null):null;
+ const live=liveIt?Math.round(liveIt.s):null;
+ const stagedIt=(p.g=="build"||p.g=="idea")?p.it.find(d=>d.g!="live"&&d.s!=null):null;
+ const unreleased=p.ready!=null?Math.round(p.ready):(stagedIt?Math.round(stagedIt.s):null);
+ const pausedIt=p.g=="paused"?p.it.find(d=>d.s!=null):null;
+ const paused=pausedIt?Math.round(pausedIt.s):null;
+ return{live,unreleased,paused};
+};
+const liveScoreOf=p=>scoreInfoOf(p).live;
 const miniMetricsOf=p=>{
- const ls=liveScoreOf(p);
+ const si=scoreInfoOf(p);
  const m=p.m&&typeof p.m=="object"?p.m:null;
- const look=m&&num(m.look)!=null?Math.round(num(m.look)):ls;
+ const look=p.g=="live"?(si.live??(m&&num(m.look)!=null?Math.round(num(m.look)):null)):(p.g=="paused"?si.paused:null);
  const gate=m&&num(m.gate)!=null?Math.round(num(m.gate)):null;
  const biz=m&&num(m.biz)!=null?Math.round(num(m.biz)):null;
  return{look,gate,biz};
@@ -650,21 +838,44 @@ const miniMetricsOf=p=>{
 const barCls=v=>v==null?"n":v>=85?"g":v>=70?"m":"b";
 const miniBarsHtml=p=>{
  const m=miniMetricsOf(p);
- const rows=[["Look",m.look],["Gate",m.gate],["Biz",m.biz]];
- return `<div class="po-bars" aria-label="Look, Safety and Tech Gate, and Business Readiness">${rows.map(([lbl,val])=>`<div class="po-bar-i ${barCls(val)}"><div class="po-bar-h"><span>${lbl}</span><b>${val==null?"–":val}</b></div><span class="po-bar-t"><i style="width:${val==null?0:Math.min(100,val)}%"></i></span></div>`).join("")}</div>`;
+ const rows=[["Look",m.look],["Area",m.gate]];
+ if(m.biz!=null)rows.push(["Biz",m.biz]);
+ return `<div class="po-bars" aria-label="Look and area health scores">${rows.map(([lbl,val])=>`<div class="po-bar-i ${barCls(val)}"><div class="po-bar-h"><span>${lbl}</span><b>${val==null?"–":val}</b></div><span class="po-bar-t"><i style="width:${val==null?0:Math.min(100,val)}%"></i></span></div>`).join("")}</div>`;
+};
+const cardBadgeText=(p,si,compact)=>{
+ const ai=cardAgeInfo(p);
+ if(isLiveFail(p)){
+  const fs=failScoreOf(p);
+  return fs!=null?(compact?`Not passed ${fs}`:`Not passed · ${fs}/100`):"Not passed";
+ }
+ if(p.id=="parked")return "Parked";
+ if(p.g=="paused"){
+  if(si.paused==null)return compact?ai.short:`Paused · ${ai.short}`;
+  return compact?`${si.paused} · ${ai.short}`:`Checked ${si.paused}/100 · ${ai.short}`;
+ }
+ if(p.g=="build")return p.id=="system-checks"?"Local checks":"Not live yet";
+ if(p.g=="idea")return "Not started";
+ if(isLiveOutdated(p))return "Older check";
+ if(ai.stale){
+  if(si.live==null)return compact?ai.short:`Not checked · ${ai.short}`;
+  return compact?`${si.live} · ${ai.short}`:`Checked ${si.live}/100 · ${ai.short}`;
+ }
+ return si.live==null?"Not checked":(compact?`Live ${si.live}`:`Live ${si.live}/100`);
 };
 const cardBadgesHtml=p=>{
- const ls=liveScoreOf(p);
- const liveBadge=`<span class="b-live ${barCls(ls)}">${ls==null?"Live —":"Live "+ls+"/100"}</span>`;
- const readyBadge=p.ready!=null?`<span class="b-ready" title="Staged upgrade ready for approval">Ready ${Math.round(p.ready)}/100</span>`:"";
+ const si=scoreInfoOf(p);
+ const badgeVal=p.g=="paused"?si.paused:si.live;
+ const bCls=isLiveFail(p)?"b":isLiveOutdated(p)?"m":barCls(badgeVal);
+ const liveBadge=`<span class="b-live ${bCls}">${esc(cardBadgeText(p,si,false))}</span>`;
+ const readyBadge=si.unreleased!=null?`<span class="b-ready" title="Score of an unreleased new version">${si.unreleased}/100 · new version, not live yet</span>`:"";
  return `<div class="po-badges">${liveBadge}${readyBadge}</div>`;
 };
-const poster=p=>{const k=kc(p),n=p.pct==null?0:Math.round(p.pct/100*24);return `<button class="po ${k}" data-go="p-${p.id}"><div class="po-top"><span class="st ${SG[p.g]?p.g:"idea"}">${PINS.includes(p.id)?"★ Pinned · ":""}${esc(SG[p.g]||p.g)}${p.need?" · waiting on you":""}</span>${ageTag(p)}</div><div class="po-hd"><div class="po-meta"><h4>${esc(p.n)}</h4>${cardBadgesHtml(p)}<div class="big">${p.pct==null?"–":p.pct+"%"}<small>${p.pct==null?"NO SCORE YET":p.pct>=100?(p.gs?"REACHED":"PASSED"):toGoal(p).toUpperCase()}</small></div></div>${p.i?`<div class="po-thumb"><img src="img/${p.i}.jpg" alt="" loading="lazy"></div>`:`<div class="po-thumb po-mono" aria-hidden="true">${esc(p.n[0])}</div>`}</div>${miniBarsHtml(p)}<div class="segs">${Array.from({length:24},(_,i)=>`<i class="${i<n?"on":""}"></i>`).join("")}</div><div class="nn">${p.need?`<div class="nr wait"><span class="nt"><b>Waiting</b>${esc(p.need)}</span></div>`:""}<div class="nr ${p.now?"on":"off"}"><span class="nt"><i></i><b>Now</b>${esc(p.now||"Nothing running")}</span></div><div class="nr"><span class="nt"><b>Next</b>${esc(p.nxt||p.next||"Not set")}</span></div></div><div class="ft">${p.pct!=null&&p.pct>=100?esc(p.eta):"Time to goal: "+esc(p.eta)}</div></button>`};
-const mcard=p=>{const k=kc(p),ls=liveScoreOf(p);return `<button class="mcard ${k}" data-go="p-${p.id}"><div class="mr1"><span class="mst">${esc(SG[p.g]||p.g)}</span><span class="mbig">${ls==null?"–":ls}<small style="font-size:.42em;opacity:.8">/100</small></span></div><h4>${esc(p.n)}</h4><div class="mbadges"><span class="b-live ${barCls(ls)}">${ls==null?"Live —":"Live "+ls}</span>${p.ready!=null?`<span class="b-ready">Ready ${Math.round(p.ready)}</span>`:""}</div><span class="mbar"><i style="width:${ls??0}%"></i></span><span class="mnext">${esc(p.now||p.nxt||p.next||p.eta||"Open details")}</span></button>`};
+const poster=p=>{const k=kc(p),n=p.pct==null?0:Math.round(p.pct/100*24),ai=cardAgeInfo(p),activeNow=!!p.now&&!ai.stale&&p.g!="paused",lf=isLiveFail(p),fs=failScoreOf(p),isWait=!!(p.need&&p.id!="system"),isNotice=!!(p.need&&p.id=="system"),say=sayCmdOf(p);return `<button class="po ${k}" data-go="p-${p.id}"><div class="po-top"><span class="st ${cardStateCls(p)}">${PINS.includes(p.id)?"★ Pinned · ":""}${esc(cardStateTxt(p))}${isWait?" · waiting on you":""}</span>${ageTag(p)}</div><div class="po-hd"><div class="po-meta"><h4>${esc(p.n)}</h4>${cardBadgesHtml(p)}<div class="big">${lf?(fs!=null?fs+"%":"–"):p.pct==null?"–":p.pct+"%"}<small>${lf?"NOT PASSED":p.pct==null?(isLiveOutdated(p)?"OLDER CHECK":p.g=="paused"?"PARKED":p.g=="build"?"NOT LIVE YET":"NOT CHECKED"):p.pct>=100?(p.gs?"REACHED":"PASSED"):toGoal(p).toUpperCase()}</small></div></div>${p.i?`<div class="po-thumb"><img src="img/${p.i}.jpg" alt="" loading="lazy"></div>`:`<div class="po-thumb po-mono" aria-hidden="true">${esc(p.n[0])}</div>`}</div>${miniBarsHtml(p)}<div class="segs">${Array.from({length:24},(_,i)=>`<i class="${i<n?"on":""}"></i>`).join("")}</div><div class="nn">${isWait?`<div class="nr wait"><span class="nt"><b>Waiting</b>${esc(waitBodyOf(p))}${say?`<br><span class="nr-cmd">Type: ${esc(say)}</span>`:""}</span></div>`:""}${isNotice?`<div class="nr off"><span class="nt"><b>Notice</b>${esc(p.need)}</span></div>`:""}<div class="nr ${activeNow?"on":"off"}"><span class="nt"><i></i><b>${activeNow?"Now":"Status"}</b>${esc(p.now||"Nothing running")}</span></div><div class="nr"><span class="nt"><b>Next</b>${esc(p.nxt||p.next||"Not set")}</span></div></div><div class="ft">${p.pct!=null&&p.pct>=100?esc(p.eta):esc(p.eta)}</div></button>`};
+const mcard=p=>{const k=kc(p),si=scoreInfoOf(p),lf=isLiveFail(p),fs=failScoreOf(p),bv=p.g=="paused"?si.paused:si.live,bCls=lf?"b":isLiveOutdated(p)?"m":barCls(bv);return `<button class="mcard ${k}" data-go="p-${p.id}"><div class="mr1"><span class="mst">${esc(cardStateTxt(p))}</span><span class="mbig">${lf?(fs==null?"–":fs):(bv==null?"–":bv)}<small style="font-size:.42em;opacity:.8">/100</small></span></div><h4>${esc(p.n)}</h4><div class="mbadges"><span class="b-live ${bCls}">${esc(cardBadgeText(p,si,true))}</span>${si.unreleased!=null?`<span class="b-ready">${si.unreleased} · new version, not live yet</span>`:""}</div><span class="mbar"><i style="width:${lf?(fs??0):(bv??0)}%"></i></span><span class="mnext">${esc(p.now||p.nxt||p.next||p.eta||"Open details")}</span></button>`};
 const race=()=>`<div class="chart race"><div class="gh"><span>START</span><span>GOAL ▸</span></div>${P.filter(p=>p.pct!=null).sort((a,b)=>b.pct-a.pct).map(p=>`<button class="rr ${kc(p)}" data-go="p-${p.id}">${p.i?`<img src="img/${p.i}.jpg" alt="">`:`<span class="av">${esc(p.n[0])}</span>`}<span><span class="nm">${esc(p.n)}</span><span class="tr"><i data-w="${p.pct}"></i></span></span><b>${p.pct}%</b></button>`).join("")}</div>`;
-function stage(){const col={live:"var(--ok)",build:"var(--acc)",paused:"var(--mid)",idea:"var(--none)"},n=g=>ALL.filter(d=>d.g==g).length;
- return `<div class="chart"><span class="lbl" style="margin-bottom:8px">All ${ALL.length} by stage</span><div class="stage">${Object.keys(SG).map(g=>`<i style="flex:${n(g)};background:${col[g]}">${n(g)}</i>`).join("")}</div><div class="leg">${Object.keys(SG).map(g=>`<span><i style="background:${col[g]}"></i>${SG[g]}</span>`).join("")}</div>
- <span class="lbl" style="margin:16px 0 2px">Every score on one line</span>${spread()}</div>`}
+function stage(){const col={live:"var(--ok)",build:"var(--acc)",paused:"var(--mid)",idea:"var(--none)"},PROJS=P.filter(x=>x.id!="system"),n=g=>PROJS.filter(x=>x.g==g).length;
+ return `<div class="chart"><span class="lbl" style="margin-bottom:8px">All ${PROJS.length} projects by stage</span><div class="stage">${Object.keys(SG).filter(g=>n(g)>0).map(g=>`<i style="flex:${n(g)};background:${col[g]}">${n(g)}</i>`).join("")}</div><div class="leg">${Object.keys(SG).filter(g=>n(g)>0).map(g=>`<span><i style="background:${col[g]}"></i>${g=="paused"?"Parked & paused":SG[g]} (${n(g)})</span>`).join("")}</div>
+ <span class="lbl" style="margin:16px 0 2px">Every passing live score on one line</span>${spread()}</div>`}
 function spread(){const W=340,x=s=>14+s*3.12,seen={};let dots="";
  SCORED.slice().sort((a,b)=>a.s-b.s).forEach((d,i)=>{const n=seen[d.s]=(seen[d.s]||0)+1;dots+=`<circle class="dotp" style="animation-delay:${i*35}ms;fill:var(--${({g:"ok",m:"mid",b:"bad"})[c(d.s,d.pm)]})" cx="${x(d.s)}" cy="${96-(n-1)*13}" r="4.6" stroke="var(--panel)" stroke-width="1.5"><title>${esc(d.n)}: ${d.s}/${d.pm}</title></circle>`});
  return `<svg viewBox="0 0 ${W} 132" role="img" aria-label="Dot chart of every score from 0 to 100, with pass markers at 80 and 90"><rect x="${x(80)}" y="6" width="${x(100)-x(80)}" height="98" fill="var(--ok)" opacity=".06" rx="4"/><rect x="${x(90)}" y="6" width="${x(100)-x(90)}" height="98" fill="var(--ok)" opacity=".1" rx="4"/><line x1="${x(80)}" x2="${x(80)}" y1="6" y2="104" stroke="var(--acc)" stroke-dasharray="3 4" stroke-width="1.2" opacity=".75"/><text x="${x(80)-4}" y="16" text-anchor="end" style="fill:var(--acc)">80</text><line x1="${x(90)}" x2="${x(90)}" y1="6" y2="104" stroke="var(--ok)" stroke-dasharray="4 4" stroke-width="1.5"/><text x="${x(90)-4}" y="16" text-anchor="end" style="fill:var(--ok)">90</text>
@@ -677,9 +888,9 @@ function hist(p){if(!p.h||p.h.length<2)return"";const W=340,H=176,x0=46,x1=310,n
  <line x1="6" x2="${W-6}" y1="${Y(p.pm)}" y2="${Y(p.pm)}" stroke="var(--ok)" stroke-dasharray="5 5" stroke-width="1.5"/><text x="${W-6}" y="${Y(p.pm)-6}" text-anchor="end" style="fill:var(--ok)">PASS ${p.pm}</text>
  <path d="${d}L${ptsArr[ptsArr.length-1][0]} ${H-22}L${ptsArr[0][0]} ${H-22}Z" fill="url(#hg)"/><path class="ln" d="${d}" fill="none" stroke="url(#hl)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
  ${ptsArr.map((q,i)=>{const lab=i==n-1||(i%every==0&&n-1-i>=every);return`<circle cx="${q[0]}" cy="${q[1]}" r="${n>12?3.5:6}" fill="var(--bg)" stroke="var(--acc)" stroke-width="${n>12?2:3}"/>${lab?`<text x="${q[0]}" y="${q[1]+(p.h[i][1]>=72?22:-12)}" text-anchor="middle" style="font-size:max(13px,var(--min))">${p.h[i][1]}</text>`:""}`}).join("")}<text class="s" x="${x0-30}" y="${H-6}">${day(p.h[0][0])}</text><text class="s" x="${x1+14}" y="${H-6}" text-anchor="end">${day(p.h[n-1][0])}</text></svg></div></div></section>`}
-const row=(d,i)=>`<button class="row ${c(d.s,d.pm)}" data-go="p-${d.p.id}"><span class="rk">${i+1}</span>${d.i?`<img class="th" src="img/${d.i}.jpg" alt="">`:`<div class="th">${esc(d.n[0])}</div>`}<div class="mid"><h4>${esc(d.n)}</h4><span class="st ${SG[d.g]?d.g:"idea"}">${esc(SG[d.g]||d.g)}</span><span class="tr"><i data-w="${d.s==null?0:pc(d.s,d.pm)}"></i></span></div><div class="scr">${scr(d)}<small>${d.s==null?"NO SCORE":d.s>=d.pm?"PASSED":(d.pm-d.s)+" TO GO"}</small></div></button>`;
+const row=(d,i)=>{const isF=d.k=="fail",isO=d.k=="outdated",rCls=isF?"b":c(d.s,d.pm),stCls=isF?"fail":isO?"warn":(d.g=="live"&&d.s==null?"idea":(SG[d.g]?d.g:"idea")),stTxt=isF?"Live · Not passed":isO?"Live · Older check":(SG[d.g]||d.g);return `<button class="row ${rCls}" data-go="p-${d.p.id}"><span class="rk">${i+1}</span>${d.i?`<img class="th" src="img/${d.i}.jpg" alt="">`:`<div class="th">${esc(d.n[0])}</div>`}<div class="mid"><h4>${esc(d.n)}</h4><span class="st ${stCls}">${esc(stTxt)}</span><span class="tr"><i data-w="${isF?(d.fs!=null?pc(d.fs,d.pm):0):d.s==null?0:pc(d.s,d.pm)}"></i></span></div><div class="scr">${isF?(d.fs!=null?d.fs:"–"):scr(d)}<small>${isF?"NOT PASSED":isO?"OLDER CHECK":d.s==null?"NOT CHECKED":d.s>=d.pm?"PASSED":(d.pm-d.s)+" TO GO"}</small></div></button>`};
 const idea=x=>`<div class="idea"><div class="r1"><small>${day(x.d)} · ${esc(x.for)}</small><span class="tag ${x.s=="Done"?"g":x.s=="Sent"?"m":"b"}">${x.s=="Sent"?"Sent to builds":esc(x.s)}</span></div>${esc(x.t)}<br><small>From: ${esc(x.src)}</small></div>`;
-const summary=()=>`My progress, ${day(DYN_TODAY)}\n${OVER}% of the way to the goal overall.\n${AT90} of ${ALL.length} have passed.${close?` ${close.n} is closest at ${close.s}/${close.pm}.`:""}\n\nQuick jobs:\n${NEED.length?NEED.map(p=>"- "+p.need+" ("+p.n+")").join("\n"):"- None waiting"}\n\n${QUEUE[0]?"Queue #1: "+QUEUE[0].t+"\n":""}${QUEUE[1]?"Queue #2: "+QUEUE[1].t+"\n":""}\nBy project:\n${P.filter(p=>p.pct!=null).sort((a,b)=>b.pct-a.pct).map(p=>"- "+p.n+": "+p.pct+"%").join("\n")}`;
+const summary=()=>`My progress, ${day(DYN_TODAY)}\n${AT90} of ${ALL.length} live projects passed (${OVER}%).${liveFailLine()}${close?` ${close.n} is closest at ${close.s}/${close.pm}.`:""}\n\nQuick jobs:\n${NEED.length?NEED.map(p=>"- "+p.need+" ("+p.n+")").join("\n"):"- None waiting"}${NOTICES.length?"\n\nNotices:\n"+NOTICES.map(p=>"- "+p.need).join("\n"):""}\n\n${QUEUE[0]?"Queue #1: "+QUEUE[0].t+"\n":""}${QUEUE[1]?"Queue #2: "+QUEUE[1].t+"\n":""}\nBy project:\n${P.filter(p=>p.pct!=null).sort((a,b)=>b.pct-a.pct).map(p=>"- "+p.n+": "+p.pct+"%").join("\n")}`;
 /* ---------- views ---------- */
 let filt="all",sort="score",find="";
 /* ---------- first screen: the live sites themselves ---------- */
@@ -690,17 +901,17 @@ const linkOf=p=>p.u||(p.it.find(d=>d.u)||{}).u||"";
 const pctOf=p=>p.pct==null?"":`<b>${p.pct}%</b>`;
 const siteAttrs=p=>linkOf(p)?`href="https://${linkOf(p)}/" target="_blank" rel="noopener noreferrer"`:`href="#p-${p.id}"`;
 const bigPart=p=>`<img src="img/live/${p.id}-l.webp" alt="${esc(p.n)} on a laptop">`;
-const capPart=p=>`<div><h2>${esc(p.n)}</h2><div class="bits"><span>${SG[p.g]||p.g}</span>${p.pct==null?"":`<span class="bar"><i style="width:${p.pct}%"></i></span><span>${p.pct>=100?(p.gs?"Goal reached":"Passed"):p.pct+"% "+toGoal(p)}</span>`}</div><p><b>${p.now?"Now":"Next"}:</b> ${esc(p.now||p.nxt||"Nothing planned.")}</p></div><div class="two">${linkOf(p)?`<a class="main" ${siteAttrs(p)}>Open it</a>`:""}<button data-go="p-${p.id}">See progress</button></div>`;
-function liveTop(verdict,moves){const L=reelList(),p=L.find(x=>x.id==pick)||L[0];if(!p)return"";const n=ALL.filter(d=>d.g=="live").length;requestAnimationFrame(wireTop);
- return `<div class="lh"><div class="say"><div><div class="dt">All your work · ${new Date().toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short"})}</div>
- <h1><span>${n} live.</span><span>${BUILD} being built.</span></h1>
+const capPart=p=>`<div><h2>${esc(p.n)}</h2><div class="bits"><span>${esc(cardStateTxt(p))}</span>${p.pct==null?"":`<span class="bar"><i style="width:${p.pct}%"></i></span><span>${p.pct>=100?(p.gs?"Goal reached":"Passed"):p.pct+"% "+toGoal(p)}</span>`}</div><p><b>${p.now?"Now":"Next"}:</b> ${esc(p.now||p.nxt||"Nothing planned.")}</p></div><div class="two">${linkOf(p)?`<a class="main" ${siteAttrs(p)}>Open it</a>`:""}<button data-go="p-${p.id}">See progress</button></div>`;
+function liveTop(verdict,moves){const L=reelList(),p=L.find(x=>x.id==pick)||L[0];if(!p)return"";const liveProj=P.filter(x=>x.g=="live"&&x.id!="system").length,buildProj=P.filter(x=>x.g=="build").length;requestAnimationFrame(wireTop);
+ return `<div class="lh"><div class="say"><div><div class="dt">All your work · ${sydHeaderDate(Date.now())}</div>
+ <h1><span>${liveProj} live.</span><span>${buildProj} being built.</span></h1>
  <p class="sum">${verdict}</p></div>
- <div class="jump"><button class="hot" data-sc="need"><b>${NEED.length}</b>quick jobs</button><button data-sc="news"><b>${moves}</b>new moves</button><button data-sc="pj"><b>${OVER}%</b>to goal</button></div></div>
+ <div class="jump"><button class="hot" data-sc="need"><b>${NEED.length}</b>${NEED.length==1?"quick job":"quick jobs"}</button><button data-sc="news"><b>${moves}</b>${moves==1?"new move":"new moves"}</button><button data-sc="pj"><b>${AT90} of ${ALL.length}</b>passed</button></div></div>
  <div class="stg"><a class="big1" id="big1" ${siteAttrs(p)} aria-label="Open ${esc(p.n)}">${bigPart(p)}</a>
  <div class="swipe" id="swipe">${L.map(x=>`<a ${siteAttrs(x)} data-sw="${x.id}" aria-label="Open ${esc(x.n)}"><img src="img/live/${x.id}-c.webp" alt=""></a>`).join("")}</div>
  <div class="cap" id="cap" aria-live="polite">${capPart(p)}</div></div>
  <div class="lrow"><button class="arr l" data-arr="-1" aria-label="Earlier projects">‹</button><button class="arr r" data-arr="1" aria-label="More projects">›</button>
- <div class="reel" id="reel" role="group" aria-label="Pick a project to show">${L.map(x=>`<button data-pick="${x.id}" class="${x==p?"on":""}" aria-pressed="${x==p}"><img src="img/live/${x.id}-c.webp" alt=""><span>${esc(x.n)}</span><div class="m"><em class="${x.g}">${{live:"Live",build:"Building"}[x.g]||SG[x.g]}</em>${pctOf(x)}</div></button>`).join("")}<button data-go="projects"><span class="rest">All ${P.length} projects</span></button></div></div></div>`}
+ <div class="reel" id="reel" role="group" aria-label="Pick a project to show">${L.map(x=>`<button data-pick="${x.id}" class="${x==p?"on":""}" aria-pressed="${x==p}"><img src="img/live/${x.id}-c.webp" alt=""><span>${esc(x.n)}</span><div class="m"><em class="${x.g}">${{live:"Live",build:"Building"}[x.g]||SG[x.g]}</em>${pctOf(x)}</div></button>`).join("")}<button data-go="projects"><span class="rest">All ${userProjects().length} projects</span></button></div></div></div>`}
 const calm=()=>S.m=="off"||matchMedia("(prefers-reduced-motion:reduce)").matches?"instant":"smooth";
 const mid=(box,el)=>{if(box&&el)box.scrollTo({left:el.offsetLeft-box.offsetLeft-(box.clientWidth-el.offsetWidth)/2,behavior:calm()})};
 function showPick(id,from){pick=id;const p=P.find(x=>x.id==id),q=s=>document.querySelector(s);if(!p||!q("#cap"))return;
@@ -721,22 +932,36 @@ const worstLight=(...ls)=>{
 };
 const healthFreshness=h=>{
  const stamp=h.scored_at||h.updated||"";
- const ts=Date.parse(stamp);
  const hasData=num(h.overall_score)!=null||num(h.total_score)!=null;
- if(!hasData&&!stamp)return{missing:true,stale:true,veryStale:false,ageDays:null,light:"AMBER",label:"NOT CHECKED"};
- if(!Number.isFinite(ts))return{missing:!hasData,stale:true,veryStale:false,ageDays:null,light:"AMBER",label:hasData?"STALE · DATE UNKNOWN":"NOT CHECKED"};
- const ageHrs=(Date.now()-ts)/36e5;
- const ageDays=Math.max(0,Math.floor(ageHrs/24));
- if(ageHrs>168)return{missing:false,stale:true,veryStale:true,ageDays,light:"RED",label:`RED · STALE (${ageDays}d old)`};
- if(ageHrs>48)return{missing:false,stale:true,veryStale:false,ageDays,light:"AMBER",label:`STALE · AMBER (${Math.floor(ageHrs)}h old)`};
- const baseLight=cleanLight(h.traffic_light)||"AMBER";
- return{missing:!hasData,stale:false,veryStale:false,ageDays,light:baseLight,label:hasData?baseLight:"NOT CHECKED"};
+ if(!hasData&&!stamp)return{missing:true,stale:true,veryStale:false,ageDays:null,ageHrs:null,light:"AMBER",label:"Not checked"};
+ const clk=sharedCheckClock(h);
+ if(!clk.hasTs){
+  const ts=Date.parse(stamp);
+  if(!Number.isFinite(ts))return{missing:!hasData,stale:true,veryStale:false,ageDays:null,ageHrs:null,light:"AMBER",label:hasData?"Old · date unknown":"Not checked"};
+  const ageHrs=Math.max(0,(Date.now()-ts)/36e5),ageDays=Math.floor(ageHrs/24);
+  const rawLight=cleanLight(h.traffic_light)||"AMBER",normLight=rawLight=="RED_AUTO_PAUSE"?"RED":rawLight;
+  if(ageHrs>168)return{missing:false,stale:true,veryStale:true,ageDays,ageHrs,light:"RED",label:`Red · ${fmtAgeShort(ageHrs)}`};
+  if(ageHrs>24){const lg=worstLight(normLight,"AMBER");return{missing:false,stale:true,veryStale:false,ageDays,ageHrs,light:lg,label:`${lg=="RED"?"Red":"Old"} · ${fmtAgeShort(ageHrs)}`}}
+  const prettyL=normLight=="GREEN"?"Green":normLight=="AMBER"?"Amber":"Red";
+  return{missing:!hasData,stale:false,veryStale:false,ageDays,ageHrs,light:normLight,label:hasData?prettyL:"Not checked"};
+ }
+ const rawLight=cleanLight(h.traffic_light)||"AMBER";
+ const normLight=rawLight=="RED_AUTO_PAUSE"?"RED":rawLight;
+ if(clk.veryStale)return{missing:false,stale:true,veryStale:true,ageDays:clk.ageDays,ageHrs:clk.ageHrs,light:"RED",label:`Red · ${clk.ageText}`};
+ if(clk.stale){
+  const lg=worstLight(normLight,"AMBER");
+  return{missing:false,stale:true,veryStale:false,ageDays:clk.ageDays,ageHrs:clk.ageHrs,light:lg,label:`${lg=="RED"?"Red":"Old"} · ${clk.ageText}`};
+ }
+ const prettyL=normLight=="GREEN"?"Green":normLight=="AMBER"?"Amber":"Red";
+ return{missing:!hasData,stale:false,veryStale:false,ageDays:clk.ageDays,ageHrs:clk.ageHrs,light:normLight,label:hasData?prettyL:"Not checked"};
 };
-const shShort=s=>({socials:"Socials",s1_socials:"Socials",web_apps:"Web & Apps",s2_web_apps:"Web & Apps",quant_paper:"Markets Lab",s3_quant_paper:"Markets Lab",finders:"Finders",s4_finders_privacy:"Finders",printing_x2d:"3D X2D",s5_3d_printing_x2d:"3D X2D"})[s.id]||String(s.name||"").split(/[\s,]+/)[0];
+const shShort=s=>({socials:"Socials",s1_socials:"Socials",web_apps:"Web & Apps",s2_web_apps:"Web & Apps",quant_paper:"Markets",s3_quant_paper:"Markets",finders:"Finders",s4_finders_privacy:"Finders",printing_x2d:"3D",s5_3d_printing_x2d:"3D"})[s.id]||String(s.name||"").split(/[\s,]+/)[0];
 let SH_OPEN=false,SH_FOCUS="";
 const fmtChecked=iso=>{
  if(!iso)return"not checked";
- try{const d=new Date(iso);if(Number.isNaN(d.getTime()))return esc(String(iso).slice(0,16));return d.toLocaleDateString("en-AU",{day:"numeric",month:"short"})+" "+d.toLocaleTimeString("en-AU",{hour:"numeric",minute:"2-digit"})}catch(e){return"not checked"}
+ const ts=parseFullIso(iso);
+ if(Number.isFinite(ts))return sydTime(ts);
+ return day(String(iso).slice(0,10))||"not checked";
 };
 const shTopStrip=()=>{
  const rawH=typeof SECTORS_HEALTH=="object"&&SECTORS_HEALTH?SECTORS_HEALTH:null;
@@ -747,25 +972,21 @@ const shTopStrip=()=>{
  const score=fr.veryStale||rawScore==null?"–":rawScore;
  const cls=lightCls(fr.light);
  const sectors=Array.isArray(h.sectors)?h.sectors:[];
- const totalTraps=sectors.reduce((a,s)=>a+(Number(s.traps_locked)||0),0);
+ const alerts=Array.isArray(h.alerts)?h.alerts:[];
  const pills=sectors.map(s=>{
-  const tr=Number(s.traps_locked)||0;
   const scVal=num(s.score);
   const scTxt=scVal==null?"–":String(scVal);
   const on=SH_OPEN&&SH_FOCUS==s.id;
-  return `<button type="button" class="sh-pill-btn ${scCls(scVal,s.traffic_light)}${on?" on":""}" data-sh-focus="${esc(s.id)}" aria-expanded="${SH_OPEN}" title="${esc(s.name)}: ${scVal==null?"Not measured":scVal+"/100"} · ${tr} locked traps">${esc(shShort(s))} ${scTxt}${tr?` <small>· ${tr}T</small>`:""}</button>`;
+  return `<button type="button" class="sh-pill-btn ${scCls(scVal,s.traffic_light)}${on?" on":""}" data-sh-focus="${esc(s.id)}" aria-expanded="${SH_OPEN}" title="${esc(s.name)}: ${scVal==null?"Not checked yet":scVal+"/100"}">${esc(shShort(s))} ${scTxt}</button>`;
  }).join("");
- const fleet=Array.isArray(h.fleet)?h.fleet:[];
- const lapTxt=fleet.length?`${fleet.length} Lanes Configured`:"Fleet not polled";
- const chkTxt=fmtChecked(h.scored_at||h.updated);
- const drawer=SH_OPEN?`<div class="sh-drawer" id="shDrawer" role="region" aria-label="5 Separated Sector Brains Summary"><div class="sh-drawer-hd"><b>${sectors.length} Separated Sector Brains · Fail-Closed Gates</b><span>${totalTraps} permanent traps locked · zero cross-sector mixing</span></div><div class="sh-bgrid">${sectors.map((s,idx)=>{
-  const tr=Number(s.traps_locked)||0;
-  const st=Number(s.standards_locked)||0;
+ const chkTxt=fr.stale?fmtAgeShort(fr.ageHrs):fmtChecked(h.scored_at||h.updated);
+ const issueTxt=alerts.length?`${alerts.length} ${alerts.length==1?"issue":"issues"}`:"All clear";
+ const drawer=SH_OPEN?`<div class="sh-drawer" id="shDrawer" role="region" aria-label="System health breakdown"><div class="sh-drawer-hd"><b>System health breakdown</b><span>${esc(h.status_text||"Checked "+chkTxt)}</span></div>${alerts.length?`<div class="sh-reasons">${alerts.map(a=>`<div class="sh-alert ${cls=="red"?"red":""}" style="margin-top:0">${esc(a)}</div>`).join("")}</div>`:""}<div class="sh-bgrid">${sectors.map(s=>{
   const scVal=num(s.score);
   const guards=Array.isArray(s.guards)?s.guards:[];
-  return `<div class="sh-bcard ${scCls(scVal,s.traffic_light)}${SH_FOCUS==s.id?" focus":""}" data-brain-id="${esc(s.id)}"><div class="sh-bcard-top"><div><span class="sh-bcode">${esc(s.code||("S"+(idx+1)))} · ${esc(s.canonical_id||s.id)}</span><h4>${esc(s.name)}</h4></div><span class="sh-bnum">${scVal==null?"–":scVal}<small style="font-size:.46em;opacity:.8">${scVal==null?" N/M":"/100"}</small></span></div><span class="tr"><i data-w="${scVal==null?0:Math.min(100,scVal)}" style="width:${scVal==null?0:Math.min(100,scVal)}%"></i></span><div class="sh-bmeta"><span class="hi">${tr} traps locked</span>${st?`<span>${st} rules</span>`:""}<span>${esc(s.checks||"Not measured")}</span></div><p class="sh-bnote">${esc(s.note||"")}</p>${guards.length?`<ul class="sh-bguards">${guards.map(g=>`<li>${esc(g)}</li>`).join("")}</ul>`:""}</div>`;
+  return `<div class="sh-bcard ${scCls(scVal,s.traffic_light)}${SH_FOCUS==s.id?" focus":""}" data-brain-id="${esc(s.id)}"><div class="sh-bcard-top"><div><h4>${esc(s.name)}</h4></div><span class="sh-bnum">${scVal==null?"–":scVal}<small style="font-size:.46em;opacity:.8">${scVal==null?"":"/100"}</small></span></div><span class="tr"><i data-w="${scVal==null?0:Math.min(100,scVal)}" style="width:${scVal==null?0:Math.min(100,scVal)}%"></i></span><div class="sh-bmeta"><span class="hi">${esc(s.checks||(scVal==null?"Not checked yet":"Checked"))}</span></div><p class="sh-bnote">${esc(s.note||"")}</p>${guards.length?`<ul class="sh-bguards">${guards.map(g=>`<li>${esc(g)}</li>`).join("")}</ul>`:""}</div>`;
  }).join("")}</div></div>`:"";
- return `<div class="sh-topwrap" role="region" aria-label="System Health and 5 Sector Brains"><div class="sh-strip-bar ${cls}"><span class="sh-strip-l"><span class="sh-score">Script Health ${score}/100</span><span class="tag ${cls=="amb"?"m":cls=="red"?"b":"g"}">${esc(fr.label)}</span><span class="sh-pills">${pills}</span></span><span class="sh-strip-r"><span class="sh-lap-pill">${esc(lapTxt)}</span><span class="sh-strip-meta"><span>${sectors.length} Brains · ${totalTraps} Traps</span><span style="white-space:nowrap">· ${esc(chkTxt)}</span></span><button type="button" class="sh-act-btn" data-sh-toggle aria-expanded="${SH_OPEN}" aria-controls="shDrawer">${sectors.length} Brains ${SH_OPEN?"▴":"▾"}</button><button type="button" class="sh-act-btn ghost" data-go="p-system">Health ›</button></span></div>${drawer}</div>`;
+ return `<div class="sh-topwrap" role="region" aria-label="System health"><div class="sh-strip-bar ${cls}"><span class="sh-strip-l"><span class="sh-score">System health ${score}/100</span><span class="tag ${cls=="amb"?"m":cls=="red"?"b":"g"}">${esc(fr.label)}</span><span class="sh-pills">${pills}</span></span><span class="sh-strip-r"><span class="sh-strip-meta"><span>${esc(issueTxt)}</span><span style="white-space:nowrap">· ${esc(chkTxt)}</span></span><button type="button" class="sh-act-btn" data-sh-toggle aria-expanded="${SH_OPEN}" aria-controls="shDrawer">${alerts.length?`${alerts.length} ${alerts.length==1?"issue":"issues"}`:"Details"} ${SH_OPEN?"▴":"▾"}</button><button type="button" class="sh-act-btn ghost" data-go="p-system">Health ›</button></span></div>${drawer}</div>`;
 };
 const shHomeStrip=()=>"";
 function shFullSections(){
@@ -776,48 +997,56 @@ function shFullSections(){
  const scoreTxt=fr.veryStale||h.overall_score==null?"–":String(h.overall_score);
  const cls=lightCls(fr.light),openAttr=MQ_WIDE.matches?" open":"";
  const sectors=Array.isArray(h.sectors)?h.sectors:[];
- const totalTraps=sectors.reduce((a,s)=>a+(Number(s.traps_locked)||0),0);
- const cards=sectors.map((s,idx)=>{const scVal=num(s.score);return `<div class="sh-card ${scCls(scVal,s.traffic_light)}"><div class="sh-card-top"><h4>${esc(s.code||("S"+(idx+1)))} · ${esc(s.name)}</h4><span class="sh-num">${scVal==null?"Not measured":scVal+"/100"}</span></div><div class="sh-sub">${esc(s.projects)}</div><span class="tr"><i data-w="${scVal==null?0:Math.min(100,scVal)}"></i></span><div class="sh-meta-row"><span class="tag ${scCls(scVal,s.traffic_light)}">${esc(s.checks)}</span><span class="lbl">${Number(s.traps_locked)||0} traps · ${Number(s.standards_locked)||0} rules</span></div><p class="sh-note">${esc(s.note)}</p></div>`}).join("");
+ const alerts=Array.isArray(h.alerts)?h.alerts:[];
+ const cards=sectors.map(s=>{const scVal=num(s.score);return `<div class="sh-card ${scCls(scVal,s.traffic_light)}"><div class="sh-card-top"><h4>${esc(s.name)}</h4><span class="sh-num">${scVal==null?"Not checked":scVal+"/100"}</span></div><div class="sh-sub">${esc(s.projects)}</div><span class="tr"><i data-w="${scVal==null?0:Math.min(100,scVal)}"></i></span><div class="sh-meta-row"><span class="tag ${scCls(scVal,s.traffic_light)}">${esc(s.checks||(scVal==null?"Not checked yet":"Checked"))}</span></div><p class="sh-note">${esc(s.note)}</p></div>`}).join("");
  const pillars=(h.pillars||[]).map(pl=>`<div class="sh-prow ${scCls(Math.round(pl.score/pl.max*100))}"><span>${esc(pl.name)}</span><b>${pl.score}/${pl.max}</b><span class="tr"><i data-w="${Math.round(pl.score/pl.max*100)}"></i></span></div>`).join("");
- const fleet=(h.fleet||[]).length?h.fleet.map(f=>`<div class="sh-lap"><b>${esc(f.name)}</b><small>${esc(f.status)} · ${esc(f.wip)}</small></div>`).join(""):`<div class="empty-ok">Live fleet WIP not polled yet.</div>`;
- const alerts=(h.alerts||[]).length?h.alerts.map(a=>`<div class="sh-alert">${esc(a)}</div>`).join(""):`<div class="empty-ok">All ${sectors.length} separated sector brains clean (${totalTraps} permanent traps locked) — zero drift alerts.</div>`;
- const alertCount=(h.alerts||[]).length;
- return `<section class="full"><div class="sec" style="margin-top:10px"><h3>${sectors.length} Separated Sector Brains (${scoreTxt}/100)</h3><span class="tag ${cls=="amb"?"m":cls=="red"?"b":"g"}">${esc(fr.label)}${h.tests_passed?" · "+esc(h.tests_passed):""}</span></div><div class="pad"><div class="sh-grid">${cards}</div><p class="note" style="margin:10px 2px 0;padding:0">${esc(h.cadence||"Fail-closed staleness")} · ${h.projects_sorted} sorted projects · ${totalTraps} permanent traps locked · Target ${h.target_score}%+</p></div></section>
- <section><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>5-Part Drift Breakdown</b><small>${scoreTxt}/100 fail-closed · tap to view</small></span><i aria-hidden="true"></i></summary><div class="sec"><h3>5-Part Drift Breakdown</h3><span>20 pts each</span></div><div class="pad"><div class="box sh-pillars">${pillars}</div></div></details></section>
- <section><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>3-Laptop Hardware Lanes &amp; Alerts</b><small>${(h.fleet||[]).length} lanes configured · ${alertCount} ${alertCount==1?"notice":"notices"}</small></span><i aria-hidden="true"></i></summary><div class="sec"><h3>3-Laptop Hardware Lanes &amp; Alerts</h3><span>1 job per laptop · timestamped</span></div><div class="pad"><div class="sh-fleet">${fleet}</div>${alerts}</div></details></section>`;
+ const fleet=(h.fleet||[]).length?h.fleet.map(f=>`<div class="sh-lap"><b>${esc(f.name)}</b><small>${esc(f.status)} · ${esc(f.wip)}</small></div>`).join(""):`<div class="empty-ok">Computer check-ins not polled yet.</div>`;
+ const alertHtml=alerts.length?alerts.map(a=>`<div class="sh-alert ${cls=="red"?"red":""}">${esc(a)}</div>`).join(""):`<div class="empty-ok">All checked areas are clear — zero open health notices.</div>`;
+ const alertCount=alerts.length;
+ const whyBox=alerts.length?`<section class="full"><div class="sec" style="margin-top:10px"><h3>Why health is ${esc(fr.label)} (${scoreTxt}/100)</h3><span class="tag ${cls=="amb"?"m":cls=="red"?"b":"g"}">${alertCount} ${alertCount==1?"reason":"reasons"}</span></div><div class="pad">${h.status_text?`<p class="note" style="margin:0 0 8px;padding:0;color:var(--ink)">${esc(h.status_text)}</p>`:""}${alertHtml}</div></section>`:"";
+ return `${whyBox}<section class="full"><div class="sec" style="margin-top:10px"><h3>Health by area (${scoreTxt}/100)</h3><span class="tag ${cls=="amb"?"m":cls=="red"?"b":"g"}">${esc(fr.label)}${h.tests_passed?" · "+esc(h.tests_passed):""}</span></div><div class="pad"><div class="sh-grid">${cards}</div><p class="note" style="margin:10px 2px 0;padding:0">${esc(h.cadence||"Turns amber after 24h and red after 7 days without a fresh check.")} · ${h.projects_sorted} projects checked · Target ${h.target_score}+</p></div></section>
+ <section><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>Score breakdown</b><small>${scoreTxt}/100 overall · tap to view</small></span><i aria-hidden="true"></i></summary><div class="sec"><h3>Score breakdown</h3><span>20 pts each</span></div><div class="pad"><div class="box sh-pillars">${pillars}</div></div></details></section>
+ <section><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>Computers &amp; notices</b><small>${(h.fleet||[]).length} computers · ${alertCount} ${alertCount==1?"notice":"notices"}</small></span><i aria-hidden="true"></i></summary><div class="sec"><h3>Computers &amp; notices</h3><span>1 job per computer</span></div><div class="pad"><div class="sh-fleet">${fleet}</div>${alertHtml}</div></details></section>`;
 }
 function home(){
- const pinned=P.filter(p=>PINS.includes(p.id)),up=pinned.concat(P.filter(p=>!PINS.includes(p.id))).slice(0,Math.max(4,pinned.length));
+ const projs=userProjects();
+ const pinned=projs.filter(p=>PINS.includes(p.id)),up=pinned.concat(projs.filter(p=>!PINS.includes(p.id))).slice(0,Math.max(4,pinned.length));
+ const buildProj=projs.filter(x=>x.g=="build").length;
  const closeLine=close?` ${esc(close.n)} is ${pts(close.pm-close.s)} away.`:"";
- const verdict=`<b>${AT90} of ${ALL.length}</b> have passed.${closeLine} ${BUILD} are being built right now.`;
- const moves=NEWS.filter(n=>n.d>=new Date(Date.parse(DYN_TODAY)-864e5).toISOString().slice(0,10)).length;
- const quick=`<div class="quick"><button class="hot" data-sc="need"><span class="lbl">Quick jobs</span><b>${NEED.length}</b></button><button data-sc="news"><span class="lbl">New moves</span><b>${moves}</b></button><button data-sc="pj"><span class="lbl">Being built</span><b>${BUILD}</b></button></div>`;
- const eye=`<div class="eye">All your work · ${new Date().toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short"})}</div>`,C=2*Math.PI*84;
+ const failLine=esc(liveFailLine());
+ const verdict=`<b>${AT90} of ${ALL.length}</b> have passed.${failLine||closeLine} ${buildProj} ${buildProj==1?"project is":"projects are"} being built right now.`;
+ const moves=NEWS.filter(n=>n.d>=new Date(Date.parse(NOW_DAY())-864e5).toISOString().slice(0,10)).length;
+ const quick=`<div class="quick"><button class="hot" data-sc="need"><span class="lbl">${NEED.length==1?"Quick job":"Quick jobs"}</span><b>${NEED.length}</b></button><button data-sc="news"><span class="lbl">${moves==1?"New move":"New moves"}</span><b>${moves}</b></button><button data-sc="pj"><span class="lbl">Being built</span><b>${buildProj}</b></button></div>`;
+ const eye=`<div class="eye">All your work · ${sydHeaderDate(Date.now())}</div>`,C=2*Math.PI*84;
  const tops={
-  gauge:`<div class="in"><div>${eye}<h1><em>${OVER}%</em> there.<span>${NEED.length} quick ${NEED.length==1?"job":"jobs"} waiting.</span></h1>${quick}</div><div class="gl">${gauge(OVER)}<p>${verdict}</p></div></div>`,
+  gauge:`<div class="in"><div>${eye}<h1><em>${AT90} of ${ALL.length}</em> passed.<span>${NEED.length} quick ${NEED.length==1?"job":"jobs"} waiting.</span></h1>${quick}</div><div class="gl">${gauge(OVER)}<p>${verdict}</p></div></div>`,
   big:`<div class="in"><div>${eye}<div class="bigp gt" data-count="${OVER}">${OVER}<sup>%</sup></div><div class="segs">${Array.from({length:30},(_,i)=>`<i class="${i<Math.round(OVER*.3)?"on":""}"></i>`).join("")}</div><p class="line1">${verdict}</p></div><div><h1 style="font-size:30px">${NEED.length} quick ${NEED.length==1?"job":"jobs"} waiting.</h1>${quick}</div></div>`,
-  ring:`<div class="in"><div>${eye}<h1><em>${OVER}%</em> there.<span>${NEED.length} quick ${NEED.length==1?"job":"jobs"} waiting.</span></h1>${quick}</div><div class="gl"><div class="ringb"><svg viewBox="0 0 200 200"><defs><linearGradient id="rg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="var(--acc)"/><stop offset="1" stop-color="var(--acc2)"/></linearGradient></defs><circle cx="100" cy="100" r="84" fill="none" stroke="var(--ink)" stroke-opacity=".1" stroke-width="18"/><circle class="val" cx="100" cy="100" r="84" fill="none" stroke="url(#rg)" stroke-width="18" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C}" data-o="${C*(1-OVER/100)}"/></svg><div class="mid"><b class="gt" data-count="${OVER}">${OVER}<sup style="font-size:.4em">%</sup></b><span class="lbl">to goal</span></div></div><p>${verdict}</p></div></div>`,
-  compact:`<div>${eye}<h1 style="font-size:28px"><em>${OVER}%</em> there. <span style="display:inline">${NEED.length} quick ${NEED.length==1?"job":"jobs"} waiting.</span></h1><p class="line1">${verdict}</p>${quick}</div>`};
- const short=`${AT90} of ${ALL.length} have passed the score they aim for.${closeLine}`;
+  ring:`<div class="in"><div>${eye}<h1><em>${AT90} of ${ALL.length}</em> passed.<span>${NEED.length} quick ${NEED.length==1?"job":"jobs"} waiting.</span></h1>${quick}</div><div class="gl"><div class="ringb"><svg viewBox="0 0 200 200"><defs><linearGradient id="rg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="var(--acc)"/><stop offset="1" stop-color="var(--acc2)"/></linearGradient></defs><circle cx="100" cy="100" r="84" fill="none" stroke="var(--ink)" stroke-opacity=".1" stroke-width="18"/><circle class="val" cx="100" cy="100" r="84" fill="none" stroke="url(#rg)" stroke-width="18" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C}" data-o="${C*(1-OVER/100)}"/></svg><div class="mid"><b class="gt" data-count="${OVER}">${OVER}<sup style="font-size:.4em">%</sup></b><span class="lbl">passed</span></div></div><p>${verdict}</p></div></div>`,
+  compact:`<div>${eye}<h1 style="font-size:28px"><em>${AT90} of ${ALL.length}</em> passed. <span style="display:inline">${NEED.length} quick ${NEED.length==1?"job":"jobs"} waiting.</span></h1><p class="line1">${verdict}</p>${quick}</div>`};
+ const short=`${AT90} of ${ALL.length} live projects passed.${failLine||closeLine}`;
  const openAttr=MQ_WIDE.matches?" open":"";
  const newIdeas=IDEAS.filter(x=>x.s=="New");
+ const waitHtml=NEED.length?NEED.map(p=>{const cmd=sayCmdOf(p);return `<button class="act" data-go="p-${p.id}"><span><b>${esc(p.n)}</b><small>${esc(waitBodyOf(p))}</small>${cmd?`<span class="act-cmd">Type: ${esc(cmd)}</span>`:""}</span><i>›</i></button>`}).join(""):`<div class="empty-ok">All clear — nothing waiting on you right now.</div>`;
+ const noticeHtml=NOTICES.map(p=>`<button class="sys-notice" data-go="p-${p.id}"><span><small class="sn-lbl">Backup notice · info</small><b>${esc(p.need)}</b></span><i>›</i></button>`).join("");
+ const liveFailsSec=LIVE_FAILS.length?`<section class="full"><div class="sec" id="live-fails"><h3>Live not passed</h3><span>${LIVE_FAILS.length} ${LIVE_FAILS.length==1?"site":"sites"} · tap to open</span></div><div class="pad"><div class="fail-list">${LIVE_FAILS.map(p=>`<button class="fail-chip" data-go="p-${p.id}"><span class="fc-dot" aria-hidden="true"></span><span><b>${esc(p.n)}</b><small>${failScoreOf(p)!=null?`Not passed · ${failScoreOf(p)}/100`:"Live · not passed"}</small></span><i>›</i></button>`).join("")}</div></div></section>`:"";
  return topbar("","","home")+shTopStrip()+(S.top=="live"&&reelList().length?liveTop(short,moves):`<div class="hero h0">${wall()}${tops[S.top]||tops.gauge}</div>`)+`
  <div class="cols">
  ${shHomeStrip()}
  <section><div class="sec" id="need"><h3>Waiting on you</h3><span>${NEED.length} ${NEED.length==1?"item":"items"} · tap to open</span></div>
- <div class="pad">${NEED.length?NEED.map(p=>`<button class="act" data-go="p-${p.id}"><span><b>${esc(p.need)}</b><small>${esc(p.n)}</small></span><i>›</i></button>`).join(""):`<div class="empty-ok">All clear — nothing waiting on you right now.</div>`}</div></section>
+ <div class="pad">${waitHtml}${noticeHtml}</div></section>
  <section><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>The queue (${QUEUE.length})</b><small>Running now, then next up</small></span><i aria-hidden="true"></i></summary>
  <div class="sec"><h3>The queue</h3><span>Now, then next</span></div>
  <div class="pad"><div class="queue">${QUEUE.map((q,i)=>{const p=P.find(x=>x.id==q.id),isNow=String(q.w||"").toLowerCase()=="now";return `<button class="qs ${isNow?"now":"nxt"}" ${p?`data-go="p-${p.id}"`:""}><span class="n">${i+1}</span><span><span class="qpill ${isNow?"now":"nxt"}">${isNow?"<i></i>":""}${esc(q.w)}</span><b>${esc(q.t)}</b>${i==0&&p?`${p.next&&!q.t.includes(p.next)?`<p>${esc(p.next)}</p>`:""}<p>Time to goal: ${esc(String(p.eta||"Not set").replace(/\.+$/,""))}.</p>`:""}</span></button>`}).join("")}</div></div></details></section>
- <section class="full"><div class="sec"><h3>${pinned.length?"Pinned and up next":"Up next"}</h3><button data-go="projects">All ${P.length} projects ›</button></div>
+ ${liveFailsSec}
+ <section class="full"><div class="sec"><h3>${pinned.length?"Pinned and up next":"Up next"}</h3><button data-go="projects">All ${projs.length} projects ›</button></div>
  <div class="mob-grid">${up.slice(0,4).map(mcard).join("")}</div>
  <div class="posters home-desk-posters">${up.map(poster).join("")}</div></section>
  <section class="full"><div class="sec" id="news"><h3>Latest moves</h3><span>Newest first</span></div>
  <div class="strip">${NEWS.slice(0,9).map(n=>`<button class="nw" data-go="p-${n.p.id}"><small>${day(n.d).toUpperCase()}</small><b>${esc(n.p.n)}</b><span class="nwt">${esc(n.t)}</span></button>`).join("")}</div></section>
  <section><details class="mp-fold" id="fold-race"${openAttr}><summary class="mp-fsum"><span><b>Race to the goal</b><small>${P.filter(p=>p.pct!=null).length} scored projects · tap to expand</small></span><i aria-hidden="true"></i></summary>
  <div class="sec" id="pj"><h3>Race to the goal</h3><span>Tap a row</span></div><div class="pad">${race()}</div></details></section>
- <section><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>Where it all sits (${ALL.length})</b><small>Stage breakdown &amp; score spread</small></span><i aria-hidden="true"></i></summary>
- <div class="sec"><h3>Where it all sits</h3><span>${ALL.length} things</span></div><div class="pad">${stage()}</div></details></section>
+ <section><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>Where it all sits (${projs.length})</b><small>Stage breakdown &amp; score spread</small></span><i aria-hidden="true"></i></summary>
+ <div class="sec"><h3>Where it all sits</h3><span>${projs.length} projects</span></div><div class="pad">${stage()}</div></details></section>
  <section class="full"><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>Fresh ideas (${IDEAN()})</b><small>${newIdeas.length} new · view ideas &amp; summary</small></span><i aria-hidden="true"></i></summary>
  <div class="sec"><h3>Fresh ideas</h3><button data-go="ideas">All ${IDEAN()} ›</button></div>
  <div class="pad">${newIdeas.slice(0,2).map(idea).join("")}</div></details>
@@ -831,34 +1060,35 @@ const previewNames=list=>{
  return list.length>3?`${names} + ${list.length-3} more`:names;
 };
 function projects(){
- const ordered=P.filter(p=>PINS.includes(p.id)).concat(P.filter(p=>!PINS.includes(p.id)));
- const activeAll=ordered.filter(p=>PINS.includes(p.id)||p.g=="live"||p.g=="build");
- const inactive=ordered.filter(p=>!PINS.includes(p.id)&&p.g!="live"&&p.g!="build");
- const liveN=P.filter(p=>p.g=="live").length,buildN=P.filter(p=>p.g=="build").length;
+ const projs=userProjects();
+ const ordered=projs.filter(p=>PINS.includes(p.id)).concat(projs.filter(p=>!PINS.includes(p.id)));
+ const activeAll=ordered.filter(p=>p.g=="live"||p.g=="build");
+ const inactive=ordered.filter(p=>p.g!="live"&&p.g!="build");
+ const liveN=projs.filter(x=>x.g=="live").length,buildN=projs.filter(x=>x.g=="build").length,pausedN=projs.filter(x=>x.g=="paused").length,ideaN=projs.filter(x=>x.g=="idea").length;
  if(MQ_WIDE.matches){
   return topbar("","","projects")
    +`<div class="sec" style="margin-top:8px"><h3>Live &amp; building (${activeAll.length})</h3><span>${liveN} live · ${buildN} building · pinned first</span></div>`
    +`<div class="posters">${activeAll.map(poster).join("")}</div>`
-   +(inactive.length?`<div class="sec"><h3>Paused &amp; not started (${inactive.length})</h3><span>On hold or planned</span></div><div class="posters">${inactive.map(poster).join("")}</div>`:"")
+   +(inactive.length?`<div class="sec"><h3>Parked &amp; paused (${inactive.length})</h3><span>On hold</span></div><div class="posters">${inactive.map(poster).join("")}</div>`:"")
    +tabs("projects");
  }
- const topN=Math.max(5,Math.min(activeAll.length,PINS.length));
+ const topN=Math.max(4,Math.min(activeAll.length,PINS.length));
  const topActive=activeAll.slice(0,topN);
  const moreActive=activeAll.slice(topN);
  const hasFold=moreActive.length>0||inactive.length>0;
  return topbar("","","projects")
-  +`<div class="sec proj-hd" style="margin-top:8px"><h3>All ${P.length} projects</h3>${hasFold?`<button type="button" data-proj-all aria-expanded="false">Show all ${P.length}</button>`:`<span>${liveN} live · ${buildN} building</span>`}</div>`
-  +`<div class="proj-bar"><span>${liveN} live</span><span>${buildN} building</span>${inactive.length?`<span>${inactive.length} paused &amp; ideas</span>`:""}</div>`
+  +`<div class="sec proj-hd" style="margin-top:8px"><h3>All ${projs.length} projects</h3>${hasFold?`<button type="button" data-proj-all aria-expanded="false">Show all ${projs.length}</button>`:`<span>${liveN} live · ${buildN} building</span>`}</div>`
+  +`<div class="proj-bar"><span>${liveN} live</span><span>${buildN} building</span>${pausedN?`<span>${pausedN} parked</span>`:""}${ideaN?`<span>${ideaN} not started</span>`:""}</div>`
   +`<div class="posters">${topActive.map(poster).join("")}</div>`
   +(moreActive.length?`<details class="mp-fold proj-fold"><summary class="mp-fsum"><span><b>More live &amp; building (${moreActive.length})</b><small>${esc(previewNames(moreActive))}</small></span><i aria-hidden="true"></i></summary><div class="posters">${moreActive.map(poster).join("")}</div></details>`:"")
-  +(inactive.length?`<details class="mp-fold proj-fold"><summary class="mp-fsum"><span><b>Paused &amp; not started (${inactive.length})</b><small>${esc(previewNames(inactive))}</small></span><i aria-hidden="true"></i></summary><div class="posters">${inactive.map(poster).join("")}</div></details>`:"")
+  +(inactive.length?`<details class="mp-fold proj-fold"><summary class="mp-fsum"><span><b>Parked &amp; paused (${inactive.length})</b><small>${esc(previewNames(inactive))}</small></span><i aria-hidden="true"></i></summary><div class="posters">${inactive.map(poster).join("")}</div></details>`:"")
   +tabs("projects");
 }
 let allMode="clean";
 function cleanItems(){
  return P.filter(p=>p.id!="system"&&p.it.length&&(p.g=="live"||p.g=="build")).map(p=>{
-  const primary=p.it.find(d=>d.g=="live"&&d.s!=null)||p.it.find(d=>d.s!=null)||p.it[0];
-  return {n:p.n,t:primary.t,s:p.m&&p.m.look!=null?p.m.look:primary.s,k:primary.k,g:p.g,q:primary.q,st:p.now||primary.st,u:p.u||primary.u,i:p.i||primary.i,p:p,pm:p.pm};
+  const primary=(p.g=="live"?p.it.find(d=>d.g=="live"&&d.s!=null):null)||p.it[0];
+  return {n:p.n,t:primary.t,s:liveScoreOf(p),k:liveScoreOf(p)!=null?primary.k:(primary.k||"none"),fs:primary.fs??null,g:p.g,q:primary.q,st:p.now||primary.st,u:p.u||primary.u,i:p.i||primary.i,p:p,pm:p.pm};
  });
 }
 function list(){
@@ -892,11 +1122,12 @@ function project(p){
  <div class="gl">${p.pct==null?"":gauge(p.pct,p.pm,p.gs)}<div class="kv"><div><span class="lbl">Goal</span><b>${esc(p.goal)}</b></div><div><span class="lbl">Time to goal · estimate</span><b>${esc(p.eta)}</b></div></div></div></div></div>
  <div class="cols">
  ${p.id=="system"?shFullSections():""}
- ${p.need?`<section class="full"><div class="sec" style="margin-top:10px"><h3>Waiting on you</h3><span class="qpill wait">Needs decision</span></div><div class="pad"><div class="act"><span><b>${esc(p.need)}</b></span><i>!</i></div></div></section>`:""}
- <section><div class="sec" style="margin-top:10px"><h3>Now</h3><span class="qpill ${p.now?"now":""}">${p.now?"<i></i>Active":"Idle"}</span></div><div class="pad"><div class="step nowstep ${p.now?"on":"off"}">${esc(p.now||"Nothing running right now.")}</div></div></section>
- <section><div class="sec" style="margin-top:10px"><h3>Next</h3><span class="qpill nxt">Queued</span></div><div class="pad"><div class="step nxtstep">${esc(p.nxt||p.next||"Not set yet.")}</div></div></section>
+ ${p.need&&p.id!="system"?`<section class="full"><div class="sec" style="margin-top:10px"><h3>Waiting on you</h3><span class="qpill wait">Needs your yes</span></div><div class="pad"><div class="act"><span><b>${esc(waitBodyOf(p))}</b>${sayCmdOf(p)?`<span class="act-cmd sel">Type: ${esc(sayCmdOf(p))}</span>`:""}</span><i>!</i></div></div></section>`:""}
+ ${p.need&&p.id=="system"?`<section class="full"><div class="sec" style="margin-top:10px"><h3>System notice</h3><span class="qpill">Info</span></div><div class="pad"><div class="step notice-step"><b>Backup notice:</b> ${esc(p.need)}</div></div></section>`:""}
+ <section><div class="sec" style="margin-top:10px"><h3>Now</h3><span class="qpill ${p.g=="paused"?"paused":(p.now?"now":"")}">${p.g=="paused"?"Paused":(p.now?"<i></i>Active":"Idle")}</span></div><div class="pad"><div class="step nowstep ${p.now&&p.g!="paused"?"on":"off"}">${esc(p.now||"Nothing running right now.")}</div></div></section>
+ <section><div class="sec" style="margin-top:10px"><h3>Next</h3><span class="qpill ${p.g=="paused"?"paused":"nxt"}">${p.g=="paused"?"On hold":"Queued"}</span></div><div class="pad"><div class="step nxtstep">${esc(p.nxt||p.next||"Not set yet.")}</div></div></section>
  ${p.it.length?`<section><div class="sec"><h3>What is in it</h3><span>${p.it.length} ${p.it.length>1?"things":"thing"}</span></div>
- <div class="pad"><div class="box">${p.it.map(d=>`<div class="it ${c(d.s,d.pm)}"><div class="r1"><h4>${esc(d.n)}</h4><span class="sc">${scr(d)}<small>/100</small></span></div><span class="st ${SG[d.g]?d.g:"idea"}">${esc(SG[d.g]||d.g)} · ${d.s==null?"no score":d.s>=d.pm?"passed":(d.pm-d.s)+" points to go"} · ${d.k=="chk"?"checker score":d.k=="est"?"estimate":"not checked"}</span><span class="tr"><i data-w="${d.s==null?0:pc(d.s,d.pm)}"></i></span>${d.q&&d.q.trim()?`<div class="q"><span class="lbl">Score, word for word</span>${esc(d.q)}</div>`:""}<p>${esc(d.st)}</p>${d.u?`<a class="go" href="https://${d.u}/" target="_blank" rel="noopener noreferrer">Open the live site</a><div class="url">${esc(d.u)}</div>`:""}</div>`).join("")}</div></div></section>`:""}
+ <div class="pad"><div class="box">${p.it.map(d=>{const isF=d.k=="fail",isO=d.k=="outdated",itCls=isF?"b":c(d.s,d.pm),stCls=isF?"fail":isO?"warn":(d.g=="live"&&d.s==null?"idea":(SG[d.g]?d.g:"idea")),stTxt=isF?(d.fs!=null?`Live · Not passed · ${d.fs}/100`:"Live · Not passed"):isO?"Live · checked an older version":`${SG[d.g]||d.g} · ${d.s==null?"not checked":d.s>=d.pm?"passed":(d.pm-d.s)+" points to go"}${d.k=="chk"?" · checker score":d.k=="est"?" · estimate":""}${d.s!=null&&(d.g=="build"||d.g=="idea")?" · new version, not live yet":""}`,openLbl=/live app$/i.test(d.n)?"Open the live app":/live channel$/i.test(d.n)?"Open the channel":"Open the live site";return `<div class="it ${itCls}"><div class="r1"><h4>${esc(d.n)}</h4><span class="sc">${isF&&d.fs!=null?d.fs:scr(d)}<small>/100</small></span></div><span class="st ${stCls}">${esc(stTxt)}</span><span class="tr"><i data-w="${isF?(d.fs!=null?pc(d.fs,d.pm):0):d.s==null?0:pc(d.s,d.pm)}"></i></span>${d.q&&d.q.trim()?`<div class="q"><span class="lbl">Score, word for word</span>${esc(d.q)}</div>`:""}<p>${esc(d.st)}</p>${d.u?`<a class="go" href="https://${d.u}/" target="_blank" rel="noopener noreferrer">${openLbl}</a><div class="url">${esc(d.u)}</div>`:""}</div>`}).join("")}</div></div></section>`:""}
  ${hist(p)}
  ${p.id=="system"
   ?`<section><details class="mp-fold"${MQ_WIDE.matches?" open":""}><summary class="mp-fsum"><span><b>Daily checks log (${p.rep.length})</b><small>Newest first · live sites &amp; nightly jobs</small></span><i aria-hidden="true"></i></summary><div class="sec"><h3>Progress report</h3><span>Newest first</span></div>${p.rep.length?`<div class="tl">${p.rep.map(r=>`<div><small>${day(r[0]).toUpperCase()}</small>${esc(r[1])}</div>`).join("")}</div>`:`<p class="note" style="margin-top:0">No updates logged yet.</p>`}</details></section>${p.ideas.length?`<section><div class="sec"><h3>Ideas to make it better</h3></div><div class="pad">${p.ideas.map(t=>`<div class="idea">${esc(t)}</div>`).join("")}</div></section>`:""}`
@@ -988,51 +1219,79 @@ document.addEventListener("click",e=>{
   }
  }
 });
-/* ---------- live feed: read same-origin feed/ without reload flicker; keep data.js on file:// ---------- */
-async function getJSON(base,f){const r=await fetch(base+f+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;return r.json()}
+/* ---------- live feed: read same-origin feed/ without reload flicker; keep data.js on file:// or error ---------- */
+const PILLAR_NAMES={cleanliness:"Clean files & rules",research_and_gates:"Automated tests & gates",independent_checks_and_rework:"Separate project checks",api_and_live_health:"Computers, backups & links",focus_wip:"Focus (1 job per computer)"};
+async function getJSON(base,f){const r=await fetch(base+f+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}
 async function live(){
- if(location.protocol==="file:")return;
+ if(location.protocol==="file:"){FEED_STATE={status:"local",failed:[],loadedAt:null,note:""};return}
+ if(navigator.onLine===false){FEED_STATE={status:"offline",failed:[],loadedAt:null,note:"Offline"};draw();return}
+ const origById=new Map(P.map(x=>[x.id,x]));
  try{
   const base="feed/";
   const list=await getJSON(base,"list.json");
-  const files=await Promise.all(list.projects.map(id=>getJSON(base,"projects/"+id+".json").catch(()=>null)));
-  const NP=files.filter(o=>o&&slug(o.id)).map(o=>({id:slug(o.id),n:o.name||o.id,pm:pmOf(o),gs:!!goalOf(o),sub:o.about,g:["live","build","paused","idea"].includes(o.stage)?o.stage:o.stage=="active"?"build":"idea",goal:o.goal,eta:o.time_to_goal,next:o.next_step,now:o.working_now||"",nxt:o.next_up||o.next_step||"",need:o.needs_owner||o.needs_action||(Object.entries(o).find(([k,v])=>k.startsWith("needs_")&&v)||[])[1]||"",i:slug(o.picture),u:host(o.live_link),ready:num(o.ready_score),m:o.metrics&&typeof o.metrics=="object"?o.metrics:null,
-   it:(Array.isArray(o.items)?o.items:[]).map(d=>({n:d.name,t:d.type,s:num(d.score),k:d.score_kind,g:SG[d.stage]?d.stage:"idea",q:d.score_words||"",st:d.state||"",u:host(d.live_link),i:slug(o.picture)})),
+  if(!list||!Array.isArray(list.projects)||!list.projects.length)throw new Error("Invalid list.json");
+  const failed=[];
+  const files=await Promise.all(list.projects.map(id=>getJSON(base,"projects/"+id+".json").catch(()=>{failed.push(String(id));return null})));
+  const mapProj=o=>({id:slug(o.id),n:o.name||o.id,pm:pmOf(o),gs:!!goalOf(o),sub:o.about,g:["live","build","paused","idea"].includes(o.stage)?o.stage:o.stage=="active"?"build":"idea",goal:o.goal,eta:o.time_to_goal,next:o.next_step,now:o.working_now||"",nxt:o.next_up||o.next_step||"",need:o.needs_owner||o.needs_action||(Object.entries(o).find(([k,v])=>k.startsWith("needs_")&&v)||[])[1]||"",say:typeof o.say_to_approve=="string"?o.say_to_approve:"",i:slug(o.picture),u:host(o.live_link),ready:num(o.ready_score),m:o.metrics&&typeof o.metrics=="object"?o.metrics:null,
+   it:(Array.isArray(o.items)?o.items:[]).map(d=>({n:d.name,t:d.type,s:num(d.score),k:d.score_kind,fs:num(d.fail_score),g:SG[d.stage]?d.stage:"idea",q:d.score_words||"",st:d.state||"",u:host(d.live_link),i:slug(o.picture)})),
    h:(Array.isArray(o.score_history)?o.score_history:[]).map(h=>{const v=[h.score,h.strict,h.overseer,h.first_look].flatMap(x=>x&&typeof x=="object"?Object.values(x):[x]).map(num).filter(x=>x!=null);return[h.date,num(h.score)??(v.length?Math.min(...v):null),h.what||(h.round?"Round "+h.round:"")]}).filter(h=>h[1]!=null).map((h,i,a)=>a.length>1&&String(a[0][0])>String(a[a.length-1][0])?a[a.length-1-i]:h).sort((x,y)=>String(x[0]).localeCompare(String(y[0]))),
-   rep:(Array.isArray(o.report)?o.report:o.report?[{date:o.updated,text:String(o.report)}]:[]).map(r=>typeof r=="string"?[o.updated,r]:[r.date,r.text]),ideas:o.ideas||[],upd:o.updated}));
-  if(!NP.length)return;
+   rep:(Array.isArray(o.report)?o.report:o.report?[{date:o.updated,text:String(o.report)}]:[]).map(r=>typeof r=="string"?[o.updated,r]:[r.date,r.text]),ideas:o.ideas||[],upd:o.updated,ca:typeof o.checked_at=="string"?o.checked_at:""});
+  const NP=[];
+  list.projects.forEach((id,idx)=>{
+   const o=files[idx];
+   if(o&&slug(o.id))NP.push(mapProj(o));
+   else{const fb=origById.get(id);if(fb)NP.push(fb)}
+  });
+  if(!NP.length)throw new Error("No valid projects");
   const ideas=await getJSON(base,"ideas.json").catch(()=>null),queue0=await getJSON(base,"queue.json").catch(()=>null),secH=await getJSON(base,"sectors_health.json").catch(()=>null),sysV2=await getJSON(base,"system_health_v2.json").catch(()=>null);
   if(secH&&typeof secH=="object"){window.SECTORS_HEALTH=cleanHealth(secH)}
   if(sysV2&&typeof sysV2=="object"){
    const cur=cleanHealth(window.SECTORS_HEALTH||{});
    const ss=sysV2.sector_scores&&typeof sysV2.sector_scores=="object"?sysV2.sector_scores:{};
-   const curIsV3=String(cur.schema_version||"").startsWith("3.");
    const curTs=Date.parse(cur.scored_at||"");
    const v2Ts=Date.parse(sysV2.scored_at||"");
-   const v2IsNewer=Number.isFinite(v2Ts)&&(!Number.isFinite(curTs)||v2Ts>curTs);
-   const v2AgeHrs=Number.isFinite(v2Ts)?(Date.now()-v2Ts)/36e5:null;
-   const v2Stale=v2AgeHrs!=null&&v2AgeHrs>48;
+   const v2IsNewer=Number.isFinite(v2Ts)&&(!Number.isFinite(curTs)||v2Ts>=curTs);
    const mergedSectors=(cur.sectors&&cur.sectors.length?cur.sectors:CANON_BRAINS.map(cb=>cleanSectorRow({id:cb.id,canonical_id:cb.canonical_id,score:null},cb))).map(s=>{
     const v2Val=num(ss[s.id])??num(ss[s.canonical_id]);
-    const nextScore=(!curIsV3||v2IsNewer)&&(v2Val!=null)?v2Val:s.score;
-    return{...s,score:nextScore};
+    const nextScore=(v2IsNewer||s.score==null)&&(v2Val!=null)?v2Val:s.score;
+    const nextLight=nextScore==null?"AMBER":nextScore>=85?"GREEN":nextScore>=75?"AMBER":"RED";
+    const nextChecks=nextScore==null?"Not checked yet":nextLight=="GREEN"?"Pass":nextLight=="AMBER"?"Needs attention":"Failing checks";
+    return{...s,score:nextScore,traffic_light:nextLight,checks:nextChecks};
    });
-   const mergedOverall=(!curIsV3||v2IsNewer)?(num(sysV2.total_score)??cur.overall_score):cur.overall_score;
-   const mergedLight=worstLight(cur.traffic_light||"AMBER",cleanLight(sysV2.traffic_light)||"GREEN");
-   const mergedStamp=v2Stale&&sysV2.scored_at?sysV2.scored_at:(v2IsNewer&&sysV2.scored_at?sysV2.scored_at:(cur.scored_at||sysV2.scored_at||""));
-   window.SECTORS_HEALTH=cleanHealth({...cur,scored_at:mergedStamp,overall_score:mergedOverall,traffic_light:mergedLight,status_text:cur.status_text||sysV2.action||"",projects_sorted:num(sysV2.projects_checked)??cur.projects_sorted,sectors:mergedSectors,fleet:cur.fleet&&cur.fleet.length?cur.fleet:(Array.isArray(sysV2.fleet)?sysV2.fleet:[])});
+   const mergedOverall=v2IsNewer?(num(sysV2.total_score)??cur.overall_score):(cur.overall_score??num(sysV2.total_score));
+   const mergedLight=v2IsNewer?(cleanLight(sysV2.traffic_light)||cur.traffic_light||"AMBER"):worstLight(cur.traffic_light||"AMBER",cleanLight(sysV2.traffic_light)||"GREEN");
+   const mergedStamp=v2IsNewer&&sysV2.scored_at?sysV2.scored_at:(cur.scored_at||sysV2.scored_at||"");
+   const v2Alerts=Array.isArray(sysV2.reasons)?sysV2.reasons.map(String):[];
+   const v2Pillars=sysV2.pillars&&typeof sysV2.pillars=="object"&&!Array.isArray(sysV2.pillars)?Object.entries(PILLAR_NAMES).filter(([k])=>typeof sysV2.pillars[k]=="number").map(([k,lbl])=>({name:lbl,score:Math.round(sysV2.pillars[k]),max:20})):[];
+   window.SECTORS_HEALTH=cleanHealth({...cur,scored_at:mergedStamp,stale_after:sysV2.stale_after||cur.stale_after||"",red_after:sysV2.red_after||cur.red_after||"",overall_score:mergedOverall,traffic_light:mergedLight,status_text:(v2IsNewer&&sysV2.action)||cur.status_text||sysV2.action||"",projects_sorted:num(sysV2.projects_checked)??cur.projects_sorted,sectors:mergedSectors,pillars:v2Pillars.length&&v2IsNewer?v2Pillars:(cur.pillars&&cur.pillars.length?cur.pillars:v2Pillars),alerts:v2Alerts.length&&v2IsNewer?v2Alerts:(cur.alerts&&cur.alerts.length?cur.alerts:v2Alerts),fleet:Array.isArray(sysV2.fleet)&&sysV2.fleet.length&&v2IsNewer?sysV2.fleet:(cur.fleet&&cur.fleet.length?cur.fleet:(Array.isArray(sysV2.fleet)?sysV2.fleet:[]))});
   }
   const run=files.filter(o=>o&&o.working_now),nx=files.filter(o=>o&&!o.working_now&&o.next_up&&(o.stage=="build"||o.stage=="live")&&o.id!="system").sort((x,y)=>String(y.updated).localeCompare(String(x.updated)));
-  const queue=run.length||nx.length?[...run.map(o=>({project:o.id,when:"Now",text:o.name+": "+o.working_now})),...nx.map(o=>({project:o.id,when:"Next",text:o.name+": "+o.next_up}))].slice(0,6):queue0;
-  const prevSys=P.find(x=>x.id=="system");
+  const queue=Array.isArray(queue0)&&queue0.length?queue0:(run.length||nx.length?[...run.map(o=>({project:o.id,when:"Now",text:o.name+": "+o.working_now})),...nx.map(o=>({project:o.id,when:"Next",text:o.name+": "+o.next_up}))].slice(0,6):null);
+  const prevSys=origById.get("system");
   if(!NP.some(x=>x.id=="system")&&prevSys)NP.push(prevSys);
   P.length=0;NP.forEach(x=>P.push(x));
-  if(ideas){IDEAS.length=0;ideas.forEach(x=>IDEAS.push({d:x.date,src:x.from,for:x.for,s:x.status,t:x.text}))}
-  if(queue){QUEUE.length=0;queue.forEach(q=>QUEUE.push({id:q.project,w:q.when,t:q.text}))}
+  if(Array.isArray(ideas)){IDEAS.length=0;ideas.map(normIdea).filter(Boolean).forEach(x=>IDEAS.push(x))}
+  if(Array.isArray(queue)){QUEUE.length=0;queue.map(normQueue).filter(Boolean).forEach(x=>QUEUE.push(x))}
   LIVEAT=new Date();
+  FEED_STATE={status:failed.length?"partial":"ok",failed,loadedAt:LIVEAT,note:""};
   recompute();
   draw();
- }catch(e){}
+ }catch(e){
+  FEED_STATE={status:navigator.onLine===false?"offline":"error",failed:["feed"],loadedAt:null,note:String(e&&e.message||"")};
+  draw();
+ }
 }
+addEventListener("offline",()=>{FEED_STATE.status="offline";draw()});
+addEventListener("online",()=>{live()});
 theme();draw();live();setInterval(live,5*60*1000);
+if(location.protocol!=="file:"&&navigator.onLine!==false){
+ addEventListener("load",()=>{
+  const fl=document.createElement("link");
+  fl.rel="stylesheet";
+  fl.href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;900&family=Barlow+Condensed:wght@700;800&family=Bricolage+Grotesque:wght@700;800&family=Fraunces:wght@700;900&family=JetBrains+Mono:wght@500;700&family=Public+Sans:wght@400;600;700&display=swap";
+  fl.media="print";
+  fl.onload=()=>{fl.media="all"};
+  document.head.appendChild(fl);
+ },{once:true});
+}
 </script></body></html>

@@ -1,0 +1,43 @@
+{
+  "id": "social-manager",
+  "name": "Social Manager",
+  "about": "Live website",
+  "stage": "live",
+  "pass": 85,
+  "updated": "2026-12-29",
+  "checked_at": "2026-12-29T14:40:12+11:00",
+  "goal": "Pass a separate check at 85/100 or more",
+  "time_to_goal": "Needs a passing live website check.",
+  "next_step": "Run a fresh check on the current live website.",
+  "working_now": "Checked an older website version (29 Dec).",
+  "next_up": "Run a fresh check on the current live website.",
+  "needs_owner": "",
+  "say_to_approve": "",
+  "picture": "",
+  "live_link": "zeus4127.github.io/social-manager",
+  "items": [
+    {
+      "name": "Social Manager live website",
+      "type": "app",
+      "score": null,
+      "score_kind": "outdated",
+      "stage": "live",
+      "score_words": "Checked an older website version (29 Dec).",
+      "state": "Checked an older website version (29 Dec).",
+      "live_link": "zeus4127.github.io/social-manager"
+    }
+  ],
+  "score_history": [],
+  "report": [
+    {
+      "date": "2026-12-29",
+      "text": "Checked an older website version (29 Dec)."
+    }
+  ],
+  "ideas": [],
+  "ready_score": null,
+  "metrics": {
+    "look": null,
+    "gate": 55
+  }
+}

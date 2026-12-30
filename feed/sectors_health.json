@@ -1,16 +1,26 @@
 {
-  "schema_version": "3.1.0",
-  "updated": "2026-12-28",
-  "scored_at": "2026-12-28T14:18:15Z",
-  "stale_after": "2026-12-30T14:04:27Z",
-  "red_after": "2027-01-04T14:04:27Z",
-  "overall_score": 92,
+  "schema_version": "3.2.0",
+  "updated": "2026-12-30",
+  "scored_at": "2026-12-30T00:13:56Z",
+  "stale_after": "2027-01-01T00:13:56Z",
+  "red_after": "2027-01-06T00:13:56Z",
+  "overall_score": 74,
   "target_score": 94,
-  "traffic_light": "AMBER",
-  "status_text": "Fail-closed Health v3 active (Wilson lower bound): 2 GREEN, 3 AMBER — see sector notes.",
-  "cadence": "Fail-closed staleness: AMBER >48h · RED >168h",
-  "projects_sorted": 17,
-  "tests_passed": "349/349 Checks",
+  "traffic_light": "RED_AUTO_PAUSE",
+  "status_text": "9 of 16 live projects passed (1 not passed, 2 checked an older version, 4 not checked yet, paused left out).",
+  "home_summary": {
+    "live_passed": 9,
+    "live_total": 16,
+    "live_failed": 1,
+    "live_outdated": 2,
+    "live_unconfirmed": 0,
+    "live_not_checked": 4,
+    "paused_excluded": 0,
+    "wording": "9 of 16 live projects passed (1 not passed, 2 checked an older version, 4 not checked yet, paused left out)."
+  },
+  "cadence": "Fail-closed staleness: AMBER >48h \u00b7 RED >168h",
+  "projects_sorted": 18,
+  "tests_passed": "271/271",
   "brains_count": 5,
   "total_traps_locked": 21,
   "total_standards_locked": 66,
@@ -21,22 +31,22 @@
       "max": 20
     },
     {
-      "name": "Research & Gates",
+      "name": "Tests & Gates",
       "score": 20,
       "max": 20
     },
     {
-      "name": "Zero Repeat Bugs",
+      "name": "Independent Checks",
+      "score": 0,
+      "max": 20
+    },
+    {
+      "name": "Machines, Backups & APIs",
       "score": 20,
       "max": 20
     },
     {
-      "name": "API & Live Health",
-      "score": 20,
-      "max": 20
-    },
-    {
-      "name": "Focus (1 Job / Laptop)",
+      "name": "Focus (1 Job / Computer)",
       "score": 20,
       "max": 20
     }
@@ -47,25 +57,23 @@
       "canonical_id": "s1_socials",
       "code": "S1",
       "name": "Socials & Video",
-      "score": 92,
-      "traffic_light": "GREEN",
+      "score": 55,
+      "traffic_light": "RED_AUTO_PAUSE",
       "status": "MEASURED",
-      "checks_passed": 139,
-      "checks_total": 139,
-      "measured_lower_bound": 97,
-      "live_scorer_baseline": 92,
+      "checks_passed": 183,
+      "checks_total": 183,
       "traps_locked": 4,
       "standards_locked": 18,
-      "checks": "139/139 Checks · GREEN",
-      "measured_at": "2026-12-28T14:18:15Z",
-      "stale_after": "2026-12-30T14:04:27Z",
-      "red_after": "2027-01-04T14:04:27Z",
-      "projects": "Granite Storms · Granite Thunder · Social Manager",
-      "note": "Live posted-log cooldown, vocal-to-lyric sync, BT.709 tv range, 70/30 lengths & SHA-256 critic receipt armed.",
+      "checks": "183/183 PASS \u00b7 RED_AUTO_PAUSE",
+      "measured_at": "2026-12-30T00:13:56Z",
+      "stale_after": "2027-01-01T00:13:56Z",
+      "red_after": "2027-01-06T00:13:56Z",
+      "projects": "Granite Storms \u00b7 Granite Thunder \u00b7 Social Manager",
+      "note": "Backed by automated checks and separate reviews.",
       "guards": [
-        "Live posted-log 5-post cooldown",
-        "Vocal-to-lyric sync & BT.709 tv",
-        "Independent SHA-256 critic sign-off"
+        "Live post cooldown",
+        "Audio-to-lyric sync and colour check",
+        "Independent review sign-off"
       ]
     },
     {
@@ -73,25 +81,23 @@
       "canonical_id": "s2_web_apps",
       "code": "S2",
       "name": "Websites & Apps",
-      "score": 94,
+      "score": 77,
       "traffic_light": "AMBER",
       "status": "MEASURED",
-      "checks_passed": 62,
-      "checks_total": 62,
-      "measured_lower_bound": 94,
-      "live_scorer_baseline": 95,
+      "checks_passed": 34,
+      "checks_total": 34,
       "traps_locked": 4,
       "standards_locked": 15,
-      "checks": "62/62 Checks · AMBER",
-      "measured_at": "2026-12-28T14:18:15Z",
-      "stale_after": "2026-12-30T14:04:27Z",
-      "red_after": "2027-01-04T14:04:27Z",
-      "projects": "Studio Hull · GB3D · Hill View · Mega · Survival · Travel · Pulse Routine · Pitches · Progress",
-      "note": "Live origin diff guard, inline script syntax check, exact media case parity, subfolder-map lock & 3-width proof.",
+      "checks": "34/34 PASS \u00b7 AMBER",
+      "measured_at": "2026-12-30T00:13:56Z",
+      "stale_after": "2027-01-01T00:13:56Z",
+      "red_after": "2027-01-06T00:13:56Z",
+      "projects": "Studio Hull \u00b7 Granite Belt 3D \u00b7 Hill View \u00b7 Mega \u00b7 Survival \u00b7 Travel \u00b7 Pulse Routine \u00b7 Pitches \u00b7 Progress",
+      "note": "Backed by automated website checks and separate reviews.",
       "guards": [
-        "Live origin diff & inline JS check",
-        "100% media & font case parity",
-        "390 / 800 / 1366 responsive proof"
+        "Script integrity lock",
+        "Duplicate screenshot check",
+        "Test-mode contact block"
       ]
     },
     {
@@ -99,25 +105,23 @@
       "canonical_id": "s3_quant_paper",
       "code": "S3",
       "name": "Markets & Data Lab",
-      "score": 93,
-      "traffic_light": "AMBER",
+      "score": 87,
+      "traffic_light": "GREEN",
       "status": "MEASURED",
-      "checks_passed": 57,
-      "checks_total": 57,
-      "measured_lower_bound": 93,
-      "live_scorer_baseline": 96,
+      "checks_passed": 24,
+      "checks_total": 24,
       "traps_locked": 5,
       "standards_locked": 11,
-      "checks": "57/57 Checks · AMBER",
-      "measured_at": "2026-12-28T14:18:15Z",
-      "stale_after": "2026-12-30T14:04:27Z",
-      "red_after": "2027-01-04T14:04:27Z",
-      "projects": "Shares & Crypto · Track Edge · SVL ASX",
-      "note": "3-way price divergence guard, exchange fee drag, inner freshness checks, BH-FDR & Wilson intervals armed.",
+      "checks": "24/24 PASS \u00b7 GREEN",
+      "measured_at": "2026-12-30T00:13:56Z",
+      "stale_after": "2027-01-01T00:13:56Z",
+      "red_after": "2027-01-06T00:13:56Z",
+      "projects": "Shares & Crypto \u00b7 Track Edge \u00b7 SVL ASX",
+      "note": "Practice-only data checks with live and test builds kept apart.",
       "guards": [
-        "3-way >15% price anomaly block",
-        "Inner staleness & fee drag model",
-        "BH-FDR q<0.05 & Wilson 95% CI"
+        "Price mismatch block",
+        "Freshness and fee check",
+        "Open vs closed result split"
       ]
     },
     {
@@ -125,80 +129,89 @@
       "canonical_id": "s4_finders_privacy",
       "code": "S4",
       "name": "Finders & Privacy",
-      "score": 93,
+      "score": 91,
       "traffic_light": "GREEN",
       "status": "MEASURED",
-      "checks_passed": 54,
-      "checks_total": 54,
-      "measured_lower_bound": 93,
-      "live_scorer_baseline": 95,
+      "checks_passed": 20,
+      "checks_total": 20,
       "traps_locked": 4,
       "standards_locked": 12,
-      "checks": "54/54 Checks · GREEN",
-      "measured_at": "2026-12-28T14:18:15Z",
-      "stale_after": "2026-12-30T14:04:27Z",
-      "red_after": "2027-01-04T14:04:27Z",
-      "projects": "Bargain Finder · Acreage Finder · App Finder",
-      "note": "29/29 vehicle red-flag blocks, dual-edit dedup, contact PII stripping, Unicode AU dedup & private-app shield armed.",
+      "checks": "20/20 PASS \u00b7 GREEN",
+      "measured_at": "2026-12-30T00:13:56Z",
+      "stale_after": "2027-01-01T00:13:56Z",
+      "red_after": "2027-01-06T00:13:56Z",
+      "projects": "Bargain Finder \u00b7 Acreage Finder \u00b7 App Finder",
+      "note": "Politeness, honest pricing, and daily-scan checks.",
       "guards": [
-        "29/29 vehicle red-flag hard blocks",
-        "Contact PII strip & dual-edit dedup",
-        "Unicode AU dedup & private shield"
+        "Vehicle red-flag blocks",
+        "Contact privacy strip",
+        "Duplicate listing cleanup"
       ]
     },
     {
       "id": "printing_x2d",
       "canonical_id": "s5_3d_printing_x2d",
       "code": "S5",
-      "name": "3D Printing (Bambu X2D)",
-      "score": 90,
-      "traffic_light": "AMBER",
+      "name": "3D Printing",
+      "score": 87,
+      "traffic_light": "GREEN",
       "status": "MEASURED",
-      "checks_passed": 37,
-      "checks_total": 37,
-      "measured_lower_bound": 90,
-      "live_scorer_baseline": null,
+      "checks_passed": 34,
+      "checks_total": 34,
       "traps_locked": 4,
       "standards_locked": 10,
-      "checks": "37/37 Checks · AMBER",
-      "measured_at": "2026-12-28T14:18:15Z",
-      "stale_after": "2026-12-30T14:04:27Z",
-      "red_after": "2027-01-04T14:04:27Z",
-      "projects": "Granite Belt 3D · Bambu Lab X2D Showroom",
-      "note": "202°C off-brand PLA cap, 0.16mm PLA / 0.00mm Nozzle-2 PETG interface, 15-min peel check & legal IP lock.",
+      "checks": "34/34 PASS \u00b7 GREEN",
+      "measured_at": "2026-12-30T00:13:56Z",
+      "stale_after": "2027-01-01T00:13:56Z",
+      "red_after": "2027-01-06T00:13:56Z",
+      "projects": "Granite Belt 3D",
+      "note": "Safe temperature, support spacing, and selling-licence checks.",
       "guards": [
-        "202°C PLA & 0.00mm PETG interface",
-        "15-min overhang peel before >6h",
-        "QLD sun material & legal IP lock"
+        "Temperature and interface caps",
+        "Overhang check before long prints",
+        "Selling-licence and brand lock"
       ]
     }
   ],
   "fleet": [
     {
       "name": "Main computer",
-      "status": "Lane configured · live WIP not polled",
-      "wip": "Max 1 active · stamped 2026-12-28T14:18:15Z"
+      "status": "Seen recently",
+      "wip": "Max 1 active"
     },
     {
       "name": "Second computer",
-      "status": "Lane configured · live WIP not polled",
-      "wip": "Max 1 active · stamped 2026-12-28T14:18:15Z"
+      "status": "Seen recently",
+      "wip": "Max 1 active"
     },
     {
       "name": "Third computer",
-      "status": "Lane configured · live WIP not polled",
-      "wip": "Max 1 active · stamped 2026-12-28T14:18:15Z"
+      "status": "Seen recently",
+      "wip": "Max 1 active"
     }
   ],
   "history": [
     [
       "2026-12-28",
-      92
+      100
+    ],
+    [
+      "2026-12-29",
+      74
+    ],
+    [
+      "2026-12-30",
+      74
     ]
   ],
   "alerts": [
-    "Websites & Apps (94/100 AMBER): 16 open audit ticket(s) awaiting independent verification.",
-    "Markets & Data Lab (93/100 AMBER): 1 open audit ticket(s) awaiting independent verification.",
-    "3D Printing (Bambu X2D) (90/100 AMBER): 1 open audit ticket(s) awaiting independent verification."
+    "1 live project(s) failed their latest separate check.",
+    "4 live project(s) have no separate check yet.",
+    "2 live project(s) changed since their last check."
+  ],
+  "reasons": [
+    "1 live project(s) failed their latest separate check.",
+    "4 live project(s) have no separate check yet.",
+    "2 live project(s) changed since their last check."
   ]
 }
