@@ -1,19 +1,14 @@
 {
  "version": 1,
- "made_at": "2026-12-31T12:40:39Z",
+ "made_at": "2026-12-31T12:59:33Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "6 active jobs. 5 live things failed the newest check: Granite Storms, Granite Thunder, My Progress, Granite Belt 3D, Shares & Crypto. 2 things need you."
+  "detail": "4 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
  },
  "needs_you": [
-  {
-   "title": "My Progress: a new version passed and is ready",
-   "why": "It scored 90 out of 100 in a separate check.",
-   "say": ""
-  },
   {
    "title": "Look at the answers on your enquiry forms",
    "why": "The forms work, but there is no record of anyone reading the answers.",
@@ -28,7 +23,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2026-12-31T12:35:30Z",
+   "heard_at": "2026-12-31T12:48:06Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -39,8 +34,18 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2026-12-31T12:35:30Z",
+   "heard_at": "2026-12-31T12:56:03Z",
    "jobs": [
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2026-12-31T12:47:12Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Third computer (laptop)"
+    },
     {
      "what": "Working on the team brains",
      "for": "the business systems",
@@ -52,30 +57,10 @@
      "where": "Main computer"
     },
     {
-     "what": "Working on the shared rule files",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2026-12-31T12:35:30Z",
-     "checked_by": "Builder AI",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Second computer"
-    },
-    {
      "what": "Working on the team brains",
      "for": "the business systems",
      "kind": "build",
      "since": "2026-12-31T10:33:23Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "Second computer"
-    },
-    {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2026-12-31T12:09:01Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
@@ -91,13 +76,13 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2026-12-31T12:33:43Z",
+   "heard_at": "2026-12-31T12:48:06Z",
    "jobs": [
     {
-     "what": "Working on a video clip",
+     "what": "Working on the plan",
      "for": "Granite Thunder",
      "kind": "build",
-     "since": "2026-12-31T12:33:43Z",
+     "since": "2026-12-31T12:48:06Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
@@ -122,21 +107,10 @@
    "name": "My Progress",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "working",
-   "note": "Failed its newest check",
-   "heard_at": "2026-12-31T12:23:47Z",
-   "jobs": [
-    {
-     "what": "Working on the live version",
-     "for": "My Progress",
-     "kind": "build",
-     "since": "2026-12-31T12:23:47Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "Main computer"
-    }
-   ],
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2026-12-31T12:50:00Z",
+   "jobs": [],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -287,25 +261,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2026-12-31T12:35:12Z",
-   "busy": 9,
-   "memory": 75,
+   "heard_at": "2026-12-31T12:50:17Z",
+   "busy": 20,
+   "memory": 77,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2026-12-31T12:35:10Z",
-   "busy": 19,
+   "heard_at": "2026-12-31T12:50:11Z",
+   "busy": 80,
    "memory": 22,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2026-12-31T12:35:11Z",
-   "busy": 7,
-   "memory": 53,
+   "heard_at": "2026-12-31T12:50:11Z",
+   "busy": 14,
+   "memory": 56,
    "too_busy": false
   }
  ],
@@ -316,7 +290,7 @@
    "name": "Builder AI",
    "computer": "main",
    "state": "working",
-   "heard_at": "2026-12-31T12:33:43Z",
+   "heard_at": "2026-12-31T12:48:06Z",
    "jobs": [
     {
      "what": "Working on the team brains",
@@ -327,18 +301,10 @@
      "long": false
     },
     {
-     "what": "Working on the live version",
-     "for": "My Progress",
-     "kind": "build",
-     "since": "2026-12-31T12:23:47Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
-    {
-     "what": "Working on a video clip",
+     "what": "Working on the plan",
      "for": "Granite Thunder",
      "kind": "build",
-     "since": "2026-12-31T12:33:43Z",
+     "since": "2026-12-31T12:48:06Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -361,21 +327,13 @@
    "name": "Builder AI",
    "computer": "second",
    "state": "working",
-   "heard_at": "2026-12-31T12:35:31Z",
+   "heard_at": "2026-12-31T12:56:03Z",
    "jobs": [
     {
      "what": "Working on the team brains",
      "for": "the business systems",
      "kind": "build",
      "since": "2026-12-31T10:33:23Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
-    {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2026-12-31T12:09:01Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -387,18 +345,9 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "second",
-   "state": "working",
-   "heard_at": "2026-12-31T12:35:30Z",
-   "jobs": [
-    {
-     "what": "Working on the shared rule files",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2026-12-31T12:35:30Z",
-     "checked_by": "Builder AI",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2026-12-31T12:50:00Z",
+   "jobs": [],
    "problems": 0
   },
   {
@@ -406,9 +355,18 @@
    "ai": "builder",
    "name": "Builder AI",
    "computer": "third",
-   "state": "waiting",
-   "heard_at": "2026-12-31T12:32:31Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2026-12-31T12:47:12Z",
+   "jobs": [
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2026-12-31T12:47:12Z",
+     "checked_by": "Checker AI",
+     "long": false
+    }
+   ],
    "problems": 0
   },
   {
@@ -428,8 +386,8 @@
    "name": "Socials",
    "score": 62,
    "verdict": "fail",
-   "checked_at": "2026-12-31T05:34:01Z",
-   "change": 12,
+   "checked_at": "2026-12-31T12:50:22Z",
+   "change": 0,
    "changed_since": false,
    "parts": [
     {
@@ -459,16 +417,16 @@
    ],
    "note": "",
    "light": "bad",
-   "good_until": "2027-01-02T05:34:01Z",
+   "good_until": "2027-01-02T12:50:22Z",
    "live": false
   },
   {
    "id": "my-progress",
    "name": "My Progress",
-   "score": 70,
-   "verdict": "fail",
-   "checked_at": "2026-12-31T09:56:53Z",
-   "change": -17,
+   "score": 94,
+   "verdict": "pass",
+   "checked_at": "2026-12-31T12:49:15Z",
+   "change": 24,
    "changed_since": true,
    "parts": [],
    "note": "",
@@ -479,13 +437,13 @@
    "name": "Health",
    "score": 74,
    "verdict": "fail",
-   "checked_at": "2026-12-31T05:34:01Z",
-   "change": 17,
+   "checked_at": "2026-12-31T12:50:22Z",
+   "change": 0,
    "changed_since": false,
    "parts": [],
    "note": "Held down until every live check passes.",
    "light": "bad",
-   "good_until": "2027-01-02T05:34:01Z",
+   "good_until": "2027-01-02T12:50:22Z",
    "live": false
   },
   {
@@ -737,7 +695,7 @@
     {
      "what": "Check it again, it changed since its last check",
      "for": "My Progress",
-     "at": "2026-12-31T09:56:53Z"
+     "at": "2026-12-31T12:49:15Z"
     },
     {
      "what": "Fix it, then check it again",
@@ -761,6 +719,16 @@
    "name": "Being built",
    "items": [
     {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2026-12-31T12:47:12Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Third computer (laptop)"
+    },
+    {
      "what": "Working on the team brains",
      "for": "the business systems",
      "kind": "build",
@@ -771,50 +739,20 @@
      "where": "Main computer"
     },
     {
-     "what": "Working on the live version",
-     "for": "My Progress",
-     "kind": "build",
-     "since": "2026-12-31T12:23:47Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "Main computer"
-    },
-    {
-     "what": "Working on a video clip",
+     "what": "Working on the plan",
      "for": "Granite Thunder",
      "kind": "build",
-     "since": "2026-12-31T12:33:43Z",
+     "since": "2026-12-31T12:48:06Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
      "where": "Main computer"
-    },
-    {
-     "what": "Working on the shared rule files",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2026-12-31T12:35:30Z",
-     "checked_by": "Builder AI",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Second computer"
     },
     {
      "what": "Working on the team brains",
      "for": "the business systems",
      "kind": "build",
      "since": "2026-12-31T10:33:23Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "Second computer"
-    },
-    {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2026-12-31T12:09:01Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
@@ -830,18 +768,75 @@
   {
    "id": "ready",
    "name": "Ready for you",
-   "items": [
-    {
-     "what": "New version, passed at 90",
-     "for": "My Progress",
-     "at": "2026-12-31T12:16:27Z"
-    }
-   ]
+   "items": []
   },
   {
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "by": "Builder AI",
+     "where": "Second computer",
+     "at": "2026-12-31T12:56:03Z",
+     "result": "Passed at 84"
+    },
+    {
+     "what": "Checking the live version",
+     "for": "My Progress",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Second computer",
+     "at": "2026-12-31T12:50:00Z",
+     "result": "Passed at 94"
+    },
+    {
+     "what": "Working on a video clip",
+     "for": "Granite Thunder",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2026-12-31T12:48:00Z",
+     "result": "Part done"
+    },
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Second computer",
+     "at": "2026-12-31T12:46:54Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Working on a video clip",
+     "for": "Granite Thunder",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2026-12-31T12:43:37Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Working on the live version",
+     "for": "My Progress",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2026-12-31T12:42:01Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Working on the shared rule files",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Checker AI",
+     "where": "Second computer",
+     "at": "2026-12-31T12:42:01Z",
+     "result": "Finished"
+    },
     {
      "what": "Checking the live version",
      "for": "Hill View",
@@ -2776,19 +2771,19 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 31,
-   "read_at": "2026-12-31T12:35:12Z",
+   "read_at": "2026-12-31T12:50:11Z",
    "tone": "watch"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 72,
-   "read_at": "2026-12-31T12:35:12Z",
+   "read_at": "2026-12-31T12:50:11Z",
    "tone": "watch"
   }
  ],
  "checks_today": {
-  "passed": 34,
+  "passed": 36,
   "failed": 36
  },
  "records_missing": 0

@@ -15,11 +15,6 @@
     "text": "Granite Thunder: Live channel: not passed, 88 out of 100, checked 31 Dec. New clip: not passed, 82 out of 100, checked 29 Dec."
   },
   {
-    "project": "my-progress",
-    "when": "Needs fix",
-    "text": "My Progress: Live website: not passed, 70 out of 100, checked 31 Dec. It has changed since that check. Earlier test copy of the website, not the live one: passed, 90 out of 100, checked 31 Dec. Earlier test copy of the data, not the live one: passed, 96 out of 100, checked 30 Dec."
-  },
-  {
     "project": "shares",
     "when": "Needs fix",
     "text": "Shares & Crypto: Live website: not passed, 77 out of 100, checked 31 Dec. It has changed since that check. New website, not live yet: not passed, 58 out of 100, checked 31 Dec."
