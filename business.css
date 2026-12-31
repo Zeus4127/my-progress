@@ -40,9 +40,13 @@
 .bm-sheet dl{margin:6px 0 0}.bm-sheet dl div{display:flex;justify-content:space-between;gap:14px;padding:6px 0;border-top:1px solid color-mix(in srgb,var(--line) 55%,transparent);font-size:calc(var(--fs) + 0px)}.bm-sheet dt{overflow-wrap:anywhere}.bm-sheet dd{margin:0;font-weight:700;text-align:right}
 .bm-sheet dl .none dd,.bm-sheet dl .good dd,.bm-sheet dl .watch dd,.bm-sheet dl .bad dd{color:var(--k)}
 .bm-empty{text-align:center;padding:40px 0}.chip.still .dot{animation:none}
+/* bigger phone text: a row breaks onto a new line, never in the middle of a word */
+.bm-row.four,.bm-row.three,.bm-row.two,.bm-pipe,.bm-grid,.bm-fine{display:flex;flex-wrap:wrap}
+.bm-row.four>.bm-n,.bm-row.three>.bm-n,.bm-row.two>.bm-n,.bm-pipe>.bm-n{flex:1 1 0;min-width:min-content}
+.bm-grid>.bm-n,.bm-fine>.bm-n{flex:0 0 calc((100% - 24px)/4);min-width:min-content}
 /* the card on Home */
 .bz-home{padding:12px 14px 4px}.bz-now{display:block;width:100%;text-align:left;position:relative;border:1px solid color-mix(in srgb,var(--k) 55%,var(--line));border-left:8px solid var(--k);border-radius:var(--r);background:var(--deep);color:var(--ink);padding:14px 44px 14px 16px;min-height:72px}
 .bz-now b{display:block;font:800 calc(var(--fs) + 3px)/1.2 var(--disp);margin:2px 0}.bz-now small{font-size:max(14px,var(--min))}.bz-now i{position:absolute;right:16px;top:50%;transform:translateY(-50%);font-style:normal;font-size:26px}
-@media(min-width:700px){.bm{max-width:760px;margin:0 auto}.bm-grid{grid-template-columns:repeat(4,1fr);gap:12px}.bm-ring{width:60px;height:60px}}
+@media(min-width:700px){.bm{max-width:760px;margin:0 auto}.bm-grid{gap:12px}.bm-grid>.bm-n{flex-basis:calc((100% - 36px)/4)}.bm-ring{width:60px;height:60px}}
 @media(max-width:350px){.bm-row.four b{font-size:min(calc(var(--fs) - 2.5px),var(--l))}.bm-m{padding:0}.bm-row.three .bm-n{padding:9px 4px}.bm-m small{font-size:calc(var(--fs) - 2px)}.bm-n.step strong{font-size:calc(var(--fs) + 4px)}.bm-n.ok b{font-size:min(calc(var(--fs) - 2px),var(--l))}.bm-pipe{gap:10px}.bm-n.step+.bm-n.step:before{left:-11px}.bm-n.step b{font-size:min(calc(var(--fs) - 2px),calc(6.35vw - 6.2px))}}
 @media(prefers-reduced-motion:reduce){.bm-wire .on{animation:none}}

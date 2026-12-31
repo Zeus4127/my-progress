@@ -3,7 +3,7 @@
  * Precaches core data plus the compact Home & Projects thumbnails (~1.2 MB total; skips unviewed
  * wide banners and falls back to the cached compact preview offline).
  */
-const CACHE = "mp-v9-20261231";
+const CACHE = "mp-v10-20261231";
 const CORE = [
   "./",
   "./index.html",
@@ -22,7 +22,7 @@ const CORE = [
   "./feed/projects/granite-storms.json",
   "./feed/projects/granite-thunder.json",
   "./feed/projects/hill.json",
-  "./feed/projects/mega.json",
+  "./feed/projects/client-job.json",
   "./feed/projects/my-progress.json",
   "./feed/projects/parked.json",
   "./feed/projects/pitchsites.json",
@@ -65,7 +65,7 @@ const CORE = [
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE)
-      .then((cache) => Promise.all(CORE.map((u) => cache.add(u).catch(() => {}))))
+      .then((cache) => Promise.all(CORE.map((u) => cache.add(new Request(u, { cache: "reload" })).catch(() => {}))))
       .then(() => self.skipWaiting())
   );
 });
@@ -103,8 +103,10 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
+  // Page code and data always check for a newer copy first, so an old file can never be saved over a new one.
+  const fresh = /\.(?:js|css|json)$/i.test(url.pathname);
   event.respondWith(
-    fetch(req)
+    (fresh ? fetch(req, { cache: "no-cache" }) : fetch(req))
       .then((res) => {
         if (res && res.ok) {
           const copy = res.clone();

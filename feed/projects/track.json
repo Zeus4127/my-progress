@@ -8,11 +8,11 @@
   "checked_at": "2026-12-31T01:37:06+11:00",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Live website passed.",
-  "next_step": "Waiting for your yes to put the new app live.",
-  "working_now": "Live website: passed, 97 out of 100, checked 30 Dec. Data updated since check (new data not rechecked). New app ready: passed, 92 out of 100, waiting for your yes. Checked on another laptop, not confirmed here.",
-  "next_up": "Waiting for your yes to put the new app live.",
-  "needs_owner": "New app ready: passed, 92 out of 100, waiting for your yes. Type: yes push: Track Edge",
-  "say_to_approve": "yes push: Track Edge",
+  "next_step": "Keep live checks up to date.",
+  "working_now": "Live website: passed, 97 out of 100, checked 30 Dec. Data updated since check (new data not rechecked). App on the phone: passed, 92 out of 100, checked 31 Dec.",
+  "next_up": "Keep live checks up to date.",
+  "needs_owner": "",
+  "say_to_approve": "",
   "picture": "racing-app",
   "live_link": "zeus4127.github.io/racing-app",
   "items": [
@@ -23,7 +23,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "Live website: passed, 97 out of 100, checked 30 Dec. Data updated since check (new data not rechecked).",
-      "state": "Live website: passed, 97 out of 100, checked 30 Dec. Data updated since check (new data not rechecked). New app ready: passed, 92 out of 100, waiting for your yes. Checked on another laptop, not confirmed here.",
+      "state": "Live website: passed, 97 out of 100, checked 30 Dec. Data updated since check (new data not rechecked). App on the phone: passed, 92 out of 100, checked 31 Dec.",
       "live_link": "zeus4127.github.io/racing-app"
     }
   ],
@@ -37,19 +37,15 @@
   "report": [
     {
       "date": "2026-12-31",
-      "text": "New app ready: passed, 92 out of 100, waiting for your yes."
+      "text": "App on the phone: passed, 92 out of 100, checked 31 Dec."
     },
     {
       "date": "2026-12-30",
       "text": "Live website: passed, 97 out of 100, checked 30 Dec. Data updated since check (new data not rechecked)."
-    },
-    {
-      "date": "2026-12-30",
-      "text": "Checked on another laptop, not confirmed here."
     }
   ],
   "ideas": [],
-  "ready_score": 92,
+  "ready_score": null,
   "metrics": {
     "look": 97,
     "gate": 87

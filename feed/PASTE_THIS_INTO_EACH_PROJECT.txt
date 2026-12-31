@@ -3,7 +3,7 @@ STANDING RULE: KEEP MY PROGRESS APP UP TO DATE
 I have one app that shows where every project is at. Project cards are refreshed from the central status files and overrides, never hand-edited with unverified scores.
 
 The public feed files live in: GitHub repo Zeus4127/my-progress, feed/projects/<id>.json.
-Active ids: acreage, appfinder, bargain, granite-storms, granite-thunder, hill, mega, my-progress, parked, pitchsites, print, pulse-routine, shares, social-manager, studio, survival, system-checks, track, travel, world-recipe-book.
+Active ids: acreage, appfinder, bargain, client-job, granite-storms, granite-thunder, hill, my-progress, parked, pitchsites, print, pulse-routine, shares, social-manager, studio, survival, system-checks, track, travel, world-recipe-book.
 
 Rules:
 - Never overwrite feed/projects/system.json, feed/system_pc.json, .github/scripts/health.py, or feed/projects/survival.json during card syncs.

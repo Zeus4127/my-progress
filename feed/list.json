@@ -1,6 +1,5 @@
 {
   "projects": [
-    "acreage",
     "appfinder",
     "bargain",
     "hill",
@@ -11,13 +10,14 @@
     "track",
     "travel",
     "world-recipe-book",
-    "my-progress",
+    "acreage",
     "print",
     "granite-storms",
     "granite-thunder",
+    "my-progress",
     "shares",
+    "client-job",
     "pitchsites",
-    "mega",
     "system-checks",
     "parked",
     "system"

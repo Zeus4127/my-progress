@@ -1,10 +1,5 @@
 [
   {
-    "project": "track",
-    "when": "Ready",
-    "text": "Track Edge: New app ready: passed, 92 out of 100, waiting for your yes. Type: yes push: Track Edge"
-  },
-  {
     "project": "print",
     "when": "Needs fix",
     "text": "Granite Belt 3D: Live website: not passed, 78 out of 100, checked 30 Dec. New website: not passed, 86 out of 100, checked 31 Dec."
@@ -18,5 +13,15 @@
     "project": "granite-thunder",
     "when": "Needs fix",
     "text": "Granite Thunder: Live channel: not passed, 88 out of 100, checked 31 Dec. New clip: not passed, 82 out of 100, checked 29 Dec."
+  },
+  {
+    "project": "my-progress",
+    "when": "Needs fix",
+    "text": "My Progress: Live website: not passed, 70 out of 100, checked 31 Dec. Earlier website check: passed, 96 out of 100, checked 30 Dec. Earlier data check: passed, 96 out of 100, checked 30 Dec."
+  },
+  {
+    "project": "shares",
+    "when": "Needs fix",
+    "text": "Shares & Crypto: Live website: not passed, 77 out of 100, checked 31 Dec. Earlier website check: passed, 90 out of 100, checked 30 Dec."
   }
 ]

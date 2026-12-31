@@ -1,6 +1,6 @@
 {
-  "id": "mega",
-  "name": "Mega",
+  "id": "client-job",
+  "name": "Client job (private)",
   "about": "Private prototype",
   "stage": "build",
   "pass": 85,

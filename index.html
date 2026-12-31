@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-1ppYQY8+9nQjvV42VXg4078LfLv46jcQQeMpN6Q7cXM='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6SUaY/ecOR63NSwKGZxYpiSqS5oRq+YUcOTkspFAVdg='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
 <title>My Progress</title>
 <meta name="description" content="Private progress tracker for live sites, apps, games and system health. Honest checker scores, current work queue, and Design options.">
 <link rel="icon" href="data:,">
@@ -438,8 +438,8 @@ div.th{display:grid;place-items:center;font:800 20px var(--disp);color:var(--k);
 .sh-pill.m{border-color:color-mix(in srgb,var(--mid) 60%,var(--line));color:var(--mid)}
 .sh-pill.b{border-color:color-mix(in srgb,var(--bad) 60%,var(--line));color:var(--bad)}
 .sh-go{font:700 max(12px,var(--min)) var(--mono);color:var(--acct,var(--acc));text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
-.sh-grid{display:grid;grid-template-columns:1fr;gap:10px}
-@media(min-width:680px){.sh-grid{grid-template-columns:1fr 1fr}}
+.sh-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+@media(min-width:680px){.sh-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .sh-card{border:1px solid var(--line);border-top:3px solid var(--k);border-radius:var(--r);background:linear-gradient(155deg,var(--panel2),var(--panel));padding:13px 14px;box-shadow:var(--rim)}
 .sh-card-top{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:8px}
 .sh-card h4{margin:0;font:800 17px/1.2 var(--disp);font-stretch:var(--stretch)}
@@ -447,7 +447,7 @@ div.th{display:grid;place-items:center;font:800 20px var(--disp);color:var(--k);
 .sh-card .sh-sub{font-size:max(12.5px,var(--min));color:var(--ink2);margin:6px 0 8px}
 .sh-card .sh-note{font-size:max(13px,var(--min));color:var(--ink);margin:8px 0 0}
 .sh-meta-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px;margin-top:8px}
-.sh-pillars{display:grid;gap:8px}
+.sh-card{min-width:0}.sh-card .tag{white-space:normal;overflow-wrap:anywhere;border-radius:14px}.sh-pillars{display:grid;gap:8px}
 .sh-prow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center;font-size:max(13.5px,var(--min))}
 .sh-prow b{font:800 max(13.5px,var(--min)) var(--mono);color:var(--acct,var(--acc));font-variant-numeric:tabular-nums}
 .sh-prow .tr{grid-column:1/-1;height:8px;margin-right:6px}.sh-prow .tr i::after{width:12px;height:12px;top:-2px}
@@ -517,6 +517,11 @@ div.th{display:grid;place-items:center;font:800 20px var(--disp);color:var(--k);
 .mcard .mbadges{display:flex;flex-wrap:wrap;gap:4px;margin-top:2px}
 .mcard .b-live,.mcard .b-ready{font-size:11px!important;padding:2px 6px}
 @media(max-width:520px){.po-bars{grid-template-columns:1fr;gap:6px}}
+/* bigger phone text: things move to a new line instead of being cut (nothing changes at normal size) */
+.tabs,.tabs-gap{display:flex;flex-wrap:wrap}.tabs button,.tabs-gap i{flex:1 1 0;min-width:max-content}.tabs button{overflow:visible}
+.tabs-gap i{box-sizing:border-box;height:auto;min-height:56px;padding:33px 0 7px;font:12px/1.1 var(--body);letter-spacing:-.02em;white-space:nowrap}
+@media(max-width:859px){.top{flex-wrap:wrap}.top .chip{max-width:100%;white-space:normal}.b-live,.sec .tag{white-space:normal;max-width:100%}.sh-card-top{display:flex;flex-wrap:wrap;justify-content:space-between}.mr1{flex-wrap:wrap}}
+@media(min-width:860px){.tabs,.tabs-gap{display:none}}
 </style>
 <link rel="stylesheet" href="business.css"></head><body>
 <div id="app"></div>
@@ -672,6 +677,7 @@ const waitingLine=()=>{
  return ` Waiting on your yes: ${shown}${more}.`;
 };
 function recompute(){
+ P.forEach(p=>{p.rep=p.rep.filter(r=>String(r[1]||"").trim())});
  P.forEach(p=>{const s=p.it.filter(d=>d.s!=null&&d.k!="fail");p.pm=p.pm||90;p.pct=avg(s.map(d=>pc(d.s,p.pm)));p.it.forEach(d=>{d.p=p;d.pm=p.pm})});
  ALL=P.flatMap(p=>p.it);
  SCORED=ALL.filter(d=>d.s!=null&&d.k!="fail");
@@ -716,7 +722,7 @@ if(MQ_WIDE.addEventListener)MQ_WIDE.addEventListener("change",onMqChange);
 else if(MQ_WIDE.addListener)MQ_WIDE.addListener(onMqChange);
 /* ---------- parts ---------- */
 const ic={home:'<path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"/>',projects:'<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>',all:'<path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/>',ideas:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/>',business:'<path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M4 12.5h16"/><rect x="4" y="7" width="16" height="12" rx="1.5"/>',design:'<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>'};
-const tabs=v=>`<div class="tabs-gap" aria-hidden="true">${"<i></i>".repeat(6)}</div><div class="tabs">${[["home","Home"],["business","Business"],["projects","Projects"],["all","All"],["ideas","Ideas"],["design","Design"]].map(t=>`<button class="${v==t[0]?"on":""}"${v==t[0]?' aria-current="page"':""}${t[0]=="all"?' aria-label="All, everything"':""} ${t[0]=="design"?"data-opt":`data-go="${t[0]}"`}><svg viewBox="0 0 24 24">${ic[t[0]]}</svg>${t[1]}${t[0]=="home"&&NEED.length?`<em>${NEED.length}</em>`:""}</button>`).join("")}</div>`;
+const tabs=v=>`<div class="tabs-gap" aria-hidden="true">${["Home","Business","Projects","All","Ideas","Design"].map(t=>`<i>${t}</i>`).join("")}</div><div class="tabs">${[["home","Home"],["business","Business"],["projects","Projects"],["all","All"],["ideas","Ideas"],["design","Design"]].map(t=>`<button class="${v==t[0]?"on":""}"${v==t[0]?' aria-current="page"':""}${t[0]=="all"?' aria-label="All, everything"':""} ${t[0]=="design"?"data-opt":`data-go="${t[0]}"`}><svg viewBox="0 0 24 24">${ic[t[0]]}</svg>${t[1]}${t[0]=="home"&&NEED.length?`<em>${NEED.length}</em>`:""}</button>`).join("")}</div>`;
 const MENU=[["home","Home"],["business","My business"],["projects","Projects"],["all","Everything"],["ideas","Ideas"],["design","Design"]];
 const menu=active=>`<nav class="menu" aria-label="Main navigation">${MENU.map(t=>`<button class="${active==t[0]?"on":""}" ${t[0]=="design"?"data-opt":`data-go="${t[0]}"`}>${t[1]}${t[0]=="home"&&NEED.length?`<i>${NEED.length}</i>`:""}</button>`).join("")}</nav>`;
 const fmtAgeShort=hrs=>{if(hrs==null||!Number.isFinite(hrs))return"date unknown";const h=Math.max(0,Math.floor(hrs));if(h<1)return"under 1h old";if(h<48)return h+"h old";return Math.floor(h/24)+"d old"};
@@ -992,7 +998,7 @@ const shTopStrip=()=>{
  }).join("");
  const chkTxt=fr.stale?fmtAgeShort(fr.ageHrs):fmtChecked(h.scored_at||h.updated);
  const issueTxt=alerts.length?`${alerts.length} ${alerts.length==1?"issue":"issues"}`:"All clear";
- const drawer=SH_OPEN?`<div class="sh-drawer" id="shDrawer" role="region" aria-label="System health breakdown"><div class="sh-drawer-hd"><b>System health breakdown</b><span>${esc(h.status_text||"Checked "+chkTxt)}</span></div>${alerts.length?`<div class="sh-reasons">${alerts.map(a=>`<div class="sh-alert ${cls=="red"?"red":""}" style="margin-top:0">${esc(a)}</div>`).join("")}</div>`:""}<div class="sh-bgrid">${sectors.map(s=>{
+ const drawer=SH_OPEN?`<div class="sh-drawer" id="shDrawer" role="region" aria-label="System health breakdown"><div class="sh-drawer-hd"><b>System health breakdown</b><span>${esc(scoredLine(h)||"Checked "+chkTxt)}</span></div>${alerts.length?`<div class="sh-reasons">${alerts.map(a=>`<div class="sh-alert ${cls=="red"?"red":""}" style="margin-top:0">${esc(a)}</div>`).join("")}</div>`:""}<div class="sh-bgrid">${sectors.map(s=>{
   const scVal=num(s.score);
   const guards=Array.isArray(s.guards)?s.guards:[];
   return `<div class="sh-bcard ${scCls(scVal,s.traffic_light)}${SH_FOCUS==s.id?" focus":""}" data-brain-id="${esc(s.id)}"><div class="sh-bcard-top"><div><h4>${esc(s.name)}</h4></div><span class="sh-bnum">${scVal==null?"–":scVal}<small style="font-size:.46em;opacity:.8">${scVal==null?"":"/100"}</small></span></div><span class="tr"><i data-w="${scVal==null?0:Math.min(100,scVal)}" style="width:${scVal==null?0:Math.min(100,scVal)}%"></i></span><div class="sh-bmeta"><span class="hi">${esc(s.checks||(scVal==null?"Not checked yet":"Checked"))}</span></div><p class="sh-bnote">${esc(s.note||"")}</p>${guards.length?`<ul class="sh-bguards">${guards.map(g=>`<li>${esc(g)}</li>`).join("")}</ul>`:""}</div>`;
@@ -1000,6 +1006,10 @@ const shTopStrip=()=>{
  return `<div class="sh-topwrap" role="region" aria-label="System health"><div class="sh-strip-bar ${cls}"><span class="sh-strip-l"><span class="sh-score">System health ${score}/100</span><span class="tag ${cls=="amb"?"m":cls=="red"?"b":"g"}">${esc(fr.label)}</span><span class="sh-pills">${pills}</span></span><span class="sh-strip-r"><span class="sh-strip-meta"><span>${esc(issueTxt)}</span><span style="white-space:nowrap">· ${esc(chkTxt)}</span></span><button type="button" class="sh-act-btn" data-sh-toggle aria-expanded="${SH_OPEN}" aria-controls="shDrawer">${alerts.length?`${alerts.length} ${alerts.length==1?"issue":"issues"}`:"Details"} ${SH_OPEN?"▴":"▾"}</button><button type="button" class="sh-act-btn ghost" data-go="p-system">Health ›</button></span></div>${drawer}</div>`;
 };
 const shHomeStrip=()=>"";
+/* the job limit is read from the computers themselves, so it can never disagree with the boxes under it */
+/* the health score is a snapshot: its counts always carry the time they were taken, because Home counts from the newest checks */
+const scoredLine=h=>h.status_text?`${h.scored_at?"When scored, "+fmtChecked(h.scored_at)+": ":""}${h.status_text}`:"";
+const jobLimit=h=>{const w=[...new Set((h.fleet||[]).map(f=>(String(f.wip).match(/\d+/)||[])[0]).filter(Boolean))];return w.length==1?`Up to ${w[0]} jobs each`:"Now"};
 function shFullSections(){
  const rawH=typeof SECTORS_HEALTH=="object"&&SECTORS_HEALTH?SECTORS_HEALTH:null;
  if(!rawH)return"";
@@ -1014,10 +1024,10 @@ function shFullSections(){
  const fleet=(h.fleet||[]).length?h.fleet.map(f=>`<div class="sh-lap"><b>${esc(f.name)}</b><small>${esc(f.status)} · ${esc(f.wip)}</small></div>`).join(""):`<div class="empty-ok">Computer check-ins not polled yet.</div>`;
  const alertHtml=alerts.length?alerts.map(a=>`<div class="sh-alert ${cls=="red"?"red":""}">${esc(a)}</div>`).join(""):`<div class="empty-ok">All checked areas are clear — zero open health notices.</div>`;
  const alertCount=alerts.length;
- const whyBox=alerts.length?`<section class="full"><div class="sec" style="margin-top:10px"><h3>Why health is ${esc(fr.label)} (${scoreTxt}/100)</h3><span class="tag ${cls=="amb"?"m":cls=="red"?"b":"g"}">${alertCount} ${alertCount==1?"reason":"reasons"}</span></div><div class="pad">${h.status_text?`<p class="note" style="margin:0 0 8px;padding:0;color:var(--ink)">${esc(h.status_text)}</p>`:""}${alertHtml}</div></section>`:"";
+ const whyBox=alerts.length?`<section class="full"><div class="sec" style="margin-top:10px"><h3>Why health is ${esc(fr.label)} (${scoreTxt}/100)</h3><span class="tag ${cls=="amb"?"m":cls=="red"?"b":"g"}">${alertCount} ${alertCount==1?"reason":"reasons"}</span></div><div class="pad">${h.status_text?`<p class="note" style="margin:0 0 8px;padding:0;color:var(--ink)">${esc(scoredLine(h))}</p>`:""}${alertHtml}</div></section>`:"";
  return `${whyBox}<section class="full"><div class="sec" style="margin-top:10px"><h3>Health by area (${scoreTxt}/100)</h3><span class="tag ${cls=="amb"?"m":cls=="red"?"b":"g"}">${esc(fr.label)}${h.tests_passed?" · "+esc(h.tests_passed):""}</span></div><div class="pad"><div class="sh-grid">${cards}</div><p class="note" style="margin:10px 2px 0;padding:0">${esc(h.cadence||"Turns amber after 24h and red after 7 days without a fresh check.")} · ${h.projects_sorted} projects checked · Target ${h.target_score}+</p></div></section>
  <section><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>Score breakdown</b><small>${scoreTxt}/100 overall · tap to view</small></span><i aria-hidden="true"></i></summary><div class="sec"><h3>Score breakdown</h3><span>20 pts each</span></div><div class="pad"><div class="box sh-pillars">${pillars}</div></div></details></section>
- <section><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>Computers &amp; notices</b><small>${(h.fleet||[]).length} computers · ${alertCount} ${alertCount==1?"notice":"notices"}</small></span><i aria-hidden="true"></i></summary><div class="sec"><h3>Computers &amp; notices</h3><span>1 job per computer</span></div><div class="pad"><div class="sh-fleet">${fleet}</div>${alertHtml}</div></details></section>`;
+ <section><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>Computers &amp; notices</b><small>${(h.fleet||[]).length} computers · ${alertCount} ${alertCount==1?"notice":"notices"}</small></span><i aria-hidden="true"></i></summary><div class="sec"><h3>Computers &amp; notices</h3><span>${esc(jobLimit(h))}</span></div><div class="pad"><div class="sh-fleet">${fleet}</div>${alertHtml}</div></details></section>`;
 }
 function home(){
  const projs=userProjects();
@@ -1231,7 +1241,7 @@ document.addEventListener("click",e=>{
  }
 });
 /* ---------- live feed: read same-origin feed/ without reload flicker; keep data.js on file:// or error ---------- */
-const PILLAR_NAMES={cleanliness:"Clean files & rules",research_and_gates:"Automated tests & gates",independent_checks_and_rework:"Separate project checks",api_and_live_health:"Computers, backups & links",focus_wip:"Focus (1 job per computer)"};
+const PILLAR_NAMES={cleanliness:"Clean files & rules",research_and_gates:"Automated tests & gates",independent_checks_and_rework:"Separate project checks",api_and_live_health:"Computers, backups & links",focus_wip:"Focus (one owner per job)"};
 async function getJSON(base,f){const r=await fetch(base+f+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}
 async function live(){
  if(location.protocol==="file:"){FEED_STATE={status:"local",failed:[],loadedAt:null,note:""};return}
