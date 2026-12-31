@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+gEMXHYutFChNBw4mEywPu4nniIqQsULyRLCsMiBT7o='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-HE1GKn3uwVDc3fMLD4IJikPSXJtR/Ge+KfknkqFH3JQ='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
 <title>My Progress</title>
 <meta name="description" content="Private progress tracker for live sites, apps, games and system health. Honest checker scores, current work queue, and Design options.">
 <link rel="icon" href="data:,">
@@ -523,11 +523,11 @@ div.th{display:grid;place-items:center;font:800 20px var(--disp);color:var(--k);
 @media(max-width:859px){h1,h2{overflow-wrap:break-word}.gl .kv{display:flex;flex-wrap:wrap}.gl .kv>div{flex:1 1 calc(50% - 6px);min-width:min-content}.idea .r1,.it .r1,.sec{flex-wrap:wrap}.idea .r1 small{flex:1 1 0;min-width:min-content}.idea .r1 .tag,.sec>span{max-width:100%;white-space:normal}.top{flex-wrap:wrap}.top .chip{max-width:100%;white-space:normal}.b-live,.sec .tag{white-space:normal;max-width:100%}.sh-card-top{display:flex;flex-wrap:wrap;justify-content:space-between}.mr1{flex-wrap:wrap}}
 @media(min-width:860px){.tabs,.tabs-gap{display:none}}
 </style>
-<link rel="stylesheet" href="business.css"></head><body>
+<link rel="stylesheet" href="business.css?v=20261231r3"></head><body>
 <div id="app"></div>
 <div class="shade" id="shade" role="dialog" aria-modal="true" aria-label="Options"><div class="sheet" id="sheet"></div></div>
 <script src="data.js"></script>
-<script src="business.js"></script>
+<script src="business.js?v=20261231r3"></script>
 <script>
 /* ---------- defensive globals, agreed schema & ONE shared Sydney clock ---------- */
 if(typeof P==="undefined")window.P=[];
@@ -1036,7 +1036,7 @@ function shFullSections(){
  const whyBox=alerts.length?`<section class="full"><div class="sec" style="margin-top:10px"><h3>Why health is ${esc(fr.label)} (${scoreTxt}/100)</h3><span class="tag ${cls=="amb"?"m":cls=="red"?"b":"g"}">${alertCount} ${alertCount==1?"reason":"reasons"}</span></div><div class="pad">${h.status_text?`<p class="note" style="margin:0 0 8px;padding:0;color:var(--ink)">${esc(scoredLine(h))}</p>`:""}${alertHtml}</div></section>`:"";
  return `${whyBox}<section class="full"><div class="sec" style="margin-top:10px"><h3>Health by area (${scoreTxt}/100)</h3><span class="tag ${cls=="amb"?"m":cls=="red"?"b":"g"}">${esc(fr.label)}${h.tests_passed?" · "+esc(h.tests_passed):""}</span></div><div class="pad"><div class="sh-grid">${cards}</div>${h.tests_note?`<p class="note" style="margin:10px 2px 0;padding:0">${esc(h.tests_note)}</p>`:""}<p class="note" style="margin:10px 2px 0;padding:0">${esc(h.cadence||"Turns amber after 24h and red after 7 days without a fresh check.")} · ${h.projects_sorted} projects checked · Target ${h.target_score}+</p></div></section>
  <section><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>Score breakdown</b><small>${scoreTxt}/100 overall · tap to view</small></span><i aria-hidden="true"></i></summary><div class="sec"><h3>Score breakdown</h3><span>20 pts each</span></div><div class="pad"><div class="box sh-pillars">${pillars}</div></div></details></section>
- <section><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>Computers &amp; notices</b><small>${(h.fleet||[]).length} computers · ${alertCount} ${alertCount==1?"notice":"notices"}</small></span><i aria-hidden="true"></i></summary><div class="sec"><h3>Computers &amp; notices</h3><span>${esc(jobLimit(h))}</span></div><div class="pad"><div class="sh-fleet">${fleet}</div>${alertHtml}</div></details></section>`;
+ <section><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>Computers &amp; notices</b><small>${(h.fleet||[]).length} computers · ${alertCount} ${alertCount==1?"notice":"notices"}</small></span><i aria-hidden="true"></i></summary><div class="sec"><h3>Computers &amp; notices</h3><span>${esc(jobLimit(h))}</span></div><div class="pad"><div class="sh-fleet">${fleet}</div>${alerts.length&&h.scored_at?`<p class="note" style="margin:0 0 8px;padding:0">When scored, ${esc(fmtChecked(h.scored_at))}:</p>`:""}${alertHtml}</div></details></section>`;
 }
 function home(){
  const projs=userProjects();
