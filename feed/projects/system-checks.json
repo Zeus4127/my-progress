@@ -5,12 +5,12 @@
   "stage": "build",
   "pass": 80,
   "updated": "2026-12-31",
-  "checked_at": "2026-12-31T17:01:00+11:00",
+  "checked_at": "2026-12-31T21:35:00+11:00",
   "goal": "Pass a separate check at 80/100 or more",
   "time_to_goal": "Handled by the system update.",
-  "next_step": "Handled by the system update.",
-  "working_now": "Local system checks. New known mistakes: passed, 82 out of 100, checked 31 Dec. New system checks: passed, 90 out of 100, checked 31 Dec.",
-  "next_up": "Handled by the system update.",
+  "next_step": "Fix the new best free tools and run a new check.",
+  "working_now": "Local system checks. New best free tools: not passed, 74 out of 100, checked 31 Dec. New known mistakes: passed, 82 out of 100, checked 31 Dec. New system checks: passed, 90 out of 100, checked 31 Dec.",
+  "next_up": "Fix the new best free tools and run a new check.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "",
@@ -25,6 +25,10 @@
     {
       "date": "2026-12-31",
       "text": "New known mistakes: passed, 82 out of 100, checked 31 Dec."
+    },
+    {
+      "date": "2026-12-31",
+      "text": "New best free tools: not passed, 74 out of 100, checked 31 Dec."
     }
   ],
   "ideas": [],

@@ -2,7 +2,7 @@
   {
     "project": "print",
     "when": "Needs fix",
-    "text": "Granite Belt 3D: Live website: not passed, 78 out of 100, checked 30 Dec. New website: not passed, 86 out of 100, checked 31 Dec."
+    "text": "Granite Belt 3D: Live website: not passed, 78 out of 100, checked 30 Dec. It has changed since that check. Earlier test copy of the website, not the live one: not passed, 86 out of 100, checked 31 Dec."
   },
   {
     "project": "granite-storms",
@@ -17,11 +17,11 @@
   {
     "project": "my-progress",
     "when": "Needs fix",
-    "text": "My Progress: Live website: not passed, 70 out of 100, checked 31 Dec. Earlier website check: passed, 96 out of 100, checked 30 Dec. Earlier data check: passed, 96 out of 100, checked 30 Dec."
+    "text": "My Progress: Live website: not passed, 70 out of 100, checked 31 Dec. New website, not live yet: not passed, 67 out of 100, checked 31 Dec. Earlier test copy of the data, not the live one: passed, 96 out of 100, checked 30 Dec."
   },
   {
     "project": "shares",
     "when": "Needs fix",
-    "text": "Shares & Crypto: Live website: not passed, 77 out of 100, checked 31 Dec. Earlier website check: passed, 90 out of 100, checked 30 Dec."
+    "text": "Shares & Crypto: Live website: not passed, 77 out of 100, checked 31 Dec. It has changed since that check. Earlier test copy of the website, not the live one: passed, 90 out of 100, checked 30 Dec."
   }
 ]

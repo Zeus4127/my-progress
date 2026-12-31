@@ -8,9 +8,9 @@
   "checked_at": "2026-12-31T21:08:00+11:00",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Live website not passed.",
-  "next_step": "Fix live website faults and run a new check.",
-  "working_now": "Live website: not passed, 77 out of 100, checked 31 Dec. Earlier website check: passed, 90 out of 100, checked 30 Dec.",
-  "next_up": "Fix live website faults and run a new check.",
+  "next_step": "Check the current live website again and fix any faults still there.",
+  "working_now": "Live website: not passed, 77 out of 100, checked 31 Dec. It has changed since that check. Earlier test copy of the website, not the live one: passed, 90 out of 100, checked 30 Dec.",
+  "next_up": "Check the current live website again and fix any faults still there.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "share-crypto-trades",
@@ -22,8 +22,8 @@
       "score": null,
       "score_kind": "fail",
       "stage": "live",
-      "score_words": "Live website: not passed, 77 out of 100, checked 31 Dec.",
-      "state": "Live website: not passed, 77 out of 100, checked 31 Dec. Earlier website check: passed, 90 out of 100, checked 30 Dec.",
+      "score_words": "Live website: not passed, 77 out of 100, checked 31 Dec. It has changed since that check.",
+      "state": "Live website: not passed, 77 out of 100, checked 31 Dec. It has changed since that check. Earlier test copy of the website, not the live one: passed, 90 out of 100, checked 30 Dec.",
       "live_link": "zeus4127.github.io/share-crypto-trades",
       "fail_score": 77
     }
@@ -32,11 +32,11 @@
   "report": [
     {
       "date": "2026-12-31",
-      "text": "Live website: not passed, 77 out of 100, checked 31 Dec."
+      "text": "Live website: not passed, 77 out of 100, checked 31 Dec. It has changed since that check."
     },
     {
       "date": "2026-12-30",
-      "text": "Earlier website check: passed, 90 out of 100, checked 30 Dec."
+      "text": "Earlier test copy of the website, not the live one: passed, 90 out of 100, checked 30 Dec."
     }
   ],
   "ideas": [],

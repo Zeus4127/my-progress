@@ -5,12 +5,12 @@
   "stage": "live",
   "pass": 85,
   "updated": "2026-12-31",
-  "checked_at": "2026-12-31T13:27:21+11:00",
+  "checked_at": "2026-12-31T22:01:52+11:00",
   "goal": "Pass a separate check at 85/100 or more",
-  "time_to_goal": "Needs a passing live website check.",
-  "next_step": "Deploy approved Round 10 (7cdbd56, 95 PASS) once the system fix completes, then run independent live check.",
-  "working_now": "Checked an older website version (31 Dec). Earlier website check: passed, 95 out of 100, checked 31 Dec. App on the phone: passed, 92 out of 100, checked 30 Dec.",
-  "next_up": "Deploy approved Round 10 (7cdbd56, 95 PASS) once the system fix completes, then run independent live check.",
+  "time_to_goal": "Live website passed.",
+  "next_step": "Keep live checks up to date.",
+  "working_now": "Live website: passed, 91 out of 100, checked 31 Dec. Earlier test copy of the website, not the live one: passed, 95 out of 100, checked 31 Dec. App on the phone: passed, 92 out of 100, checked 30 Dec.",
+  "next_up": "Keep live checks up to date.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "acreage",
@@ -19,23 +19,29 @@
     {
       "name": "Acreage Finder live website",
       "type": "app",
-      "score": null,
-      "score_kind": "outdated",
+      "score": 91,
+      "score_kind": "chk",
       "stage": "live",
-      "score_words": "Checked an older website version (31 Dec).",
-      "state": "Checked an older website version (31 Dec). Earlier website check: passed, 95 out of 100, checked 31 Dec. App on the phone: passed, 92 out of 100, checked 30 Dec.",
+      "score_words": "Live website: passed, 91 out of 100, checked 31 Dec.",
+      "state": "Live website: passed, 91 out of 100, checked 31 Dec. Earlier test copy of the website, not the live one: passed, 95 out of 100, checked 31 Dec. App on the phone: passed, 92 out of 100, checked 30 Dec.",
       "live_link": "zeus4127.github.io/acreage-finder"
     }
   ],
-  "score_history": [],
+  "score_history": [
+    {
+      "date": "2026-12-31",
+      "score": 91,
+      "what": "Live website check"
+    }
+  ],
   "report": [
     {
       "date": "2026-12-31",
-      "text": "Earlier website check: passed, 95 out of 100, checked 31 Dec."
+      "text": "Live website: passed, 91 out of 100, checked 31 Dec."
     },
     {
       "date": "2026-12-31",
-      "text": "Checked an older website version (31 Dec)."
+      "text": "Earlier test copy of the website, not the live one: passed, 95 out of 100, checked 31 Dec."
     },
     {
       "date": "2026-12-30",
@@ -45,7 +51,7 @@
   "ideas": [],
   "ready_score": null,
   "metrics": {
-    "look": null,
+    "look": 91,
     "gate": 90
   }
 }

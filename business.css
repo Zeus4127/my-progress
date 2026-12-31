@@ -50,3 +50,5 @@
 @media(min-width:700px){.bm{max-width:760px;margin:0 auto}.bm-grid{gap:12px}.bm-grid>.bm-n{flex-basis:calc((100% - 36px)/4)}.bm-ring{width:60px;height:60px}}
 @media(max-width:350px){.bm-row.four b{font-size:min(calc(var(--fs) - 2.5px),var(--l))}.bm-m{padding:0}.bm-row.three .bm-n{padding:9px 4px}.bm-m small{font-size:calc(var(--fs) - 2px)}.bm-n.step strong{font-size:calc(var(--fs) + 4px)}.bm-n.ok b{font-size:min(calc(var(--fs) - 2px),var(--l))}.bm-pipe{gap:10px}.bm-n.step+.bm-n.step:before{left:-11px}.bm-n.step b{font-size:min(calc(var(--fs) - 2px),calc(6.35vw - 6.2px))}}
 @media(prefers-reduced-motion:reduce){.bm-wire .on{animation:none}}
+/* bigger phone text on a small phone: the two top boxes wrap instead of running off the side */
+.bm-n.big{flex-wrap:wrap;max-width:100%}

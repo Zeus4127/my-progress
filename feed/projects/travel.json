@@ -8,9 +8,9 @@
   "checked_at": "2026-12-30T16:38:53+11:00",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Live website passed.",
-  "next_step": "Fix the new data and run a new check.",
-  "working_now": "Live website: passed, 88 out of 100, checked 30 Dec. Earlier website check: passed, 94 out of 100, checked 30 Dec. New data: not passed, 89 out of 100, checked 30 Dec.",
-  "next_up": "Fix the new data and run a new check.",
+  "next_step": "Keep live checks up to date.",
+  "working_now": "Live website: passed, 88 out of 100, checked 30 Dec. Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 30 Dec. Earlier test copy of the data, not the live one: not passed, 89 out of 100, checked 30 Dec.",
+  "next_up": "Keep live checks up to date.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "travel-hull",
@@ -23,7 +23,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "Live website: passed, 88 out of 100, checked 30 Dec.",
-      "state": "Live website: passed, 88 out of 100, checked 30 Dec. Earlier website check: passed, 94 out of 100, checked 30 Dec. New data: not passed, 89 out of 100, checked 30 Dec.",
+      "state": "Live website: passed, 88 out of 100, checked 30 Dec. Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 30 Dec. Earlier test copy of the data, not the live one: not passed, 89 out of 100, checked 30 Dec.",
       "live_link": "zeus4127.github.io/quiet-flights"
     }
   ],
@@ -37,15 +37,15 @@
   "report": [
     {
       "date": "2026-12-30",
-      "text": "New data: not passed, 89 out of 100, checked 30 Dec."
-    },
-    {
-      "date": "2026-12-30",
       "text": "Live website: passed, 88 out of 100, checked 30 Dec."
     },
     {
       "date": "2026-12-30",
-      "text": "Earlier website check: passed, 94 out of 100, checked 30 Dec."
+      "text": "Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 30 Dec."
+    },
+    {
+      "date": "2026-12-30",
+      "text": "Earlier test copy of the data, not the live one: not passed, 89 out of 100, checked 30 Dec."
     }
   ],
   "ideas": [],

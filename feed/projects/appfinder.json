@@ -8,9 +8,9 @@
   "checked_at": "2026-12-31T13:25:45+11:00",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Live website passed.",
-  "next_step": "Fix the new app and run a new check.",
-  "working_now": "Live website: passed, 88 out of 100, checked 31 Dec. New app: not passed, 82 out of 100, checked 30 Dec.",
-  "next_up": "Fix the new app and run a new check.",
+  "next_step": "Fix the app on the phone and run a new check.",
+  "working_now": "Live website: passed, 88 out of 100, checked 31 Dec. App on the phone: not passed, 82 out of 100, checked 30 Dec.",
+  "next_up": "Fix the app on the phone and run a new check.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "app-finder",
@@ -23,7 +23,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "Live website: passed, 88 out of 100, checked 31 Dec.",
-      "state": "Live website: passed, 88 out of 100, checked 31 Dec. New app: not passed, 82 out of 100, checked 30 Dec.",
+      "state": "Live website: passed, 88 out of 100, checked 31 Dec. App on the phone: not passed, 82 out of 100, checked 30 Dec.",
       "live_link": "zeus4127.github.io/App-finder"
     }
   ],
@@ -41,7 +41,7 @@
     },
     {
       "date": "2026-12-30",
-      "text": "New app: not passed, 82 out of 100, checked 30 Dec."
+      "text": "App on the phone: not passed, 82 out of 100, checked 30 Dec."
     }
   ],
   "ideas": [],

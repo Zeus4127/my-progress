@@ -16,6 +16,12 @@ const bzClock=v=>{
  return sydDay(t)==sydDay(Date.now())?time:f({day:"numeric",month:"short"})+", "+time;
 };
 const bzSpan=v=>{const t=bzMs(v);if(t==null)return"";const m=Math.max(0,Math.floor((Date.now()-t)/6e4)),h=Math.floor(m/60);return m<60?`${m} min`:h<48?`${h} h ${m%60} min`:`${Math.floor(h/24)} days`};
+/* jobs for you that are not a yes: a yes is always read from the project cards, so the two can never disagree */
+const bzJobs=()=>bzList(BIZ&&BIZ.needs_you).filter(n=>!n.say&&String(n.title||"").trim());
+/* the page owns the one list; an older saved page without it still gets a list, never a crash */
+const bzYou=()=>typeof forYou=="function"?forYou():bzList(BIZ&&BIZ.needs_you).map(n=>({t:String(n.title||""),say:n.say||""}));
+/* a zero is only a real zero when the list behind it could be read */
+const bzNeedsRead=()=>!!BIZ&&Array.isArray(BIZ.needs_you)&&BIZ.records_missing===0;
 const bzCap=s=>String(s||"").replace(/^the /,"").replace(/^./,c=>c.toUpperCase());
 
 /* ---------- the four colours ---------- */
@@ -54,13 +60,13 @@ const bzWire=(up,down,label="")=>{
 const FLOW=["waiting","building","checking","ready","done"];
 const bzModel=()=>{
  const old=bzFileOld(),q=t=>old?"none":t,S=bzList(BIZ.scores),by=id=>S.find(s=>s.id==id)||{},M=bzList(BIZ.managers),mg=id=>M.find(m=>m.id==id)||{};
- const W=bzList(BIZ.workers),need=bzList(BIZ.needs_you),fl=id=>bzList(BIZ.flow).find(f=>f.id==id),F=id=>bzList((fl(id)||{}).items);
- const building=F("building"),checking=F("checking"),done=F("done"),waiting=F("waiting"),ready=F("ready"),jobs=[...building,...checking];
+ const W=bzList(BIZ.workers),need=bzYou(),fl=id=>bzList(BIZ.flow).find(f=>f.id==id),F=id=>bzList((fl(id)||{}).items);
+ const building=F("building"),checking=F("checking"),done=F("done"),nextUp=F("waiting").filter(i=>/^next main project/i.test(i.what||"")),waiting=F("waiting").filter(i=>!nextUp.includes(i)),ready=need.filter(n=>n.say).map(n=>({for:n.t})),jobs=[...building,...checking];
  /* a zero only counts as good news when every record behind it was really there */
  const whole=Array.isArray(BIZ.needs_you)&&FLOW.every(i=>fl(i)&&Array.isArray(fl(i).items))&&S.length>0&&M.length>0&&W.length>0&&bzList(BIZ.computers).length>0&&BIZ.records_missing===0&&!(!jobs.length&&W.some(w=>bzList(w.jobs).length));
  const N={},put=(id,o)=>N[id]=o,num=n=>n||whole?String(n):"?",tone=(n,t)=>q(n?t:whole?"good":"none"),gap=["Some records could not be read","","none"];
  const list=(l,none)=>[...(l.length?l:whole?[[none,""]]:[]),...(whole?[]:[gap])];
- put("you",{t:tone(need.length,"watch"),name:"You",num:num(need.length),facts:list(need.map(n=>[n.title,n.say?`Type: ${n.say}`:""]),"Nothing is waiting on you")});
+ put("you",{t:tone(need.length,"watch"),name:"You",num:num(need.length),facts:list(need.map(n=>[n.t,n.say?`Type: ${n.say}`:""]),"Nothing is waiting on you")});
  const heard=mg("main").heard_at;
  put("boss",{t:q(!whole||bzOld(heard)?"none":"good"),name:"Coordinator",num:num(jobs.length),on:jobs.length,facts:[["Open jobs",num(jobs.length)],["Last heard",bzClock(heard)]]});
  /* overall scores use the health system's own light, not a rule made up here */
@@ -80,6 +86,7 @@ const bzModel=()=>{
  const job=l=>l.slice(0,8).map(i=>[bzCap(i.for||i.what),i.since?bzSpan(i.since):i.at?bzClock(i.at):"",i.long?"watch":""]);
  const step=(id,name,l,t)=>put(id,{t,name,num:num(l.length),said:num(l.length),on:l.length,facts:list(job(l),"None right now")});
  step("s-wait","To fix",waiting,tone(waiting.length,waiting.length>8?"bad":"watch"));
+ if(nextUp.length)N["s-wait"].facts.push(...nextUp.map(i=>[`Next to start, not a fix: ${bzCap(i.for)}`,""]));
  step("s-build","Build",building,tone(building.length,"good"));
  step("s-check","Check",checking,tone(checking.length,"good"));
  step("s-yes","Your yes",ready,tone(ready.length,"watch"));
@@ -127,18 +134,20 @@ const bzMap=()=>{
 };
 
 /* ---------- the screen, and its card on Home ---------- */
-const businessTop=()=>({wipTxt:"MY PROGRESS · my business",chipCls:bzFileOld()?"stale":"still",chipTxt:!BIZ?"No reading yet":bzFileOld()?`Old: ${bzClock(BIZ.made_at)}`:`Live ${bzClock(BIZ.made_at)}`});
+const businessTop=()=>({wipTxt:"MY PROGRESS · my business",chipCls:bzFileOld()||navigator.onLine===false?"stale":"still",chipTxt:!BIZ?"No reading yet":navigator.onLine===false?`Offline · from ${bzClock(BIZ.made_at)}`:bzFileOld()?`Old: ${bzClock(BIZ.made_at)}`:`Live ${bzClock(BIZ.made_at)}`});
 function businessCard(){
  if(!BIZ)return"";
- const m=bzModel(),c=m.count,need=m.N.you.num;
- return `<div class="bz-home"><button type="button" class="bz-now ${m.old||!m.whole?"none":c.bad?"bad":c.watch?"watch":"good"}" data-go="business"><b>My business</b><small>${m.old?"Old reading":`${c.bad} bad · ${c.watch} watch · ${c.good} good · ${need} for you`}</small><i aria-hidden="true">›</i></button></div>`;
+ const m=bzModel(),c=m.count;
+ return `<div class="bz-home"><button type="button" class="bz-now ${m.old||!m.whole?"none":c.bad?"bad":c.watch?"watch":"good"}" data-go="business"><b>My business</b><small>${m.old?`Old reading · ${bzYou().length||(bzNeedsRead()?0:"?")} for you`:`${c.bad} bad · ${c.watch} watch · ${c.good} good · ${bzYou().length||(bzNeedsRead()?0:"?")} for you`}</small><i aria-hidden="true">›</i></button></div>`;
 }
 function businessView(){
  return topbar("","","business")+`<div class="cols bz"><section class="full"><h1 class="sr">My business</h1>${BIZ?bzMap():`<p class="bm-empty">${BIZ_ERR?"No reading to show":"Loading"}</p>`}</section></div>`+tabs("business");
 }
 /* ---------- loading, and redrawing without losing your place ---------- */
+/* other screens are not redrawn, but the number on Home in the menu still has to be right */
+const bzBadge=()=>{const n=bzYou().length;for(const [sel,tag] of [['.tabs [data-go="home"]',"em"],['.menu [data-go="home"]',"i"]]){const b=document.querySelector(sel);if(!b)continue;const e=b.querySelector(tag);if(!n){if(e)e.remove()}else if(e)e.textContent=n;else b.insertAdjacentHTML("beforeend",`<${tag}>${n}</${tag}>`)}};
 const bzRedraw=()=>{
- if(!["#home","#business"].includes(location.hash||"#home"))return;
+ if(!["#home","#business"].includes(location.hash||"#home"))return bzBadge();
  const y=scrollY,el=document.activeElement,can='button,a[href],input,select,summary,[tabindex]',key=e=>[e.tagName,e.dataset.bm||e.dataset.go||"",e.dataset.bm?"":e.className,e.dataset.bm?"":(e.getAttribute("aria-label")||e.textContent.trim())].join("|");
  const held=el&&el!=document.body&&el.dataset?key(el):"",nth=held?[...document.querySelectorAll(can)].filter(e=>key(e)==held).indexOf(el):-1;
  draw();scrollTo(0,y);

@@ -7,10 +7,10 @@
   "updated": "2026-12-31",
   "checked_at": "2026-12-31T01:37:06+11:00",
   "goal": "Pass a separate check at 85/100 or more",
-  "time_to_goal": "Live website passed.",
-  "next_step": "Keep live checks up to date.",
-  "working_now": "Live website: passed, 97 out of 100, checked 30 Dec. Data updated since check (new data not rechecked). App on the phone: passed, 92 out of 100, checked 31 Dec.",
-  "next_up": "Keep live checks up to date.",
+  "time_to_goal": "Needs a passing live website check.",
+  "next_step": "Run a fresh check on the current live website.",
+  "working_now": "Last live website check: passed, 97 out of 100, checked 30 Dec. It has changed since, so it needs a fresh check. App on the phone: passed, 92 out of 100, checked 31 Dec.",
+  "next_up": "Run a fresh check on the current live website.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "racing-app",
@@ -19,21 +19,16 @@
     {
       "name": "Track Edge live website",
       "type": "app",
-      "score": 97,
-      "score_kind": "chk",
+      "score": null,
+      "score_kind": "outdated",
       "stage": "live",
-      "score_words": "Live website: passed, 97 out of 100, checked 30 Dec. Data updated since check (new data not rechecked).",
-      "state": "Live website: passed, 97 out of 100, checked 30 Dec. Data updated since check (new data not rechecked). App on the phone: passed, 92 out of 100, checked 31 Dec.",
-      "live_link": "zeus4127.github.io/racing-app"
+      "score_words": "Last live website check: passed, 97 out of 100, checked 30 Dec. It has changed since, so it needs a fresh check.",
+      "state": "Last live website check: passed, 97 out of 100, checked 30 Dec. It has changed since, so it needs a fresh check. App on the phone: passed, 92 out of 100, checked 31 Dec.",
+      "live_link": "zeus4127.github.io/racing-app",
+      "last_score": 97
     }
   ],
-  "score_history": [
-    {
-      "date": "2026-12-30",
-      "score": 97,
-      "what": "Live website check"
-    }
-  ],
+  "score_history": [],
   "report": [
     {
       "date": "2026-12-31",
@@ -41,13 +36,13 @@
     },
     {
       "date": "2026-12-30",
-      "text": "Live website: passed, 97 out of 100, checked 30 Dec. Data updated since check (new data not rechecked)."
+      "text": "Last live website check: passed, 97 out of 100, checked 30 Dec. It has changed since, so it needs a fresh check."
     }
   ],
   "ideas": [],
   "ready_score": null,
   "metrics": {
-    "look": 97,
+    "look": null,
     "gate": 87
   }
 }

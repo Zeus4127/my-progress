@@ -203,10 +203,11 @@
   ],
   "alerts": [
     "3 live project(s) failed their latest separate check.",
-    "2 live project(s) changed since their last check."
+    "2 live project(s) changed since their last check (1 private one left out)."
   ],
   "reasons": [
     "3 live project(s) failed their latest separate check.",
-    "2 live project(s) changed since their last check."
-  ]
+    "2 live project(s) changed since their last check (1 private one left out)."
+  ],
+  "tests_note": "313 of 313 system tests passed. That includes tests of the health system itself, and some tests count for two areas, so the areas below do not add up to it."
 }
