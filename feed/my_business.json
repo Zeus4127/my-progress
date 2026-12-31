@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2026-12-31T21:43:01Z",
+ "made_at": "2026-12-31T22:21:39Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -28,7 +28,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2026-12-31T20:45:58Z",
+   "heard_at": "2026-12-31T21:50:57Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -39,7 +39,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2026-12-31T20:58:50Z",
+   "heard_at": "2026-12-31T22:01:45Z",
    "jobs": [],
    "checked_by": "A different AI, never its own"
   },
@@ -235,15 +235,15 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2026-12-31T21:35:11Z",
-   "busy": 8,
-   "memory": 70,
+   "heard_at": "2026-12-31T22:20:10Z",
+   "busy": 14,
+   "memory": 77,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2026-12-31T21:35:12Z",
+   "heard_at": "2026-12-31T22:20:12Z",
    "busy": 4,
    "memory": 21,
    "too_busy": false
@@ -251,7 +251,7 @@
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2026-12-31T21:35:12Z",
+   "heard_at": "2026-12-31T22:20:11Z",
    "busy": 4,
    "memory": 53,
    "too_busy": false
@@ -264,7 +264,7 @@
    "name": "Builder AI",
    "computer": "main",
    "state": "working",
-   "heard_at": "2026-12-31T20:58:50Z",
+   "heard_at": "2026-12-31T22:01:45Z",
    "jobs": [
     {
      "what": "Working on a new version",
@@ -351,7 +351,7 @@
      "score": 72,
      "verdict": "fail",
      "checked_at": "2026-12-31T20:23:22Z",
-     "change": -16,
+     "change": 0,
      "changed_since": false
     },
     {
@@ -709,6 +709,15 @@
      "kind": "build",
      "by": "Builder AI",
      "where": "Main computer",
+     "at": "2026-12-31T22:01:45Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Main computer",
      "at": "2026-12-31T20:58:50Z",
      "result": "Did not pass"
     },
@@ -1035,20 +1044,20 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 34,
-   "read_at": "2026-12-31T21:35:11Z",
-   "tone": "watch"
+   "read_at": "2026-12-31T22:20:10Z",
+   "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
-   "used": 73,
-   "read_at": "2026-12-31T21:35:11Z",
+   "used": 74,
+   "read_at": "2026-12-31T22:20:10Z",
    "tone": "watch"
   }
  ],
  "checks_today": {
   "passed": 4,
-  "failed": 5
+  "failed": 6
  },
  "records_missing": 0
 }
