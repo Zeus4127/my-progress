@@ -1,5 +1,10 @@
 [
   {
+    "project": "acreage",
+    "when": "Ready",
+    "text": "Acreage Finder: New scan date fix ready: passed, 92 out of 100, waiting for your yes. Type: yes push: Acreage Finder"
+  },
+  {
     "project": "print",
     "when": "Needs fix",
     "text": "Granite Belt 3D: Live website: not passed, 78 out of 100, checked 30 Dec. It has changed since that check. Earlier test copy of the website, not the live one: not passed, 86 out of 100, checked 31 Dec."

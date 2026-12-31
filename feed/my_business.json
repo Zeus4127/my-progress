@@ -1,14 +1,19 @@
 {
  "version": 1,
- "made_at": "2026-12-31T20:08:21Z",
+ "made_at": "2026-12-31T20:42:19Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "3 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
+  "detail": "2 active jobs. 5 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto, Acreage Finder. 2 things need you."
  },
  "needs_you": [
+  {
+   "title": "Acreage Finder: a new version passed and is ready",
+   "why": "It scored 92 out of 100 in a separate check.",
+   "say": "yes push: Acreage Finder"
+  },
   {
    "title": "Look at the answers on your enquiry forms",
    "why": "The forms work, but there is no record of anyone reading the answers.",
@@ -23,7 +28,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2026-12-31T20:08:04Z",
+   "heard_at": "2026-12-31T20:21:05Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -32,21 +37,10 @@
    "name": "Health and business",
    "role": "Looks after the health scores, brains and business page",
    "group": "top",
-   "state": "quiet",
+   "state": "working",
    "note": "",
-   "heard_at": "2026-12-31T16:32:54Z",
-   "jobs": [
-    {
-     "what": "Checking the business systems",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2026-12-31T15:05:14Z",
-     "checked_by": "This job is the check",
-     "long": true,
-     "by": "Checker AI",
-     "where": "Second computer"
-    }
-   ],
+   "heard_at": "2026-12-31T20:30:01Z",
+   "jobs": [],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -56,16 +50,16 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2026-12-31T20:08:04Z",
+   "heard_at": "2026-12-31T20:24:50Z",
    "jobs": [
     {
-     "what": "Checking the live channels",
-     "for": "Granite Thunder",
-     "kind": "check",
-     "since": "2026-12-31T20:08:04Z",
-     "checked_by": "This job is the check",
+     "what": "Working on the wording",
+     "for": "Granite Storms",
+     "kind": "build",
+     "since": "2026-12-31T20:09:15Z",
+     "checked_by": "Checker AI",
      "long": false,
-     "by": "Checker AI",
+     "by": "Builder AI",
      "where": "Main computer"
     }
    ],
@@ -153,9 +147,9 @@
    "name": "Acreage Finder",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2026-12-31T11:01:59Z",
+   "state": "stuck",
+   "note": "Failed its newest check and nobody is on it",
+   "heard_at": "2026-12-31T20:27:49Z",
    "jobs": [],
    "checked_by": "A different AI, never its own"
   },
@@ -252,24 +246,24 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2026-12-31T20:07:59Z",
-   "busy": 9,
-   "memory": 69,
+   "heard_at": "2026-12-31T20:35:11Z",
+   "busy": 14,
+   "memory": 75,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2026-12-31T20:05:12Z",
-   "busy": 6,
+   "heard_at": "2026-12-31T20:35:12Z",
+   "busy": 4,
    "memory": 21,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2026-12-31T20:05:11Z",
-   "busy": 5,
+   "heard_at": "2026-12-31T20:35:11Z",
+   "busy": 4,
    "memory": 54,
    "too_busy": false
   }
@@ -280,8 +274,8 @@
    "ai": "builder",
    "name": "Builder AI",
    "computer": "main",
-   "state": "quiet",
-   "heard_at": "2026-12-31T17:08:24Z",
+   "state": "working",
+   "heard_at": "2026-12-31T20:21:05Z",
    "jobs": [
     {
      "what": "Working on a new version",
@@ -290,6 +284,14 @@
      "since": "2026-12-31T15:35:43Z",
      "checked_by": "Checker AI",
      "long": true
+    },
+    {
+     "what": "Working on the wording",
+     "for": "Granite Storms",
+     "kind": "build",
+     "since": "2026-12-31T20:09:15Z",
+     "checked_by": "Checker AI",
+     "long": false
     }
    ],
    "problems": 2
@@ -299,18 +301,9 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "main",
-   "state": "working",
-   "heard_at": "2026-12-31T20:08:04Z",
-   "jobs": [
-    {
-     "what": "Checking the live channels",
-     "for": "Granite Thunder",
-     "kind": "check",
-     "since": "2026-12-31T20:08:04Z",
-     "checked_by": "This job is the check",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2026-12-31T20:27:49Z",
+   "jobs": [],
    "problems": 1
   },
   {
@@ -328,18 +321,9 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "second",
-   "state": "quiet",
-   "heard_at": "2026-12-31T16:32:54Z",
-   "jobs": [
-    {
-     "what": "Checking the business systems",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2026-12-31T15:05:14Z",
-     "checked_by": "This job is the check",
-     "long": true
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2026-12-31T20:21:42Z",
+   "jobs": [],
    "problems": 0
   },
   {
@@ -369,7 +353,7 @@
    "name": "Socials",
    "score": 62,
    "verdict": "fail",
-   "checked_at": "2026-12-31T12:50:22Z",
+   "checked_at": "2026-12-31T20:30:01Z",
    "change": 0,
    "changed_since": false,
    "parts": [
@@ -383,10 +367,10 @@
     },
     {
      "name": "Granite Thunder",
-     "score": 88,
+     "score": 72,
      "verdict": "fail",
-     "checked_at": "2026-12-31T02:24:15Z",
-     "change": 21,
+     "checked_at": "2026-12-31T20:23:22Z",
+     "change": -16,
      "changed_since": false
     },
     {
@@ -400,7 +384,7 @@
    ],
    "note": "",
    "light": "bad",
-   "good_until": "2027-01-02T12:50:22Z",
+   "good_until": "2027-01-02T20:30:01Z",
    "live": false
   },
   {
@@ -420,13 +404,13 @@
    "name": "Health",
    "score": 74,
    "verdict": "fail",
-   "checked_at": "2026-12-31T12:50:22Z",
+   "checked_at": "2026-12-31T20:30:01Z",
    "change": 0,
    "changed_since": false,
    "parts": [],
    "note": "Held down until every live check passes.",
    "light": "bad",
-   "good_until": "2027-01-02T12:50:22Z",
+   "good_until": "2027-01-02T20:30:01Z",
    "live": false
   },
   {
@@ -559,11 +543,11 @@
   {
    "id": "acreage-finder",
    "name": "Acreage Finder",
-   "score": 91,
-   "verdict": "pass",
-   "checked_at": "2026-12-31T11:01:52Z",
-   "change": -1,
-   "changed_since": true,
+   "score": 84,
+   "verdict": "fail",
+   "checked_at": "2026-12-31T20:17:32Z",
+   "change": -7,
+   "changed_since": false,
    "parts": [],
    "note": "",
    "live": true
@@ -672,8 +656,8 @@
    "items": [
     {
      "what": "Fix it, then check it again",
-     "for": "Granite Storms",
-     "at": "2026-12-31T02:10:58Z"
+     "for": "Granite Thunder",
+     "at": "2026-12-31T20:23:22Z"
     },
     {
      "what": "Fix it, then check it again",
@@ -686,9 +670,9 @@
      "at": "2026-12-31T10:08:00Z"
     },
     {
-     "what": "Check it again, it changed since its last check",
+     "what": "Fix it, then check it again",
      "for": "Acreage Finder",
-     "at": "2026-12-31T11:01:52Z"
+     "at": "2026-12-31T20:17:32Z"
     },
     {
      "what": "Next main project to start",
@@ -710,44 +694,84 @@
      "long": true,
      "by": "Builder AI",
      "where": "Main computer"
+    },
+    {
+     "what": "Working on the wording",
+     "for": "Granite Storms",
+     "kind": "build",
+     "since": "2026-12-31T20:09:15Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Main computer"
     }
    ]
   },
   {
    "id": "checking",
    "name": "Being checked",
-   "items": [
-    {
-     "what": "Checking the live channels",
-     "for": "Granite Thunder",
-     "kind": "check",
-     "since": "2026-12-31T20:08:04Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Main computer"
-    },
-    {
-     "what": "Checking the business systems",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2026-12-31T15:05:14Z",
-     "checked_by": "This job is the check",
-     "long": true,
-     "by": "Checker AI",
-     "where": "Second computer"
-    }
-   ]
+   "items": []
   },
   {
    "id": "ready",
    "name": "Ready for you",
-   "items": []
+   "items": [
+    {
+     "what": "New version, passed at 92",
+     "for": "Acreage Finder",
+     "at": "2026-12-31T20:27:06Z"
+    }
+   ]
   },
   {
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the live version",
+     "for": "Acreage Finder",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Main computer",
+     "at": "2026-12-31T20:27:49Z",
+     "result": "Passed at 92"
+    },
+    {
+     "what": "Checking the live channels",
+     "for": "Granite Thunder",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Main computer",
+     "at": "2026-12-31T20:24:50Z",
+     "result": "Did not pass at 72"
+    },
+    {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Second computer",
+     "at": "2026-12-31T20:21:42Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Working on a new version",
+     "for": "Acreage Finder",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2026-12-31T20:21:05Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Checking the live version",
+     "for": "Acreage Finder",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Main computer",
+     "at": "2026-12-31T20:18:20Z",
+     "result": "Did not pass at 84"
+    },
     {
      "what": "Checking the live channels",
      "for": "Granite Storms",
@@ -1008,20 +1032,20 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 34,
-   "read_at": "2026-12-31T20:07:59Z",
+   "read_at": "2026-12-31T20:35:11Z",
    "tone": "watch"
   },
   {
    "id": "checker",
    "name": "Checker AI",
-   "used": 73,
-   "read_at": "2026-12-31T20:07:59Z",
+   "used": 74,
+   "read_at": "2026-12-31T20:35:11Z",
    "tone": "watch"
   }
  ],
  "checks_today": {
-  "passed": 3,
-  "failed": 3
+  "passed": 4,
+  "failed": 5
  },
  "records_missing": 0
 }
