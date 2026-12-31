@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2026-12-31T15:36:27Z",
+ "made_at": "2026-12-31T15:39:46Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "5 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
+  "detail": "3 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -34,28 +34,8 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2026-12-31T15:34:51Z",
+   "heard_at": "2026-12-31T15:37:40Z",
    "jobs": [
-    {
-     "what": "Working on the early alarm",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2026-12-31T13:20:25Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "Main computer"
-    },
-    {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2026-12-31T15:32:01Z",
-     "checked_by": "Builder AI",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Main computer"
-    },
     {
      "what": "Checking the business systems",
      "for": "the business systems",
@@ -301,16 +281,8 @@
    "name": "Builder AI",
    "computer": "main",
    "state": "working",
-   "heard_at": "2026-12-31T15:35:43Z",
+   "heard_at": "2026-12-31T15:37:32Z",
    "jobs": [
-    {
-     "what": "Working on the early alarm",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2026-12-31T13:20:25Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
     {
      "what": "Working on a new version",
      "for": "My Progress",
@@ -335,18 +307,9 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "main",
-   "state": "working",
-   "heard_at": "2026-12-31T15:34:51Z",
-   "jobs": [
-    {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2026-12-31T15:32:01Z",
-     "checked_by": "Builder AI",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2026-12-31T15:37:40Z",
+   "jobs": [],
    "problems": 1
   },
   {
@@ -354,7 +317,7 @@
    "ai": "builder",
    "name": "Builder AI",
    "computer": "second",
-   "state": "waiting",
+   "state": "quiet",
    "heard_at": "2026-12-31T14:36:33Z",
    "jobs": [],
    "problems": 0
@@ -733,16 +696,6 @@
    "name": "Being built",
    "items": [
     {
-     "what": "Working on the early alarm",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2026-12-31T13:20:25Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "Main computer"
-    },
-    {
      "what": "Working on a new version",
      "for": "My Progress",
      "kind": "build",
@@ -760,16 +713,6 @@
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
-     "where": "Main computer"
-    },
-    {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2026-12-31T15:32:01Z",
-     "checked_by": "Builder AI",
-     "long": false,
-     "by": "Checker AI",
      "where": "Main computer"
     }
    ]
@@ -799,6 +742,24 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Checker AI",
+     "where": "Main computer",
+     "at": "2026-12-31T15:37:40Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Working on the early alarm",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2026-12-31T15:37:32Z",
+     "result": "Finished"
+    },
     {
      "what": "Working on the business systems",
      "for": "the business systems",
