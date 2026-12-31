@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ZbC97en/hyccQH5Zh3eNVZXrYxRiz9YbBFDm6Eiyw/8='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-1ppYQY8+9nQjvV42VXg4078LfLv46jcQQeMpN6Q7cXM='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
 <title>My Progress</title>
 <meta name="description" content="Private progress tracker for live sites, apps, games and system health. Honest checker scores, current work queue, and Design options.">
 <link rel="icon" href="data:,">
@@ -276,8 +276,10 @@ div.th{display:grid;place-items:center;font:800 20px var(--disp);color:var(--k);
 .lk{display:flex;gap:6px;margin-top:8px}.lk button{min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--panel2);font-weight:600;font-size:max(13.5px,var(--min));padding:8px 12px}
 .lk button:first-child{flex:1;text-align:left;display:flex;align-items:center;gap:8px}.lk i{display:inline-block;width:34px;height:16px;border-radius:5px}
 /* glass tab bar */
-.tabs{position:fixed;left:50%;transform:translateX(-50%);bottom:12px;width:calc(100% - 20px);max-width:410px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:color-mix(in srgb,var(--panel) 72%,transparent);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid color-mix(in srgb,var(--ink) 18%,transparent);border-radius:24px;z-index:8;box-shadow:0 16px 34px -12px #000c}
-.tabs button{background:none;border:0;padding:8px 2px 7px;font-size:12px;line-height:1.1;color:var(--ink2);display:grid;justify-items:center;gap:3px;min-height:56px;min-width:0;position:relative;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tabs{position:fixed;left:50%;transform:translateX(-50%);bottom:12px;width:calc(100% - 20px);max-width:430px;display:grid;grid-template-columns:repeat(auto-fit,minmax(46px,1fr));background:color-mix(in srgb,var(--panel) 72%,transparent);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid color-mix(in srgb,var(--ink) 18%,transparent);border-radius:24px;z-index:8;box-shadow:0 16px 34px -12px #000c}
+/* same columns as the bar: when the bar needs two rows (big zoom), the page gets the extra room at the end */
+.tabs-gap{display:grid;grid-template-columns:repeat(auto-fit,minmax(46px,1fr));width:calc(100% - 20px);max-width:430px;margin:-56px auto 0;visibility:hidden;pointer-events:none}.tabs-gap i{height:56px}
+.tabs button{background:none;border:0;padding:8px 0 7px;font-size:12px;line-height:1.1;color:var(--ink2);display:grid;justify-items:center;gap:3px;min-height:56px;min-width:0;position:relative;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tabs button.on{color:var(--acct,var(--acc));font-weight:600}.tabs svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .tabs em{position:absolute;top:4px;left:54%;font:700 11px var(--mono);font-style:normal;background:var(--acc);color:var(--accink);border-radius:999px;min-width:17px;height:17px;padding:0 4px;display:grid;place-items:center}
 /* sheet */
@@ -361,7 +363,7 @@ div.th{display:grid;place-items:center;font:800 20px var(--disp);color:var(--k);
  .menu i{font:800 max(14px,var(--min))/24px var(--body);font-style:normal;min-width:24px;border-radius:12px;background:var(--acc);color:var(--accink);display:inline-block;text-align:center;margin-left:8px;padding:0 6px}.menu .on i{background:var(--accink);color:var(--acct,var(--acc))}
  .menu button:hover{background:var(--panel)}.menu button.on{background:var(--acc);color:var(--accink)}
  .top>b:has(+.menu){margin-right:0}
- .tabs{display:none}
+ .tabs,.tabs-gap{display:none}
  .chip{font:600 max(15px,var(--min)) var(--body);padding:8px 14px}
  .hero{padding:84px 44px 30px}.hero .in{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:end}
  .hero.h0{padding-top:110px;min-height:600px;display:grid;align-items:end}
@@ -515,10 +517,12 @@ div.th{display:grid;place-items:center;font:800 20px var(--disp);color:var(--k);
 .mcard .mbadges{display:flex;flex-wrap:wrap;gap:4px;margin-top:2px}
 .mcard .b-live,.mcard .b-ready{font-size:11px!important;padding:2px 6px}
 @media(max-width:520px){.po-bars{grid-template-columns:1fr;gap:6px}}
-</style></head><body>
+</style>
+<link rel="stylesheet" href="business.css"></head><body>
 <div id="app"></div>
 <div class="shade" id="shade" role="dialog" aria-modal="true" aria-label="Options"><div class="sheet" id="sheet"></div></div>
 <script src="data.js"></script>
+<script src="business.js"></script>
 <script>
 /* ---------- defensive globals, agreed schema & ONE shared Sydney clock ---------- */
 if(typeof P==="undefined")window.P=[];
@@ -711,9 +715,9 @@ const onMqChange=()=>{if((location.hash||"#home")=="#projects")draw();else syncF
 if(MQ_WIDE.addEventListener)MQ_WIDE.addEventListener("change",onMqChange);
 else if(MQ_WIDE.addListener)MQ_WIDE.addListener(onMqChange);
 /* ---------- parts ---------- */
-const ic={home:'<path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"/>',projects:'<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>',all:'<path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/>',ideas:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/>',design:'<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>'};
-const tabs=v=>`<div class="tabs">${[["home","Home"],["projects","Projects"],["all","Everything"],["ideas","Ideas"],["design","Design"]].map(t=>`<button class="${v==t[0]?"on":""}" ${t[0]=="design"?"data-opt":`data-go="${t[0]}"`}><svg viewBox="0 0 24 24">${ic[t[0]]}</svg>${t[1]}${t[0]=="home"&&NEED.length?`<em>${NEED.length}</em>`:""}</button>`).join("")}</div>`;
-const MENU=[["home","Home"],["projects","Projects"],["all","Everything"],["ideas","Ideas"],["design","Design"]];
+const ic={home:'<path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"/>',projects:'<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>',all:'<path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/>',ideas:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/>',business:'<path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M4 12.5h16"/><rect x="4" y="7" width="16" height="12" rx="1.5"/>',design:'<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>'};
+const tabs=v=>`<div class="tabs-gap" aria-hidden="true">${"<i></i>".repeat(6)}</div><div class="tabs">${[["home","Home"],["business","Business"],["projects","Projects"],["all","All"],["ideas","Ideas"],["design","Design"]].map(t=>`<button class="${v==t[0]?"on":""}"${v==t[0]?' aria-current="page"':""}${t[0]=="all"?' aria-label="All, everything"':""} ${t[0]=="design"?"data-opt":`data-go="${t[0]}"`}><svg viewBox="0 0 24 24">${ic[t[0]]}</svg>${t[1]}${t[0]=="home"&&NEED.length?`<em>${NEED.length}</em>`:""}</button>`).join("")}</div>`;
+const MENU=[["home","Home"],["business","My business"],["projects","Projects"],["all","Everything"],["ideas","Ideas"],["design","Design"]];
 const menu=active=>`<nav class="menu" aria-label="Main navigation">${MENU.map(t=>`<button class="${active==t[0]?"on":""}" ${t[0]=="design"?"data-opt":`data-go="${t[0]}"`}>${t[1]}${t[0]=="home"&&NEED.length?`<i>${NEED.length}</i>`:""}</button>`).join("")}</nav>`;
 const fmtAgeShort=hrs=>{if(hrs==null||!Number.isFinite(hrs))return"date unknown";const h=Math.max(0,Math.floor(hrs));if(h<1)return"under 1h old";if(h<48)return h+"h old";return Math.floor(h/24)+"d old"};
 const parseFullIso=raw=>{const s=String(raw||"").trim();if(!s||!s.includes("T"))return NaN;return Date.parse(s)};
@@ -792,6 +796,7 @@ const topbar=(back,extra,active)=>{
   chipCls=st==="local"?"":"stale";
   chipTxt=st==="local"?`Saved · ${age.dateLabel}`:`Updated ${age.dateLabel}`;
  }
+ if(cur=="business")({wipTxt,chipCls,chipTxt}=businessTop());
  const warnBanner=isOffline
   ?`<div class="feed-warn" role="status">Offline — showing the saved copy from ${esc(age.dateLabel)}${age.stale?" ("+esc(age.ageText)+")":""}.</div>`
   :st==="error"
@@ -801,7 +806,7 @@ const topbar=(back,extra,active)=>{
   :age.stale
   ?`<div class="feed-warn" role="status">Data is ${esc(age.ageText)} (last updated ${esc(age.dateLabel)}) — not live right now.</div>`
   :"";
- return `<div class="wip">${esc(wipTxt)}</div>${warnBanner}<div class="top">${back?`<button class="back" data-go="${back}">‹ Back</button><b></b>${menu(cur)}${extra||""}`:`<button class="logo" data-go="home" aria-label="Home"></button><b>Progress</b>${menu(cur)}<span class="chip ${chipCls}"><i class="dot"></i>${esc(chipTxt)}</span>`}</div>`;
+ return `<div class="wip">${esc(wipTxt)}</div>${cur=="business"?"":warnBanner}<div class="top">${back?`<button class="back" data-go="${back}">‹ Back</button><b></b>${menu(cur)}${extra||""}`:`<button class="logo" data-go="home" aria-label="Home"></button><b>Progress</b>${menu(cur)}<span class="chip ${chipCls}"><i class="dot"></i>${esc(chipTxt)}</span>`}</div>`;
 };
 const WALL=["world-recipe-book","racing-app","hillview-refuge","quiet-flights","hull-studio","share-crypto-trades","vibearcade","bargain-finder","survive-offline","wavessa","app-finder","backbone-live"];
 const wall=()=>`<div class="wall"><div class="gr">${WALL.concat(WALL.slice(0,4)).map(w=>`<img src="img/${w}.jpg" alt="">`).join("")}</div></div>`;
@@ -1035,7 +1040,7 @@ function home(){
  const waitHtml=NEED.length?NEED.map(p=>{const cmd=sayCmdOf(p);return `<button class="act" data-go="p-${p.id}"><span><b>${esc(p.n)}</b><small>${esc(waitBodyOf(p))}</small>${cmd?`<span class="act-cmd">Type: ${esc(cmd)}</span>`:""}</span><i>›</i></button>`}).join(""):`<div class="empty-ok">All clear — nothing waiting on you right now.</div>`;
  const noticeHtml=NOTICES.map(p=>`<button class="sys-notice" data-go="p-${p.id}"><span><small class="sn-lbl">Backup notice · info</small><b>${esc(p.need)}</b></span><i>›</i></button>`).join("");
  const liveFailsSec=LIVE_FAILS.length?`<section class="full"><div class="sec" id="live-fails"><h3>Live not passed</h3><span>${LIVE_FAILS.length} ${LIVE_FAILS.length==1?"site":"sites"} · tap to open</span></div><div class="pad"><div class="fail-list">${LIVE_FAILS.map(p=>`<button class="fail-chip" data-go="p-${p.id}"><span class="fc-dot" aria-hidden="true"></span><span><b>${esc(p.n)}</b><small>${failScoreOf(p)!=null?`Not passed · ${failScoreOf(p)}/100`:"Live · not passed"}</small></span><i>›</i></button>`).join("")}</div></div></section>`:"";
- return topbar("","","home")+shTopStrip()+(S.top=="live"&&reelList().length?liveTop(short,moves):`<div class="hero h0">${wall()}${tops[S.top]||tops.gauge}</div>`)+`
+ return topbar("","","home")+businessCard()+shTopStrip()+(S.top=="live"&&reelList().length?liveTop(short,moves):`<div class="hero h0">${wall()}${tops[S.top]||tops.gauge}</div>`)+`
  <div class="cols">
  ${shHomeStrip()}
  <section><div class="sec" id="need"><h3>Waiting on you</h3><span>${NEED.length} ${NEED.length==1?"item":"items"} · tap to open</span></div>
@@ -1171,7 +1176,7 @@ function opt(){
 /* ---------- routing + Back scroll memory ---------- */
 function draw(){
  const h=(location.hash||"#home").slice(1),p=h.startsWith("p-")&&P.find(x=>x.id==h.slice(2));
- document.getElementById("app").innerHTML=p?project(p):h=="projects"?projects():h=="all"?everything():h=="ideas"?ideas():home();
+ document.getElementById("app").innerHTML=p?project(p):h=="projects"?projects():h=="all"?everything():h=="ideas"?ideas():h=="business"?businessView():home();
  syncFolds();
  grow();
 }
