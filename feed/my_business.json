@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2026-12-31T22:21:39Z",
+ "made_at": "2026-12-31T22:52:01Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -26,7 +26,7 @@
    "name": "Main Coordinator",
    "role": "Decides whose turn it is and gives you the updates",
    "group": "top",
-   "state": "working",
+   "state": "quiet",
    "note": "",
    "heard_at": "2026-12-31T21:50:57Z",
    "jobs": [],
@@ -235,25 +235,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2026-12-31T22:20:10Z",
-   "busy": 14,
-   "memory": 77,
+   "heard_at": "2026-12-31T22:50:10Z",
+   "busy": 11,
+   "memory": 79,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2026-12-31T22:20:12Z",
-   "busy": 4,
+   "heard_at": "2026-12-31T22:50:12Z",
+   "busy": 5,
    "memory": 21,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2026-12-31T22:20:11Z",
-   "busy": 4,
-   "memory": 53,
+   "heard_at": "2026-12-31T22:50:11Z",
+   "busy": 3,
+   "memory": 54,
    "too_busy": false
   }
  ],
@@ -1044,14 +1044,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 34,
-   "read_at": "2026-12-31T22:20:10Z",
+   "read_at": "2026-12-31T22:50:10Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 74,
-   "read_at": "2026-12-31T22:20:10Z",
+   "read_at": "2026-12-31T22:50:10Z",
    "tone": "watch"
   }
  ],
