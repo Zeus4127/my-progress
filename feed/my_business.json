@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2026-12-31T22:52:01Z",
+ "made_at": "2026-12-31T23:22:23Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -37,7 +37,7 @@
    "name": "Health and business",
    "role": "Looks after the health scores, brains and business page",
    "group": "top",
-   "state": "working",
+   "state": "quiet",
    "note": "",
    "heard_at": "2026-12-31T22:01:45Z",
    "jobs": [],
@@ -235,24 +235,24 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2026-12-31T22:50:10Z",
-   "busy": 11,
-   "memory": 79,
+   "heard_at": "2026-12-31T23:20:10Z",
+   "busy": 9,
+   "memory": 78,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2026-12-31T22:50:12Z",
-   "busy": 5,
+   "heard_at": "2026-12-31T23:20:12Z",
+   "busy": 4,
    "memory": 21,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2026-12-31T22:50:11Z",
-   "busy": 3,
+   "heard_at": "2026-12-31T23:20:11Z",
+   "busy": 4,
    "memory": 54,
    "too_busy": false
   }
@@ -263,7 +263,7 @@
    "ai": "builder",
    "name": "Builder AI",
    "computer": "main",
-   "state": "working",
+   "state": "quiet",
    "heard_at": "2026-12-31T22:01:45Z",
    "jobs": [
     {
@@ -1044,14 +1044,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 34,
-   "read_at": "2026-12-31T22:50:10Z",
+   "read_at": "2026-12-31T23:20:11Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 74,
-   "read_at": "2026-12-31T22:50:10Z",
+   "read_at": "2026-12-31T23:20:11Z",
    "tone": "watch"
   }
  ],
