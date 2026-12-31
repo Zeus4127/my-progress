@@ -1,140 +1,148 @@
-/* "My business" screen. Reads ONE file, feed/my_business.json, and shows it. Loaded before the page's own
- * script, whose helpers (esc, topbar, tabs, getJSON, sydDay, draw) are only used once that has run.
- * Honesty rules: nothing moves by itself, and any reading over an hour old says "Not heard from since ...". */
-let BIZ=null,BIZ_ERR=false;
-const BIZ_OPEN={},BIZ_ALL={};
+/* "My business": one live map of the whole system. Reads ONE file, feed/my_business.json.
+ * Colour = how it is going. A number or a mark always goes with the colour. Tap anything for the few facts behind it.
+ * Honesty rules: a reading over an hour old turns grey, and lines only move where a job is really open. */
+let BIZ=null,BIZ_ERR=false,BIZ_TAP="";
 const bzList=v=>Array.isArray(v)?v.filter(x=>x&&typeof x=="object"):[];
 const bzMs=v=>{const t=Date.parse(v||"");return Number.isFinite(t)?t:null};
 const bzNum=v=>typeof v=="number"&&Number.isFinite(v)?v:null;
-const bzLimit=()=>(bzNum(BIZ&&BIZ.stale_minutes)||60)*6e4;
-const bzOld=v=>{const t=bzMs(v);return t==null||Date.now()-t>bzLimit()};
+const bzOld=v=>{const t=bzMs(v);return t==null||t-Date.now()>3e5||Date.now()-t>(bzNum(BIZ&&BIZ.stale_minutes)||60)*6e4};
+/* health, socials and brains each carry their own "good until" time: past it, missing or unreadable means no reading */
+const bzGone=s=>{const u=bzMs(s.good_until),n=Date.now();return u==null||n>=u||u-n>1728e5||(s.checked_at!=null&&!(n-bzMs(s.checked_at)<1728e5))};
 const bzFileOld=()=>!BIZ||bzOld(BIZ.made_at);
 const bzClock=v=>{
- const t=bzMs(v);if(t==null)return"no time recorded";
+ const t=bzMs(v);if(t==null)return"no reading";
  const f=o=>new Intl.DateTimeFormat("en-AU",{timeZone:SYD_TZ,...o}).format(new Date(t));
  const time=f({hour:"numeric",minute:"2-digit"}).toLowerCase();
  return sydDay(t)==sydDay(Date.now())?time:f({day:"numeric",month:"short"})+", "+time;
 };
-const bzSpan=v=>{
- const t=bzMs(v);if(t==null)return"";
- const m=Math.max(0,Math.floor((Date.now()-t)/6e4)),h=Math.floor(m/60);
- return m<1?"under a minute":m<60?`${m} min`:h<48?`${h} h${m%60?` ${m%60} min`:""}`:`${Math.floor(h/24)} days`;
+const bzSpan=v=>{const t=bzMs(v);if(t==null)return"";const m=Math.max(0,Math.floor((Date.now()-t)/6e4)),h=Math.floor(m/60);return m<60?`${m} min`:h<48?`${h} h ${m%60} min`:`${Math.floor(h/24)} days`};
+const bzCap=s=>String(s||"").replace(/^the /,"").replace(/^./,c=>c.toUpperCase());
+
+/* ---------- the four colours ---------- */
+const TONES={good:["Good","✓"],watch:["Watch","!"],bad:["Bad","✕"],none:["Unknown","?"]};
+const bzRate=p=>p==null?"none":p>=80?"good":p>=60?"watch":"bad";
+/* a failed check is never green, however high it scored */
+const bzTone=s=>s.verdict=="pass"?(s.changed_since?"watch":"good"):s.verdict=="fail"?(bzNum(s.score)>=70?"watch":"bad"):"none";
+
+/* ---------- icons, drawn as lines ---------- */
+const BI={you:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/>',boss:'<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.500v5M12 12.500l-5.500 4.500M12 12.500l5.500 4.500"/>',
+health:'<path d="M3 12h4l2-6 4 13 3-7h5"/>',brains:'<path d="M12 5a3.500 3.500 0 0 0-6.500 1.500A3.500 3.500 0 0 0 4 13a3.500 3.500 0 0 0 4 5.500 3 3 0 0 0 4 .5zM12 5a3.500 3.500 0 0 1 6.500 1.500A3.500 3.500 0 0 1 20 13a3.500 3.500 0 0 1-4 5.500 3 3 0 0 1-4 .5z"/>',business:'<rect x="4" y="13" width="6" height="7" rx="1"/><rect x="14" y="13" width="6" height="7" rx="1"/><rect x="9" y="4" width="6" height="6" rx="1"/>',
+main:'<rect x="4" y="5" width="16" height="11" rx="1.500"/><path d="M2 20h20"/>',second:'<rect x="3" y="5" width="12" height="10" rx="1.500"/><path d="M9 15v4M6 19h6"/><rect x="17" y="5" width="4" height="14" rx="1"/>',third:'<rect x="5" y="6" width="14" height="10" rx="1.500"/><path d="M3 19h18"/>',
+storm:'<path d="M7 15a4 4 0 0 1 .5-8 5 5 0 0 1 9.500 1.500 3.300 3.300 0 0 1 0 6.500M13 11l-3 5h4l-3 5"/>',music:'<circle cx="7" cy="18" r="2.500"/><circle cx="17" cy="16" r="2.500"/><path d="M9.500 18V6l10-2v12"/>',post:'<path d="M4 11v3l11 5V6zM15 9a4 4 0 0 1 0 7M7 15v4h3"/>',ring:'<path d="M12 4a8 8 0 1 0 8 8M12 8a4 4 0 1 0 4 4M12 12l7-7"/>',lock:'<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+house:'<path d="M4 11l8-7 8 7v9H4zM10 20v-6h4v6"/>',cube:'<path d="M12 3l8 4.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"/>',dog:'<path d="M4 20V5M4 5h13l-3 4 3 4H4"/>',chart:'<path d="M4 19V5M4 19h16M8 15l4-5 3 3 5-7"/>',land:'<path d="M3 19l6-10 4 6 3-4 5 8z"/>',phone:'<rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/>',tag:'<path d="M4 4h8l8 8-8 8-8-8zM8.500 8.500h.01"/>',shield:'<path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM12 8v7M8.500 11.500h7"/>',food:'<path d="M7 3v18M4 3v5a3 3 0 0 0 6 0V3M17 3c-3 2-3 8 0 9v9"/>',plane:'<path d="M3 13l18-9-6 17-4-7zM11 14l10-10"/>',tent:'<path d="M12 4L3 20h18zM12 11l-4 9M12 11l4 9"/>',fit:'<path d="M3 12h18M6 7v10M18 7v10M3 10v4M21 10v4"/>',page:'<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 9h16M9 9v11"/>'};
+const bzIc=k=>`<svg class="bi" viewBox="0 0 24 24" aria-hidden="true">${BI[k]||BI.page}</svg>`;
+const BZ_SHORT={"Granite Storms":["Storms","storm"],"Granite Thunder":["Thunder","music"],"Social Manager":["Social app","post"],"My Progress":["Progress","ring"],"Studio Hull":["Studio","house"],"Granite Belt 3D":["3D shop","cube"],"Track Edge":["Track","dog"],"Shares & Crypto":["Shares","chart"],"Acreage Finder":["Acreage","land"],"App Finder":["Apps","phone"],"Bargain Finder":["Bargains","tag"],"Survive Offline":["Survive","shield"],"World Recipe Book":["Recipes","food"],"Travel Hull":["Travel","plane"],"Hill View":["Hill View","tent"],"Pulse Routine":["Vibe","fit"],"Pitch sites":["Pitches","page"],"Private project":["Private","lock"]};
+
+const KIND={build:"building",check:"checking",manage:"looking after"};
+
+/* ---------- pieces ---------- */
+const bzMark=t=>`<i class="bm-mark" aria-hidden="true">${TONES[t][1]}</i>`;
+const bzRing=(pct,icon,t)=>`<span class="bm-ring" style="--p:${pct==null?0:Math.max(0,Math.min(100,pct))}">${bzIc(icon)}</span>`;
+/* one spoken name per box, and a mark on every box that is not good, so colour is never the only sign */
+const bzNode=(id,o,said,inner,cls="")=>`<button type="button" class="bm-n ${o.t} ${cls}" data-bm="${esc(id)}" aria-expanded="${BIZ_TAP==id}" aria-label="${esc(`${o.name}, ${said}, ${TONES[o.t][0]}`)}">${o.t=="good"?"":bzMark(o.t)}${inner}</button>`;
+/* wires: from the boxes above, into one line, out to the boxes below. Each drop takes the colour of the box it feeds. */
+const bzWire=(up,down,label="")=>{
+ const x=(i,n)=>(i+.5)*300/n,W=[];
+ up.forEach((u,i)=>W.push(`<path class="none${u.on&&!bzFileOld()?" on":""}" d="M${x(i,up.length)} 0V13"/>`));
+ const xs=[...up.map((_,i)=>x(i,up.length)),...down.map((_,i)=>x(i,down.length))];
+ if(xs.length>2||xs[0]!=xs[1])W.push(`<path class="none" d="M${Math.min(...xs)} 13H${Math.max(...xs)}"/>`);
+ down.forEach((d,i)=>W.push(`<path class="${d.t}${d.on&&!bzFileOld()?" on":""}" d="M${x(i,down.length)} 13V26"/>`));
+ return `<div class="bm-link"><svg class="bm-wire" viewBox="0 0 300 26" preserveAspectRatio="none" aria-hidden="true">${W.join("")}</svg>${label?`<span>${label}</span>`:""}</div>`;
 };
-const bzPlural=(n,one,many)=>`${n} ${n==1?one:many}`;
-/* ---------- states: always a word and a shape, never colour alone ---------- */
-const BZ_STATE={working:["Working","●"],waiting:["Waiting","◷"],stuck:["Stuck","▲"],quiet:["Not heard from","○"]};
-const bzState=(x,isTurn)=>{
- const s=BZ_STATE[x.state]?x.state:"quiet";
- if(bzFileOld())return"quiet";
- if(s=="stuck"||s=="quiet"||(s=="waiting"&&isTurn))return s;
- return bzOld(x.heard_at)?"quiet":s;
+
+/* ---------- everything on the map, worked out once ---------- */
+const FLOW=["waiting","building","checking","ready","done"];
+const bzModel=()=>{
+ const old=bzFileOld(),q=t=>old?"none":t,S=bzList(BIZ.scores),by=id=>S.find(s=>s.id==id)||{},M=bzList(BIZ.managers),mg=id=>M.find(m=>m.id==id)||{};
+ const W=bzList(BIZ.workers),need=bzList(BIZ.needs_you),fl=id=>bzList(BIZ.flow).find(f=>f.id==id),F=id=>bzList((fl(id)||{}).items);
+ const building=F("building"),checking=F("checking"),done=F("done"),waiting=F("waiting"),ready=F("ready"),jobs=[...building,...checking];
+ /* a zero only counts as good news when every record behind it was really there */
+ const whole=Array.isArray(BIZ.needs_you)&&FLOW.every(i=>fl(i)&&Array.isArray(fl(i).items))&&S.length>0&&M.length>0&&W.length>0&&bzList(BIZ.computers).length>0&&BIZ.records_missing===0&&!(!jobs.length&&W.some(w=>bzList(w.jobs).length));
+ const N={},put=(id,o)=>N[id]=o,num=n=>n||whole?String(n):"?",tone=(n,t)=>q(n?t:whole?"good":"none"),gap=["Some records could not be read","","none"];
+ const list=(l,none)=>[...(l.length?l:whole?[[none,""]]:[]),...(whole?[]:[gap])];
+ put("you",{t:tone(need.length,"watch"),name:"You",num:num(need.length),facts:list(need.map(n=>[n.title,n.say?`Type: ${n.say}`:""]),"Nothing is waiting on you")});
+ const heard=mg("main").heard_at;
+ put("boss",{t:q(!whole||bzOld(heard)?"none":"good"),name:"Coordinator",num:num(jobs.length),on:jobs.length,facts:[["Open jobs",num(jobs.length)],["Last heard",bzClock(heard)]]});
+ /* overall scores use the health system's own light, not a rule made up here */
+ for(const [id,name] of [["health","Health"],["socials","Socials"]]){const s=by(id),h=bzGone(s)?{...s,score:null}:s;put(id,{t:q(h.score==null||!TONES[h.light]?"none":h.light),name,pct:h.score,num:h.score==null?"?":`${h.score}<small>%</small>`,said:h.score==null?"no score":h.score+" percent",ic:id=="health"?"health":"post",facts:[["Score",h.score==null?"none":`${h.score}%`],["Scored",bzClock(h.checked_at)],...bzList(h.parts).map(p=>[p.name,p.score==null?"no score":`${p.score}%`,bzTone(p)])]})}
+ for(const [id,name,unit] of [["brains","Brains","ok"],["business","Structure","ready"]]){const s=by(id),g=s.ring&&s.ring.of&&!(id=="brains"&&bzGone(s))?s.ring:null;
+  put(id,{t:q(!g?"none":g.bad?"bad":g.warn?"watch":g.n==g.of?"good":"none"),name,pct:g?Math.round(100*g.n/g.of):null,num:g?`${g.n}<small>/${g.of} ${unit}</small>`:"?",said:g?`${g.n} of ${g.of} ${unit}`:"no reading",ic:id,
+   facts:!g?[["No reading",""]]:id=="brains"?[["Healthy",g.n,"good"],["With a problem",g.bad+g.warn,g.bad?"bad":g.warn?"watch":""],["Not heard from",g.unknown,g.unknown?"none":""]]:[["In place",g.n,"good"],["Partly there",g.warn,g.warn?"watch":""],["Missing",g.bad,g.bad?"bad":""],["This list still needs its own check","","none"]]})}
+ for(const [id,name] of [["builder","Builder AI"],["checker","Checker AI"]]){const f=bzList(BIZ.fuel).find(f=>f.id==id)||{},o=f.used==null||bzOld(f.read_at);
+  put("fuel-"+id,{t:q(o||!TONES[f.tone]?"none":f.tone),name,pct:f.used,said:f.used==null?"no reading":f.used+" percent used this week",on:W.some(w=>w.ai==id&&w.state!="quiet"&&bzList(w.jobs).length),facts:[["Used this week",f.used==null?"no reading":`${f.used}%`],["Left",f.used==null?"no reading":`${100-f.used}%`],["Read",bzClock(f.read_at)]]})}
+ for(const [id,name] of [["main","Main"],["second","Second"],["third","Laptop"]]){
+  const c=bzList(BIZ.computers).find(c=>c.id==id)||{},ws=W.filter(w=>w.computer==id),mine=ws.flatMap(w=>bzList(w.jobs)),n=mine.length,o=bzOld(c.heard_at),blank=c.busy==null||c.memory==null;
+  const stuck=ws.some(w=>w.state=="stuck"),quiet=n&&ws.every(w=>w.state=="quiet"||!bzList(w.jobs).length);
+  put("pc-"+id,{t:q(!c.id||(blank&&!o)?"none":o||stuck||c.too_busy?"bad":quiet||c.memory>=75||c.busy>=75?"watch":"good"),name,ic:id,c,num:old||!c.id?"?":o?"No word":`${n}<small> ${n==1?"job":"jobs"}</small>`,said:old||!c.id?"no reading":o?"no word":`${n} jobs, ${c.busy??"?"} percent busy, ${c.memory??"?"} percent memory`,on:n&&!quiet&&!o,
+   facts:[["Working",c.busy==null?"?":`${c.busy}%`],["Memory",c.memory==null?"?":`${c.memory}%`],["Last heard",bzClock(c.heard_at),o&&c.id?"bad":""],...(quiet?[["Its jobs have gone quiet","","watch"]]:[]),...mine.map(j=>[`${bzCap(j.for)}: ${KIND[j.kind]||"working"}`,bzSpan(j.since),j.long?"watch":""])]})}
+ /* today's checks only: a build job that stopped is not a failed check */
+ const res=done.filter(d=>d.kind=="check"&&/^(passed|did not pass)/i.test(d.result||"")),bad=res.filter(d=>/^did not/i.test(d.result)).length,ok=res.length-bad;
+ const job=l=>l.slice(0,8).map(i=>[bzCap(i.for||i.what),i.since?bzSpan(i.since):i.at?bzClock(i.at):"",i.long?"watch":""]);
+ const step=(id,name,l,t)=>put(id,{t,name,num:num(l.length),said:num(l.length),on:l.length,facts:list(job(l),"None right now")});
+ step("s-wait","To fix",waiting,tone(waiting.length,waiting.length>8?"bad":"watch"));
+ step("s-build","Build",building,tone(building.length,"good"));
+ step("s-check","Check",checking,tone(checking.length,"good"));
+ step("s-yes","Your yes",ready,tone(ready.length,"watch"));
+ step("s-done","Done",done,tone(done.length,"good"));N["s-done"].facts=list([["Finished today",num(done.length)]],"");
+ const P=S.length?[...bzList(by("socials").parts),...S.filter(s=>!["socials","health","brains","business"].includes(s.id))].map(s=>{
+  const [short,ic]=BZ_SHORT[s.name]||[s.name,"page"],live=jobs.filter(j=>j.for==s.name||(s.verdict=="private"&&/private/.test(j.for||""))).length,t=q(bzTone(s));
+  return Object.assign(put("p-"+s.name,{t,name:short,ic,pct:s.score,num:s.verdict=="private"?"–":s.score==null?"?":`${s.score}<small>%</small>`,said:s.score==null?(s.verdict=="private"?"kept private":"no score"):s.score+" percent"+(live?`, ${live} open`:""),on:live,facts:[[s.name,s.verdict=="private"?"Kept private":s.verdict=="pass"?"Passed":s.verdict=="fail"?"Failed":"Not checked",t],...(s.score==null?[]:[["Score",`${s.score}%`]]),...(s.checked_at?[["Checked",bzClock(s.checked_at)]]:[]),...(s.changed_since?[["Changed since its check","","watch"]]:[]),["Jobs on it now",live]]}),{id:"p-"+s.name});
+ }):[];
+ const rank={bad:0,watch:1,none:2,good:3};P.sort((a,b)=>rank[a.t]-rank[b.t]||(a.pct??101)-(b.pct??101));
+ /* ONE count for the whole page: every box on it. Home shows the same numbers. */
+ const count={good:0,watch:0,bad:0,none:0};Object.values(N).forEach(o=>count[o.t]++);
+ if(old)Object.values(N).forEach(o=>o.facts=o.facts.map(f=>[f[0],f[1]]));
+ return {N,P,old,bad,ok,count,whole};
 };
-const bzPill=(s,quiet="")=>`<span class="bz-pill ${s}"><i aria-hidden="true">${BZ_STATE[s][1]}</i>${s=="quiet"&&quiet&&!bzFileOld()?quiet:BZ_STATE[s][0]}</span>`;
-const bzHeard=(x,s,who="")=>x.heard_at?`${s=="quiet"?(who&&!bzFileOld()?who+" quiet since":"Not heard from since"):"Last heard"} ${esc(bzClock(x.heard_at))}`:"No reading yet";
-/* ---------- company chart ---------- */
-const bzTime=j=>j.since?(bzFileOld()?`Opened ${esc(bzClock(j.since))}`:`On it for ${esc(bzSpan(j.since))}`):"Start time not recorded";
-const bzChecked=j=>j.kind=="check"?"this job is the check":`checked by ${esc(j.checked_by)}`;
-const bzOn=j=>`${esc(j.by||"AI worker")}, ${esc(String(j.where||"computer not recorded").toLowerCase())}`;
-/* a department: the manager on one side, each worker that has a job there on the other */
-const bzManager=m=>{
- const proj=m.group=="project",main=m.id=="main",s=bzState(m,proj),jobs=bzList(m.jobs);
- return `<li class="bz-card ${s}${main?" boss":" dept"}"><div class="bz-lead"><div class="bz-hd"><h4>${esc(m.name)}</h4>${bzPill(s,!main&&jobs.length?"Quiet":"")}</div>
- ${proj?"":`<p>${esc(m.role)}</p>`}${m.note?`<p class="bz-flag">${esc(m.note)}</p>`:""}
- <div class="bz-meta"><span>${bzHeard(m,s,main?"":"Manager")}</span>${main?"<span>Answers to you</span>":""}</div></div>
- ${main?"":`<ul class="bz-jobs">${jobs.length?jobs.map(j=>`<li><small class="bz-by">${bzOn(j)}</small><b>${esc(j.what)}</b><small>${bzTime(j)}${j.long?" (<em>open over 3 hours</em>)":""}, ${bzChecked(j)}</small></li>`).join(""):`<li class="bz-nobody${m.note?" said":""}">No worker on it right now.</li>`}</ul>`}</li>`;
+/* the few facts behind a box, opened under its own row */
+const bzSheet=(m,ids)=>{
+ const o=ids.includes(BIZ_TAP)&&m.N[BIZ_TAP];if(!o)return"";
+ return `<div class="bm-sheet ${o.t}" role="status"><b>${esc(o.name)} <em>${TONES[o.t][0]}</em></b><dl>${o.facts.map(f=>`<div class="${f[2]||""}"><dt>${esc(f[0])}</dt><dd>${esc(f[1])}</dd></div>`).join("")}</dl></div>`;
 };
-/* The jobs are written out once, under their department. Here each worker only gets a count and the names. */
-const bzTags=jobs=>{
- const n={};jobs.forEach(j=>{const k=String(j.for||"Other work").replace(/^(the|a) /,"");n[k]=(n[k]||0)+1});
- return Object.entries(n).map(([k,c])=>esc(k.charAt(0).toUpperCase()+k.slice(1))+(c>1?` (${c})`:"")).join(", ");
+const bzMap=()=>{
+ const m=bzModel(),N=m.N,g=id=>N[id],T=id=>({t:g(id).t,on:g(id).on}),bar=(l,v)=>`<span class="bm-m"><small>${l}</small><small>${v==null?"?":v+"%"}</small><span class="bm-bar"><i style="width:${v||0}%"></i></span></span>`;
+ const mg=["health","brains","business","socials"],fu=["fuel-builder","fuel-checker"],pc=["pc-main","pc-second","pc-third"],st=["s-wait","s-build","s-check","s-yes","s-done"];
+ const sick=m.P.filter(p=>p.t!="good"),fine=m.P.filter(p=>p.t=="good"),open=n=>n?`<em>${n} ${n==1?"job":"jobs"} on</em>`:"";
+ const rt=m.old||!(m.ok+m.bad)?"none":m.bad?"bad":"good";
+ return `<div class="bm-sum">${["bad","watch","good","none"].map(t=>`<span class="${t}">${bzMark(t)}<b>${m.count[t]}</b>${TONES[t][0]}</span>`).join("")}</div>
+ ${m.whole||m.old?"":`<p class="bm-gap none">${bzMark("none")} Some records could not be read</p>`}
+ <div class="bm">
+ <div class="bm-row one">${bzNode("you",g("you"),g("you").num+" to do",`${bzIc("you")}<b>You</b><strong>${g("you").num}<small> to do</small></strong>`,"big")}</div>${bzSheet(m,["you"])}
+ ${bzWire([{}],[T("boss")],"your yes ↓ ↑ updates")}
+ <div class="bm-row one">${bzNode("boss",g("boss"),g("boss").num+" jobs",`${bzIc("boss")}<b>Coordinator</b><strong>${g("boss").num}<small> jobs</small></strong>`,"big")}</div>${bzSheet(m,["boss"])}
+ ${bzWire([{}],mg.map(T),"watches")}
+ <div class="bm-row four">${mg.map(k=>bzNode(k,g(k),g(k).said,`${bzRing(g(k).pct,g(k).ic,g(k).t)}<strong>${g(k).num}</strong><b>${g(k).name}</b>`)).join("")}</div>${bzSheet(m,mg)}
+ ${bzWire([{on:g("boss").on}],fu.map(T),"jobs go to")}
+ <div class="bm-row two">${fu.map(k=>bzNode(k,g(k),g(k).said,`<span class="bm-top"><b>${g(k).name}</b><strong>${g(k).pct==null?"?":g(k).pct+"<small>%</small>"}</strong></span><span class="bm-bar"><i style="width:${g(k).pct||0}%"></i></span><small>used this week</small>`,"fuel")).join("")}</div>${bzSheet(m,fu)}
+ ${bzWire(fu.map(k=>({on:g(k).on})),pc.map(T),"work on")}
+ <div class="bm-row three">${pc.map(k=>{const o=g(k);return bzNode(k,o,o.said,`${bzIc(o.ic)}<strong>${o.num}</strong><b>${o.name}</b>${bar("CPU",o.c.busy)}${bar("Mem",o.c.memory)}`,"pc")}).join("")}</div>${bzSheet(m,pc)}
+ ${bzWire(pc.map(k=>({on:g(k).on})),[T("s-build")],"work flows")}
+ <div class="bm-pipe">${st.map(k=>bzNode(k,g(k),g(k).said,`<strong>${g(k).num}</strong><b>${g(k).name}</b>`,"step")).join("")}</div>
+ <div class="bm-back ${rt}"><svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0V12H30V3"/><path class="tip" d="M24 8L30 2L36 8"/></svg><span>${rt=="none"?"No check results today":`Checks today: <b class="good">${m.ok}</b> passed · <b class="bad">${m.bad}</b> failed, back to fix`}</span></div>${bzSheet(m,st)}
+ ${bzWire([{on:g("s-build").on}],[{t:sick[0]?sick[0].t:fine[0]?"good":"none"}],"projects")}
+ ${sick.length?`<div class="bm-grid">${sick.map(p=>bzNode(p.id,p,p.said,`${bzRing(p.pct,p.ic,p.t)}<strong>${p.num}</strong><b>${esc(p.name)}</b>${open(p.on)}`,"proj")).join("")}</div>${bzSheet(m,sick.map(p=>p.id))}`:""}
+ ${fine.length?`<div class="bm-fine">${fine.map(p=>bzNode(p.id,p,p.said,`<span>${bzIc(p.ic)}<strong>${p.num}</strong></span><b>${esc(p.name)}</b>${open(p.on)}`,"ok")).join("")}</div>${bzSheet(m,fine.map(p=>p.id))}`:""}
+ ${m.P.length?"":`<p class="bm-empty">No project scores to show</p>`}
+ </div>`;
 };
-const bzWorker=w=>{
- const s=bzState(w),jobs=bzList(w.jobs),p=bzNum(w.problems)||0;
- return `<li class="bz-roll"><div class="bz-hd"><h5>${esc(w.name)}</h5>${bzPill(s)}</div>
- <small>${jobs.length?`<b>${bzPlural(jobs.length,"job","jobs")}:</b> ${bzTags(jobs)}`:s=="waiting"?"No job, ready for the next one":"No job right now"}</small>
- <small>${bzHeard(w,s)}${p?`. <em>${bzPlural(p,"problem","problems")} reported</em>`:""}</small></li>`;
-};
-const bzComputer=c=>{
- const old=bzFileOld()||bzOld(c.heard_at),busy=bzNum(c.busy),mem=bzNum(c.memory);
- return `<li class="bz-card"><h4>${esc(c.name)}</h4><small>${old?`Not heard from since ${esc(bzClock(c.heard_at))}`:`${c.too_busy?"<em>Too busy: </em>":""}${busy==null?"Not measured":`${busy}% busy`}${mem==null?"":`, memory ${mem}% full`} at ${esc(bzClock(c.heard_at))}`}</small>
- <ul>${bzList(BIZ.workers).filter(w=>w.computer==c.id).map(bzWorker).join("")}</ul></li>`;
-};
-const bzFold=(key,open,head,body,cls="")=>`<details class="bz-fold ${cls}" data-bz-fold="${key}"${(key in BIZ_OPEN?BIZ_OPEN[key]:open)?" open":""}><summary>${head}<i class="bz-chev" aria-hidden="true"></i></summary>${body}</details>`;
-const bzChart=()=>{
- const M=bzList(BIZ.managers),boss=M.filter(m=>m.id=="main"),idle=m=>m.group=="project"&&m.state=="waiting"&&!bzList(m.jobs).length;
- const on=M.filter(m=>m.id!="main"&&!idle(m)),off=M.filter(idle);
- const W=bzList(BIZ.workers),pcs=`<ul class="bz-list pcs">${bzList(BIZ.computers).map(bzComputer).join("")}</ul>`;
- return `<div class="bz-you"><b>You</b><small>The boss. You make the final call.</small></div>
- <ul class="bz-tier bz-boss">${boss.map(bzManager).join("")}</ul>
- <ul class="bz-list depts">${on.map(bzManager).join("")}</ul>
- ${off.length?bzFold("turn",false,`<span><b>${bzPlural(off.length,"more project manager is","more project managers are")} waiting their turn</b><small>No worker on these right now. Tap to see each one</small></span>`,`<ul class="bz-turn">${off.map(m=>`<li><b>${esc(m.name)}</b>${bzPill(bzState(m,true))}<small>${m.heard_at?`${bzOld(m.heard_at)?"Not heard from since":"Last heard"} ${esc(bzClock(m.heard_at))}`:"No reading yet"}</small></li>`).join("")}</ul>`):""}
- <div id="bz-workers">${MQ_WIDE.matches?`<h4 class="bz-tname">The workers, by computer</h4>${pcs}`:bzFold("pcs",false,`<span><b>The workers, by computer</b><small>${W.filter(w=>bzState(w)=="working").length} of ${W.length} working. Tap to see each one</small></span>`,pcs)}</div>
- <p class="bz-foot">This page is public, so the two AIs go by their usual job: one mostly builds, the other mostly checks. They can swap, but nobody checks their own work.</p>`;
-};
-/* ---------- the row of big numbers: each is a plain count of what is on this screen ---------- */
-const bzBig=()=>{
- const W=bzList(BIZ.workers),F=id=>bzList((bzList(BIZ.flow).find(f=>f.id==id)||{}).items).length,S=bzList(BIZ.scores).filter(s=>s.live===true).concat(bzList((bzList(BIZ.scores).find(s=>s.id=="socials")||{}).parts));
- const n=[["bz-need",bzList(BIZ.needs_you).length,"waiting on you",bzList(BIZ.needs_you).length?"hot":""],["bz-workers",`${W.filter(w=>bzState(w)=="working").length}<small> of ${W.length}</small>`,"workers working",""],["bz-flow",F("building")+F("checking"),F("building")+F("checking")==1?"active job":"active jobs",""],["bz-scores",`${S.filter(s=>s.verdict=="pass").length}<small> of ${S.length}</small>`,"live checks passed",""]];
- return `<nav class="bz-big" aria-label="Big numbers. Tap one to go to it">${n.map(x=>`<button type="button" class="${x[3]}" data-sc="${x[0]}"><b>${x[1]}</b><span>${x[2]}</span></button>`).join("")}</nav>`;
-};
-/* ---------- scores ---------- */
-const BZ_VERDICT={pass:["Passed","pass"],fail:["Did not pass","fail"],none:["Not scored yet","none"],private:["Kept private","none"]};
-const bzChange=s=>{const c=bzNum(s.change);return !s.checked_at?"":c==null?"first score":c==0?"no change":`${c>0?"▲ up":"▼ down"} ${Math.abs(c)}`};
-const bzMark=()=>bzNum(BIZ.pass_mark)||85;
-const bzFlags=s=>`${s.verdict=="fail"&&bzNum(s.score)>=bzMark()?`<p class="bz-flag">Over the line, but a serious fault means it did not pass.</p>`:""}${s.changed_since?`<p class="bz-flag">Changed since this check, so it needs another.</p>`:""}`;
-const bzFacts=s=>{const w=(BZ_VERDICT[s.verdict]||BZ_VERDICT.none)[0];return `<div class="bz-meta"><span class="bz-word">${w}</span>${s.checked_at?`<span>Checked ${esc(bzClock(s.checked_at))}</span><span>${bzChange(s)}</span>`:""}</div>`};
-const bzBar=(v,mark)=>v==null?"":`<div class="bz-bar" role="img" aria-label="${v} out of 100. The pass line is ${mark}."><i style="width:${Math.max(0,Math.min(100,v))}%"></i><u style="left:${mark}%"></u></div>`;
-/* one line of the score table. A part (one channel, one brain) is the same line, set in a little */
-const bzScore=(s,part)=>{
- const v=bzNum(s.score),t=part===true?"h5":"h4";
- return `<li class="bz-score ${(BZ_VERDICT[s.verdict]||BZ_VERDICT.none)[1]}${part===true?" part":""}"><${t}>${esc(s.name)}</${t}><span class="bz-num">${v==null?"–":`${v}<small>/100</small>`}</span>
- <div class="bz-mid">${bzBar(v,bzMark())}${bzFlags(s)}${s.note?`<p>${esc(s.note)}</p>`:""}</div>${bzFacts(s)}</li>${bzList(s.parts).map(p=>bzScore(p,true)).join("")}`;
-};
-const bzScores=()=>{
- const all=bzList(BIZ.scores),cut=all.findIndex(s=>s.id=="studio-hull")+1||7,main=all.slice(0,cut),rest=all.slice(cut),bad=rest.filter(s=>s.verdict!="pass");
- return `<ul class="bz-scores">${main.map(s=>bzScore(s)).join("")}</ul>${rest.length?bzFold("rest",MQ_WIDE.matches,`<span><b>The other ${rest.length} projects</b><small>${rest.length-bad.length} passed${bad.length?`. Not passed: ${esc(bad.map(s=>`${s.name}${bzNum(s.score)==null?"":` ${s.score}`}`).join(", "))}`:""}</small></span>`,`<ul class="bz-scores rest">${rest.map(s=>bzScore(s)).join("")}</ul>`):""}`;
-};
-/* ---------- today's flow ---------- */
-const bzItem=(it,f)=>`<li><b>${esc(it.what)}</b><small>${it.for?`${esc(it.for.charAt(0).toUpperCase()+it.for.slice(1))}`:""}${it.by?` · ${esc(it.by)}`:""}</small>${it.since?`<small>${bzTime(it)}, ${bzChecked(it)}</small>`:""}${it.result?`<small><em class="${/not pass/.test(it.result)?"bad":/Part/.test(it.result)?"mid":""}">${esc(it.result)}</em>, ${esc(bzClock(it.at))}</small>`:it.at?`<small>${f=="waiting"?"Last checked":"Checked"} ${esc(bzClock(it.at))}</small>`:""}</li>`;
-const bzFlow=()=>`<div class="bz-flow">${bzList(BIZ.flow).map(f=>{
- const L=bzList(f.items),all=BIZ_ALL[f.id],show=all?L:L.slice(0,6);
- return bzFold("flow-"+f.id,false,`<span class="bz-count"><b>${L.length}</b><span>${esc(f.name)}</span></span>`,
-  L.length?`<ul class="bz-items">${show.map(i=>bzItem(i,f.id)).join("")}</ul>${L.length>6?`<button type="button" class="bz-more" data-bz-all="${esc(f.id)}">${all?"Show fewer":`Show all ${L.length}`}</button>`:""}`:`<p class="bz-none">Nothing here right now.</p>`,"bz-step");
-}).join("")}</div>`;
+
 /* ---------- the screen, and its card on Home ---------- */
-const bzHead=()=>{
- if(!BIZ)return{tone:"watch",title:BIZ_ERR?"No reading to show":"Getting the latest reading",detail:BIZ_ERR?"The business file could not be opened. Nothing here is being guessed.":"One moment."};
- const h=BIZ.headline&&typeof BIZ.headline=="object"?BIZ.headline:{};
- if(bzFileOld())return{tone:"quiet",title:`Not heard from since ${bzClock(BIZ.made_at)}`,detail:"This is the last reading. It may have changed since, so treat nothing below as live."};
- return{tone:["good","watch","bad"].includes(h.tone)?h.tone:"watch",title:h.title||"",detail:h.detail||""};
-};
-const bzUpdated=()=>BIZ?`Last updated ${esc(bzClock(BIZ.made_at))} Sydney time, ${esc(bzSpan(BIZ.made_at))} ago${navigator.onLine===false?". You are offline, so this is your saved copy":""}`:"";
-/* The app's own header talks about the project cards. On this screen it must talk about this reading instead. */
-const businessTop=()=>({wipTxt:"MY PROGRESS · my business",chipCls:bzFileOld()?"stale":"still",chipTxt:!BIZ?"No reading yet":bzFileOld()?"Not live":`Updated ${bzClock(BIZ.made_at)}`});
+const businessTop=()=>({wipTxt:"MY PROGRESS · my business",chipCls:bzFileOld()?"stale":"still",chipTxt:!BIZ?"No reading yet":bzFileOld()?`Old: ${bzClock(BIZ.made_at)}`:`Live ${bzClock(BIZ.made_at)}`});
 function businessCard(){
- const h=bzHead();
- return `<div class="bz-home"><button type="button" class="bz-now ${h.tone}" data-go="business"><span class="bz-eye">My business</span><b>${esc(h.title)}</b><small>${BIZ&&!bzFileOld()?`${bzPlural(bzList(BIZ.needs_you).length,"thing needs","things need")} you · updated ${esc(bzSpan(BIZ.made_at))} ago`:"Tap to open"}</small><i aria-hidden="true">›</i></button></div>`;
+ if(!BIZ)return"";
+ const m=bzModel(),c=m.count,need=m.N.you.num;
+ return `<div class="bz-home"><button type="button" class="bz-now ${m.old||!m.whole?"none":c.bad?"bad":c.watch?"watch":"good"}" data-go="business"><b>My business</b><small>${m.old?"Old reading":`${c.bad} bad · ${c.watch} watch · ${c.good} good · ${need} for you`}</small><i aria-hidden="true">›</i></button></div>`;
 }
 function businessView(){
- const h=bzHead(),need=BIZ?bzList(BIZ.needs_you):[],miss=BIZ?bzNum(BIZ.records_missing)||0:0;
- const top=topbar("","","business")+`<div class="cols bz"><section class="full"><h1 class="bz-h1">My business</h1>
- <div class="bz-now ${h.tone}"><b>${esc(h.title)}</b><p>${esc(h.detail)}</p><small>${bzUpdated()}</small>${miss?`<small>${bzPlural(miss,"record","records")} could not be read this time, so something may be missing.</small>`:""}</div>`;
- if(!BIZ)return top+`</section></div>`+tabs("business");
- return top+`${bzBig()}</section>
- <section class="full"><div class="sec" id="bz-need"><h3>Needs you</h3></div>
- ${need.length?`<ul class="bz-needs">${need.map(n=>`<li><b>${esc(n.title)}</b><p>${esc(n.why)}</p>${n.say?`<span class="act-cmd sel">Type: ${esc(n.say)}</span>`:""}</li>`).join("")}</ul><p class="bz-foot">Answer in your chat with the Main Coordinator.</p>`:`<div class="empty-ok">Nothing is waiting on you right now.</div>`}</section>
- <section class="full"><div class="sec" id="bz-chart"><h3>Who is on what</h3></div>${bzChart()}</section>
- <section class="full"><div class="sec" id="bz-scores"><h3>Scores out of 100</h3></div><p class="bz-foot lead">The line on each bar is the pass mark, ${bzNum(BIZ.pass_mark)||85}. Scores come from separate checks and are never averaged or guessed.</p>${bzScores()}</section>
- <section class="full"><div class="sec" id="bz-flow"><h3>Today's flow</h3></div><p class="bz-foot lead">Tap a number to see what is in it.</p>${bzFlow()}</section></div>`+tabs("business");
+ return topbar("","","business")+`<div class="cols bz"><section class="full"><h1 class="sr">My business</h1>${BIZ?bzMap():`<p class="bm-empty">${BIZ_ERR?"No reading to show":"Loading"}</p>`}</section></div>`+tabs("business");
 }
 /* ---------- loading, and redrawing without losing your place ---------- */
-const bzShowing=()=>["#home","#business"].includes(location.hash||"#home");
 const bzRedraw=()=>{
- if(!bzShowing())return;
- const y=scrollY,f=document.activeElement,all=()=>[...document.querySelectorAll("#app button,#app summary,#app a")],i=all().indexOf(f);
- draw();
- scrollTo(0,y);
- if(i>=0&&all()[i])all()[i].focus({preventScroll:true});
+ if(!["#home","#business"].includes(location.hash||"#home"))return;
+ const y=scrollY,el=document.activeElement,can='button,a[href],input,select,summary,[tabindex]',key=e=>[e.tagName,e.dataset.bm||e.dataset.go||"",e.dataset.bm?"":e.className,e.dataset.bm?"":(e.getAttribute("aria-label")||e.textContent.trim())].join("|");
+ const held=el&&el!=document.body&&el.dataset?key(el):"",nth=held?[...document.querySelectorAll(can)].filter(e=>key(e)==held).indexOf(el):-1;
+ draw();scrollTo(0,y);
+ if(held&&!document.contains(el)){const same=[...document.querySelectorAll(can)].filter(e=>key(e)==held),b=same[nth]||same[0];if(b)b.focus({preventScroll:true})}
 };
 async function bizLoad(){
  if(location.protocol==="file:"){BIZ_ERR=true;return bzRedraw()}
@@ -142,8 +150,6 @@ async function bizLoad(){
  catch(e){BIZ_ERR=!BIZ}
  bzRedraw();
 }
-document.addEventListener("toggle",e=>{const k=e.target.dataset&&e.target.dataset.bzFold;if(k)BIZ_OPEN[k]=e.target.open},true);
-/* the "workers working" number also opens the list it jumps to */
-document.addEventListener("click",e=>{if(e.target.closest('[data-sc="bz-workers"]')){const d=document.querySelector("#bz-workers details");if(d)d.open=true}
- const b=e.target.closest("[data-bz-all]");if(b){BIZ_ALL[b.dataset.bzAll]=!BIZ_ALL[b.dataset.bzAll];bzRedraw()}});
+document.addEventListener("keydown",e=>{if(e.key=="Escape"&&BIZ_TAP&&location.hash=="#business"){const id=BIZ_TAP;BIZ_TAP="";bzRedraw();const b=[...document.querySelectorAll("[data-bm]")].find(b=>b.dataset.bm==id);if(b)b.focus({preventScroll:true})}});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-bm]");if(!b)return;BIZ_TAP=BIZ_TAP==b.dataset.bm?"":b.dataset.bm;bzRedraw();const s=document.querySelector(".bm-sheet");if(s)s.scrollIntoView({block:"nearest"})});
 addEventListener("load",()=>{bizLoad();setInterval(bizLoad,5*6e4);setInterval(()=>{if(location.hash=="#business")bzRedraw()},6e4)},{once:true});
