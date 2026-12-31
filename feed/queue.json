@@ -1,17 +1,27 @@
 [
   {
+    "project": "track",
+    "when": "Ready",
+    "text": "Track Edge: New app ready: passed, 92 out of 100, waiting for your yes. Type: yes push: Track Edge"
+  },
+  {
+    "project": "my-progress",
+    "when": "Ready",
+    "text": "My Progress: Nothing needed from you."
+  },
+  {
     "project": "print",
     "when": "Needs fix",
-    "text": "Granite Belt 3D: Live website did not pass at 82 out of 100, checked 30 Dec. Clean-up build scored 84 out of 100 (not a pass)."
+    "text": "Granite Belt 3D: Live website: not passed, 78 out of 100, checked 30 Dec. New website: not passed, 86 out of 100, checked 31 Dec."
   },
   {
-    "project": "social-manager",
+    "project": "granite-storms",
     "when": "Needs fix",
-    "text": "Social Manager: Live website did not pass at 80 out of 100, checked 30 Dec."
+    "text": "Granite Storms: Live channel: not passed, 56 out of 100, checked 31 Dec. New clip: not passed, 68 out of 100, checked 29 Dec."
   },
   {
-    "project": "shares",
-    "when": "Next",
-    "text": "Shares & Crypto: Finish and pass the private filter inside the publishing tool, then publish."
+    "project": "granite-thunder",
+    "when": "Needs fix",
+    "text": "Granite Thunder: Live channel: not passed, 88 out of 100, checked 31 Dec. New clip: not passed, 82 out of 100, checked 29 Dec."
   }
 ]

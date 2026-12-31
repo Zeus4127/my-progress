@@ -5,12 +5,12 @@
   "stage": "live",
   "pass": 85,
   "updated": "2026-12-30",
-  "checked_at": "",
+  "checked_at": "2026-12-30T23:39:06+11:00",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Needs a passing live website check.",
-  "next_step": "Finish and pass the private filter inside the publishing tool, then publish.",
-  "working_now": "Live website has not had a separate check yet. Latest private filter check scored 67 out of 100 (not a pass); rebuilding the filter inside the publishing tool.",
-  "next_up": "Finish and pass the private filter inside the publishing tool, then publish.",
+  "next_step": "Run a fresh check on the current live website.",
+  "working_now": "Checked an older website version (30 Dec). Earlier website check: passed, 90 out of 100, checked 30 Dec.",
+  "next_up": "Run a fresh check on the current live website.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "share-crypto-trades",
@@ -20,10 +20,10 @@
       "name": "Shares & Crypto live website",
       "type": "app",
       "score": null,
-      "score_kind": "none",
+      "score_kind": "outdated",
       "stage": "live",
-      "score_words": "Not checked yet.",
-      "state": "Live website has not had a separate check yet. Latest private filter check scored 67 out of 100 (not a pass); rebuilding the filter inside the publishing tool.",
+      "score_words": "Checked an older website version (30 Dec).",
+      "state": "Checked an older website version (30 Dec). Earlier website check: passed, 90 out of 100, checked 30 Dec.",
       "live_link": "zeus4127.github.io/share-crypto-trades"
     }
   ],
@@ -31,7 +31,11 @@
   "report": [
     {
       "date": "2026-12-30",
-      "text": "Live website has not had a separate check yet. Latest private filter check scored 67 out of 100 (not a pass); rebuilding the filter inside the publishing tool."
+      "text": "Earlier website check: passed, 90 out of 100, checked 30 Dec."
+    },
+    {
+      "date": "2026-12-30",
+      "text": "Checked an older website version (30 Dec)."
     }
   ],
   "ideas": [],

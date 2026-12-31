@@ -4,13 +4,13 @@
   "about": "Live website",
   "stage": "live",
   "pass": 85,
-  "updated": "2026-12-30",
-  "checked_at": "",
+  "updated": "2026-12-31",
+  "checked_at": "2026-12-31T05:07:11+11:00",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Live website not passed.",
-  "next_step": "Look at every shop item one by one before building the next clean-up.",
-  "working_now": "Live website did not pass at 82 out of 100, checked 30 Dec. Clean-up build scored 84 out of 100 (not a pass).",
-  "next_up": "Look at every shop item one by one before building the next clean-up.",
+  "next_step": "Fix live website faults and run a new check.",
+  "working_now": "Live website: not passed, 78 out of 100, checked 30 Dec. New website: not passed, 86 out of 100, checked 31 Dec.",
+  "next_up": "Fix live website faults and run a new check.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "granite-belt-3d",
@@ -21,24 +21,28 @@
       "type": "site",
       "score": null,
       "score_kind": "fail",
-      "fail_score": 82,
       "stage": "live",
-      "score_words": "Live website: not passed, 82 out of 100, checked 30 Dec.",
-      "state": "Live website did not pass at 82 out of 100, checked 30 Dec. Clean-up build scored 84 out of 100 (not a pass).",
-      "live_link": "zeus4127.github.io/granite-belt-3d"
+      "score_words": "Live website: not passed, 78 out of 100, checked 30 Dec.",
+      "state": "Live website: not passed, 78 out of 100, checked 30 Dec. New website: not passed, 86 out of 100, checked 31 Dec.",
+      "live_link": "zeus4127.github.io/granite-belt-3d",
+      "fail_score": 78
     }
   ],
   "score_history": [],
   "report": [
     {
+      "date": "2026-12-31",
+      "text": "New website: not passed, 86 out of 100, checked 31 Dec."
+    },
+    {
       "date": "2026-12-30",
-      "text": "Live website did not pass at 82 out of 100, checked 30 Dec. Clean-up build scored 84 out of 100 (not a pass)."
+      "text": "Live website: not passed, 78 out of 100, checked 30 Dec."
     }
   ],
   "ideas": [],
   "ready_score": null,
   "metrics": {
-    "look": 82,
-    "gate": 87
+    "look": null,
+    "gate": 74
   }
 }

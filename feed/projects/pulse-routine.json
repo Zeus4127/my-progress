@@ -5,12 +5,12 @@
   "stage": "live",
   "pass": 85,
   "updated": "2026-12-30",
-  "checked_at": "",
+  "checked_at": "2026-12-30T22:17:00+11:00",
   "goal": "Pass a separate check at 85/100 or more",
-  "time_to_goal": "Needs a passing live app check.",
-  "next_step": "Run a separate check on the live phone app.",
-  "working_now": "Current phone app build has not had a separate check yet.",
-  "next_up": "Run a separate check on the live phone app.",
+  "time_to_goal": "Live app passed.",
+  "next_step": "Keep live checks up to date.",
+  "working_now": "Live app: passed, 94 out of 100, checked 30 Dec. Earlier app check: passed, 93 out of 100, checked 28 Dec.",
+  "next_up": "Keep live checks up to date.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "",
@@ -19,25 +19,35 @@
     {
       "name": "Pulse Routine live app",
       "type": "app",
-      "score": null,
-      "score_kind": "none",
+      "score": 94,
+      "score_kind": "chk",
       "stage": "live",
-      "score_words": "Not checked yet.",
-      "state": "Current phone app build has not had a separate check yet.",
+      "score_words": "Live app: passed, 94 out of 100, checked 30 Dec.",
+      "state": "Live app: passed, 94 out of 100, checked 30 Dec. Earlier app check: passed, 93 out of 100, checked 28 Dec.",
       "live_link": ""
     }
   ],
-  "score_history": [],
+  "score_history": [
+    {
+      "date": "2026-12-30",
+      "score": 94,
+      "what": "Live app check"
+    }
+  ],
   "report": [
     {
       "date": "2026-12-30",
-      "text": "Current phone app build has not had a separate check yet."
+      "text": "Live app: passed, 94 out of 100, checked 30 Dec."
+    },
+    {
+      "date": "2026-12-28",
+      "text": "Earlier app check: passed, 93 out of 100, checked 28 Dec."
     }
   ],
   "ideas": [],
   "ready_score": null,
   "metrics": {
-    "look": null,
+    "look": 94,
     "gate": 77
   }
 }

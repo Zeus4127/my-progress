@@ -1,26 +1,26 @@
-// Built-in copy of the feed, generated from project records. Plain everyday English only.
-const TODAY="2026-12-30",SNAP="30 Dec";
+// Built-in copy of the feed, generated from the check ledger. Plain everyday English only.
+const TODAY="2026-12-31",SNAP="31 Dec";
 const P=[
-{"id":"track","n":"Track Edge","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live website passed.","next":"Keep live checks up to date.","now":"Live website passed at 97 out of 100, checked 30 Dec.","nxt":"Keep live checks up to date.","need":"","i":"racing-app","u":"zeus4127.github.io/racing-app","it":[{"n":"Track Edge live website","t":"app","s":97,"k":"chk","g":"live","q":"Live website: passed, 97 out of 100, checked 30 Dec.","st":"Live website passed at 97 out of 100, checked 30 Dec.","u":"zeus4127.github.io/racing-app","i":"racing-app"}],"h":[["2026-12-30",97,"Live website check"]],"rep":[["2026-12-30","Live website passed at 97 out of 100, checked 30 Dec."]],"ideas":[],"upd":"2026-12-30","ca":"2026-12-30T11:11:00+11:00","m":{"look":97,"gate":87}},
-{"id":"studio","n":"Studio Hull","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live website passed.","next":"Keep live checks up to date.","now":"Live website passed at 96 out of 100, checked 30 Dec.","nxt":"Keep live checks up to date.","need":"","i":"hull-studio","u":"zeus4127.github.io/hull-studio","it":[{"n":"Studio Hull live website","t":"site","s":96,"k":"chk","g":"live","q":"Live website: passed, 96 out of 100, checked 30 Dec.","st":"Live website passed at 96 out of 100, checked 30 Dec.","u":"zeus4127.github.io/hull-studio","i":"hull-studio"}],"h":[["2026-12-30",96,"Live website check"]],"rep":[["2026-12-30","Live website passed at 96 out of 100, checked 30 Dec."]],"ideas":[],"upd":"2026-12-30","ca":"2026-12-30T10:22:00+11:00","m":{"look":96,"gate":77}},
+{"id":"acreage","n":"Acreage Finder","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live website passed.","next":"Bring the check report here to confirm.","now":"Live website: passed, 92 out of 100, checked 31 Dec. Earlier website check: passed, 95 out of 100, checked 31 Dec. Earlier app check: passed, 92 out of 100, checked 30 Dec. Checked on another laptop, not confirmed here.","nxt":"Bring the check report here to confirm.","need":"","i":"acreage","u":"zeus4127.github.io/acreage-finder","it":[{"n":"Acreage Finder live website","t":"app","s":92,"k":"chk","g":"live","q":"Live website: passed, 92 out of 100, checked 31 Dec.","st":"Live website: passed, 92 out of 100, checked 31 Dec. Earlier website check: passed, 95 out of 100, checked 31 Dec. Earlier app check: passed, 92 out of 100, checked 30 Dec. Checked on another laptop, not confirmed here.","u":"zeus4127.github.io/acreage-finder","i":"acreage"}],"h":[["2026-12-31",92,"Live website check"]],"rep":[["2026-12-31","Live website: passed, 92 out of 100, checked 31 Dec."],["2026-12-31","Earlier website check: passed, 95 out of 100, checked 31 Dec."],["2026-12-30","Earlier app check: passed, 92 out of 100, checked 30 Dec."],["2026-12-30","Checked on another laptop, not confirmed here."]],"ideas":[],"upd":"2026-12-31","ca":"2026-12-31T13:27:21+11:00","m":{"look":92,"gate":83}},
+{"id":"appfinder","n":"App Finder","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live website passed.","next":"Bring the check report here to confirm.","now":"Live website: passed, 88 out of 100, checked 31 Dec. New app: not passed, 82 out of 100, checked 30 Dec. Checked on another laptop, not confirmed here.","nxt":"Bring the check report here to confirm.","need":"","i":"app-finder","u":"zeus4127.github.io/App-finder","it":[{"n":"App Finder live website","t":"app","s":88,"k":"chk","g":"live","q":"Live website: passed, 88 out of 100, checked 31 Dec.","st":"Live website: passed, 88 out of 100, checked 31 Dec. New app: not passed, 82 out of 100, checked 30 Dec. Checked on another laptop, not confirmed here.","u":"zeus4127.github.io/App-finder","i":"app-finder"}],"h":[["2026-12-31",88,"Live website check"]],"rep":[["2026-12-31","Live website: passed, 88 out of 100, checked 31 Dec."],["2026-12-30","New app: not passed, 82 out of 100, checked 30 Dec."],["2026-12-30","Checked on another laptop, not confirmed here."]],"ideas":[],"upd":"2026-12-31","ca":"2026-12-31T13:25:45+11:00","m":{"look":88,"gate":83}},
+{"id":"bargain","n":"Bargain Finder","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live website passed.","next":"Fix the new app and run a new check.","now":"Live website: passed, 92 out of 100, checked 31 Dec. New app: not passed, 60 out of 100, checked 30 Dec.","nxt":"Fix the new app and run a new check.","need":"","i":"bargain-finder","u":"zeus4127.github.io/bargain-finder","it":[{"n":"Bargain Finder live website","t":"app","s":92,"k":"chk","g":"live","q":"Live website: passed, 92 out of 100, checked 31 Dec.","st":"Live website: passed, 92 out of 100, checked 31 Dec. New app: not passed, 60 out of 100, checked 30 Dec.","u":"zeus4127.github.io/bargain-finder","i":"bargain-finder"}],"h":[["2026-12-31",92,"Live website check"]],"rep":[["2026-12-31","Live website: passed, 92 out of 100, checked 31 Dec."],["2026-12-30","New app: not passed, 60 out of 100, checked 30 Dec."]],"ideas":[],"upd":"2026-12-31","ca":"2026-12-31T09:38:00+11:00","m":{"look":92,"gate":83}},
+{"id":"hill","n":"Hill View Refuge","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live website passed.","next":"Keep live checks up to date.","now":"Live website: passed, 93 out of 100, checked 30 Dec.","nxt":"Keep live checks up to date.","need":"","i":"hillview-refuge","u":"zeus4127.github.io/hillview-refuge","it":[{"n":"Hill View Refuge live website","t":"site","s":93,"k":"chk","g":"live","q":"Live website: passed, 93 out of 100, checked 30 Dec.","st":"Live website: passed, 93 out of 100, checked 30 Dec.","u":"zeus4127.github.io/hillview-refuge","i":"hillview-refuge"}],"h":[["2026-12-30",93,"Live website check"]],"rep":[["2026-12-30","Live website: passed, 93 out of 100, checked 30 Dec."]],"ideas":[],"upd":"2026-12-30","ca":"2026-12-30T10:59:00+11:00","m":{"look":93,"gate":77}},
+{"id":"pulse-routine","n":"Pulse Routine","pm":85,"gs":true,"sub":"Live app","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live app passed.","next":"Keep live checks up to date.","now":"Live app: passed, 94 out of 100, checked 30 Dec. Earlier app check: passed, 93 out of 100, checked 28 Dec.","nxt":"Keep live checks up to date.","need":"","i":"","u":"","it":[{"n":"Pulse Routine live app","t":"app","s":94,"k":"chk","g":"live","q":"Live app: passed, 94 out of 100, checked 30 Dec.","st":"Live app: passed, 94 out of 100, checked 30 Dec. Earlier app check: passed, 93 out of 100, checked 28 Dec.","u":"","i":""}],"h":[["2026-12-30",94,"Live app check"]],"rep":[["2026-12-30","Live app: passed, 94 out of 100, checked 30 Dec."],["2026-12-28","Earlier app check: passed, 93 out of 100, checked 28 Dec."]],"ideas":[],"upd":"2026-12-30","ca":"2026-12-30T22:17:00+11:00","m":{"look":94,"gate":77}},
+{"id":"social-manager","n":"Social Manager","pm":80,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 80/100 or more","eta":"Live website passed.","next":"Keep live checks up to date.","now":"Live website: passed, 95 out of 100, checked 31 Dec. Earlier website check: passed, 94 out of 100, checked 31 Dec.","nxt":"Keep live checks up to date.","need":"","i":"","u":"zeus4127.github.io/social-manager","it":[{"n":"Social Manager live website","t":"app","s":95,"k":"chk","g":"live","q":"Live website: passed, 95 out of 100, checked 31 Dec.","st":"Live website: passed, 95 out of 100, checked 31 Dec. Earlier website check: passed, 94 out of 100, checked 31 Dec.","u":"zeus4127.github.io/social-manager","i":""}],"h":[["2026-12-31",95,"Live website check"]],"rep":[["2026-12-31","Live website: passed, 95 out of 100, checked 31 Dec."],["2026-12-31","Earlier website check: passed, 94 out of 100, checked 31 Dec."]],"ideas":[],"upd":"2026-12-31","ca":"2026-12-31T13:45:30+11:00","m":{"look":95,"gate":36}},
+{"id":"studio","n":"Studio Hull","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live website passed.","next":"Keep live checks up to date.","now":"Live website: passed, 96 out of 100, checked 30 Dec. Earlier website check: passed, 92 out of 100, checked 30 Dec.","nxt":"Keep live checks up to date.","need":"","i":"hull-studio","u":"zeus4127.github.io/hull-studio","it":[{"n":"Studio Hull live website","t":"site","s":96,"k":"chk","g":"live","q":"Live website: passed, 96 out of 100, checked 30 Dec.","st":"Live website: passed, 96 out of 100, checked 30 Dec. Earlier website check: passed, 92 out of 100, checked 30 Dec.","u":"zeus4127.github.io/hull-studio","i":"hull-studio"}],"h":[["2026-12-30",96,"Live website check"]],"rep":[["2026-12-30","Live website: passed, 96 out of 100, checked 30 Dec."],["2026-12-30","Earlier website check: passed, 92 out of 100, checked 30 Dec."]],"ideas":[],"upd":"2026-12-30","ca":"2026-12-30T10:22:00+11:00","m":{"look":96,"gate":77}},
 {"id":"survival","n":"Survive Offline","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live website passed.","next":"Keep live checks up to date.","now":"Live website: passed, 96 out of 100, checked 30 Dec. Earlier website check: passed, 96 out of 100, checked 30 Dec.","nxt":"Keep live checks up to date.","need":"","i":"survive-offline","u":"zeus4127.github.io/survive-offline","it":[{"n":"Survive Offline live website","t":"app","s":96,"k":"chk","g":"live","q":"Live website: passed, 96 out of 100, checked 30 Dec.","st":"Live website: passed, 96 out of 100, checked 30 Dec. Earlier website check: passed, 96 out of 100, checked 30 Dec.","u":"zeus4127.github.io/survive-offline","i":"survive-offline"}],"h":[["2026-12-30",96,"Live website check"]],"rep":[["2026-12-30","Live website: passed, 96 out of 100, checked 30 Dec."],["2026-12-30","Earlier website check: passed, 96 out of 100, checked 30 Dec."]],"ideas":[],"upd":"2026-12-30","ca":"2026-12-30T10:22:00+11:00","m":{"look":96,"gate":77}},
-{"id":"world-recipe-book","n":"World Recipe Book","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live website passed.","next":"Keep live checks up to date.","now":"Live website passed at 96 out of 100, checked 30 Dec.","nxt":"Keep live checks up to date.","need":"","i":"world-recipe-book","u":"zeus4127.github.io/world-recipe-book","it":[{"n":"World Recipe Book live website","t":"site","s":96,"k":"chk","g":"live","q":"Live website: passed, 96 out of 100, checked 30 Dec.","st":"Live website passed at 96 out of 100, checked 30 Dec.","u":"zeus4127.github.io/world-recipe-book","i":"world-recipe-book"}],"h":[["2026-12-30",96,"Live website check"]],"rep":[["2026-12-30","Live website passed at 96 out of 100, checked 30 Dec."]],"ideas":[],"upd":"2026-12-30","ca":"2026-12-30T10:22:00+11:00","m":{"look":96,"gate":77}},
-{"id":"hill","n":"Hill View Refuge","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live website passed.","next":"Keep live checks up to date.","now":"Live website passed at 93 out of 100, checked 30 Dec.","nxt":"Keep live checks up to date.","need":"","i":"hillview-refuge","u":"zeus4127.github.io/hillview-refuge","it":[{"n":"Hill View Refuge live website","t":"site","s":93,"k":"chk","g":"live","q":"Live website: passed, 93 out of 100, checked 30 Dec.","st":"Live website passed at 93 out of 100, checked 30 Dec.","u":"zeus4127.github.io/hillview-refuge","i":"hillview-refuge"}],"h":[["2026-12-30",93,"Live website check"]],"rep":[["2026-12-30","Live website passed at 93 out of 100, checked 30 Dec."]],"ideas":[],"upd":"2026-12-30","ca":"2026-12-30T10:59:00+11:00","m":{"look":93,"gate":77}},
-{"id":"my-progress","n":"My Progress","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live website passed.","next":"Keep live checks up to date.","now":"Live website passed at 92 out of 100, checked 30 Dec.","nxt":"Keep live checks up to date.","need":"","i":"","u":"zeus4127.github.io/my-progress","it":[{"n":"My Progress live website","t":"app","s":92,"k":"chk","g":"live","q":"Live website: passed, 92 out of 100, checked 30 Dec.","st":"Live website passed at 92 out of 100, checked 30 Dec.","u":"zeus4127.github.io/my-progress","i":""}],"h":[["2026-12-30",92,"Live website check"]],"rep":[["2026-12-30","Live website passed at 92 out of 100, checked 30 Dec."]],"ideas":[],"upd":"2026-12-30","ca":"2026-12-30T12:03:00+11:00","m":{"look":92,"gate":77}},
-{"id":"acreage","n":"Acreage Finder","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live website passed.","next":"Keep live checks up to date.","now":"Live website passed at 91 out of 100, checked 30 Dec.","nxt":"Keep live checks up to date.","need":"","i":"acreage","u":"zeus4127.github.io/acreage-finder","it":[{"n":"Acreage Finder live website","t":"app","s":91,"k":"chk","g":"live","q":"Live website: passed, 91 out of 100, checked 30 Dec.","st":"Live website passed at 91 out of 100, checked 30 Dec.","u":"zeus4127.github.io/acreage-finder","i":"acreage"}],"h":[["2026-12-30",91,"Live website check"]],"rep":[["2026-12-30","Live website passed at 91 out of 100, checked 30 Dec."]],"ideas":[],"upd":"2026-12-30","ca":"2026-12-30T10:59:00+11:00","m":{"look":91,"gate":91}},
-{"id":"appfinder","n":"App Finder","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live website passed.","next":"Keep live checks up to date.","now":"Live website passed at 88 out of 100, checked 30 Dec.","nxt":"Keep live checks up to date.","need":"","i":"app-finder","u":"zeus4127.github.io/App-finder","it":[{"n":"App Finder live website","t":"app","s":88,"k":"chk","g":"live","q":"Live website: passed, 88 out of 100, checked 30 Dec.","st":"Live website passed at 88 out of 100, checked 30 Dec.","u":"zeus4127.github.io/App-finder","i":"app-finder"}],"h":[["2026-12-30",88,"Live website check"]],"rep":[["2026-12-30","Live website passed at 88 out of 100, checked 30 Dec."]],"ideas":[],"upd":"2026-12-30","ca":"2026-12-30T16:56:17+11:00","m":{"look":88,"gate":91}},
-{"id":"travel","n":"Travel Hull & Quiet Flights","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live website passed.","next":"Keep live checks up to date.","now":"Live website passed at 88 out of 100, checked 30 Dec.","nxt":"Keep live checks up to date.","need":"","i":"travel-hull","u":"zeus4127.github.io/quiet-flights","it":[{"n":"Travel Hull & Quiet Flights live website","t":"app","s":88,"k":"chk","g":"live","q":"Live website: passed, 88 out of 100, checked 30 Dec.","st":"Live website passed at 88 out of 100, checked 30 Dec.","u":"zeus4127.github.io/quiet-flights","i":"travel-hull"}],"h":[["2026-12-30",88,"Live website check"]],"rep":[["2026-12-30","Live website passed at 88 out of 100, checked 30 Dec."]],"ideas":[],"upd":"2026-12-30","ca":"2026-12-30T16:38:53+11:00","m":{"look":88,"gate":77}},
-{"id":"print","n":"Granite Belt 3D","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live website not passed.","next":"Look at every shop item one by one before building the next clean-up.","now":"Live website did not pass at 82 out of 100, checked 30 Dec. Clean-up build scored 84 out of 100 (not a pass).","nxt":"Look at every shop item one by one before building the next clean-up.","need":"","i":"granite-belt-3d","u":"zeus4127.github.io/granite-belt-3d","it":[{"n":"Granite Belt 3D live website","t":"site","s":null,"k":"fail","g":"live","q":"Live website: not passed, 82 out of 100, checked 30 Dec.","st":"Live website did not pass at 82 out of 100, checked 30 Dec. Clean-up build scored 84 out of 100 (not a pass).","u":"zeus4127.github.io/granite-belt-3d","i":"granite-belt-3d","fs":82}],"h":[],"rep":[["2026-12-30","Live website did not pass at 82 out of 100, checked 30 Dec. Clean-up build scored 84 out of 100 (not a pass)."]],"ideas":[],"upd":"2026-12-30","ca":"","m":{"look":82,"gate":87}},
-{"id":"social-manager","n":"Social Manager","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live website not passed.","next":"Fix faults and run a fresh check.","now":"Live website did not pass at 80 out of 100, checked 30 Dec.","nxt":"Fix faults and run a fresh check.","need":"","i":"","u":"zeus4127.github.io/social-manager","it":[{"n":"Social Manager live website","t":"app","s":null,"k":"fail","g":"live","q":"Live website: not passed, 80 out of 100, checked 30 Dec.","st":"Live website did not pass at 80 out of 100, checked 30 Dec.","u":"zeus4127.github.io/social-manager","i":"","fs":80}],"h":[],"rep":[["2026-12-30","Live website did not pass at 80 out of 100, checked 30 Dec."]],"ideas":[],"upd":"2026-12-30","ca":"2026-12-30T16:16:44+11:00","m":{"look":80,"gate":55}},
-{"id":"bargain","n":"Bargain Finder","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Needs a passing live website check.","next":"Install the passed phone app update when your phone is plugged in and finish large-text fixes.","now":"Not checked yet.","nxt":"Install the passed phone app update when your phone is plugged in and finish large-text fixes.","need":"","i":"bargain-finder","u":"zeus4127.github.io/bargain-finder","it":[{"n":"Bargain Finder live website","t":"app","s":null,"k":"none","g":"live","q":"Not checked yet.","st":"Not checked yet.","u":"zeus4127.github.io/bargain-finder","i":"bargain-finder"}],"h":[],"rep":[["2026-12-30","Not checked yet."]],"ideas":[],"upd":"2026-12-30","ca":"","m":{"look":null,"gate":91}},
-{"id":"granite-storms","n":"Granite Storms","pm":85,"gs":true,"sub":"Live channel","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Needs a passing live channel check.","next":"Run a fresh separate check to confirm.","now":"Not checked yet — needs a fresh check to confirm (last date 30 Dec).","nxt":"Run a fresh separate check to confirm.","need":"","i":"","u":"zeus4127.github.io/social-manager","it":[{"n":"Granite Storms live channel","t":"channel","s":null,"k":"none","g":"live","q":"Not checked yet.","st":"Not checked yet — needs a fresh check to confirm (last date 30 Dec).","u":"zeus4127.github.io/social-manager","i":""}],"h":[],"rep":[["2026-12-30","Not checked yet — needs a fresh check to confirm (last date 30 Dec)."]],"ideas":[],"upd":"2026-12-30","ca":"","m":{"look":null,"gate":55}},
-{"id":"granite-thunder","n":"Granite Thunder","pm":85,"gs":true,"sub":"Live channel","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Needs a passing live channel check.","next":"Run a fresh separate check to confirm.","now":"Not checked yet — needs a fresh check to confirm (last date 30 Dec).","nxt":"Run a fresh separate check to confirm.","need":"","i":"","u":"zeus4127.github.io/social-manager","it":[{"n":"Granite Thunder live channel","t":"channel","s":null,"k":"none","g":"live","q":"Not checked yet.","st":"Not checked yet — needs a fresh check to confirm (last date 30 Dec).","u":"zeus4127.github.io/social-manager","i":""}],"h":[],"rep":[["2026-12-30","Not checked yet — needs a fresh check to confirm (last date 30 Dec)."]],"ideas":[],"upd":"2026-12-30","ca":"","m":{"look":null,"gate":55}},
-{"id":"pulse-routine","n":"Pulse Routine","pm":85,"gs":true,"sub":"Live app","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Needs a passing live app check.","next":"Run a separate check on the live phone app.","now":"Current phone app build has not had a separate check yet.","nxt":"Run a separate check on the live phone app.","need":"","i":"","u":"","it":[{"n":"Pulse Routine live app","t":"app","s":null,"k":"none","g":"live","q":"Not checked yet.","st":"Current phone app build has not had a separate check yet.","u":"","i":""}],"h":[],"rep":[["2026-12-30","Current phone app build has not had a separate check yet."]],"ideas":[],"upd":"2026-12-30","ca":"","m":{"look":null,"gate":77}},
-{"id":"shares","n":"Shares & Crypto","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Needs a passing live website check.","next":"Finish and pass the private filter inside the publishing tool, then publish.","now":"Live website has not had a separate check yet. Latest private filter check scored 67 out of 100 (not a pass); rebuilding the filter inside the publishing tool.","nxt":"Finish and pass the private filter inside the publishing tool, then publish.","need":"","i":"share-crypto-trades","u":"zeus4127.github.io/share-crypto-trades","it":[{"n":"Shares & Crypto live website","t":"app","s":null,"k":"none","g":"live","q":"Not checked yet.","st":"Live website has not had a separate check yet. Latest private filter check scored 67 out of 100 (not a pass); rebuilding the filter inside the publishing tool.","u":"zeus4127.github.io/share-crypto-trades","i":"share-crypto-trades"}],"h":[],"rep":[["2026-12-30","Live website has not had a separate check yet. Latest private filter check scored 67 out of 100 (not a pass); rebuilding the filter inside the publishing tool."]],"ideas":[],"upd":"2026-12-30","ca":"","m":{"look":null,"gate":87}},
-{"id":"pitchsites","n":"Local Business Pitch Sites","pm":85,"gs":true,"sub":"Not live yet","g":"build","goal":"Pass a separate check at 85/100 or more","eta":"Not live yet.","next":"Improve demo quality checks before use.","now":"Offline demo builds only, not published online.","nxt":"Improve demo quality checks before use.","need":"","i":"","u":"","it":[],"h":[],"rep":[["2026-12-30","Offline demo builds only, not published online."]],"ideas":[],"upd":"2026-12-30","ca":"","m":{"look":null,"gate":77}},
-{"id":"mega","n":"Mega Electrics","pm":85,"gs":true,"sub":"Private prototype","g":"build","goal":"Pass a separate check at 85/100 or more","eta":"Private prototype — not for public launch.","next":"Keep private until approved.","now":"Private prototype only — kept private and off the public launch list.","nxt":"Keep private until approved.","need":"","i":"","u":"","it":[],"h":[],"rep":[["2026-12-29","Private prototype only — kept private and off the public launch list."]],"ideas":[],"upd":"2026-12-29","ca":"","m":{"look":null,"gate":77}},
-{"id":"system-checks","n":"System checks","pm":85,"gs":true,"sub":"Local system checks","g":"build","goal":"Pass a separate check at 85/100 or more","eta":"Handled by the system update.","next":"Handled by the system update.","now":"Local system checks. New system checks: passed, 96 out of 100, checked 30 Dec.","nxt":"Handled by the system update.","need":"","i":"","u":"","it":[],"h":[],"rep":[["2026-12-30","New system checks: passed, 96 out of 100, checked 30 Dec."]],"ideas":[],"upd":"2026-12-30","ca":"2026-12-30T03:18:00+11:00","m":{"look":null,"gate":null},"ready":96},
-{"id":"parked","n":"Parked projects","pm":85,"gs":true,"sub":"Older side projects on hold","g":"paused","goal":"On hold until restarted","eta":"Parked.","next":"On hold until you decide to restart or retire them.","now":"Parked for now: Commander Deckbuilder, Browser games, Wavessa, VibeArcade, Discount Finder, and Private app. Not counted in live totals.","nxt":"On hold until you decide to restart or retire them.","need":"","i":"","u":"","it":[],"h":[],"rep":[["2026-12-30","Parked for now: Commander Deckbuilder, Browser games, Wavessa, VibeArcade, Discount Finder, and Private app. Not counted in live totals."]],"ideas":[],"upd":"2026-12-30","ca":"2026-12-30T11:22:49+11:00","m":{"look":null,"gate":null}},
+{"id":"track","n":"Track Edge","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live website passed.","next":"Waiting for your yes to put the new app live.","now":"Live website: passed, 97 out of 100, checked 30 Dec. Data updated since check (new data not rechecked). New app ready: passed, 92 out of 100, waiting for your yes. Checked on another laptop, not confirmed here.","nxt":"Waiting for your yes to put the new app live.","need":"New app ready: passed, 92 out of 100, waiting for your yes. Type: yes push: Track Edge","i":"racing-app","u":"zeus4127.github.io/racing-app","it":[{"n":"Track Edge live website","t":"app","s":97,"k":"chk","g":"live","q":"Live website: passed, 97 out of 100, checked 30 Dec. Data updated since check (new data not rechecked).","st":"Live website: passed, 97 out of 100, checked 30 Dec. Data updated since check (new data not rechecked). New app ready: passed, 92 out of 100, waiting for your yes. Checked on another laptop, not confirmed here.","u":"zeus4127.github.io/racing-app","i":"racing-app"}],"h":[["2026-12-30",97,"Live website check"]],"rep":[["2026-12-31","New app ready: passed, 92 out of 100, waiting for your yes."],["2026-12-30","Live website: passed, 97 out of 100, checked 30 Dec. Data updated since check (new data not rechecked)."],["2026-12-30","Checked on another laptop, not confirmed here."]],"ideas":[],"upd":"2026-12-31","ca":"2026-12-31T01:37:06+11:00","say":"yes push: Track Edge","ready":92,"m":{"look":97,"gate":87}},
+{"id":"travel","n":"Travel Hull & Quiet Flights","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live website passed.","next":"Fix the new data and run a new check.","now":"Live website: passed, 88 out of 100, checked 30 Dec. Earlier website check: passed, 94 out of 100, checked 30 Dec. New data: not passed, 89 out of 100, checked 30 Dec.","nxt":"Fix the new data and run a new check.","need":"","i":"travel-hull","u":"zeus4127.github.io/quiet-flights","it":[{"n":"Travel Hull & Quiet Flights live website","t":"app","s":88,"k":"chk","g":"live","q":"Live website: passed, 88 out of 100, checked 30 Dec.","st":"Live website: passed, 88 out of 100, checked 30 Dec. Earlier website check: passed, 94 out of 100, checked 30 Dec. New data: not passed, 89 out of 100, checked 30 Dec.","u":"zeus4127.github.io/quiet-flights","i":"travel-hull"}],"h":[["2026-12-30",88,"Live website check"]],"rep":[["2026-12-30","New data: not passed, 89 out of 100, checked 30 Dec."],["2026-12-30","Live website: passed, 88 out of 100, checked 30 Dec."],["2026-12-30","Earlier website check: passed, 94 out of 100, checked 30 Dec."]],"ideas":[],"upd":"2026-12-30","ca":"2026-12-30T16:38:53+11:00","m":{"look":88,"gate":77}},
+{"id":"world-recipe-book","n":"World Recipe Book","pm":85,"gs":true,"sub":"Live app","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live app passed.","next":"Keep live checks up to date.","now":"Live app: passed, 96 out of 100, checked 31 Dec. Earlier app check: passed, 96 out of 100, checked 30 Dec.","nxt":"Keep live checks up to date.","need":"","i":"world-recipe-book","u":"zeus4127.github.io/world-recipe-book","it":[{"n":"World Recipe Book live app","t":"app","s":96,"k":"chk","g":"live","q":"Live app: passed, 96 out of 100, checked 31 Dec.","st":"Live app: passed, 96 out of 100, checked 31 Dec. Earlier app check: passed, 96 out of 100, checked 30 Dec.","u":"zeus4127.github.io/world-recipe-book","i":"world-recipe-book"}],"h":[["2026-12-31",96,"Live app check"]],"rep":[["2026-12-31","Live app: passed, 96 out of 100, checked 31 Dec."],["2026-12-30","Earlier app check: passed, 96 out of 100, checked 30 Dec."]],"ideas":[],"upd":"2026-12-31","ca":"2026-12-31T09:40:55+11:00","m":{"look":96,"gate":77}},
+{"id":"my-progress","n":"My Progress","pm":80,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 80/100 or more","eta":"Needs a passing live website check.","next":"Nothing needed from you.","now":"Checked an older website version (31 Dec). Nothing needed from you. Earlier website check: passed, 96 out of 100, checked 30 Dec. Earlier data check: passed, 96 out of 100, checked 30 Dec.","nxt":"Nothing needed from you.","need":"Nothing needed from you.","i":"","u":"zeus4127.github.io/my-progress","it":[{"n":"My Progress live website","t":"app","s":null,"k":"outdated","g":"live","q":"Checked an older website version (31 Dec).","st":"Checked an older website version (31 Dec). Nothing needed from you. Earlier website check: passed, 96 out of 100, checked 30 Dec. Earlier data check: passed, 96 out of 100, checked 30 Dec.","u":"zeus4127.github.io/my-progress","i":""}],"h":[],"rep":[["2026-12-31","Nothing needed from you."],["2026-12-31","Nothing needed from you."],["2026-12-31","Checked an older website version (31 Dec)."],["2026-12-30","Earlier website check: passed, 96 out of 100, checked 30 Dec."],["2026-12-30","Earlier data check: passed, 96 out of 100, checked 30 Dec."]],"ideas":[],"upd":"2026-12-31","ca":"2026-12-31T15:54:44+11:00","say":"yes push: My Progress","ready":90,"m":{"look":null,"gate":77}},
+{"id":"print","n":"Granite Belt 3D","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live website not passed.","next":"Fix live website faults and run a new check.","now":"Live website: not passed, 78 out of 100, checked 30 Dec. New website: not passed, 86 out of 100, checked 31 Dec.","nxt":"Fix live website faults and run a new check.","need":"","i":"granite-belt-3d","u":"zeus4127.github.io/granite-belt-3d","it":[{"n":"Granite Belt 3D live website","t":"site","s":null,"k":"fail","g":"live","q":"Live website: not passed, 78 out of 100, checked 30 Dec.","st":"Live website: not passed, 78 out of 100, checked 30 Dec. New website: not passed, 86 out of 100, checked 31 Dec.","u":"zeus4127.github.io/granite-belt-3d","i":"granite-belt-3d","fs":78}],"h":[],"rep":[["2026-12-31","New website: not passed, 86 out of 100, checked 31 Dec."],["2026-12-30","Live website: not passed, 78 out of 100, checked 30 Dec."]],"ideas":[],"upd":"2026-12-31","ca":"2026-12-31T05:07:11+11:00","m":{"look":null,"gate":74}},
+{"id":"granite-storms","n":"Granite Storms","pm":85,"gs":true,"sub":"Live channel","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live channel not passed.","next":"Fix live channel faults and run a new check.","now":"Live channel: not passed, 56 out of 100, checked 31 Dec. New clip: not passed, 68 out of 100, checked 29 Dec.","nxt":"Fix live channel faults and run a new check.","need":"","i":"","u":"","it":[{"n":"Granite Storms live channel","t":"channel","s":null,"k":"fail","g":"live","q":"Live channel: not passed, 56 out of 100, checked 31 Dec.","st":"Live channel: not passed, 56 out of 100, checked 31 Dec. New clip: not passed, 68 out of 100, checked 29 Dec.","u":"","i":"","fs":56}],"h":[],"rep":[["2026-12-31","Live channel: not passed, 56 out of 100, checked 31 Dec."],["2026-12-29","New clip: not passed, 68 out of 100, checked 29 Dec."]],"ideas":[],"upd":"2026-12-31","ca":"2026-12-31T13:10:58+11:00","m":{"look":null,"gate":36}},
+{"id":"granite-thunder","n":"Granite Thunder","pm":85,"gs":true,"sub":"Live channel","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Live channel not passed.","next":"Fix live channel faults and run a new check.","now":"Live channel: not passed, 88 out of 100, checked 31 Dec. New clip: not passed, 82 out of 100, checked 29 Dec.","nxt":"Fix live channel faults and run a new check.","need":"","i":"","u":"","it":[{"n":"Granite Thunder live channel","t":"channel","s":null,"k":"fail","g":"live","q":"Live channel: not passed, 88 out of 100, checked 31 Dec.","st":"Live channel: not passed, 88 out of 100, checked 31 Dec. New clip: not passed, 82 out of 100, checked 29 Dec.","u":"","i":"","fs":88}],"h":[],"rep":[["2026-12-31","Live channel: not passed, 88 out of 100, checked 31 Dec."],["2026-12-29","New clip: not passed, 82 out of 100, checked 29 Dec."]],"ideas":[],"upd":"2026-12-31","ca":"2026-12-31T13:24:15+11:00","m":{"look":null,"gate":36}},
+{"id":"shares","n":"Shares & Crypto","pm":85,"gs":true,"sub":"Live website","g":"live","goal":"Pass a separate check at 85/100 or more","eta":"Needs a passing live website check.","next":"Run a fresh check on the current live website.","now":"Checked an older website version (30 Dec). Earlier website check: passed, 90 out of 100, checked 30 Dec.","nxt":"Run a fresh check on the current live website.","need":"","i":"share-crypto-trades","u":"zeus4127.github.io/share-crypto-trades","it":[{"n":"Shares & Crypto live website","t":"app","s":null,"k":"outdated","g":"live","q":"Checked an older website version (30 Dec).","st":"Checked an older website version (30 Dec). Earlier website check: passed, 90 out of 100, checked 30 Dec.","u":"zeus4127.github.io/share-crypto-trades","i":"share-crypto-trades"}],"h":[],"rep":[["2026-12-30","Earlier website check: passed, 90 out of 100, checked 30 Dec."],["2026-12-30","Checked an older website version (30 Dec)."]],"ideas":[],"upd":"2026-12-30","ca":"2026-12-30T23:39:06+11:00","m":{"look":null,"gate":87}},
+{"id":"pitchsites","n":"Local Business Pitch Sites","pm":85,"gs":true,"sub":"Not live yet","g":"build","goal":"Pass a separate check at 85/100 or more","eta":"Not live yet.","next":"Fix the new demo and run a new check.","now":"Not live yet. New demo: not passed, 62 out of 100, checked 29 Dec.","nxt":"Fix the new demo and run a new check.","need":"","i":"","u":"","it":[],"h":[],"rep":[["2026-12-29","New demo: not passed, 62 out of 100, checked 29 Dec."]],"ideas":[],"upd":"2026-12-29","ca":"2026-12-29T20:05:28+11:00","m":{"look":null,"gate":77}},
+{"id":"mega","n":"Mega Electrics","pm":85,"gs":true,"sub":"Private prototype","g":"build","goal":"Pass a separate check at 85/100 or more","eta":"Private prototype — not for public launch.","next":"Keep private until approved.","now":"Private prototype only — kept private and off the public launch list.","nxt":"Keep private until approved.","need":"","i":"","u":"","it":[],"h":[],"rep":[["2026-12-31","Private prototype only — kept private and off the public launch list."]],"ideas":[],"upd":"2026-12-31","ca":"","m":{"look":null,"gate":77}},
+{"id":"system-checks","n":"System checks","pm":80,"gs":true,"sub":"Local system checks","g":"build","goal":"Pass a separate check at 80/100 or more","eta":"Handled by the system update.","next":"Handled by the system update.","now":"Local system checks. New system checks: passed, 90 out of 100, checked 31 Dec.","nxt":"Handled by the system update.","need":"","i":"","u":"","it":[],"h":[],"rep":[["2026-12-31","New system checks: passed, 90 out of 100, checked 31 Dec."]],"ideas":[],"upd":"2026-12-31","ca":"2026-12-31T16:07:49+11:00","ready":90,"m":{"look":null,"gate":null}},
+{"id":"parked","n":"Parked projects","pm":85,"gs":true,"sub":"Older side projects on hold","g":"paused","goal":"On hold until restarted","eta":"Parked.","next":"On hold until you decide to restart or retire them.","now":"Parked for now: Commander Deckbuilder, Browser games, Wavessa, VibeArcade, Discount Finder, and Private app. Not counted in live totals.","nxt":"On hold until you decide to restart or retire them.","need":"","i":"","u":"","it":[],"h":[],"rep":[["2026-12-31","Parked for now: Commander Deckbuilder, Browser games, Wavessa, VibeArcade, Discount Finder, and Private app. Not counted in live totals."]],"ideas":[],"upd":"2026-12-31","ca":"2026-12-31T16:15:39+11:00","m":{"look":null,"gate":null}},
 {"id":"system","n":"System health","pm":85,"gs":false,"sub":"Is everything running?","g":"live","goal":"Every job and site running, with one alert when something stops","eta":"Always on","next":"Keeps checking by itself.","now":"","nxt":"Keeps checking by itself.","need":"Nightly second copy is switched off.","i":"","u":"","it":[],"h":[],"rep":[["2026-12-31","Live sites: All 14 open."],["2026-12-31","Main computer: Awake and publishing."],["2026-12-31","Shares nightly run: Up to date."],["2026-12-31","Crypto data: Up to date."],["2026-12-31","Acreage Finder scan: Up to date."],["2026-12-31","App Finder scan: Up to date."],["2026-12-31","Main computer jobs: Nightly second copy is switched off"],["2026-12-27","Overall: needs a look: Main computer jobs."],["2026-12-26","Earlier: everything checked was running."],["2026-12-24","Earlier: needed a look: Main computer jobs."],["2026-12-24","Earlier: everything checked was running."]],"ideas":[],"upd":"2026-12-31","ca":""}
 ];
 const IDEAS=[
@@ -111,44 +111,54 @@ const IDEAS=[
 ];
 const QUEUE=[
   {
+    "id": "track",
+    "w": "Ready",
+    "t": "Track Edge: New app ready: passed, 92 out of 100, waiting for your yes. Type: yes push: Track Edge"
+  },
+  {
+    "id": "my-progress",
+    "w": "Ready",
+    "t": "My Progress: Nothing needed from you."
+  },
+  {
     "id": "print",
     "w": "Needs fix",
-    "t": "Granite Belt 3D: Live website did not pass at 82 out of 100, checked 30 Dec. Clean-up build scored 84 out of 100 (not a pass)."
+    "t": "Granite Belt 3D: Live website: not passed, 78 out of 100, checked 30 Dec. New website: not passed, 86 out of 100, checked 31 Dec."
   },
   {
-    "id": "social-manager",
+    "id": "granite-storms",
     "w": "Needs fix",
-    "t": "Social Manager: Live website did not pass at 80 out of 100, checked 30 Dec."
+    "t": "Granite Storms: Live channel: not passed, 56 out of 100, checked 31 Dec. New clip: not passed, 68 out of 100, checked 29 Dec."
   },
   {
-    "id": "shares",
-    "w": "Next",
-    "t": "Shares & Crypto: Finish and pass the private filter inside the publishing tool, then publish."
+    "id": "granite-thunder",
+    "w": "Needs fix",
+    "t": "Granite Thunder: Live channel: not passed, 88 out of 100, checked 31 Dec. New clip: not passed, 82 out of 100, checked 29 Dec."
   }
 ];
 const SECTORS_HEALTH={
   "schema_version": "3.2.0",
-  "updated": "2026-12-30",
-  "scored_at": "2026-12-30T00:13:56Z",
-  "stale_after": "2027-01-01T00:13:56Z",
-  "red_after": "2027-01-06T00:13:56Z",
+  "updated": "2026-12-31",
+  "scored_at": "2026-12-31T00:42:14Z",
+  "stale_after": "2027-01-02T00:42:14Z",
+  "red_after": "2027-01-07T00:42:14Z",
   "overall_score": 74,
   "target_score": 94,
   "traffic_light": "RED_AUTO_PAUSE",
-  "status_text": "9 of 16 live projects passed (1 not passed, 2 checked an older version, 4 not checked yet, paused left out).",
+  "status_text": "9 of 17 live projects passed (4 not passed, 4 checked an older version, paused left out).",
   "home_summary": {
     "live_passed": 9,
-    "live_total": 16,
-    "live_failed": 1,
-    "live_outdated": 2,
+    "live_total": 17,
+    "live_failed": 4,
+    "live_outdated": 4,
     "live_unconfirmed": 0,
-    "live_not_checked": 4,
+    "live_not_checked": 0,
     "paused_excluded": 0,
-    "wording": "9 of 16 live projects passed (1 not passed, 2 checked an older version, 4 not checked yet, paused left out)."
+    "wording": "9 of 17 live projects passed (4 not passed, 4 checked an older version, paused left out)."
   },
   "cadence": "Fail-closed staleness: AMBER >48h · RED >168h",
   "projects_sorted": 18,
-  "tests_passed": "271/271",
+  "tests_passed": "302/302",
   "brains_count": 5,
   "total_traps_locked": 21,
   "total_standards_locked": 66,
@@ -174,9 +184,10 @@ const SECTORS_HEALTH={
       "max": 20
     },
     {
-      "name": "Focus (1 Job / Computer)",
-      "score": 20,
-      "max": 20
+      "name": "Focus (One Owner / Job)",
+      "score": 15,
+      "max": 20,
+      "status": "load not measured"
     }
   ],
   "sectors": [
@@ -185,7 +196,7 @@ const SECTORS_HEALTH={
       "canonical_id": "s1_socials",
       "code": "S1",
       "name": "Socials & Video",
-      "score": 55,
+      "score": 36,
       "traffic_light": "RED_AUTO_PAUSE",
       "status": "MEASURED",
       "checks_passed": 183,
@@ -193,9 +204,9 @@ const SECTORS_HEALTH={
       "traps_locked": 4,
       "standards_locked": 18,
       "checks": "183/183 PASS · RED_AUTO_PAUSE",
-      "measured_at": "2026-12-30T00:13:56Z",
-      "stale_after": "2027-01-01T00:13:56Z",
-      "red_after": "2027-01-06T00:13:56Z",
+      "measured_at": "2026-12-31T00:42:14Z",
+      "stale_after": "2027-01-02T00:42:14Z",
+      "red_after": "2027-01-07T00:42:14Z",
       "projects": "Granite Storms · Granite Thunder · Social Manager",
       "note": "Backed by automated checks and separate reviews.",
       "guards": [
@@ -217,9 +228,9 @@ const SECTORS_HEALTH={
       "traps_locked": 4,
       "standards_locked": 15,
       "checks": "34/34 PASS · AMBER",
-      "measured_at": "2026-12-30T00:13:56Z",
-      "stale_after": "2027-01-01T00:13:56Z",
-      "red_after": "2027-01-06T00:13:56Z",
+      "measured_at": "2026-12-31T00:42:14Z",
+      "stale_after": "2027-01-02T00:42:14Z",
+      "red_after": "2027-01-07T00:42:14Z",
       "projects": "Studio Hull · Granite Belt 3D · Hill View · Mega · Survival · Travel · Pulse Routine · Pitches · Progress",
       "note": "Backed by automated website checks and separate reviews.",
       "guards": [
@@ -241,9 +252,9 @@ const SECTORS_HEALTH={
       "traps_locked": 5,
       "standards_locked": 11,
       "checks": "24/24 PASS · GREEN",
-      "measured_at": "2026-12-30T00:13:56Z",
-      "stale_after": "2027-01-01T00:13:56Z",
-      "red_after": "2027-01-06T00:13:56Z",
+      "measured_at": "2026-12-31T00:42:14Z",
+      "stale_after": "2027-01-02T00:42:14Z",
+      "red_after": "2027-01-07T00:42:14Z",
       "projects": "Shares & Crypto · Track Edge · SVL ASX",
       "note": "Practice-only data checks with live and test builds kept apart.",
       "guards": [
@@ -257,17 +268,17 @@ const SECTORS_HEALTH={
       "canonical_id": "s4_finders_privacy",
       "code": "S4",
       "name": "Finders & Privacy",
-      "score": 91,
-      "traffic_light": "GREEN",
+      "score": 83,
+      "traffic_light": "AMBER",
       "status": "MEASURED",
       "checks_passed": 20,
       "checks_total": 20,
       "traps_locked": 4,
       "standards_locked": 12,
-      "checks": "20/20 PASS · GREEN",
-      "measured_at": "2026-12-30T00:13:56Z",
-      "stale_after": "2027-01-01T00:13:56Z",
-      "red_after": "2027-01-06T00:13:56Z",
+      "checks": "20/20 PASS · AMBER",
+      "measured_at": "2026-12-31T00:42:14Z",
+      "stale_after": "2027-01-02T00:42:14Z",
+      "red_after": "2027-01-07T00:42:14Z",
       "projects": "Bargain Finder · Acreage Finder · App Finder",
       "note": "Politeness, honest pricing, and daily-scan checks.",
       "guards": [
@@ -281,17 +292,17 @@ const SECTORS_HEALTH={
       "canonical_id": "s5_3d_printing_x2d",
       "code": "S5",
       "name": "3D Printing",
-      "score": 87,
-      "traffic_light": "GREEN",
+      "score": 74,
+      "traffic_light": "RED_AUTO_PAUSE",
       "status": "MEASURED",
       "checks_passed": 34,
       "checks_total": 34,
       "traps_locked": 4,
       "standards_locked": 10,
-      "checks": "34/34 PASS · GREEN",
-      "measured_at": "2026-12-30T00:13:56Z",
-      "stale_after": "2027-01-01T00:13:56Z",
-      "red_after": "2027-01-06T00:13:56Z",
+      "checks": "34/34 PASS · RED_AUTO_PAUSE",
+      "measured_at": "2026-12-31T00:42:14Z",
+      "stale_after": "2027-01-02T00:42:14Z",
+      "red_after": "2027-01-07T00:42:14Z",
       "projects": "Granite Belt 3D",
       "note": "Safe temperature, support spacing, and selling-licence checks.",
       "guards": [
@@ -305,41 +316,37 @@ const SECTORS_HEALTH={
     {
       "name": "Main computer",
       "status": "Seen recently",
-      "wip": "Max 1 active"
+      "wip": "Max 3 active"
     },
     {
       "name": "Second computer",
       "status": "Seen recently",
-      "wip": "Max 1 active"
+      "wip": "Max 3 active"
     },
     {
       "name": "Third computer",
       "status": "Seen recently",
-      "wip": "Max 1 active"
+      "wip": "Max 3 active"
     }
   ],
   "history": [
     [
-      "2026-12-28",
-      100
-    ],
-    [
-      "2026-12-29",
+      "2026-12-30",
       74
     ],
     [
-      "2026-12-30",
+      "2026-12-31",
       74
     ]
   ],
   "alerts": [
-    "1 live project(s) failed their latest separate check.",
-    "4 live project(s) have no separate check yet.",
-    "2 live project(s) changed since their last check."
+    "4 live project(s) failed their latest separate check.",
+    "4 live project(s) changed since their last check.",
+    "Computer load is not measured."
   ],
   "reasons": [
-    "1 live project(s) failed their latest separate check.",
-    "4 live project(s) have no separate check yet.",
-    "2 live project(s) changed since their last check."
+    "4 live project(s) failed their latest separate check.",
+    "4 live project(s) changed since their last check.",
+    "Computer load is not measured."
   ]
 };

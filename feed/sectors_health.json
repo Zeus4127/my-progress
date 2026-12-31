@@ -1,26 +1,26 @@
 {
   "schema_version": "3.2.0",
-  "updated": "2026-12-30",
-  "scored_at": "2026-12-30T00:13:56Z",
-  "stale_after": "2027-01-01T00:13:56Z",
-  "red_after": "2027-01-06T00:13:56Z",
+  "updated": "2026-12-31",
+  "scored_at": "2026-12-31T00:42:14Z",
+  "stale_after": "2027-01-02T00:42:14Z",
+  "red_after": "2027-01-07T00:42:14Z",
   "overall_score": 74,
   "target_score": 94,
   "traffic_light": "RED_AUTO_PAUSE",
-  "status_text": "9 of 16 live projects passed (1 not passed, 2 checked an older version, 4 not checked yet, paused left out).",
+  "status_text": "9 of 17 live projects passed (4 not passed, 4 checked an older version, paused left out).",
   "home_summary": {
     "live_passed": 9,
-    "live_total": 16,
-    "live_failed": 1,
-    "live_outdated": 2,
+    "live_total": 17,
+    "live_failed": 4,
+    "live_outdated": 4,
     "live_unconfirmed": 0,
-    "live_not_checked": 4,
+    "live_not_checked": 0,
     "paused_excluded": 0,
-    "wording": "9 of 16 live projects passed (1 not passed, 2 checked an older version, 4 not checked yet, paused left out)."
+    "wording": "9 of 17 live projects passed (4 not passed, 4 checked an older version, paused left out)."
   },
   "cadence": "Fail-closed staleness: AMBER >48h \u00b7 RED >168h",
   "projects_sorted": 18,
-  "tests_passed": "271/271",
+  "tests_passed": "302/302",
   "brains_count": 5,
   "total_traps_locked": 21,
   "total_standards_locked": 66,
@@ -46,9 +46,10 @@
       "max": 20
     },
     {
-      "name": "Focus (1 Job / Computer)",
-      "score": 20,
-      "max": 20
+      "name": "Focus (One Owner / Job)",
+      "score": 15,
+      "max": 20,
+      "status": "load not measured"
     }
   ],
   "sectors": [
@@ -57,7 +58,7 @@
       "canonical_id": "s1_socials",
       "code": "S1",
       "name": "Socials & Video",
-      "score": 55,
+      "score": 36,
       "traffic_light": "RED_AUTO_PAUSE",
       "status": "MEASURED",
       "checks_passed": 183,
@@ -65,9 +66,9 @@
       "traps_locked": 4,
       "standards_locked": 18,
       "checks": "183/183 PASS \u00b7 RED_AUTO_PAUSE",
-      "measured_at": "2026-12-30T00:13:56Z",
-      "stale_after": "2027-01-01T00:13:56Z",
-      "red_after": "2027-01-06T00:13:56Z",
+      "measured_at": "2026-12-31T00:42:14Z",
+      "stale_after": "2027-01-02T00:42:14Z",
+      "red_after": "2027-01-07T00:42:14Z",
       "projects": "Granite Storms \u00b7 Granite Thunder \u00b7 Social Manager",
       "note": "Backed by automated checks and separate reviews.",
       "guards": [
@@ -89,9 +90,9 @@
       "traps_locked": 4,
       "standards_locked": 15,
       "checks": "34/34 PASS \u00b7 AMBER",
-      "measured_at": "2026-12-30T00:13:56Z",
-      "stale_after": "2027-01-01T00:13:56Z",
-      "red_after": "2027-01-06T00:13:56Z",
+      "measured_at": "2026-12-31T00:42:14Z",
+      "stale_after": "2027-01-02T00:42:14Z",
+      "red_after": "2027-01-07T00:42:14Z",
       "projects": "Studio Hull \u00b7 Granite Belt 3D \u00b7 Hill View \u00b7 Mega \u00b7 Survival \u00b7 Travel \u00b7 Pulse Routine \u00b7 Pitches \u00b7 Progress",
       "note": "Backed by automated website checks and separate reviews.",
       "guards": [
@@ -113,9 +114,9 @@
       "traps_locked": 5,
       "standards_locked": 11,
       "checks": "24/24 PASS \u00b7 GREEN",
-      "measured_at": "2026-12-30T00:13:56Z",
-      "stale_after": "2027-01-01T00:13:56Z",
-      "red_after": "2027-01-06T00:13:56Z",
+      "measured_at": "2026-12-31T00:42:14Z",
+      "stale_after": "2027-01-02T00:42:14Z",
+      "red_after": "2027-01-07T00:42:14Z",
       "projects": "Shares & Crypto \u00b7 Track Edge \u00b7 SVL ASX",
       "note": "Practice-only data checks with live and test builds kept apart.",
       "guards": [
@@ -129,17 +130,17 @@
       "canonical_id": "s4_finders_privacy",
       "code": "S4",
       "name": "Finders & Privacy",
-      "score": 91,
-      "traffic_light": "GREEN",
+      "score": 83,
+      "traffic_light": "AMBER",
       "status": "MEASURED",
       "checks_passed": 20,
       "checks_total": 20,
       "traps_locked": 4,
       "standards_locked": 12,
-      "checks": "20/20 PASS \u00b7 GREEN",
-      "measured_at": "2026-12-30T00:13:56Z",
-      "stale_after": "2027-01-01T00:13:56Z",
-      "red_after": "2027-01-06T00:13:56Z",
+      "checks": "20/20 PASS \u00b7 AMBER",
+      "measured_at": "2026-12-31T00:42:14Z",
+      "stale_after": "2027-01-02T00:42:14Z",
+      "red_after": "2027-01-07T00:42:14Z",
       "projects": "Bargain Finder \u00b7 Acreage Finder \u00b7 App Finder",
       "note": "Politeness, honest pricing, and daily-scan checks.",
       "guards": [
@@ -153,17 +154,17 @@
       "canonical_id": "s5_3d_printing_x2d",
       "code": "S5",
       "name": "3D Printing",
-      "score": 87,
-      "traffic_light": "GREEN",
+      "score": 74,
+      "traffic_light": "RED_AUTO_PAUSE",
       "status": "MEASURED",
       "checks_passed": 34,
       "checks_total": 34,
       "traps_locked": 4,
       "standards_locked": 10,
-      "checks": "34/34 PASS \u00b7 GREEN",
-      "measured_at": "2026-12-30T00:13:56Z",
-      "stale_after": "2027-01-01T00:13:56Z",
-      "red_after": "2027-01-06T00:13:56Z",
+      "checks": "34/34 PASS \u00b7 RED_AUTO_PAUSE",
+      "measured_at": "2026-12-31T00:42:14Z",
+      "stale_after": "2027-01-02T00:42:14Z",
+      "red_after": "2027-01-07T00:42:14Z",
       "projects": "Granite Belt 3D",
       "note": "Safe temperature, support spacing, and selling-licence checks.",
       "guards": [
@@ -177,41 +178,37 @@
     {
       "name": "Main computer",
       "status": "Seen recently",
-      "wip": "Max 1 active"
+      "wip": "Max 3 active"
     },
     {
       "name": "Second computer",
       "status": "Seen recently",
-      "wip": "Max 1 active"
+      "wip": "Max 3 active"
     },
     {
       "name": "Third computer",
       "status": "Seen recently",
-      "wip": "Max 1 active"
+      "wip": "Max 3 active"
     }
   ],
   "history": [
     [
-      "2026-12-28",
-      100
-    ],
-    [
-      "2026-12-29",
+      "2026-12-30",
       74
     ],
     [
-      "2026-12-30",
+      "2026-12-31",
       74
     ]
   ],
   "alerts": [
-    "1 live project(s) failed their latest separate check.",
-    "4 live project(s) have no separate check yet.",
-    "2 live project(s) changed since their last check."
+    "4 live project(s) failed their latest separate check.",
+    "4 live project(s) changed since their last check.",
+    "Computer load is not measured."
   ],
   "reasons": [
-    "1 live project(s) failed their latest separate check.",
-    "4 live project(s) have no separate check yet.",
-    "2 live project(s) changed since their last check."
+    "4 live project(s) failed their latest separate check.",
+    "4 live project(s) changed since their last check.",
+    "Computer load is not measured."
   ]
 }

@@ -4,13 +4,13 @@
   "about": "Live website",
   "stage": "live",
   "pass": 85,
-  "updated": "2026-12-30",
-  "checked_at": "",
+  "updated": "2026-12-31",
+  "checked_at": "2026-12-31T09:38:00+11:00",
   "goal": "Pass a separate check at 85/100 or more",
-  "time_to_goal": "Needs a passing live website check.",
-  "next_step": "Install the passed phone app update when your phone is plugged in and finish large-text fixes.",
-  "working_now": "Not checked yet.",
-  "next_up": "Install the passed phone app update when your phone is plugged in and finish large-text fixes.",
+  "time_to_goal": "Live website passed.",
+  "next_step": "Fix the new app and run a new check.",
+  "working_now": "Live website: passed, 92 out of 100, checked 31 Dec. New app: not passed, 60 out of 100, checked 30 Dec.",
+  "next_up": "Fix the new app and run a new check.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "bargain-finder",
@@ -19,25 +19,35 @@
     {
       "name": "Bargain Finder live website",
       "type": "app",
-      "score": null,
-      "score_kind": "none",
+      "score": 92,
+      "score_kind": "chk",
       "stage": "live",
-      "score_words": "Not checked yet.",
-      "state": "Not checked yet.",
+      "score_words": "Live website: passed, 92 out of 100, checked 31 Dec.",
+      "state": "Live website: passed, 92 out of 100, checked 31 Dec. New app: not passed, 60 out of 100, checked 30 Dec.",
       "live_link": "zeus4127.github.io/bargain-finder"
     }
   ],
-  "score_history": [],
+  "score_history": [
+    {
+      "date": "2026-12-31",
+      "score": 92,
+      "what": "Live website check"
+    }
+  ],
   "report": [
     {
+      "date": "2026-12-31",
+      "text": "Live website: passed, 92 out of 100, checked 31 Dec."
+    },
+    {
       "date": "2026-12-30",
-      "text": "Not checked yet."
+      "text": "New app: not passed, 60 out of 100, checked 30 Dec."
     }
   ],
   "ideas": [],
   "ready_score": null,
   "metrics": {
-    "look": null,
-    "gate": 91
+    "look": 92,
+    "gate": 83
   }
 }

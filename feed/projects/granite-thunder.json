@@ -4,40 +4,45 @@
   "about": "Live channel",
   "stage": "live",
   "pass": 85,
-  "updated": "2026-12-30",
-  "checked_at": "",
+  "updated": "2026-12-31",
+  "checked_at": "2026-12-31T13:24:15+11:00",
   "goal": "Pass a separate check at 85/100 or more",
-  "time_to_goal": "Needs a passing live channel check.",
-  "next_step": "Run a fresh separate check to confirm.",
-  "working_now": "Not checked yet — needs a fresh check to confirm (last date 30 Dec).",
-  "next_up": "Run a fresh separate check to confirm.",
+  "time_to_goal": "Live channel not passed.",
+  "next_step": "Fix live channel faults and run a new check.",
+  "working_now": "Live channel: not passed, 88 out of 100, checked 31 Dec. New clip: not passed, 82 out of 100, checked 29 Dec.",
+  "next_up": "Fix live channel faults and run a new check.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "",
-  "live_link": "zeus4127.github.io/social-manager",
+  "live_link": "",
   "items": [
     {
       "name": "Granite Thunder live channel",
       "type": "channel",
       "score": null,
-      "score_kind": "none",
+      "score_kind": "fail",
       "stage": "live",
-      "score_words": "Not checked yet.",
-      "state": "Not checked yet — needs a fresh check to confirm (last date 30 Dec).",
-      "live_link": "zeus4127.github.io/social-manager"
+      "score_words": "Live channel: not passed, 88 out of 100, checked 31 Dec.",
+      "state": "Live channel: not passed, 88 out of 100, checked 31 Dec. New clip: not passed, 82 out of 100, checked 29 Dec.",
+      "live_link": "",
+      "fail_score": 88
     }
   ],
   "score_history": [],
   "report": [
     {
-      "date": "2026-12-30",
-      "text": "Not checked yet — needs a fresh check to confirm (last date 30 Dec)."
+      "date": "2026-12-31",
+      "text": "Live channel: not passed, 88 out of 100, checked 31 Dec."
+    },
+    {
+      "date": "2026-12-29",
+      "text": "New clip: not passed, 82 out of 100, checked 29 Dec."
     }
   ],
   "ideas": [],
   "ready_score": null,
   "metrics": {
     "look": null,
-    "gate": 55
+    "gate": 36
   }
 }
