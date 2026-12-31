@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2026-12-31T03:27:24Z",
+ "made_at": "2026-12-31T04:58:11Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -21,7 +21,7 @@
    "name": "Main Coordinator",
    "role": "Decides whose turn it is and gives you the updates",
    "group": "top",
-   "state": "working",
+   "state": "quiet",
    "note": "",
    "heard_at": "2026-12-31T03:03:11Z",
    "jobs": [],
@@ -34,13 +34,13 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2026-12-31T03:25:51Z",
+   "heard_at": "2026-12-31T04:49:09Z",
    "jobs": [
     {
      "what": "Working on a quick test for past mistakes",
      "for": "the business systems",
      "kind": "build",
-     "since": "2026-12-31T02:58:30Z",
+     "since": "2026-12-31T04:37:37Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
@@ -57,11 +57,11 @@
      "where": "Main computer"
     },
     {
-     "what": "Working on the business systems",
+     "what": "Checking the business systems",
      "for": "the business systems",
-     "kind": "build",
-     "since": "2026-12-31T03:22:19Z",
-     "checked_by": "Checker AI",
+     "kind": "check",
+     "since": "2026-12-31T04:49:09Z",
+     "checked_by": "This job is the check",
      "long": false,
      "by": "Builder AI",
      "where": "Main computer"
@@ -85,7 +85,7 @@
    "name": "Private project",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "working",
+   "state": "quiet",
    "note": "",
    "heard_at": "2026-12-31T02:29:51Z",
    "jobs": [
@@ -109,17 +109,17 @@
    "group": "project",
    "state": "working",
    "note": "",
-   "heard_at": "2026-12-31T03:27:22Z",
+   "heard_at": "2026-12-31T04:55:15Z",
    "jobs": [
     {
-     "what": "Working on the My business screen",
+     "what": "Working on the wording",
      "for": "My Progress",
      "kind": "build",
-     "since": "2026-12-31T03:27:22Z",
+     "since": "2026-12-31T04:55:15Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
-     "where": "Main computer"
+     "where": "Second computer"
     }
    ],
    "checked_by": "A different AI, never its own"
@@ -283,25 +283,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2026-12-31T03:20:12Z",
-   "busy": 16,
-   "memory": 70,
+   "heard_at": "2026-12-31T04:50:12Z",
+   "busy": 20,
+   "memory": 71,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2026-12-31T03:20:12Z",
-   "busy": 80,
-   "memory": 28,
+   "heard_at": "2026-12-31T04:50:12Z",
+   "busy": 33,
+   "memory": 20,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2026-12-31T03:20:11Z",
-   "busy": 12,
-   "memory": 55,
+   "heard_at": "2026-12-31T04:50:11Z",
+   "busy": 38,
+   "memory": 59,
    "too_busy": false
   }
  ],
@@ -312,22 +312,14 @@
    "name": "Builder AI",
    "computer": "main",
    "state": "working",
-   "heard_at": "2026-12-31T03:27:22Z",
+   "heard_at": "2026-12-31T04:49:09Z",
    "jobs": [
     {
-     "what": "Working on the My business screen",
-     "for": "My Progress",
-     "kind": "build",
-     "since": "2026-12-31T03:27:22Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
-    {
-     "what": "Working on the business systems",
+     "what": "Checking the business systems",
      "for": "the business systems",
-     "kind": "build",
-     "since": "2026-12-31T03:22:19Z",
-     "checked_by": "Checker AI",
+     "kind": "check",
+     "since": "2026-12-31T04:49:09Z",
+     "checked_by": "This job is the check",
      "long": false
     }
    ],
@@ -338,7 +330,7 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "main",
-   "state": "working",
+   "state": "quiet",
    "heard_at": "2026-12-31T03:13:06Z",
    "jobs": [
     {
@@ -358,8 +350,16 @@
    "name": "Builder AI",
    "computer": "second",
    "state": "working",
-   "heard_at": "2026-12-31T03:25:49Z",
+   "heard_at": "2026-12-31T04:55:15Z",
    "jobs": [
+    {
+     "what": "Working on the wording",
+     "for": "My Progress",
+     "kind": "build",
+     "since": "2026-12-31T04:55:15Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
     {
      "what": "Working on the tool that updates the site",
      "for": "Shares & Crypto",
@@ -376,7 +376,7 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "second",
-   "state": "working",
+   "state": "quiet",
    "heard_at": "2026-12-31T02:29:51Z",
    "jobs": [
     {
@@ -396,13 +396,13 @@
    "name": "Builder AI",
    "computer": "third",
    "state": "working",
-   "heard_at": "2026-12-31T03:16:33Z",
+   "heard_at": "2026-12-31T04:37:37Z",
    "jobs": [
     {
      "what": "Working on a quick test for past mistakes",
      "for": "the business systems",
      "kind": "build",
-     "since": "2026-12-31T02:58:30Z",
+     "since": "2026-12-31T04:37:37Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -414,7 +414,7 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "third",
-   "state": "waiting",
+   "state": "quiet",
    "heard_at": "2026-12-31T03:08:36Z",
    "jobs": [],
    "problems": 0
@@ -754,7 +754,7 @@
      "what": "Working on a quick test for past mistakes",
      "for": "the business systems",
      "kind": "build",
-     "since": "2026-12-31T02:58:30Z",
+     "since": "2026-12-31T04:37:37Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
@@ -771,24 +771,14 @@
      "where": "Main computer"
     },
     {
-     "what": "Working on the My business screen",
+     "what": "Working on the wording",
      "for": "My Progress",
      "kind": "build",
-     "since": "2026-12-31T03:27:22Z",
+     "since": "2026-12-31T04:55:15Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
-     "where": "Main computer"
-    },
-    {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2026-12-31T03:22:19Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "Main computer"
+     "where": "Second computer"
     },
     {
      "what": "Working on the tool that updates the site",
@@ -807,6 +797,16 @@
    "name": "Being checked",
    "items": [
     {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2026-12-31T04:49:09Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Main computer"
+    },
+    {
      "what": "Checking a private project",
      "for": "a private project",
      "kind": "check",
@@ -821,12 +821,126 @@
   {
    "id": "ready",
    "name": "Ready for you",
-   "items": []
+   "items": [
+    {
+     "what": "New version, passed at 90",
+     "for": "My Progress",
+     "at": "2026-12-31T03:24:54Z"
+    }
+   ]
   },
   {
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the My business screen",
+     "for": "My Progress",
+     "kind": "check",
+     "by": "Builder AI",
+     "where": "Second computer",
+     "at": "2026-12-31T04:55:15Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2026-12-31T04:49:09Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Checking a quick test for past mistakes",
+     "for": "the business systems",
+     "kind": "check",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2026-12-31T04:37:37Z",
+     "result": "Did not pass at 66"
+    },
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Third computer (laptop)",
+     "at": "2026-12-31T04:35:52Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2026-12-31T04:22:15Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Working on a quick test for past mistakes",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Third computer (laptop)",
+     "at": "2026-12-31T04:18:57Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2026-12-31T04:16:08Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2026-12-31T03:57:58Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Working on the My business screen",
+     "for": "My Progress",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Second computer",
+     "at": "2026-12-31T03:53:12Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2026-12-31T03:50:34Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2026-12-31T03:43:11Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Working on the My business screen",
+     "for": "My Progress",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2026-12-31T03:28:39Z",
+     "result": "Finished"
+    },
     {
      "what": "Checking the limit on jobs per computer",
      "for": "the business systems",
