@@ -5,11 +5,6 @@
     "text": "Track Edge: New app ready: passed, 92 out of 100, waiting for your yes. Type: yes push: Track Edge"
   },
   {
-    "project": "my-progress",
-    "when": "Ready",
-    "text": "My Progress: Nothing needed from you."
-  },
-  {
     "project": "print",
     "when": "Needs fix",
     "text": "Granite Belt 3D: Live website: not passed, 78 out of 100, checked 30 Dec. New website: not passed, 86 out of 100, checked 31 Dec."

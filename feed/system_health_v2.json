@@ -1,46 +1,45 @@
 {
   "schema_version": "3.2.0",
-  "scored_at": "2026-12-31T00:42:14Z",
-  "stale_after": "2027-01-02T00:42:14Z",
-  "red_after": "2027-01-07T00:42:14Z",
+  "scored_at": "2026-12-31T05:34:01Z",
+  "stale_after": "2027-01-02T05:34:01Z",
+  "red_after": "2027-01-07T05:34:01Z",
   "total_score": 74,
   "traffic_light": "RED_AUTO_PAUSE",
-  "action": "9 of 17 live projects passed (4 not passed, 4 checked an older version, paused left out).",
+  "action": "11 of 17 live projects passed (3 not passed, 3 checked an older version, paused left out).",
   "reasons": [
-    "4 live project(s) failed their latest separate check.",
-    "4 live project(s) changed since their last check.",
-    "Computer load is not measured."
+    "3 live project(s) failed their latest separate check.",
+    "3 live project(s) changed since their last check."
   ],
   "sector_scores": {
-    "socials": 36,
-    "web_apps": 77,
+    "socials": 62,
+    "web_apps": 72,
     "quant_paper": 87,
-    "finders": 83,
+    "finders": 90,
     "printing_x2d": 74
   },
   "pillars": {
     "cleanliness": 20,
     "research_and_gates": 20,
-    "independent_checks_and_rework": 0,
+    "independent_checks_and_rework": 2,
     "api_and_live_health": 20,
-    "focus_wip": 15
+    "focus_wip": 20
   },
   "projects_checked": 18,
   "fleet": [
     {
       "name": "Main computer",
       "status": "Seen recently",
-      "wip": "Max 3 active"
+      "wip": "Max 5 active"
     },
     {
       "name": "Second computer",
       "status": "Seen recently",
-      "wip": "Max 3 active"
+      "wip": "Max 5 active"
     },
     {
       "name": "Third computer",
       "status": "Seen recently",
-      "wip": "Max 3 active"
+      "wip": "Max 5 active"
     }
   ]
 }

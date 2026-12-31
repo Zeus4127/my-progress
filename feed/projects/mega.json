@@ -1,6 +1,6 @@
 {
   "id": "mega",
-  "name": "Mega Electrics",
+  "name": "Mega",
   "about": "Private prototype",
   "stage": "build",
   "pass": 85,
@@ -27,6 +27,6 @@
   "ready_score": null,
   "metrics": {
     "look": null,
-    "gate": 77
+    "gate": 72
   }
 }
