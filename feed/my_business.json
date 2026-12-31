@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2026-12-31T20:42:19Z",
+ "made_at": "2026-12-31T21:12:39Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "2 active jobs. 5 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto, Acreage Finder. 2 things need you."
+  "detail": "1 active job. 5 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto, Acreage Finder. 2 things need you."
  },
  "needs_you": [
   {
@@ -28,7 +28,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2026-12-31T20:21:05Z",
+   "heard_at": "2026-12-31T20:45:58Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -39,7 +39,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2026-12-31T20:30:01Z",
+   "heard_at": "2026-12-31T20:58:50Z",
    "jobs": [],
    "checked_by": "A different AI, never its own"
   },
@@ -48,21 +48,10 @@
    "name": "Socials",
    "role": "Runs both channels and the posting app",
    "group": "top",
-   "state": "working",
-   "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2026-12-31T20:24:50Z",
-   "jobs": [
-    {
-     "what": "Working on the wording",
-     "for": "Granite Storms",
-     "kind": "build",
-     "since": "2026-12-31T20:09:15Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "Main computer"
-    }
-   ],
+   "state": "stuck",
+   "note": "Failed its newest check and nobody is on it",
+   "heard_at": "2026-12-31T20:48:32Z",
+   "jobs": [],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -246,15 +235,15 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2026-12-31T20:35:11Z",
-   "busy": 14,
-   "memory": 75,
+   "heard_at": "2026-12-31T21:05:11Z",
+   "busy": 8,
+   "memory": 70,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2026-12-31T20:35:12Z",
+   "heard_at": "2026-12-31T21:05:12Z",
    "busy": 4,
    "memory": 21,
    "too_busy": false
@@ -262,9 +251,9 @@
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2026-12-31T20:35:11Z",
-   "busy": 4,
-   "memory": 54,
+   "heard_at": "2026-12-31T21:05:11Z",
+   "busy": 3,
+   "memory": 53,
    "too_busy": false
   }
  ],
@@ -275,7 +264,7 @@
    "name": "Builder AI",
    "computer": "main",
    "state": "working",
-   "heard_at": "2026-12-31T20:21:05Z",
+   "heard_at": "2026-12-31T20:58:50Z",
    "jobs": [
     {
      "what": "Working on a new version",
@@ -284,14 +273,6 @@
      "since": "2026-12-31T15:35:43Z",
      "checked_by": "Checker AI",
      "long": true
-    },
-    {
-     "what": "Working on the wording",
-     "for": "Granite Storms",
-     "kind": "build",
-     "since": "2026-12-31T20:09:15Z",
-     "checked_by": "Checker AI",
-     "long": false
     }
    ],
    "problems": 2
@@ -656,6 +637,11 @@
    "items": [
     {
      "what": "Fix it, then check it again",
+     "for": "Granite Storms",
+     "at": "2026-12-31T02:10:58Z"
+    },
+    {
+     "what": "Fix it, then check it again",
      "for": "Granite Thunder",
      "at": "2026-12-31T20:23:22Z"
     },
@@ -694,16 +680,6 @@
      "long": true,
      "by": "Builder AI",
      "where": "Main computer"
-    },
-    {
-     "what": "Working on the wording",
-     "for": "Granite Storms",
-     "kind": "build",
-     "since": "2026-12-31T20:09:15Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "Main computer"
     }
    ]
   },
@@ -727,6 +703,33 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2026-12-31T20:58:50Z",
+     "result": "Did not pass"
+    },
+    {
+     "what": "Working on a video clip",
+     "for": "Granite Storms",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2026-12-31T20:48:32Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Working on the wording",
+     "for": "Granite Storms",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2026-12-31T20:45:56Z",
+     "result": "Finished"
+    },
     {
      "what": "Checking the live version",
      "for": "Acreage Finder",
@@ -1032,14 +1035,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 34,
-   "read_at": "2026-12-31T20:35:11Z",
+   "read_at": "2026-12-31T21:05:11Z",
    "tone": "watch"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 74,
-   "read_at": "2026-12-31T20:35:11Z",
+   "read_at": "2026-12-31T21:05:11Z",
    "tone": "watch"
   }
  ],
