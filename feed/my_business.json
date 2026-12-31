@@ -1,19 +1,14 @@
 {
  "version": 1,
- "made_at": "2026-12-31T23:22:23Z",
+ "made_at": "2026-12-31T23:56:42Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "1 active job. 5 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto, Acreage Finder. 2 things need you."
+  "detail": "2 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
  },
  "needs_you": [
-  {
-   "title": "Acreage Finder: a new version passed and is ready",
-   "why": "It scored 92 out of 100 in a separate check.",
-   "say": "yes push: Acreage Finder"
-  },
   {
    "title": "Look at the answers on your enquiry forms",
    "why": "The forms work, but there is no record of anyone reading the answers.",
@@ -26,9 +21,9 @@
    "name": "Main Coordinator",
    "role": "Decides whose turn it is and gives you the updates",
    "group": "top",
-   "state": "quiet",
+   "state": "working",
    "note": "",
-   "heard_at": "2026-12-31T21:50:57Z",
+   "heard_at": "2026-12-31T23:32:26Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -37,10 +32,21 @@
    "name": "Health and business",
    "role": "Looks after the health scores, brains and business page",
    "group": "top",
-   "state": "quiet",
+   "state": "working",
    "note": "",
-   "heard_at": "2026-12-31T22:01:45Z",
-   "jobs": [],
+   "heard_at": "2026-12-31T23:28:44Z",
+   "jobs": [
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2026-12-31T23:28:44Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Main computer"
+    }
+   ],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -136,9 +142,9 @@
    "name": "Acreage Finder",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "stuck",
-   "note": "Failed its newest check and nobody is on it",
-   "heard_at": "2026-12-31T20:27:49Z",
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2026-12-31T23:40:30Z",
    "jobs": [],
    "checked_by": "A different AI, never its own"
   },
@@ -235,25 +241,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2026-12-31T23:20:10Z",
+   "heard_at": "2026-12-31T23:50:11Z",
    "busy": 9,
-   "memory": 78,
+   "memory": 72,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2026-12-31T23:20:12Z",
-   "busy": 4,
-   "memory": 21,
+   "heard_at": "2026-12-31T23:50:12Z",
+   "busy": 5,
+   "memory": 22,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2026-12-31T23:20:11Z",
+   "heard_at": "2026-12-31T23:50:11Z",
    "busy": 4,
-   "memory": 54,
+   "memory": 53,
    "too_busy": false
   }
  ],
@@ -263,8 +269,8 @@
    "ai": "builder",
    "name": "Builder AI",
    "computer": "main",
-   "state": "quiet",
-   "heard_at": "2026-12-31T22:01:45Z",
+   "state": "working",
+   "heard_at": "2026-12-31T23:32:26Z",
    "jobs": [
     {
      "what": "Working on a new version",
@@ -273,6 +279,14 @@
      "since": "2026-12-31T15:35:43Z",
      "checked_by": "Checker AI",
      "long": true
+    },
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2026-12-31T23:28:44Z",
+     "checked_by": "Checker AI",
+     "long": false
     }
    ],
    "problems": 2
@@ -282,8 +296,8 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "main",
-   "state": "quiet",
-   "heard_at": "2026-12-31T20:27:49Z",
+   "state": "waiting",
+   "heard_at": "2026-12-31T23:40:30Z",
    "jobs": [],
    "problems": 1
   },
@@ -524,10 +538,10 @@
   {
    "id": "acreage-finder",
    "name": "Acreage Finder",
-   "score": 84,
-   "verdict": "fail",
-   "checked_at": "2026-12-31T20:17:32Z",
-   "change": -7,
+   "score": 89,
+   "verdict": "pass",
+   "checked_at": "2026-12-31T23:38:55Z",
+   "change": 5,
    "changed_since": false,
    "parts": [],
    "note": "",
@@ -656,11 +670,6 @@
      "at": "2026-12-31T10:08:00Z"
     },
     {
-     "what": "Fix it, then check it again",
-     "for": "Acreage Finder",
-     "at": "2026-12-31T20:17:32Z"
-    },
-    {
      "what": "Next main project to start",
      "for": "Studio Hull",
      "at": null
@@ -680,6 +689,16 @@
      "long": true,
      "by": "Builder AI",
      "where": "Main computer"
+    },
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2026-12-31T23:28:44Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Main computer"
     }
    ]
   },
@@ -691,18 +710,30 @@
   {
    "id": "ready",
    "name": "Ready for you",
-   "items": [
-    {
-     "what": "New version, passed at 92",
-     "for": "Acreage Finder",
-     "at": "2026-12-31T20:27:06Z"
-    }
-   ]
+   "items": []
   },
   {
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the live version",
+     "for": "Acreage Finder",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Main computer",
+     "at": "2026-12-31T23:40:30Z",
+     "result": "Passed at 89"
+    },
+    {
+     "what": "Working on a new version",
+     "for": "Acreage Finder",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2026-12-31T23:32:26Z",
+     "result": "Finished"
+    },
     {
      "what": "Working on the business systems",
      "for": "the business systems",
@@ -1044,19 +1075,19 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 34,
-   "read_at": "2026-12-31T23:20:11Z",
+   "read_at": "2026-12-31T23:50:12Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 74,
-   "read_at": "2026-12-31T23:20:11Z",
+   "read_at": "2026-12-31T23:50:12Z",
    "tone": "watch"
   }
  ],
  "checks_today": {
-  "passed": 4,
+  "passed": 5,
   "failed": 6
  },
  "records_missing": 0
