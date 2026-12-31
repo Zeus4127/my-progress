@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2026-12-31T12:38:42Z",
+ "made_at": "2026-12-31T12:40:39Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -12,7 +12,7 @@
   {
    "title": "My Progress: a new version passed and is ready",
    "why": "It scored 90 out of 100 in a separate check.",
-   "say": "yes push: My Progress"
+   "say": ""
   },
   {
    "title": "Look at the answers on your enquiry forms",
@@ -469,7 +469,7 @@
    "verdict": "fail",
    "checked_at": "2026-12-31T09:56:53Z",
    "change": -17,
-   "changed_since": false,
+   "changed_since": true,
    "parts": [],
    "note": "",
    "live": true
@@ -733,6 +733,11 @@
      "what": "Fix it, then check it again",
      "for": "Granite Storms",
      "at": "2026-12-31T02:10:58Z"
+    },
+    {
+     "what": "Check it again, it changed since its last check",
+     "for": "My Progress",
+     "at": "2026-12-31T09:56:53Z"
     },
     {
      "what": "Fix it, then check it again",

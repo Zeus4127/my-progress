@@ -8,9 +8,9 @@
   "checked_at": "2026-12-31T23:16:27+11:00",
   "goal": "Pass a separate check at 80/100 or more",
   "time_to_goal": "Live website not passed.",
-  "next_step": "Fix live website faults and run a new check.",
-  "working_now": "Live website: not passed, 70 out of 100, checked 31 Dec. Earlier test copy of the website, not the live one: passed, 90 out of 100, checked 31 Dec. Earlier test copy of the data, not the live one: passed, 96 out of 100, checked 30 Dec.",
-  "next_up": "Fix live website faults and run a new check.",
+  "next_step": "Check the current live website again and fix any faults still there.",
+  "working_now": "Live website: not passed, 70 out of 100, checked 31 Dec. It has changed since that check. Earlier test copy of the website, not the live one: passed, 90 out of 100, checked 31 Dec. Earlier test copy of the data, not the live one: passed, 96 out of 100, checked 30 Dec.",
+  "next_up": "Check the current live website again and fix any faults still there.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "",
@@ -22,8 +22,8 @@
       "score": null,
       "score_kind": "fail",
       "stage": "live",
-      "score_words": "Live website: not passed, 70 out of 100, checked 31 Dec.",
-      "state": "Live website: not passed, 70 out of 100, checked 31 Dec. Earlier test copy of the website, not the live one: passed, 90 out of 100, checked 31 Dec. Earlier test copy of the data, not the live one: passed, 96 out of 100, checked 30 Dec.",
+      "score_words": "Live website: not passed, 70 out of 100, checked 31 Dec. It has changed since that check.",
+      "state": "Live website: not passed, 70 out of 100, checked 31 Dec. It has changed since that check. Earlier test copy of the website, not the live one: passed, 90 out of 100, checked 31 Dec. Earlier test copy of the data, not the live one: passed, 96 out of 100, checked 30 Dec.",
       "live_link": "zeus4127.github.io/my-progress",
       "fail_score": 70
     }
@@ -44,7 +44,7 @@
     },
     {
       "date": "2026-12-31",
-      "text": "Live website: not passed, 70 out of 100, checked 31 Dec."
+      "text": "Live website: not passed, 70 out of 100, checked 31 Dec. It has changed since that check."
     },
     {
       "date": "2026-12-31",
