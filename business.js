@@ -82,7 +82,7 @@ const bzModel=()=>{
   put("pc-"+id,{t:q(!c.id||(blank&&!o)?"none":o||stuck||c.too_busy?"bad":quiet||c.memory>=75||c.busy>=75?"watch":"good"),name,ic:id,c,num:old||!c.id?"?":o?"No word":`${n}<small> ${n==1?"job":"jobs"}</small>`,said:old||!c.id?"no reading":o?"no word":`${n} jobs, ${c.busy??"?"} percent busy, ${c.memory??"?"} percent memory`,on:n&&!quiet&&!o,
    facts:[["Working",c.busy==null?"?":`${c.busy}%`],["Memory",c.memory==null?"?":`${c.memory}%`],["Last heard",bzClock(c.heard_at),o&&c.id?"bad":""],...(quiet?[["Its jobs have gone quiet","","watch"]]:[]),...mine.map(j=>[`${bzCap(j.for)}: ${KIND[j.kind]||"working"}`,bzSpan(j.since),j.long?"watch":""])]})}
  /* today's checks only: a build job that stopped is not a failed check */
- const res=done.filter(d=>d.kind=="check"&&/^(passed|did not pass)/i.test(d.result||"")),bad=res.filter(d=>/^did not/i.test(d.result)).length,ok=res.length-bad;
+ const ct=BIZ.checks_today,day=t=>new Date(t).toLocaleDateString("en-AU",{timeZone:"Australia/Sydney"}),fresh=!old&&ct&&Number.isInteger(ct.passed)&&Number.isInteger(ct.failed)&&day(bzMs(BIZ.made_at))==day(Date.now()),ok=fresh?ct.passed:null,bad=fresh?ct.failed:null;
  const job=l=>l.slice(0,8).map(i=>[bzCap(i.for||i.what),i.since?bzSpan(i.since):i.at?bzClock(i.at):"",i.long?"watch":""]);
  const step=(id,name,l,t)=>put(id,{t,name,num:num(l.length),said:num(l.length),on:l.length,facts:list(job(l),"None right now")});
  step("s-wait","To fix",waiting,tone(waiting.length,waiting.length>8?"bad":"watch"));
@@ -125,7 +125,7 @@ const bzMap=()=>{
  <div class="bm-row three">${pc.map(k=>{const o=g(k);return bzNode(k,o,o.said,`${bzIc(o.ic)}<strong>${o.num}</strong><b>${o.name}</b>${bar("CPU",o.c.busy)}${bar("Mem",o.c.memory)}`,"pc")}).join("")}</div>${bzSheet(m,pc)}
  ${bzWire(pc.map(k=>({on:g(k).on})),[T("s-build")],"work flows")}
  <div class="bm-pipe">${st.map(k=>bzNode(k,g(k),g(k).said,`<strong>${g(k).num}</strong><b>${g(k).name}</b>`,"step")).join("")}</div>
- <div class="bm-back ${rt}"><svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0V12H30V3"/><path class="tip" d="M24 8L30 2L36 8"/></svg><span>${rt=="none"?"No check results today":`Checks today: <b class="good">${m.ok}</b> passed · <b class="bad">${m.bad}</b> failed, back to fix`}</span></div>${bzSheet(m,st)}
+ <div class="bm-back ${rt}"><svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0V12H30V3"/><path class="tip" d="M24 8L30 2L36 8"/></svg><span>${m.ok==null?"No fresh count of today's checks":rt=="none"?"No check results today":`Checks today: <b class="good">${m.ok}</b> passed · <b class="bad">${m.bad}</b> failed, back to fix`}</span></div>${bzSheet(m,st)}
  ${bzWire([{on:g("s-build").on}],[{t:sick[0]?sick[0].t:fine[0]?"good":"none"}],"projects")}
  ${sick.length?`<div class="bm-grid">${sick.map(p=>bzNode(p.id,p,p.said,`${bzRing(p.pct,p.ic,p.t)}<strong>${p.num}</strong><b>${esc(p.name)}</b>${open(p.on)}`,"proj")).join("")}</div>${bzSheet(m,sick.map(p=>p.id))}`:""}
  ${fine.length?`<div class="bm-fine">${fine.map(p=>bzNode(p.id,p,p.said,`<span>${bzIc(p.ic)}<strong>${p.num}</strong></span><b>${esc(p.name)}</b>${open(p.on)}`,"ok")).join("")}</div>${bzSheet(m,fine.map(p=>p.id))}`:""}
