@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T10:40:54Z",
+ "made_at": "2027-01-01T10:52:17Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -23,7 +23,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T10:36:06Z",
+   "heard_at": "2027-01-01T10:51:18Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -34,16 +34,16 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T10:36:06Z",
+   "heard_at": "2027-01-01T10:51:18Z",
    "jobs": [
     {
-     "what": "Checking the shared rule files",
+     "what": "Working on the shared rule files",
      "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-01T10:36:06Z",
-     "checked_by": "This job is the check",
+     "kind": "build",
+     "since": "2027-01-01T10:51:18Z",
+     "checked_by": "Checker AI",
      "long": false,
-     "by": "Checker AI",
+     "by": "Builder AI",
      "where": "Second computer"
     }
    ],
@@ -86,7 +86,7 @@
      "kind": "build",
      "since": "2027-01-01T07:46:02Z",
      "checked_by": "Checker AI",
-     "long": false,
+     "long": true,
      "by": "Builder AI",
      "where": "Third computer (laptop)"
     }
@@ -263,7 +263,7 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T10:35:11Z",
+   "heard_at": "2027-01-01T10:50:11Z",
    "busy": 21,
    "memory": 87,
    "too_busy": true
@@ -271,17 +271,17 @@
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T10:35:12Z",
-   "busy": 8,
-   "memory": 25,
+   "heard_at": "2027-01-01T10:50:12Z",
+   "busy": 83,
+   "memory": 26,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T10:35:11Z",
-   "busy": 38,
-   "memory": 63,
+   "heard_at": "2027-01-01T10:50:11Z",
+   "busy": 27,
+   "memory": 61,
    "too_busy": false
   }
  ],
@@ -311,9 +311,18 @@
    "ai": "builder",
    "name": "Builder AI",
    "computer": "second",
-   "state": "waiting",
-   "heard_at": "2027-01-01T10:34:58Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-01T10:51:18Z",
+   "jobs": [
+    {
+     "what": "Working on the shared rule files",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T10:51:18Z",
+     "checked_by": "Checker AI",
+     "long": false
+    }
+   ],
    "problems": 0
   },
   {
@@ -321,18 +330,9 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "second",
-   "state": "working",
-   "heard_at": "2027-01-01T10:36:06Z",
-   "jobs": [
-    {
-     "what": "Checking the shared rule files",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-01T10:36:06Z",
-     "checked_by": "This job is the check",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-01T10:51:04Z",
+   "jobs": [],
    "problems": 0
   },
   {
@@ -349,7 +349,7 @@
      "kind": "build",
      "since": "2027-01-01T07:46:02Z",
      "checked_by": "Checker AI",
-     "long": false
+     "long": true
     }
    ],
    "problems": 0
@@ -719,7 +719,7 @@
      "kind": "build",
      "since": "2027-01-01T07:46:02Z",
      "checked_by": "Checker AI",
-     "long": false,
+     "long": true,
      "by": "Builder AI",
      "where": "Third computer (laptop)"
     },
@@ -732,24 +732,23 @@
      "long": false,
      "by": "Builder AI",
      "where": "computer not recorded"
+    },
+    {
+     "what": "Working on the shared rule files",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T10:51:18Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Second computer"
     }
    ]
   },
   {
    "id": "checking",
    "name": "Being checked",
-   "items": [
-    {
-     "what": "Checking the shared rule files",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-01T10:36:06Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Second computer"
-    }
-   ]
+   "items": []
   },
   {
    "id": "ready",
@@ -760,6 +759,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the shared rule files",
+     "for": "the business systems",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Second computer",
+     "at": "2027-01-01T10:51:04Z",
+     "result": "Check finished"
+    },
     {
      "what": "Working on the shared rule files",
      "for": "the business systems",
@@ -1740,14 +1748,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 40,
-   "read_at": "2027-01-01T10:35:12Z",
+   "read_at": "2027-01-01T10:50:11Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 78,
-   "read_at": "2027-01-01T10:35:12Z",
+   "read_at": "2027-01-01T10:50:11Z",
    "tone": "watch"
   }
  ],
