@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T22:33:21Z",
+ "made_at": "2027-01-01T22:38:41Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T22:29:50Z",
+   "heard_at": "2027-01-01T22:36:42Z",
    "jobs": [],
    "now": "Looking after 3 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Granite Thunder",
-     "at": "2027-01-01T22:29:50Z",
+     "result": "Granite Storms",
+     "at": "2027-01-01T22:36:42Z",
      "where": null
     }
    ],
@@ -87,7 +87,7 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-01T22:29:50Z",
+   "heard_at": "2027-01-01T22:36:42Z",
    "jobs": [
     {
      "what": "Working on the plan",
@@ -100,10 +100,10 @@
      "where": "Laptop"
     },
     {
-     "what": "Working on a video clip",
+     "what": "Working on a video clip, last try",
      "for": "Granite Storms",
      "kind": "build",
-     "since": "2027-01-01T20:24:26Z",
+     "since": "2027-01-01T22:36:42Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Laptop Builder",
@@ -541,25 +541,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T22:20:11Z",
-   "busy": 7,
-   "memory": 90,
+   "heard_at": "2027-01-01T22:35:11Z",
+   "busy": 6,
+   "memory": 88,
    "too_busy": true
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T22:20:12Z",
-   "busy": 21,
-   "memory": 26,
+   "heard_at": "2027-01-01T22:35:12Z",
+   "busy": 7,
+   "memory": 28,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T22:20:12Z",
-   "busy": 7,
-   "memory": 54,
+   "heard_at": "2027-01-01T22:35:11Z",
+   "busy": 2,
+   "memory": 55,
    "too_busy": false
   }
  ],
@@ -666,7 +666,7 @@
    "ai": "builder",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-01T22:29:50Z",
+   "heard_at": "2027-01-01T22:36:42Z",
    "jobs": [
     {
      "what": "Working on the plan",
@@ -677,10 +677,10 @@
      "long": false
     },
     {
-     "what": "Working on a video clip",
+     "what": "Working on a video clip, last try",
      "for": "Granite Storms",
      "kind": "build",
-     "since": "2027-01-01T20:24:26Z",
+     "since": "2027-01-01T22:36:42Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -801,10 +801,10 @@
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-01T22:20:11Z",
+   "checked_at": "2027-01-01T22:35:11Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 9:20 am, 2 Jan: 6 of 9 good. Problem: all three seats on the main computer (its computer is too busy).",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 9:35 am, 2 Jan: 6 of 9 good. Problem: all three seats on the main computer (its computer is too busy).",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -831,7 +831,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-01T23:05:11Z",
+   "good_until": "2027-01-01T23:20:11Z",
    "live": false
   },
   {
@@ -1093,10 +1093,10 @@
      "where": "Laptop"
     },
     {
-     "what": "Working on a video clip",
+     "what": "Working on a video clip, last try",
      "for": "Granite Storms",
      "kind": "build",
-     "since": "2027-01-01T20:24:26Z",
+     "since": "2027-01-01T22:36:42Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Laptop Builder",
@@ -1540,14 +1540,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 46,
-   "read_at": "2027-01-01T22:17:00Z",
+   "read_at": "2027-01-01T22:32:00Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 83,
-   "read_at": "2027-01-01T22:18:00Z",
+   "read_at": "2027-01-01T22:33:00Z",
    "tone": "watch"
   }
  ],
