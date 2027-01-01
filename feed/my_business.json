@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T23:36:07Z",
+ "made_at": "2027-01-01T23:42:20Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "4 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. 2 things need you."
+  "detail": "7 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. 2 things need you."
  },
  "needs_you": [
   {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T23:35:20Z",
+   "heard_at": "2027-01-01T23:40:30Z",
    "jobs": [],
-   "now": "Looking after 4 open jobs",
+   "now": "Looking after 7 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Granite Thunder",
-     "at": "2027-01-01T23:35:20Z",
+     "result": "Studio Hull",
+     "at": "2027-01-01T23:40:30Z",
      "where": null
     }
    ],
@@ -47,9 +47,9 @@
    "name": "Health and Business Manager",
    "role": "The health scores, the team brains and this business page",
    "group": "top",
-   "state": "quiet",
+   "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T21:17:55Z",
+   "heard_at": "2027-01-01T23:36:37Z",
    "jobs": [
     {
      "what": "Working on the 30-minute rule",
@@ -60,6 +60,26 @@
      "long": false,
      "by": "Main Computer Builder",
      "where": "Main computer"
+    },
+    {
+     "what": "Working on the business systems, no exact words for this job yet",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T23:36:37Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Laptop Builder",
+     "where": "Laptop"
+    },
+    {
+     "what": "Working on the business systems, no exact words for this job yet",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T23:36:34Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Desktop Builder",
+     "where": "Desktop (second computer)"
     }
    ],
    "now": null,
@@ -193,11 +213,22 @@
    "name": "Studio Hull Manager",
    "role": "The website design business: its site, sample designs and app",
    "group": "project",
-   "state": "waiting",
-   "note": "Parked.",
-   "heard_at": "2027-01-01T20:46:59Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "Parked. A job on it is still open.",
+   "heard_at": "2027-01-01T23:40:30Z",
+   "jobs": [
+    {
+     "what": "Working on the plan",
+     "for": "Studio Hull",
+     "kind": "build",
+     "since": "2027-01-01T23:40:30Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Laptop Builder",
+     "where": "Laptop"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -212,7 +243,7 @@
      "where": "Main computer"
     }
    ],
-   "next": "Nothing while it is parked",
+   "next": "A separate check by a different AI",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -648,14 +679,23 @@
    "id": "builder-second",
    "ai": "builder",
    "computer": "second",
-   "state": "quiet",
-   "heard_at": "2027-01-01T20:17:03Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-01T23:36:34Z",
+   "jobs": [
+    {
+     "what": "Working on the business systems, no exact words for this job yet",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T23:36:34Z",
+     "checked_by": "Checker AI",
+     "long": false
+    }
+   ],
    "problems": 0,
    "name": "Desktop Builder",
    "role": "Builds and fixes things on the desktop, the second computer",
    "checked_by": "Checker AI, a different AI",
-   "now": "Nothing running",
+   "now": null,
    "last": [
     {
      "what": "Work on your own 3D print designs (Granite Belt 3D)",
@@ -664,7 +704,7 @@
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "No next job on record"
+   "next": "Hands it over for a separate check"
   },
   {
    "id": "checker-second",
@@ -693,13 +733,29 @@
    "ai": "builder",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-01T23:12:31Z",
+   "heard_at": "2027-01-01T23:40:30Z",
    "jobs": [
     {
      "what": "Working on a video clip, last try",
      "for": "Granite Storms",
      "kind": "build",
      "since": "2027-01-01T22:36:42Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
+    {
+     "what": "Working on the plan",
+     "for": "Studio Hull",
+     "kind": "build",
+     "since": "2027-01-01T23:40:30Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
+    {
+     "what": "Working on the business systems, no exact words for this job yet",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T23:36:37Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -1117,6 +1173,26 @@
      "where": "Laptop"
     },
     {
+     "what": "Working on the plan",
+     "for": "Studio Hull",
+     "kind": "build",
+     "since": "2027-01-01T23:40:30Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Laptop Builder",
+     "where": "Laptop"
+    },
+    {
+     "what": "Working on the business systems, no exact words for this job yet",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T23:36:37Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Laptop Builder",
+     "where": "Laptop"
+    },
+    {
      "what": "Working on the company size numbers, on a private copy",
      "for": "Shares & Crypto",
      "kind": "build",
@@ -1125,6 +1201,16 @@
      "long": false,
      "by": "Main Computer Builder",
      "where": "Main computer"
+    },
+    {
+     "what": "Working on the business systems, no exact words for this job yet",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T23:36:34Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Desktop Builder",
+     "where": "Desktop (second computer)"
     }
    ]
   },
