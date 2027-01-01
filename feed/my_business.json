@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T03:49:16Z",
+ "made_at": "2027-01-01T03:54:44Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "4 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 2 things need you."
+  "detail": "5 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 2 things need you."
  },
  "needs_you": [
   {
@@ -28,7 +28,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T03:48:37Z",
+   "heard_at": "2027-01-01T03:51:24Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -39,7 +39,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T03:48:37Z",
+   "heard_at": "2027-01-01T03:51:24Z",
    "jobs": [
     {
      "what": "Working on the business systems",
@@ -59,6 +59,16 @@
      "checked_by": "This job is the check",
      "long": false,
      "by": "Checker AI",
+     "where": "Main computer"
+    },
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T03:51:24Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
      "where": "Main computer"
     }
    ],
@@ -267,25 +277,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T03:48:37Z",
-   "busy": 16,
-   "memory": 78,
+   "heard_at": "2027-01-01T03:51:16Z",
+   "busy": 9,
+   "memory": 81,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T03:35:12Z",
-   "busy": 5,
+   "heard_at": "2027-01-01T03:50:12Z",
+   "busy": 14,
    "memory": 23,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T03:35:11Z",
-   "busy": 6,
-   "memory": 52,
+   "heard_at": "2027-01-01T03:50:11Z",
+   "busy": 4,
+   "memory": 53,
    "too_busy": false
   }
  ],
@@ -296,13 +306,21 @@
    "name": "Builder AI",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-01T03:48:10Z",
+   "heard_at": "2027-01-01T03:51:24Z",
    "jobs": [
     {
      "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
      "since": "2027-01-01T03:06:29Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T03:51:24Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -728,6 +746,16 @@
      "for": "the business systems",
      "kind": "build",
      "since": "2027-01-01T03:06:29Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Main computer"
+    },
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T03:51:24Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
@@ -1388,14 +1416,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 36,
-   "read_at": "2027-01-01T03:48:20Z",
+   "read_at": "2027-01-01T03:51:16Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 75,
-   "read_at": "2027-01-01T03:48:20Z",
+   "read_at": "2027-01-01T03:51:16Z",
    "tone": "watch"
   }
  ],
