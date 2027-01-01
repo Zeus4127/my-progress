@@ -5,11 +5,11 @@
   "stage": "live",
   "pass": 85,
   "updated": "2027-01-01",
-  "checked_at": "2027-01-01T13:47:48+11:00",
+  "checked_at": "2027-01-01T14:17:35+11:00",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Live website passed.",
   "next_step": "Fix the new website and run a new check.",
-  "working_now": "Live website: passed, 96 out of 100, checked 30 Dec. New website, not live yet: not passed, 82 out of 100, checked 1 Jan.",
+  "working_now": "Live website: passed, 96 out of 100, checked 30 Dec. New website, not live yet: not passed, 84 out of 100, checked 1 Jan.",
   "next_up": "Fix the new website and run a new check.",
   "needs_owner": "",
   "say_to_approve": "",
@@ -23,7 +23,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "Live website: passed, 96 out of 100, checked 30 Dec.",
-      "state": "Live website: passed, 96 out of 100, checked 30 Dec. New website, not live yet: not passed, 82 out of 100, checked 1 Jan.",
+      "state": "Live website: passed, 96 out of 100, checked 30 Dec. New website, not live yet: not passed, 84 out of 100, checked 1 Jan.",
       "live_link": "zeus4127.github.io/hull-studio"
     }
   ],
@@ -37,7 +37,7 @@
   "report": [
     {
       "date": "2027-01-01",
-      "text": "New website, not live yet: not passed, 82 out of 100, checked 1 Jan."
+      "text": "New website, not live yet: not passed, 84 out of 100, checked 1 Jan."
     },
     {
       "date": "2026-12-30",

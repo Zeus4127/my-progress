@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T03:17:09Z",
+ "made_at": "2027-01-01T03:22:39Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -28,7 +28,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T03:06:29Z",
+   "heard_at": "2027-01-01T03:19:01Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -104,16 +104,16 @@
    "group": "project",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T02:53:58Z",
+   "heard_at": "2027-01-01T03:19:01Z",
    "jobs": [
     {
-     "what": "Checking a new version",
+     "what": "Working on a new version",
      "for": "Studio Hull",
-     "kind": "check",
-     "since": "2027-01-01T02:53:58Z",
-     "checked_by": "This job is the check",
+     "kind": "build",
+     "since": "2027-01-01T03:19:01Z",
+     "checked_by": "Checker AI",
      "long": false,
-     "by": "Checker AI",
+     "by": "Builder AI",
      "where": "Main computer"
     }
    ],
@@ -267,25 +267,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T03:05:12Z",
-   "busy": 26,
-   "memory": 78,
+   "heard_at": "2027-01-01T03:20:12Z",
+   "busy": 22,
+   "memory": 75,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T03:05:12Z",
-   "busy": 10,
+   "heard_at": "2027-01-01T03:20:12Z",
+   "busy": 6,
    "memory": 23,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T03:05:11Z",
-   "busy": 8,
-   "memory": 54,
+   "heard_at": "2027-01-01T03:20:11Z",
+   "busy": 6,
+   "memory": 52,
    "too_busy": false
   }
  ],
@@ -296,7 +296,7 @@
    "name": "Builder AI",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-01T03:06:29Z",
+   "heard_at": "2027-01-01T03:19:01Z",
    "jobs": [
     {
      "what": "Working on the business systems",
@@ -313,6 +313,14 @@
      "since": "2027-01-01T03:06:29Z",
      "checked_by": "Checker AI",
      "long": false
+    },
+    {
+     "what": "Working on a new version",
+     "for": "Studio Hull",
+     "kind": "build",
+     "since": "2027-01-01T03:19:01Z",
+     "checked_by": "Checker AI",
+     "long": false
     }
    ],
    "problems": 2
@@ -323,21 +331,13 @@
    "name": "Checker AI",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-01T03:10:56Z",
+   "heard_at": "2027-01-01T03:19:00Z",
    "jobs": [
     {
      "what": "Checking the shared rule files",
      "for": "Acreage Finder",
      "kind": "check",
      "since": "2027-01-01T03:00:20Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
-    {
-     "what": "Checking a new version",
-     "for": "Studio Hull",
-     "kind": "check",
-     "since": "2027-01-01T02:53:58Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -742,6 +742,16 @@
      "long": false,
      "by": "Builder AI",
      "where": "Main computer"
+    },
+    {
+     "what": "Working on a new version",
+     "for": "Studio Hull",
+     "kind": "build",
+     "since": "2027-01-01T03:19:01Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Main computer"
     }
    ]
   },
@@ -754,16 +764,6 @@
      "for": "Acreage Finder",
      "kind": "check",
      "since": "2027-01-01T03:00:20Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Main computer"
-    },
-    {
-     "what": "Checking a new version",
-     "for": "Studio Hull",
-     "kind": "check",
-     "since": "2027-01-01T02:53:58Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Checker AI",
@@ -786,6 +786,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking a new version",
+     "for": "Studio Hull",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Main computer",
+     "at": "2027-01-01T03:19:00Z",
+     "result": "Did not pass at 84"
+    },
     {
      "what": "Checking a new version",
      "for": "Granite Belt 3D",
@@ -1343,20 +1352,20 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 36,
-   "read_at": "2027-01-01T03:05:12Z",
+   "read_at": "2027-01-01T03:20:12Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 75,
-   "read_at": "2027-01-01T03:05:12Z",
+   "read_at": "2027-01-01T03:20:12Z",
    "tone": "watch"
   }
  ],
  "checks_today": {
   "passed": 14,
-  "failed": 9
+  "failed": 10
  },
  "records_missing": 0
 }
