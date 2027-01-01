@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T12:42:18Z",
+ "made_at": "2027-01-01T12:47:42Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "6 active jobs. 5 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto, App Finder. 1 thing needs you."
+  "detail": "5 active jobs. 5 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto, App Finder. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -75,21 +75,10 @@
    "name": "Private project",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-01T11:43:06Z",
-   "jobs": [
-    {
-     "what": "Checking a private project",
-     "for": "a private project",
-     "kind": "check",
-     "since": "2027-01-01T11:43:06Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Third computer (laptop)"
-    }
-   ],
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-01T12:43:41Z",
+   "jobs": [],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -379,18 +368,9 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "third",
-   "state": "working",
-   "heard_at": "2027-01-01T12:36:26Z",
-   "jobs": [
-    {
-     "what": "Checking a private project",
-     "for": "a private project",
-     "kind": "check",
-     "since": "2027-01-01T11:43:06Z",
-     "checked_by": "This job is the check",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-01T12:43:41Z",
+   "jobs": [],
    "problems": 0
   }
  ],
@@ -769,16 +749,6 @@
    "name": "Being checked",
    "items": [
     {
-     "what": "Checking a private project",
-     "for": "a private project",
-     "kind": "check",
-     "since": "2027-01-01T11:43:06Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Third computer (laptop)"
-    },
-    {
      "what": "Checking a video clip",
      "for": "Granite Storms",
      "kind": "check",
@@ -799,6 +769,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking a private project",
+     "for": "a private project",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Third computer (laptop)",
+     "at": "2027-01-01T12:43:41Z",
+     "result": "Check finished"
+    },
     {
      "what": "Working on a new version",
      "for": "Pitch sites",
