@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T11:21:11Z",
+ "made_at": "2027-01-01T11:26:42Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "6 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
+  "detail": "8 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -23,7 +23,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T11:20:27Z",
+   "heard_at": "2027-01-01T11:25:39Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -56,8 +56,18 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-01T11:20:23Z",
+   "heard_at": "2027-01-01T11:25:39Z",
    "jobs": [
+    {
+     "what": "Working on a video clip",
+     "for": "Granite Storms",
+     "kind": "build",
+     "since": "2027-01-01T11:25:39Z",
+     "checked_by": "Builder AI",
+     "long": false,
+     "by": "Checker AI",
+     "where": "Third computer (laptop)"
+    },
     {
      "what": "Working on the live channels",
      "for": "Granite Thunder",
@@ -163,10 +173,21 @@
    "name": "Shares & Crypto",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "stuck",
-   "note": "Failed its newest check and nobody is on it",
-   "heard_at": "2027-01-01T10:22:28Z",
-   "jobs": [],
+   "state": "working",
+   "note": "Failed its newest check",
+   "heard_at": "2027-01-01T11:22:01Z",
+   "jobs": [
+    {
+     "what": "Working on a new version",
+     "for": "Shares & Crypto",
+     "kind": "build",
+     "since": "2027-01-01T11:22:01Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Third computer (laptop)"
+    }
+   ],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -378,8 +399,8 @@
    "ai": "builder",
    "name": "Builder AI",
    "computer": "third",
-   "state": "quiet",
-   "heard_at": "2027-01-01T07:46:02Z",
+   "state": "working",
+   "heard_at": "2027-01-01T11:22:01Z",
    "jobs": [
     {
      "what": "Working on a private project",
@@ -388,6 +409,14 @@
      "since": "2027-01-01T07:46:02Z",
      "checked_by": "Checker AI",
      "long": true
+    },
+    {
+     "what": "Working on a new version",
+     "for": "Shares & Crypto",
+     "kind": "build",
+     "since": "2027-01-01T11:22:01Z",
+     "checked_by": "Checker AI",
+     "long": false
     }
    ],
    "problems": 0
@@ -397,9 +426,18 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "third",
-   "state": "quiet",
-   "heard_at": "2027-01-01T10:11:42Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-01T11:25:39Z",
+   "jobs": [
+    {
+     "what": "Working on a video clip",
+     "for": "Granite Storms",
+     "kind": "build",
+     "since": "2027-01-01T11:25:39Z",
+     "checked_by": "Builder AI",
+     "long": false
+    }
+   ],
    "problems": 0
   }
  ],
@@ -711,17 +749,12 @@
    "name": "Waiting",
    "items": [
     {
-     "what": "Fix it, then check it again",
-     "for": "Granite Storms",
-     "at": "2026-12-31T02:10:58Z"
-    },
-    {
      "what": "Check it again, it changed since its last check",
      "for": "Granite Belt 3D",
      "at": "2026-12-30T09:20:49Z"
     },
     {
-     "what": "Fix it, then check it again",
+     "what": "Check it again, it changed since its last check",
      "for": "Shares & Crypto",
      "at": "2026-12-31T10:08:00Z"
     }
@@ -749,6 +782,26 @@
      "checked_by": "Checker AI",
      "long": true,
      "by": "Builder AI",
+     "where": "Third computer (laptop)"
+    },
+    {
+     "what": "Working on a new version",
+     "for": "Shares & Crypto",
+     "kind": "build",
+     "since": "2027-01-01T11:22:01Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Third computer (laptop)"
+    },
+    {
+     "what": "Working on a video clip",
+     "for": "Granite Storms",
+     "kind": "build",
+     "since": "2027-01-01T11:25:39Z",
+     "checked_by": "Builder AI",
+     "long": false,
+     "by": "Checker AI",
      "where": "Third computer (laptop)"
     },
     {
