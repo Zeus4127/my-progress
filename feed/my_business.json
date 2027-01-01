@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T06:20:47Z",
+ "made_at": "2027-01-01T06:41:13Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -43,7 +43,7 @@
    "name": "Socials",
    "role": "Runs both channels and the posting app",
    "group": "top",
-   "state": "working",
+   "state": "quiet",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
    "heard_at": "2027-01-01T05:35:52Z",
    "jobs": [
@@ -262,25 +262,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T06:20:11Z",
-   "busy": 21,
-   "memory": 81,
+   "heard_at": "2027-01-01T06:35:11Z",
+   "busy": 18,
+   "memory": 84,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T06:20:12Z",
-   "busy": 2,
+   "heard_at": "2027-01-01T06:35:12Z",
+   "busy": 3,
    "memory": 23,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T06:20:11Z",
-   "busy": 31,
-   "memory": 59,
+   "heard_at": "2027-01-01T06:35:11Z",
+   "busy": 11,
+   "memory": 56,
    "too_busy": false
   }
  ],
@@ -1585,14 +1585,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 37,
-   "read_at": "2027-01-01T06:20:12Z",
+   "read_at": "2027-01-01T06:35:12Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 76,
-   "read_at": "2027-01-01T06:20:12Z",
+   "read_at": "2027-01-01T06:35:12Z",
    "tone": "watch"
   }
  ],
