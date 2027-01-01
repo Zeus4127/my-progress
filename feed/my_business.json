@@ -1,14 +1,19 @@
 {
  "version": 1,
- "made_at": "2027-01-01T03:06:55Z",
+ "made_at": "2027-01-01T03:15:30Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "5 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
+  "detail": "4 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 2 things need you."
  },
  "needs_you": [
+  {
+   "title": "Granite Belt 3D: a new version passed and is ready",
+   "why": "It scored 94 out of 100 in a separate check.",
+   "say": "yes push: Granite Belt 3D"
+  },
   {
    "title": "Look at the answers on your enquiry forms",
    "why": "The forms work, but there is no record of anyone reading the answers.",
@@ -119,21 +124,10 @@
    "name": "Granite Belt 3D",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "working",
-   "note": "Failed its newest check",
-   "heard_at": "2027-01-01T02:58:23Z",
-   "jobs": [
-    {
-     "what": "Checking a new version",
-     "for": "Granite Belt 3D",
-     "kind": "check",
-     "since": "2027-01-01T02:58:23Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Main computer"
-    }
-   ],
+   "state": "stuck",
+   "note": "Failed its newest check and nobody is on it",
+   "heard_at": "2027-01-01T03:10:56Z",
+   "jobs": [],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -329,16 +323,8 @@
    "name": "Checker AI",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-01T03:00:20Z",
+   "heard_at": "2027-01-01T03:10:56Z",
    "jobs": [
-    {
-     "what": "Checking a new version",
-     "for": "Granite Belt 3D",
-     "kind": "check",
-     "since": "2027-01-01T02:58:23Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
     {
      "what": "Checking the shared rule files",
      "for": "Acreage Finder",
@@ -599,7 +585,7 @@
    "verdict": "pass",
    "checked_at": "2026-12-31T23:38:55Z",
    "change": 5,
-   "changed_since": true,
+   "changed_since": false,
    "parts": [],
    "note": "",
    "live": true
@@ -718,6 +704,11 @@
     },
     {
      "what": "Fix it, then check it again",
+     "for": "Granite Belt 3D",
+     "at": "2026-12-30T09:20:49Z"
+    },
+    {
+     "what": "Fix it, then check it again",
      "for": "Shares & Crypto",
      "at": "2026-12-31T10:08:00Z"
     },
@@ -759,16 +750,6 @@
    "name": "Being checked",
    "items": [
     {
-     "what": "Checking a new version",
-     "for": "Granite Belt 3D",
-     "kind": "check",
-     "since": "2027-01-01T02:58:23Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Main computer"
-    },
-    {
      "what": "Checking the shared rule files",
      "for": "Acreage Finder",
      "kind": "check",
@@ -793,12 +774,27 @@
   {
    "id": "ready",
    "name": "Ready for you",
-   "items": []
+   "items": [
+    {
+     "what": "New version, passed at 94",
+     "for": "Granite Belt 3D",
+     "at": "2027-01-01T03:08:14Z"
+    }
+   ]
   },
   {
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking a new version",
+     "for": "Granite Belt 3D",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Main computer",
+     "at": "2027-01-01T03:10:56Z",
+     "result": "Passed at 94"
+    },
     {
      "what": "Working on the shared rule files",
      "for": "Acreage Finder",
@@ -1359,7 +1355,7 @@
   }
  ],
  "checks_today": {
-  "passed": 13,
+  "passed": 14,
   "failed": 9
  },
  "records_missing": 0
