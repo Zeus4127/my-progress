@@ -27,8 +27,8 @@ const bzCap=s=>String(s||"").replace(/^the /,"").replace(/^./,c=>c.toUpperCase()
 /* ---------- the four colours ---------- */
 const TONES={good:["Good","✓"],watch:["Watch","!"],bad:["Bad","✕"],none:["Unknown","?"]};
 const bzRate=p=>p==null?"none":p>=80?"good":p>=60?"watch":"bad";
-/* a failed check is never green, however high it scored */
-const bzTone=s=>s.verdict=="pass"?(s.changed_since?"watch":"good"):s.verdict=="fail"?(bzNum(s.score)>=70?"watch":"bad"):"none";
+/* a failed check is red, however high it scored */
+const bzTone=s=>s.verdict=="pass"?(s.changed_since?"watch":"good"):s.verdict=="fail"?"bad":"none";
 
 /* ---------- icons, drawn as lines ---------- */
 const BI={you:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/>',boss:'<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.500v5M12 12.500l-5.500 4.500M12 12.500l5.500 4.500"/>',
@@ -40,6 +40,44 @@ const bzIc=k=>`<svg class="bi" viewBox="0 0 24 24" aria-hidden="true">${BI[k]||B
 const BZ_SHORT={"Granite Storms":["Storms","storm"],"Granite Thunder":["Thunder","music"],"Social Manager":["Social app","post"],"My Progress":["Progress","ring"],"Studio Hull":["Studio","house"],"Granite Belt 3D":["3D shop","cube"],"Track Edge":["Track","dog"],"Shares & Crypto":["Shares","chart"],"Acreage Finder":["Acreage","land"],"App Finder":["Apps","phone"],"Bargain Finder":["Bargains","tag"],"Survive Offline":["Survive","shield"],"World Recipe Book":["Recipes","food"],"Travel Hull":["Travel","plane"],"Hill View":["Hill View","tent"],"Pulse Routine":["Vibe","fit"],"Pitch sites":["Pitches","page"],"Private project":["Private","lock"]};
 
 const KIND={build:"building",check:"checking",manage:"looking after"};
+/* ---------- who is who: one row for each manager and each AI, all of it from the feed. Nothing is worked out here. ---------- */
+const bzIsParked=p=>!bzList(p.jobs).length&&/(^|\s)Parked\b/.test(p.note||"")&&p.id!="socials";
+/* the cards he has opened: as many as he likes, and they stay open through the redraw every minute */
+const BW_OPEN=new Set();
+/* each live check that did not pass, straight from the "last" rows: "at 83", or "Granite Storms at 56" where a manager has several */
+const bzFails=p=>bzList(p.last).filter(l=>/live check$/i.test(l.what||"")&&/^did not pass/i.test(l.result||"")).map(l=>`${l.what.replace(/\s*live check$/i,"")} ${l.result.replace(/^did not pass\s*/i,"")}`.trim());
+const bzFailLine=(words,tag="p")=>{const t=bzFileOld()?"none":"bad";return `<${tag} class="bw-fail ${t}">${bzMark(t)}<span>${esc(words)}</span></${tag}>`};
+const bzPerson=p=>{
+ const jobs=bzList(p.jobs),last=bzList(p.last),old=bzFileOld(),main=p.id=="main";
+ /* a worker with nothing open is simply free; only an open job can go quiet */
+ const [t,state]=old?["none","Old reading"]:p.state=="stuck"?["bad","Needs help"]:!jobs.length&&!main?["none",bzIsParked(p)?"Parked":p.ai?"Free now":"Nothing running"]:p.state=="quiet"?["watch","No word for over an hour"]:["good","Working"];
+ const line=(a,b)=>`<div><dt>${a}</dt><dd>${b}</dd></div>`,sub=(l,tag="small")=>{const x=l.filter(Boolean);return x.length?` <${tag}>${esc(x.join(" · "))}</${tag}>`:""};
+ const place=j=>{const w=j.where||({main:"Main computer",second:"Desktop (second computer)",third:"Laptop",fourth:"Small laptop"})[p.computer];return !w||/not recorded/.test(w)?"Computer not recorded":w};
+ /* say which project only where the row covers more than one */
+ const many=p.ai||p.id=="socials",whose=j=>!many||/private/.test(j.for||"")||String(j.what).includes(j.for)?"":` (${esc(j.for)})`;
+ const now=jobs.length?jobs.map(j=>`<span>${esc(j.what)}${whose(j)}${sub([p.ai&&p.computer?"":place(j),j.since?bzSpan(j.since)+" so far"+(j.long?", a long one":""):"start time not recorded"])}</span>`).join(""):esc(p.now||"Nothing running");
+ const own=jobs.filter(j=>j.checked_by=="This job is the check").length,who=[...new Set(jobs.filter(j=>j.checked_by!="This job is the check").map(j=>j.checked_by))].filter(Boolean).join(" and ");
+ const by=!jobs.length?p.checked_by||"No record":!own?who||"No record":who?`${who}. ${own} ${own==1?"job is a check itself":"jobs are checks themselves"}`:"Nobody, this job is the check";
+ const done=last.length?last.map(l=>`<span>${esc(l.what)}: <b>${esc(l.result)}</b>${sub([bzClock(l.at),/not recorded/.test(l.where||"")?"computer not recorded":p.ai?"":l.where],"i")}</span>`).join(""):"No finished job on record";
+ const em=`<em>${t=="none"?"":bzMark(t)}${state}</em>`,full=`<p>${esc(p.role||"")}</p><dl>${line("Now",now)}${line("Checks it",esc(by))}${line("Last",done)}${line("Next",esc(p.next||"No next step on record"))}${/(^|\s)Parked\b./.test(p.note||"")&&p.note!="Parked."?line("Parked",esc(p.note)):""}</dl>`;
+ if(p.ai)return `<article class="bw ${t}"><header><h3>${esc(p.name)}</h3>${em}</header>${full}</article>`;
+ /* a manager is a short card: name, state, a failed check, the job now. Tap for the rest. */
+ const open=BW_OPEN.has(p.id),fails=bzFails(p),brief=jobs.length?jobs.map(j=>`<span>${esc(j.what)}${whose(j)}</span>`).join(""):main?esc(p.now||""):"";
+ return `<article class="bw ${t}${open?"":" shut"}"><h3><button type="button" class="bw-tap" data-bw="${esc(p.id)}" aria-expanded="${open}" aria-controls="bw-${esc(p.id)}"><span>${esc(p.name)} ${em}</span><i aria-hidden="true">${open?"–":"+"}</i></button></h3>${fails.length?bzFailLine(`Last live check did not pass${/^at /.test(fails[0])?" ":": "}${fails.join(", ")}`):""}<div id="bw-${esc(p.id)}">${open?full:brief?`<div class="bw-now">${brief}</div>`:""}</div></article>`;
+};
+const bzPeople=()=>{
+ /* a feed made before this page has no "last" or "next": then the list stays away instead of showing half rows */
+ const all=[...bzList(BIZ.managers),...bzList(BIZ.workers)];if(!all.length||all.some(p=>!Array.isArray(p.last)))return"";
+ const M=bzList(BIZ.managers),busy=l=>[...l].sort((a,b)=>!!bzList(b.jobs).length-!!bzList(a.jobs).length),W=busy(bzList(BIZ.workers)),idle=p=>p.id!="main"&&!bzList(p.jobs).length,up=M.filter(p=>!idle(p)),free=M.filter(p=>idle(p)&&!bzIsParked(p)),rest=M.filter(bzIsParked),on=W.filter(w=>bzList(w.jobs).length).length;
+ const list=l=>`<div class="bw-list">${l.map(bzPerson).join("")}</div>`;
+ /* three drawers, opened with the same tap as every box on the map. A failed check inside one is said on the outside. */
+ const failed=l=>{const f=l.flatMap(p=>p.ai?[]:bzFails(p).map(x=>/^at /.test(x)?`${String(p.name).replace(/ Manager$/,"")} ${x}`:x));return f.length?bzFailLine(`Did not pass: ${f.join(", ")}`,"small"):""};
+ const drawer=(id,h,note,l)=>{const open=BIZ_TAP==id;return l.length?`<button type="button" class="bw-more" data-bm="${id}" aria-expanded="${open}"><span>${h}<small>${note}</small>${failed(l)}</span><i aria-hidden="true">${open?"–":"+"}</i></button>${open?list(l):""}`:""};
+ return `<section class="bw-all"><h2>Who is who</h2>${list([...up.filter(p=>p.group=="top"),...busy(up.filter(p=>p.group!="top"))])}${drawer("people-idle","Nothing running",`${free.length} ${free.length==1?"manager":"managers"}`,free)}${drawer("people-ai","The AI workers",`${on} on a job, ${W.length-on} free`,W)}${drawer("people-parked","Parked projects",`${rest.length}, nothing running on them`,rest)}</section>`;
+};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-bw]");if(!b)return;const id=b.dataset.bw;if(!BW_OPEN.delete(id))BW_OPEN.add(id);bzRedraw()});
+/* Escape shuts the card he is on, and only that */
+document.addEventListener("keydown",e=>{const b=e.key=="Escape"&&e.target.closest&&e.target.closest("[data-bw]");if(b&&BW_OPEN.delete(b.dataset.bw)){e.stopImmediatePropagation();bzRedraw()}});
 
 /* ---------- pieces ---------- */
 const bzMark=t=>`<i class="bm-mark" aria-hidden="true">${TONES[t][1]}</i>`;
@@ -70,17 +108,17 @@ const bzModel=()=>{
  const heard=mg("main").heard_at;
  put("boss",{t:q(!whole||bzOld(heard)?"none":"good"),name:"Coordinator",num:num(jobs.length),on:jobs.length,facts:[["Open jobs",num(jobs.length)],["Last heard",bzClock(heard)]]});
  /* overall scores use the health system's own light, not a rule made up here */
- for(const [id,name] of [["health","Health"],["socials","Socials"]]){const s=by(id),h=bzGone(s)?{...s,score:null}:s;put(id,{t:q(h.score==null||!TONES[h.light]?"none":h.light),name,pct:h.score,num:h.score==null?"?":`${h.score}<small>%</small>`,said:h.score==null?"no score":h.score+" percent",ic:id=="health"?"health":"post",facts:[["Score",h.score==null?"none":`${h.score}%`],["Scored",bzClock(h.checked_at)],...bzList(h.parts).map(p=>[p.name,p.score==null?"no score":`${p.score}%`,bzTone(p)])]})}
+ for(const [id,name] of [["health","Health"],["socials","Socials"]]){const s=by(id),h=bzGone(s)?{...s,score:null}:s;put(id,{t:q(h.score==null||!TONES[h.light]?"none":h.light),name,pct:h.score,num:h.score==null?"?":`${h.score}<small>%</small>`,said:h.score==null?"no score":h.score+" percent",ic:id=="health"?"health":"post",facts:[["Score",h.score==null?"none":`${h.score}%`],["Scored",bzClock(h.checked_at)],...(id=="health"?[["Checked","daily at 7:30 am"]]:[]),...bzList(h.parts).map(p=>[p.name,p.score==null?"no score":`${p.score}%`,bzTone(p)])]})}
  for(const [id,name,unit] of [["brains","Brains","ok"],["business","Structure","ready"]]){const s=by(id),g=s.ring&&s.ring.of&&!(id=="brains"&&bzGone(s))?s.ring:null;
-  put(id,{t:q(!g?"none":g.bad?"bad":g.warn?"watch":g.n==g.of?"good":"none"),name,pct:g?Math.round(100*g.n/g.of):null,num:g?`${g.n}<small>/${g.of} ${unit}</small>`:"?",said:g?`${g.n} of ${g.of} ${unit}`:"no reading",ic:id,
-   facts:!g?[["No reading",""]]:id=="brains"?[["Healthy",g.n,"good"],["With a problem",g.bad+g.warn,g.bad?"bad":g.warn?"watch":""],["Not heard from",g.unknown,g.unknown?"none":""]]:[["In place",g.n,"good"],["Partly there",g.warn,g.warn?"watch":""],["Missing",g.bad,g.bad?"bad":""],["This list still needs its own check","","none"]]})}
+  put(id,{t:q(!g?"none":g.bad?"bad":g.warn?"watch":g.n==g.of?"good":"none"),name,pct:g?Math.round(100*g.n/g.of):null,num:!g?"?":id=="brains"?`${Math.round(100*g.n/g.of)}<small>%</small>`:`${g.n}<small>/${g.of} ${unit}</small>`,read:g&&id=="brains"?bzClock(s.checked_at).split(", ").pop():"",said:!g?"no reading":id=="brains"?`${Math.round(100*g.n/g.of)} percent, ${g.n} of ${g.of} seats good, read ${bzClock(s.checked_at)}`:`${g.n} of ${g.of} ${unit}`,ic:id,
+   facts:!g?[["No reading",""]]:id=="brains"?[["Seats that are good",`${g.n} of ${g.of}`,"good"],["With a problem",g.bad+g.warn,g.bad?"bad":g.warn?"watch":""],["Not heard from",g.unknown,g.unknown?"none":""],["Read",bzClock(s.checked_at)],...String(s.note||"").split(/(?=Problem: |Not heard from: )/).slice(1).map(x=>[x.trim(),""])]:[["In place",g.n,"good"],["Partly there",g.warn,g.warn?"watch":""],["Missing",g.bad,g.bad?"bad":""],["This list still needs its own check","","none"]]})}
  for(const [id,name] of [["builder","Builder AI"],["checker","Checker AI"]]){const f=bzList(BIZ.fuel).find(f=>f.id==id)||{},o=f.used==null||bzOld(f.read_at);
   put("fuel-"+id,{t:q(o||!TONES[f.tone]?"none":f.tone),name,pct:f.used,said:f.used==null?"no reading":f.used+" percent used this week",on:W.some(w=>w.ai==id&&w.state!="quiet"&&bzList(w.jobs).length),facts:[["Used this week",f.used==null?"no reading":`${f.used}%`],["Left",f.used==null?"no reading":`${100-f.used}%`],["Read",bzClock(f.read_at)]]})}
  for(const [id,name] of [["main","Main"],["second","Second"],["third","Laptop"]]){
   const c=bzList(BIZ.computers).find(c=>c.id==id)||{},ws=W.filter(w=>w.computer==id),mine=ws.flatMap(w=>bzList(w.jobs)),n=mine.length,o=bzOld(c.heard_at),blank=c.busy==null||c.memory==null;
   const stuck=ws.some(w=>w.state=="stuck"),quiet=n&&ws.every(w=>w.state=="quiet"||!bzList(w.jobs).length);
   put("pc-"+id,{t:q(!c.id||(blank&&!o)?"none":o||stuck||c.too_busy?"bad":quiet||c.memory>=75||c.busy>=75?"watch":"good"),name,ic:id,c,num:old||!c.id?"?":o?"No word":`${n}<small> ${n==1?"job":"jobs"}</small>`,said:old||!c.id?"no reading":o?"no word":`${n} jobs, ${c.busy??"?"} percent busy, ${c.memory??"?"} percent memory`,on:n&&!quiet&&!o,
-   facts:[["Working",c.busy==null?"?":`${c.busy}%`],["Memory",c.memory==null?"?":`${c.memory}%`],["Last heard",bzClock(c.heard_at),o&&c.id?"bad":""],...(quiet?[["Its jobs have gone quiet","","watch"]]:[]),...mine.map(j=>[`${bzCap(j.for)}: ${KIND[j.kind]||"working"}`,bzSpan(j.since),j.long?"watch":""])]})}
+   facts:[["Working",c.busy==null?"?":`${c.busy}%`],["Memory",c.memory==null?"?":`${c.memory}%`],["Last heard",bzClock(c.heard_at),o&&c.id?"bad":""],...(quiet?[["Its jobs have gone quiet","","watch"]]:[]),...mine.map(j=>[`${bzCap(j.for)}: ${j.what?j.what.charAt(0).toLowerCase()+j.what.slice(1):KIND[j.kind]||"working"}`,bzSpan(j.since),j.long?"watch":""])]})}
  /* today's checks only: a build job that stopped is not a failed check */
  const ct=BIZ.checks_today,day=t=>new Date(t).toLocaleDateString("en-AU",{timeZone:"Australia/Sydney"}),fresh=!old&&ct&&Number.isInteger(ct.passed)&&Number.isInteger(ct.failed)&&day(bzMs(BIZ.made_at))==day(Date.now()),ok=fresh?ct.passed:null,bad=fresh?ct.failed:null;
  const job=l=>l.slice(0,8).map(i=>[bzCap(i.for||i.what),i.since?bzSpan(i.since):i.at?bzClock(i.at):"",i.long?"watch":""]);
@@ -96,6 +134,11 @@ const bzModel=()=>{
   return Object.assign(put("p-"+s.name,{t,name:short,ic,pct:s.score,num:s.verdict=="private"?"–":s.score==null?"?":`${s.score}<small>%</small>`,said:s.score==null?(s.verdict=="private"?"kept private":"no score"):s.score+" percent"+(live?`, ${live} open`:""),on:live,facts:[[s.name,s.verdict=="private"?"Kept private":s.verdict=="pass"?"Passed":s.verdict=="fail"?"Failed":"Not checked",t],...(s.score==null?[]:[["Score",`${s.score}%`]]),...(s.checked_at?[["Checked",bzClock(s.checked_at)]]:[]),...(s.changed_since?[["Changed since its check","","watch"]]:[]),["Jobs on it now",live]]}),{id:"p-"+s.name});
  }):[];
  const rank={bad:0,watch:1,none:2,good:3};P.sort((a,b)=>rank[a.t]-rank[b.t]||(a.pct??101)-(b.pct??101));
+ /* what a number leaves out, and when an answer is due: said where he taps, straight from the data */
+ const says=id=>String(by(id).note||""),later=(says("business").match(/Very important, later: [^.]+\. Not done yet\./)||[])[0];
+ if(later&&N.business.pct!=null)N.business.facts.push([later,"","watch"]);
+ if(/^The system only/.test(says("health"))&&N.health.pct!=null)N.health.facts.push(["The system only. Projects are shown separately.",""]);
+ N.you.facts=N.you.facts.map((f,i)=>{const n=need[i];return n&&!n.say&&n.b?[`${n.t}${/[.?!]$/.test(n.t)?"":"."} ${n.b}`,""]:f});
  /* ONE count for the whole page: every box on it. Home shows the same numbers. */
  const count={good:0,watch:0,bad:0,none:0};Object.values(N).forEach(o=>count[o.t]++);
  if(old)Object.values(N).forEach(o=>o.facts=o.facts.map(f=>[f[0],f[1]]));
@@ -118,7 +161,7 @@ const bzMap=()=>{
  ${bzWire([{}],[T("boss")],"your yes ↓ ↑ updates")}
  <div class="bm-row one">${bzNode("boss",g("boss"),g("boss").num+" jobs",`${bzIc("boss")}<b>Coordinator</b><strong>${g("boss").num}<small> jobs</small></strong>`,"big")}</div>${bzSheet(m,["boss"])}
  ${bzWire([{}],mg.map(T),"watches")}
- <div class="bm-row four">${mg.map(k=>bzNode(k,g(k),g(k).said,`${bzRing(g(k).pct,g(k).ic,g(k).t)}<strong>${g(k).num}</strong><b>${g(k).name}</b>`)).join("")}</div>${bzSheet(m,mg)}
+ <div class="bm-row four">${mg.map(k=>bzNode(k,g(k),g(k).said,`${bzRing(g(k).pct,g(k).ic,g(k).t)}<strong>${g(k).num}</strong><b>${g(k).name}</b>${g(k).read?`<small class="bm-at">at ${g(k).read}</small>`:""}`)).join("")}</div>${bzSheet(m,mg)}
  ${bzWire([{on:g("boss").on}],fu.map(T),"jobs go to")}
  <div class="bm-row two">${fu.map(k=>bzNode(k,g(k),g(k).said,`<span class="bm-top"><b>${g(k).name}</b><strong>${g(k).pct==null?"?":g(k).pct+"<small>%</small>"}</strong></span><span class="bm-bar"><i style="width:${g(k).pct||0}%"></i></span><small>used this week</small>`,"fuel")).join("")}</div>${bzSheet(m,fu)}
  ${bzWire(fu.map(k=>({on:g(k).on})),pc.map(T),"work on")}
@@ -130,6 +173,7 @@ const bzMap=()=>{
  ${sick.length?`<div class="bm-grid">${sick.map(p=>bzNode(p.id,p,p.said,`${bzRing(p.pct,p.ic,p.t)}<strong>${p.num}</strong><b>${esc(p.name)}</b>${open(p.on)}`,"proj")).join("")}</div>${bzSheet(m,sick.map(p=>p.id))}`:""}
  ${fine.length?`<div class="bm-fine">${fine.map(p=>bzNode(p.id,p,p.said,`<span>${bzIc(p.ic)}<strong>${p.num}</strong></span><b>${esc(p.name)}</b>${open(p.on)}`,"ok")).join("")}</div>${bzSheet(m,fine.map(p=>p.id))}`:""}
  ${m.P.length?"":`<p class="bm-empty">No project scores to show</p>`}
+ ${bzPeople()}
  </div>`;
 };
 
@@ -148,7 +192,7 @@ function businessView(){
 const bzBadge=()=>{const n=bzYou().length;for(const [sel,tag] of [['.tabs [data-go="home"]',"em"],['.menu [data-go="home"]',"i"]]){const b=document.querySelector(sel);if(!b)continue;const e=b.querySelector(tag);if(!n){if(e)e.remove()}else if(e)e.textContent=n;else b.insertAdjacentHTML("beforeend",`<${tag}>${n}</${tag}>`)}};
 const bzRedraw=()=>{
  if(!["#home","#business"].includes(location.hash||"#home"))return bzBadge();
- const y=scrollY,el=document.activeElement,can='button,a[href],input,select,summary,[tabindex]',key=e=>[e.tagName,e.dataset.bm||e.dataset.go||"",e.dataset.bm?"":e.className,e.dataset.bm?"":(e.getAttribute("aria-label")||e.textContent.trim())].join("|");
+ const y=scrollY,el=document.activeElement,can='button,a[href],input,select,summary,[tabindex]',key=e=>[e.tagName,e.dataset.bw||e.dataset.bm||e.dataset.go||"",e.dataset.bw||e.dataset.bm?"":e.className,e.dataset.bw||e.dataset.bm?"":(e.getAttribute("aria-label")||e.textContent.trim())].join("|");
  const held=el&&el!=document.body&&el.dataset?key(el):"",nth=held?[...document.querySelectorAll(can)].filter(e=>key(e)==held).indexOf(el):-1;
  draw();scrollTo(0,y);
  if(held&&!document.contains(el)){const same=[...document.querySelectorAll(can)].filter(e=>key(e)==held),b=same[nth]||same[0];if(b)b.focus({preventScroll:true})}

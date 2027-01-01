@@ -2,16 +2,24 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-HE1GKn3uwVDc3fMLD4IJikPSXJtR/Ge+KfknkqFH3JQ='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-JEUvBNi9CPGOo5g6UO2E2zHU3TMwVCDiPIswpiXlto8='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
 <title>My Progress</title>
 <meta name="description" content="Private progress tracker for live sites, apps, games and system health. Honest checker scores, current work queue, and Design options.">
 <link rel="icon" href="data:,">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="fonts/saira.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/public-sans.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+/* Letters stored with the page, so it looks the same with no internet. Free licences are beside the files in fonts/. Only the letters in use are fetched. */
+@font-face{font-family:"Saira";src:url(fonts/saira.woff2) format("woff2");font-weight:700 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Public Sans";src:url(fonts/public-sans.woff2) format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url(fonts/jetbrains-mono.woff2) format("woff2");font-weight:500 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Bricolage Grotesque";src:url(fonts/bricolage-grotesque.woff2) format("woff2");font-weight:700 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces.woff2) format("woff2");font-weight:700 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Barlow Condensed";src:url(fonts/barlow-condensed-700.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Barlow Condensed";src:url(fonts/barlow-condensed-800.woff2) format("woff2");font-weight:800;font-style:normal;font-display:swap}
 /* Approved masculine mid-tone Denim + Tan default ("Live sites" first screen). Phone stays compact with 2-col project grid & fold drawers; tablet & wide windows use clean 2-column grids. */
 :root{--bg:#2f5072;--acc:#e3b778;--acc2:#b9d0e6;--ink:#ffffff;--panel:color-mix(in srgb,var(--bg) 82%,#000);--panel2:color-mix(in srgb,var(--bg) 70%,#000);--line:color-mix(in srgb,var(--bg) 56%,#fff);--ink2:color-mix(in srgb,var(--ink) 92%,var(--bg));--deep:color-mix(in srgb,var(--bg) 58%,#000);--accink:color-mix(in srgb,var(--acc) 10%,#000);--ok:#8df5b5;--mid:#ffd76a;--bad:#ffa187;--none:#c8d3dc;
---disp:"Archivo",system-ui,sans-serif;--stretch:118%;--mono:"JetBrains Mono",ui-monospace,monospace;--body:"Public Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;--r:18px;--fs:15px;--track:-.02em;--min:14px;color-scheme:dark;
+--disp:"Saira",system-ui,sans-serif;--stretch:100%;--mono:"JetBrains Mono",ui-monospace,monospace;--body:"Public Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;--r:18px;--fs:15px;--track:0;--min:14px;color-scheme:dark;
 --grad:linear-gradient(100deg,var(--acc),var(--acc2));--rim:inset 0 1px 0 color-mix(in srgb,var(--ink) 14%,transparent)}
 [data-card="lift"]{--panel:color-mix(in srgb,var(--bg) 92%,#000);--panel2:color-mix(in srgb,var(--bg) 84%,#000);--line:color-mix(in srgb,var(--bg) 48%,#fff)}
 [data-card="deep"]{--panel:color-mix(in srgb,var(--bg) 66%,#000);--panel2:color-mix(in srgb,var(--bg) 52%,#000);--line:color-mix(in srgb,var(--bg) 66%,#fff)}
@@ -523,11 +531,11 @@ div.th{display:grid;place-items:center;font:800 20px var(--disp);color:var(--k);
 @media(max-width:859px){h1,h2{overflow-wrap:break-word}.gl .kv{display:flex;flex-wrap:wrap}.gl .kv>div{flex:1 1 calc(50% - 6px);min-width:min-content}.idea .r1,.it .r1,.sec{flex-wrap:wrap}.idea .r1 small{flex:1 1 0;min-width:min-content}.idea .r1 .tag,.sec>span{max-width:100%;white-space:normal}.top{flex-wrap:wrap}.top .chip{max-width:100%;white-space:normal}.b-live,.sec .tag{white-space:normal;max-width:100%}.sh-card-top{display:flex;flex-wrap:wrap;justify-content:space-between}.mr1{flex-wrap:wrap}}
 @media(min-width:860px){.tabs,.tabs-gap{display:none}}
 </style>
-<link rel="stylesheet" href="business.css?v=20261231r3"></head><body>
+<link rel="stylesheet" href="business.css?v=20270102a"></head><body>
 <div id="app"></div>
 <div class="shade" id="shade" role="dialog" aria-modal="true" aria-label="Options"><div class="sheet" id="sheet"></div></div>
 <script src="data.js"></script>
-<script src="business.js?v=20261231r4"></script>
+<script src="business.js?v=20270102a"></script>
 <script>
 /* ---------- defensive globals, agreed schema & ONE shared Sydney clock ---------- */
 if(typeof P==="undefined")window.P=[];
@@ -553,7 +561,7 @@ const ACS=[["Tan", "#e3b778"], ["White", "#f1f4f7"], ["Burnt orange", "#ee9a50"]
 const TH={denim:["Denim + tan", "#2f5072", "#e3b778", "#b9d0e6"],steel:["Steel blue + white", "#40606f", "#f1f4f7", "#c3dbe6"],slate:["Slate + burnt orange", "#414b57", "#ee9a50", "#cdd5de"],forest:["Forest + brass", "#2a5545", "#d9b95f", "#b3d1c1"],petrol:["Petrol + copper", "#215664", "#dd9f62", "#b0d3da"],royal:["Navy + silver", "#234372", "#cfd8e2", "#9fc3ea"],saddle:["Saddle leather + cream", "#654a35", "#ecd9b8", "#e3b98a"],olive:["Olive + khaki", "#4c5437", "#c9cf92", "#e0d6b4"],oxblood:["Oxblood + stone", "#63332e", "#d8d1c7", "#e0b48f"],stone:["Stone grey + ice blue", "#50565d", "#b0d8f2", "#dde2e7"],gunmetal:["Gunmetal + steel blue", "#2b323a", "#79b6de", "#c3ccd6"],charcoal:["Charcoal + orange", "#2b2b2a", "#ee8449", "#cdd2d8"]};
 const SCS={classic:["Mint, sun, coral","#8df5b5","#ffd76a","#ffa187"],hot:["Lime, amber, red","#e2f25c","#ffb347","#ff6f5c"],cool:["Ice, sand, rust","#a8d8ff","#f0d9a8","#f0a27f"],one:["One colour","var(--acc)","color-mix(in srgb,var(--acc) 62%,var(--ink2))","color-mix(in srgb,var(--acc) 30%,var(--ink2))"]};
 const TOPS={live:"Live sites",gauge:"Gauge",big:"Big number",ring:"Ring",compact:"Compact"};
-const FONTS={wide:['Wide','"Archivo",system-ui,sans-serif',"-.02em","118%"],bold:['Bold','"Bricolage Grotesque",system-ui,sans-serif',"-.02em","100%"],serif:['Serif','"Fraunces",Georgia,serif',"-.01em","100%"],tall:['Tall','"Barlow Condensed","Arial Narrow",sans-serif',"0","100%"]};
+const FONTS={wide:['Pit Board','"Saira",system-ui,sans-serif',"0","100%"],bold:['Bold','"Bricolage Grotesque",system-ui,sans-serif',"-.02em","100%"],serif:['Serif','"Fraunces",Georgia,serif',"-.01em","100%"],tall:['Tall','"Barlow Condensed","Arial Narrow",sans-serif',"0","100%"]};
 const DEF={bg:"#2f5072",acc:"#e3b778",acc2:"#b9d0e6",card:"solid",sc:"classic",top:"live",b:"wall",f:"wide",r:"round",z:"normal",m:"on",v6:1};
 let S={...DEF},PINS=[],LOOKS=[];
 const isHex6=v=>typeof v=="string"&&/^#[0-9a-f]{6}$/i.test(v);
@@ -1316,15 +1324,5 @@ addEventListener("online",()=>{live()});
 theme();draw();live();setInterval(live,5*60*1000);
 if("serviceWorker" in navigator&&location.protocol!=="file:"){
  addEventListener("load",()=>{navigator.serviceWorker.register("./sw.js").catch(()=>{})},{once:true});
-}
-if(location.protocol!=="file:"&&navigator.onLine!==false){
- addEventListener("load",()=>{
-  const fl=document.createElement("link");
-  fl.rel="stylesheet";
-  fl.href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;900&family=Barlow+Condensed:wght@700;800&family=Bricolage+Grotesque:wght@700;800&family=Fraunces:wght@700;900&family=JetBrains+Mono:wght@500;700&family=Public+Sans:wght@400;600;700&display=swap";
-  fl.media="print";
-  fl.onload=()=>{fl.media="all"};
-  document.head.appendChild(fl);
- },{once:true});
 }
 </script></body></html>

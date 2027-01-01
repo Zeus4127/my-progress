@@ -8,7 +8,7 @@
 /* boxes. Labels shrink just enough on narrow phones that a word is never split: --l is the biggest size its longest word fits at */
 .bm-n{--fill:color-mix(in srgb,var(--k) 13%,var(--deep));position:relative;min-width:0;border:2px solid var(--k);border-radius:14px;background:var(--fill);color:var(--ink);padding:9px 6px;display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center;font:600 calc(var(--fs) + 0px)/1.2 var(--body);cursor:pointer}
 .bm-n[aria-expanded=true]{box-shadow:0 0 0 3px color-mix(in srgb,var(--k) 55%,transparent)}
-.bm-n b{font-weight:600;max-width:100%;overflow-wrap:break-word}.bm-n strong{font:800 calc(var(--fs) + 6px)/1.1 var(--disp);color:var(--k);font-variant-numeric:tabular-nums}.bm-n small{font-size:calc(var(--fs) - 1px);font-weight:600}.bm-n .bi{color:var(--k)}
+.bm-n b{font-family:var(--disp);font-stretch:var(--stretch);font-weight:700;max-width:100%;overflow-wrap:break-word}.bm-n strong{font:800 calc(var(--fs) + 6px)/1.1 var(--disp);color:var(--k);font-variant-numeric:tabular-nums}.bm-n small{font-size:calc(var(--fs) - 1px);font-weight:600}.bm-n .bi{color:var(--k)}
 .bm-n>.bm-mark{position:absolute;top:-7px;right:-5px;box-shadow:0 0 0 2px var(--deep)}
 .bm-row{display:grid;gap:10px}.bm-row.one{justify-items:center}.bm-row.two{grid-template-columns:1fr 1fr}.bm-row.four{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.bm-row.four{--l:calc(5.43vw - 4.13px)}.bm-row.four .bm-n{padding:9px 1px}.bm-row.four strong{font-size:calc(var(--fs) + 4px)}.bm-row.four strong small{font-size:calc(var(--fs) - 2px)}.bm-row.four b{font-size:min(calc(var(--fs) - 1px),var(--l))}.bm-row.three{grid-template-columns:repeat(3,minmax(0,1fr))}
 .bm-n.big{flex-direction:row;gap:12px;padding:10px 20px;min-width:220px;justify-content:center}.bm-n.big b{font:800 calc(var(--fs) + 3px)/1.2 var(--disp)}
@@ -24,6 +24,8 @@
 .bm-wire{display:block;width:100%;height:44px;overflow:visible}.bm-wire path,.bm-back path{fill:none;stroke:var(--k);stroke-width:3;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}
 .bm-wire .none{--k:color-mix(in srgb,var(--none) 60%,var(--bg))}
 .bm-wire .on{stroke-dasharray:2 7;animation:bmflow .9s linear infinite}@keyframes bmflow{to{stroke-dashoffset:-9}}
+/* when the Brains number was read */
+.bm-at{white-space:nowrap}.bm-row.four .bm-n .bm-at{font-size:min(calc(var(--fs) - 1px),calc(4.4vw - 3.2px))}
 /* the line of work */
 .bm-pipe{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
 .bm-n.step{padding:9px 1px;gap:2px}.bm-n.step strong{font-size:min(calc(var(--fs) + 8px),calc(9.75vw - 11.1px))}.bm-n.step b{font-size:min(calc(var(--fs) - 1px),calc(6.35vw - 7.2px))}
@@ -39,6 +41,15 @@
 .bm-sheet{border:2px solid var(--k);border-radius:14px;background:var(--deep);padding:10px 14px;margin-top:10px;scroll-margin:90px}.bm-sheet>b{font:800 calc(var(--fs) + 2px)/1.2 var(--disp)}.bm-sheet em{font-style:normal;color:var(--k);margin-left:6px}
 .bm-sheet dl{margin:6px 0 0}.bm-sheet dl div{display:flex;justify-content:space-between;gap:14px;padding:6px 0;border-top:1px solid color-mix(in srgb,var(--line) 55%,transparent);font-size:calc(var(--fs) + 0px)}.bm-sheet dt{overflow-wrap:anywhere}.bm-sheet dd{margin:0;font-weight:700;text-align:right}
 .bm-sheet dl .none dd,.bm-sheet dl .good dd,.bm-sheet dl .watch dd,.bm-sheet dl .bad dd{color:var(--k)}
+/* who is who: the same box, the same colours, one under the other */
+.bw-all{margin-top:26px}.bw-all h2{font:800 calc(var(--fs) + 9px)/1.15 var(--disp);font-stretch:var(--stretch);margin:0 0 12px;text-align:center}
+.bw-list{display:grid;gap:10px;align-items:start}.bw{border:1.5px solid var(--line);border-left:6px solid var(--k);border-radius:14px;background:var(--deep);padding:10px 12px 6px;min-width:0;position:relative;text-align:left;line-height:1.35}
+/* the state sits on its own line under every name, so a long name can never push it about */
+.bw h3{font:800 calc(var(--fs) + 4px)/1.15 var(--disp);font-stretch:var(--stretch);margin:0;min-width:0;overflow-wrap:break-word}.bw em{font:700 var(--fs)/1.35 var(--body);margin-top:3px;display:flex;align-items:center;gap:6px;font-style:normal;font-weight:700;color:var(--k)}.bw p{margin:3px 0 7px;color:var(--ink2)}
+.bw-tap{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:48px;padding:0;border:0;background:none;color:inherit;font:inherit;font-stretch:inherit;text-align:left}.bw-tap>span{min-width:0}.bw-tap>i{font-style:normal;font-size:26px}.bw.shut .bw-tap:after{content:"";position:absolute;inset:0}
+.bw p.bw-fail{margin:4px 0 5px}.bw-fail{display:flex!important;align-items:flex-start;gap:6px;font-weight:700!important;color:var(--k)!important}.bw-fail .bm-mark{flex:none;margin-top:2px}.bw-now{padding:3px 0 5px}.bw-now span{display:block}.bw-now span+span{margin-top:5px}
+.bw dl{margin:0}.bw dl div{display:grid;grid-template-columns:4.9em minmax(0,1fr);gap:0 8px;padding:5px 0;border-top:1px solid color-mix(in srgb,var(--line) 45%,transparent)}.bw dt{color:var(--ink2);font-weight:700}.bw dd{margin:0;min-width:0;overflow-wrap:break-word}.bw dd span{display:block}.bw dd span+span{margin-top:5px}.bw dd small{display:block;font-size:max(14px,var(--min));color:var(--ink2)}.bw dd i{font-style:normal;color:var(--ink2)}.bw dd i:before{content:"· "}
+.bw-more{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:56px;margin:12px 0 10px;padding:9px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--deep);font:800 calc(var(--fs) + 3px)/1.2 var(--disp);font-stretch:var(--stretch);text-align:left}.bw-more small{display:block;font:400 max(14px,var(--min))/1.35 var(--body);color:var(--ink2)}.bw-more>i{font-style:normal;font-size:26px}.bw-more .bw-fail{margin-top:3px}
 .bm-empty{text-align:center;padding:40px 0}.chip.still .dot{animation:none}
 /* bigger phone text: a row breaks onto a new line, never in the middle of a word */
 .bm-row.four,.bm-row.three,.bm-row.two,.bm-pipe,.bm-grid,.bm-fine{display:flex;flex-wrap:wrap}
@@ -47,8 +58,9 @@
 /* the card on Home */
 .bz-home{padding:12px 14px 4px}.bz-now{display:block;width:100%;text-align:left;position:relative;border:1px solid color-mix(in srgb,var(--k) 55%,var(--line));border-left:8px solid var(--k);border-radius:var(--r);background:var(--deep);color:var(--ink);padding:14px 44px 14px 16px;min-height:72px}
 .bz-now b{display:block;font:800 calc(var(--fs) + 3px)/1.2 var(--disp);margin:2px 0}.bz-now small{font-size:max(14px,var(--min))}.bz-now i{position:absolute;right:16px;top:50%;transform:translateY(-50%);font-style:normal;font-size:26px}
+@media(min-width:700px){.bw-list{grid-template-columns:1fr 1fr;gap:12px}}
 @media(min-width:700px){.bm{max-width:760px;margin:0 auto}.bm-grid{gap:12px}.bm-grid>.bm-n{flex-basis:calc((100% - 36px)/4)}.bm-ring{width:60px;height:60px}}
 @media(max-width:350px){.bm-row.four b{font-size:min(calc(var(--fs) - 2.5px),var(--l))}.bm-m{padding:0}.bm-row.three .bm-n{padding:9px 4px}.bm-m small{font-size:calc(var(--fs) - 2px)}.bm-n.step strong{font-size:calc(var(--fs) + 4px)}.bm-n.ok b{font-size:min(calc(var(--fs) - 2px),var(--l))}.bm-pipe{gap:10px}.bm-n.step+.bm-n.step:before{left:-11px}.bm-n.step b{font-size:min(calc(var(--fs) - 2px),calc(6.35vw - 6.2px))}}
 @media(prefers-reduced-motion:reduce){.bm-wire .on{animation:none}}
 /* bigger phone text on a small phone: the two top boxes wrap instead of running off the side */
-.bm-n.big{flex-wrap:wrap;max-width:100%}
+.bm-n.big{flex-wrap:wrap;max-width:100%;min-width:min(220px,100%)}
