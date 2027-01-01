@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T22:06:07Z",
+ "made_at": "2027-01-01T22:12:19Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -783,7 +783,7 @@
    "verdict": "pass",
    "checked_at": "2026-12-31T12:49:15Z",
    "change": 24,
-   "changed_since": false,
+   "changed_since": true,
    "parts": [],
    "note": "",
    "live": true
@@ -1053,6 +1053,11 @@
      "what": "Fix it, then check it again",
      "for": "Granite Thunder",
      "at": "2026-12-31T20:23:22Z"
+    },
+    {
+     "what": "Check it again, it changed since its last check",
+     "for": "My Progress",
+     "at": "2026-12-31T12:49:15Z"
     },
     {
      "what": "Parked with a known fault. A passed version is being kept.",
