@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T09:14:00Z",
+ "made_at": "2027-01-01T09:19:28Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -23,7 +23,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T09:13:45Z",
+   "heard_at": "2027-01-01T09:19:19Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -56,7 +56,7 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-01T09:07:36Z",
+   "heard_at": "2027-01-01T09:19:19Z",
    "jobs": [
     {
      "what": "Working on a new version",
@@ -79,13 +79,13 @@
      "where": "Main computer"
     },
     {
-     "what": "Working on a video clip",
+     "what": "Checking a video clip",
      "for": "Granite Storms",
-     "kind": "build",
-     "since": "2027-01-01T09:07:36Z",
-     "checked_by": "Checker AI",
+     "kind": "check",
+     "since": "2027-01-01T09:19:19Z",
+     "checked_by": "This job is the check",
      "long": false,
-     "by": "Builder AI",
+     "by": "Checker AI",
      "where": "Second computer"
     }
    ],
@@ -294,9 +294,9 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T09:13:55Z",
-   "busy": 30,
-   "memory": 85,
+   "heard_at": "2027-01-01T09:19:01Z",
+   "busy": 22,
+   "memory": 86,
    "too_busy": true
   },
   {
@@ -352,21 +352,13 @@
    "name": "Builder AI",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-01T09:11:46Z",
+   "heard_at": "2027-01-01T09:19:14Z",
    "jobs": [
     {
      "what": "Working on the shared rule files",
      "for": "the business systems",
      "kind": "build",
      "since": "2027-01-01T08:54:39Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
-    {
-     "what": "Working on a video clip",
-     "for": "Granite Storms",
-     "kind": "build",
-     "since": "2027-01-01T09:07:36Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -379,13 +371,21 @@
    "name": "Checker AI",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-01T09:13:45Z",
+   "heard_at": "2027-01-01T09:19:19Z",
    "jobs": [
     {
      "what": "Checking a new version",
      "for": "My Progress",
      "kind": "check",
      "since": "2027-01-01T09:13:45Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Checking a video clip",
+     "for": "Granite Storms",
+     "kind": "check",
+     "since": "2027-01-01T09:19:19Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -809,16 +809,6 @@
      "long": false,
      "by": "Builder AI",
      "where": "Second computer"
-    },
-    {
-     "what": "Working on a video clip",
-     "for": "Granite Storms",
-     "kind": "build",
-     "since": "2027-01-01T09:07:36Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "Second computer"
     }
    ]
   },
@@ -835,6 +825,16 @@
      "long": false,
      "by": "Checker AI",
      "where": "Second computer"
+    },
+    {
+     "what": "Checking a video clip",
+     "for": "Granite Storms",
+     "kind": "check",
+     "since": "2027-01-01T09:19:19Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Checker AI",
+     "where": "Second computer"
     }
    ]
   },
@@ -847,6 +847,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on a video clip",
+     "for": "Granite Storms",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Second computer",
+     "at": "2027-01-01T09:19:14Z",
+     "result": "Finished"
+    },
     {
      "what": "Working on a new version",
      "for": "My Progress",
@@ -1755,14 +1764,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 39,
-   "read_at": "2027-01-01T09:13:55Z",
+   "read_at": "2027-01-01T09:19:01Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 78,
-   "read_at": "2027-01-01T09:13:55Z",
+   "read_at": "2027-01-01T09:19:01Z",
    "tone": "watch"
   }
  ],
