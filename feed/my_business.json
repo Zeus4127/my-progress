@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T03:38:46Z",
+ "made_at": "2027-01-01T03:49:16Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -28,7 +28,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T03:38:01Z",
+   "heard_at": "2027-01-01T03:48:37Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -39,18 +39,8 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T03:06:29Z",
+   "heard_at": "2027-01-01T03:48:37Z",
    "jobs": [
-    {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-01T02:20:04Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "Main computer"
-    },
     {
      "what": "Working on the business systems",
      "for": "the business systems",
@@ -59,6 +49,16 @@
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
+     "where": "Main computer"
+    },
+    {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-01T03:48:37Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Checker AI",
      "where": "Main computer"
     }
    ],
@@ -104,16 +104,16 @@
    "group": "project",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T03:19:01Z",
+   "heard_at": "2027-01-01T03:48:25Z",
    "jobs": [
     {
-     "what": "Working on a new version",
+     "what": "Checking a new version",
      "for": "Studio Hull",
-     "kind": "build",
-     "since": "2027-01-01T03:19:01Z",
-     "checked_by": "Checker AI",
+     "kind": "check",
+     "since": "2027-01-01T03:48:25Z",
+     "checked_by": "This job is the check",
      "long": false,
-     "by": "Builder AI",
+     "by": "Checker AI",
      "where": "Main computer"
     }
    ],
@@ -267,9 +267,9 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T03:37:53Z",
-   "busy": 23,
-   "memory": 74,
+   "heard_at": "2027-01-01T03:48:37Z",
+   "busy": 16,
+   "memory": 78,
    "too_busy": false
   },
   {
@@ -296,29 +296,13 @@
    "name": "Builder AI",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-01T03:37:43Z",
+   "heard_at": "2027-01-01T03:48:10Z",
    "jobs": [
     {
      "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
-     "since": "2027-01-01T02:20:04Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
-    {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
      "since": "2027-01-01T03:06:29Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
-    {
-     "what": "Working on a new version",
-     "for": "Studio Hull",
-     "kind": "build",
-     "since": "2027-01-01T03:19:01Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -331,13 +315,29 @@
    "name": "Checker AI",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-01T03:38:01Z",
+   "heard_at": "2027-01-01T03:48:37Z",
    "jobs": [
     {
      "what": "Checking the shared rule files",
      "for": "Acreage Finder",
      "kind": "check",
      "since": "2027-01-01T03:38:01Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-01T03:48:37Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Checking a new version",
+     "for": "Studio Hull",
+     "kind": "check",
+     "since": "2027-01-01T03:48:25Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -727,27 +727,7 @@
      "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
-     "since": "2027-01-01T02:20:04Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "Main computer"
-    },
-    {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
      "since": "2027-01-01T03:06:29Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "Main computer"
-    },
-    {
-     "what": "Working on a new version",
-     "for": "Studio Hull",
-     "kind": "build",
-     "since": "2027-01-01T03:19:01Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
@@ -764,6 +744,26 @@
      "for": "Acreage Finder",
      "kind": "check",
      "since": "2027-01-01T03:38:01Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Checker AI",
+     "where": "Main computer"
+    },
+    {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-01T03:48:37Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Checker AI",
+     "where": "Main computer"
+    },
+    {
+     "what": "Checking a new version",
+     "for": "Studio Hull",
+     "kind": "check",
+     "since": "2027-01-01T03:48:25Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Checker AI",
@@ -786,6 +786,24 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2027-01-01T03:48:10Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Working on a new version",
+     "for": "Studio Hull",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2027-01-01T03:48:09Z",
+     "result": "Finished"
+    },
     {
      "what": "Working on the shared rule files",
      "for": "Acreage Finder",
@@ -1370,14 +1388,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 36,
-   "read_at": "2027-01-01T03:37:53Z",
+   "read_at": "2027-01-01T03:48:20Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 75,
-   "read_at": "2027-01-01T03:37:53Z",
+   "read_at": "2027-01-01T03:48:20Z",
    "tone": "watch"
   }
  ],
