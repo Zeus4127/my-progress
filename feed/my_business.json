@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T14:54:24Z",
+ "made_at": "2027-01-01T14:59:51Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -17,7 +17,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T14:50:54Z",
+   "heard_at": "2027-01-01T14:58:35Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -28,7 +28,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T14:53:25Z",
+   "heard_at": "2027-01-01T14:56:39Z",
    "jobs": [
     {
      "what": "Working on the business systems",
@@ -38,16 +38,6 @@
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
-     "where": "computer not recorded"
-    },
-    {
-     "what": "Checking the business systems",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-01T14:41:46Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
      "where": "computer not recorded"
     }
    ],
@@ -134,10 +124,21 @@
    "name": "Studio Hull",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "waiting",
-   "note": "Parked.",
-   "heard_at": "2027-01-01T07:18:16Z",
-   "jobs": [],
+   "state": "working",
+   "note": "Parked. A job on it is still open.",
+   "heard_at": "2027-01-01T14:58:35Z",
+   "jobs": [
+    {
+     "what": "Working on a new version",
+     "for": "Studio Hull",
+     "kind": "build",
+     "since": "2027-01-01T14:58:35Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "computer not recorded"
+    }
+   ],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -847,6 +848,16 @@
      "where": "Third computer (laptop)"
     },
     {
+     "what": "Working on a new version",
+     "for": "Studio Hull",
+     "kind": "build",
+     "since": "2027-01-01T14:58:35Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "computer not recorded"
+    },
+    {
      "what": "Working on sample clips",
      "for": "Granite Thunder",
      "kind": "build",
@@ -893,16 +904,6 @@
      "where": "Third computer (laptop)"
     },
     {
-     "what": "Checking the business systems",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-01T14:41:46Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "computer not recorded"
-    },
-    {
      "what": "Checking a private project",
      "for": "a private project",
      "kind": "check",
@@ -923,6 +924,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "computer not recorded",
+     "at": "2027-01-01T14:56:39Z",
+     "result": "Check finished"
+    },
     {
      "what": "Working on the shared rule files",
      "for": "the business systems",
