@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T14:43:30Z",
+ "made_at": "2027-01-01T14:48:56Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -17,7 +17,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T14:41:46Z",
+   "heard_at": "2027-01-01T14:44:30Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -156,17 +156,17 @@
    "group": "project",
    "state": "working",
    "note": "Parked with a known fault. A passed version is being kept. A job on it is still open.",
-   "heard_at": "2027-01-01T14:34:36Z",
+   "heard_at": "2027-01-01T14:44:30Z",
    "jobs": [
     {
-     "what": "Checking a new version",
+     "what": "Working on a new version",
      "for": "Granite Belt 3D",
-     "kind": "check",
-     "since": "2027-01-01T14:34:36Z",
-     "checked_by": "This job is the check",
+     "kind": "build",
+     "since": "2027-01-01T14:44:30Z",
+     "checked_by": "Checker AI",
      "long": false,
-     "by": "Checker AI",
-     "where": "computer not recorded"
+     "by": "Builder AI",
+     "where": "Second computer"
     }
    ],
    "checked_by": "A different AI, never its own"
@@ -390,13 +390,21 @@
    "name": "Builder AI",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-01T14:29:19Z",
+   "heard_at": "2027-01-01T14:44:30Z",
    "jobs": [
     {
      "what": "Working on the shared rule files",
      "for": "the business systems",
      "kind": "build",
      "since": "2027-01-01T14:04:19Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
+    {
+     "what": "Working on a new version",
+     "for": "Granite Belt 3D",
+     "kind": "build",
+     "since": "2027-01-01T14:44:30Z",
      "checked_by": "Checker AI",
      "long": false
     },
@@ -790,6 +798,11 @@
    "name": "Waiting",
    "items": [
     {
+     "what": "Parked with a known fault. A passed version is being kept. It changed since its last check.",
+     "for": "Granite Belt 3D (parked, known fault)",
+     "at": "2026-12-30T09:20:49Z"
+    },
+    {
      "what": "Check it again, it changed since its last check",
      "for": "Shares & Crypto",
      "at": "2026-12-31T10:08:00Z"
@@ -881,6 +894,16 @@
      "where": "Second computer"
     },
     {
+     "what": "Working on a new version",
+     "for": "Granite Belt 3D",
+     "kind": "build",
+     "since": "2027-01-01T14:44:30Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Second computer"
+    },
+    {
      "what": "Working on the live version",
      "for": "App Finder",
      "kind": "build",
@@ -907,16 +930,6 @@
      "where": "Third computer (laptop)"
     },
     {
-     "what": "Checking a new version",
-     "for": "Granite Belt 3D",
-     "kind": "check",
-     "since": "2027-01-01T14:34:36Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "computer not recorded"
-    },
-    {
      "what": "Checking the business systems",
      "for": "the business systems",
      "kind": "check",
@@ -937,6 +950,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking a new version",
+     "for": "Granite Belt 3D",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "computer not recorded",
+     "at": "2027-01-01T14:44:22Z",
+     "result": "Check finished"
+    },
     {
      "what": "Checking a video clip",
      "for": "Granite Storms",
