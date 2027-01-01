@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T12:11:10Z",
+ "made_at": "2027-01-01T12:16:35Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "9 active jobs. 5 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto, App Finder. 1 thing needs you."
+  "detail": "8 active jobs. 5 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto, App Finder. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -56,7 +56,7 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-01T12:08:12Z",
+   "heard_at": "2027-01-01T12:13:43Z",
    "jobs": [
     {
      "what": "Working on a video clip",
@@ -66,16 +66,6 @@
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
-     "where": "Third computer (laptop)"
-    },
-    {
-     "what": "Checking the live version",
-     "for": "Social Manager",
-     "kind": "check",
-     "since": "2027-01-01T12:08:12Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
      "where": "Third computer (laptop)"
     },
     {
@@ -438,21 +428,13 @@
    "name": "Checker AI",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-01T12:08:12Z",
+   "heard_at": "2027-01-01T12:13:43Z",
    "jobs": [
     {
      "what": "Checking a private project",
      "for": "a private project",
      "kind": "check",
      "since": "2027-01-01T11:43:06Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
-    {
-     "what": "Checking the live version",
-     "for": "Social Manager",
-     "kind": "check",
-     "since": "2027-01-01T12:08:12Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -490,8 +472,8 @@
      "name": "Social Manager",
      "score": 93,
      "verdict": "pass",
-     "checked_at": "2027-01-01T11:27:37Z",
-     "change": -2,
+     "checked_at": "2027-01-01T12:12:54Z",
+     "change": 0,
      "changed_since": false
     }
    ],
@@ -865,16 +847,6 @@
      "where": "Third computer (laptop)"
     },
     {
-     "what": "Checking the live version",
-     "for": "Social Manager",
-     "kind": "check",
-     "since": "2027-01-01T12:08:12Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Third computer (laptop)"
-    },
-    {
      "what": "Checking the shared rule files",
      "for": "the business systems",
      "kind": "check",
@@ -895,6 +867,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the live version",
+     "for": "Social Manager",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Third computer (laptop)",
+     "at": "2027-01-01T12:13:43Z",
+     "result": "Passed at 93"
+    },
     {
      "what": "Working on the shared rule files",
      "for": "the business systems",
@@ -1977,7 +1958,7 @@
   }
  ],
  "checks_today": {
-  "passed": 19,
+  "passed": 20,
   "failed": 11
  },
  "records_missing": 0
