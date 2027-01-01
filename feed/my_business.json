@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T07:46:45Z",
+ "made_at": "2027-01-01T08:07:08Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -262,25 +262,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T07:46:32Z",
-   "busy": 18,
-   "memory": 86,
-   "too_busy": true
+   "heard_at": "2027-01-01T08:05:11Z",
+   "busy": 10,
+   "memory": 81,
+   "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T07:35:12Z",
-   "busy": 8,
+   "heard_at": "2027-01-01T08:05:12Z",
+   "busy": 4,
    "memory": 23,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T07:35:11Z",
-   "busy": 23,
-   "memory": 60,
+   "heard_at": "2027-01-01T08:05:11Z",
+   "busy": 12,
+   "memory": 56,
    "too_busy": false
   }
  ],
@@ -396,7 +396,7 @@
      "verdict": "pass",
      "checked_at": "2026-12-31T02:45:30Z",
      "change": 2,
-     "changed_since": false
+     "changed_since": true
     }
    ],
    "note": "",
@@ -675,6 +675,11 @@
      "what": "Fix it, then check it again",
      "for": "Granite Storms",
      "at": "2026-12-31T02:10:58Z"
+    },
+    {
+     "what": "Check it again, it changed since its last check",
+     "for": "Social Manager",
+     "at": "2026-12-31T02:45:30Z"
     },
     {
      "what": "Check it again, it changed since its last check",
@@ -1621,14 +1626,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 38,
-   "read_at": "2027-01-01T07:46:33Z",
+   "read_at": "2027-01-01T08:05:12Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 77,
-   "read_at": "2027-01-01T07:46:33Z",
+   "read_at": "2027-01-01T08:05:12Z",
    "tone": "watch"
   }
  ],
