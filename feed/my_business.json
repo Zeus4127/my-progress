@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T14:38:06Z",
+ "made_at": "2027-01-01T14:43:30Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "10 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. Nothing needs you."
+  "detail": "12 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. Nothing needs you."
  },
  "needs_you": [],
  "managers": [
@@ -17,7 +17,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T14:34:36Z",
+   "heard_at": "2027-01-01T14:41:46Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -28,7 +28,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T14:04:19Z",
+   "heard_at": "2027-01-01T14:41:46Z",
    "jobs": [
     {
      "what": "Working on the business systems",
@@ -38,6 +38,26 @@
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
+     "where": "computer not recorded"
+    },
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T14:38:16Z",
+     "checked_by": "Builder AI",
+     "long": false,
+     "by": "Checker AI",
+     "where": "Third computer (laptop)"
+    },
+    {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-01T14:41:46Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Checker AI",
      "where": "computer not recorded"
     },
     {
@@ -441,9 +461,18 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "third",
-   "state": "waiting",
-   "heard_at": "2027-01-01T14:16:01Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-01T14:38:16Z",
+   "jobs": [
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T14:38:16Z",
+     "checked_by": "Builder AI",
+     "long": false
+    }
+   ],
    "problems": 0
   }
  ],
@@ -822,6 +851,16 @@
      "where": "Third computer (laptop)"
     },
     {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T14:38:16Z",
+     "checked_by": "Builder AI",
+     "long": false,
+     "by": "Checker AI",
+     "where": "Third computer (laptop)"
+    },
+    {
      "what": "Working on sample clips",
      "for": "Granite Thunder",
      "kind": "build",
@@ -872,6 +911,16 @@
      "for": "Granite Belt 3D",
      "kind": "check",
      "since": "2027-01-01T14:34:36Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Checker AI",
+     "where": "computer not recorded"
+    },
+    {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-01T14:41:46Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Checker AI",
