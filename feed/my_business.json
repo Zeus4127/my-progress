@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T11:37:33Z",
+ "made_at": "2027-01-01T11:44:04Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -23,7 +23,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T11:36:12Z",
+   "heard_at": "2027-01-01T11:43:06Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -86,18 +86,18 @@
    "name": "Private project",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "quiet",
+   "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T07:46:02Z",
+   "heard_at": "2027-01-01T11:43:06Z",
    "jobs": [
     {
-     "what": "Working on a private project",
+     "what": "Checking a private project",
      "for": "a private project",
-     "kind": "build",
-     "since": "2027-01-01T07:46:02Z",
-     "checked_by": "Checker AI",
-     "long": true,
-     "by": "Builder AI",
+     "kind": "check",
+     "since": "2027-01-01T11:43:06Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Checker AI",
      "where": "Third computer (laptop)"
     }
    ],
@@ -401,16 +401,8 @@
    "name": "Builder AI",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-01T11:36:05Z",
+   "heard_at": "2027-01-01T11:43:06Z",
    "jobs": [
-    {
-     "what": "Working on a private project",
-     "for": "a private project",
-     "kind": "build",
-     "since": "2027-01-01T07:46:02Z",
-     "checked_by": "Checker AI",
-     "long": true
-    },
     {
      "what": "Working on a new version",
      "for": "Shares & Crypto",
@@ -435,9 +427,18 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "third",
-   "state": "waiting",
-   "heard_at": "2027-01-01T11:36:05Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-01T11:43:06Z",
+   "jobs": [
+    {
+     "what": "Checking a private project",
+     "for": "a private project",
+     "kind": "check",
+     "since": "2027-01-01T11:43:06Z",
+     "checked_by": "This job is the check",
+     "long": false
+    }
+   ],
    "problems": 0
   }
  ],
@@ -775,16 +776,6 @@
      "where": "computer not recorded"
     },
     {
-     "what": "Working on a private project",
-     "for": "a private project",
-     "kind": "build",
-     "since": "2027-01-01T07:46:02Z",
-     "checked_by": "Checker AI",
-     "long": true,
-     "by": "Builder AI",
-     "where": "Third computer (laptop)"
-    },
-    {
      "what": "Working on a new version",
      "for": "Shares & Crypto",
      "kind": "build",
@@ -841,6 +832,16 @@
    "name": "Being checked",
    "items": [
     {
+     "what": "Checking a private project",
+     "for": "a private project",
+     "kind": "check",
+     "since": "2027-01-01T11:43:06Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Checker AI",
+     "where": "Third computer (laptop)"
+    },
+    {
      "what": "Checking the live version",
      "for": "App Finder",
      "kind": "check",
@@ -861,6 +862,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on a private project",
+     "for": "a private project",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Third computer (laptop)",
+     "at": "2027-01-01T11:43:06Z",
+     "result": "Finished"
+    },
     {
      "what": "Working on the shared rule files",
      "for": "the business systems",
