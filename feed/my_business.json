@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T04:19:44Z",
+ "made_at": "2027-01-01T04:23:50Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "1 active job. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 3 things need you."
+  "detail": "2 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 3 things need you."
  },
  "needs_you": [
   {
@@ -33,7 +33,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T04:05:06Z",
+   "heard_at": "2027-01-01T04:23:31Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -44,8 +44,18 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T04:11:05Z",
+   "heard_at": "2027-01-01T04:23:31Z",
    "jobs": [
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T04:23:31Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "AI worker",
+     "where": "Main computer"
+    },
     {
      "what": "Working on the business systems",
      "for": "the business systems",
@@ -240,25 +250,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T04:05:10Z",
+   "heard_at": "2027-01-01T04:20:11Z",
    "busy": 18,
-   "memory": 77,
+   "memory": 75,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T04:05:12Z",
-   "busy": 3,
+   "heard_at": "2027-01-01T04:20:12Z",
+   "busy": 5,
    "memory": 23,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T04:05:12Z",
-   "busy": 4,
-   "memory": 55,
+   "heard_at": "2027-01-01T04:20:11Z",
+   "busy": 5,
+   "memory": 57,
    "too_busy": false
   }
  ],
@@ -671,6 +681,16 @@
    "id": "building",
    "name": "Being built",
    "items": [
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T04:23:31Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "AI worker",
+     "where": "Main computer"
+    },
     {
      "what": "Working on the business systems",
      "for": "the business systems",
@@ -1364,14 +1384,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 36,
-   "read_at": "2027-01-01T04:05:11Z",
+   "read_at": "2027-01-01T04:20:12Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 75,
-   "read_at": "2027-01-01T04:05:11Z",
+   "read_at": "2027-01-01T04:20:12Z",
    "tone": "watch"
   }
  ],
