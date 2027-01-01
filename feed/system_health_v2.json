@@ -1,19 +1,20 @@
 {
   "schema_version": "3.2.0",
-  "scored_at": "2026-12-31T20:30:01Z",
-  "stale_after": "2027-01-02T20:30:01Z",
-  "red_after": "2027-01-07T20:30:01Z",
+  "scored_at": "2027-01-01T01:55:48Z",
+  "stale_after": "2027-01-03T01:55:48Z",
+  "red_after": "2027-01-08T01:55:48Z",
   "total_score": 74,
   "traffic_light": "RED",
-  "action": "11 of 16 live projects passed (5 not passed, paused left out, 1 private left out).",
+  "action": "11 of 16 live projects passed (4 not passed, 1 checked an older version, paused left out, 1 private left out).",
   "reasons": [
-    "5 live project(s) failed their latest separate check."
+    "4 live project(s) failed their latest separate check.",
+    "1 live project(s) changed since their last check."
   ],
   "sector_scores": {
-    "socials": 62,
+    "socials": 59,
     "web_apps": 82,
     "quant_paper": 79,
-    "finders": 82,
+    "finders": 85,
     "printing_x2d": 74
   },
   "pillars": {
