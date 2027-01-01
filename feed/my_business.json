@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T08:07:08Z",
+ "made_at": "2027-01-01T08:12:33Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "4 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
+  "detail": "5 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -23,7 +23,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T07:46:02Z",
+   "heard_at": "2027-01-01T08:08:06Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -97,10 +97,21 @@
    "name": "My Progress",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-01T05:32:37Z",
-   "jobs": [],
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-01T08:08:06Z",
+   "jobs": [
+    {
+     "what": "Working on a new version",
+     "for": "My Progress",
+     "kind": "build",
+     "since": "2027-01-01T08:08:06Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "computer not recorded"
+    }
+   ],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -262,9 +273,9 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T08:05:11Z",
-   "busy": 10,
-   "memory": 81,
+   "heard_at": "2027-01-01T08:11:47Z",
+   "busy": 9,
+   "memory": 83,
    "too_busy": false
   },
   {
@@ -726,6 +737,16 @@
      "long": false,
      "by": "Builder AI",
      "where": "Third computer (laptop)"
+    },
+    {
+     "what": "Working on a new version",
+     "for": "My Progress",
+     "kind": "build",
+     "since": "2027-01-01T08:08:06Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "computer not recorded"
     },
     {
      "what": "Working on a new version",
@@ -1626,14 +1647,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 38,
-   "read_at": "2027-01-01T08:05:12Z",
+   "read_at": "2027-01-01T08:11:47Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 77,
-   "read_at": "2027-01-01T08:05:12Z",
+   "read_at": "2027-01-01T08:11:47Z",
    "tone": "watch"
   }
  ],
