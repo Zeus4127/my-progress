@@ -1,24 +1,14 @@
 {
  "version": 1,
- "made_at": "2027-01-01T05:43:04Z",
+ "made_at": "2027-01-01T05:46:09Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "7 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 3 things need you."
+  "detail": "7 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
  },
  "needs_you": [
-  {
-   "title": "Granite Belt 3D: a new version passed and is ready",
-   "why": "It scored 94 out of 100 in a separate check.",
-   "say": "yes push: Granite Belt 3D"
-  },
-  {
-   "title": "Studio Hull: a new version passed and is ready",
-   "why": "It scored 92 out of 100 in a separate check.",
-   "say": "yes push: Studio Hull"
-  },
   {
    "title": "Look at the answers on your enquiry forms",
    "why": "The forms work, but there is no record of anyone reading the answers.",
@@ -851,18 +841,7 @@
   {
    "id": "ready",
    "name": "Ready for you",
-   "items": [
-    {
-     "what": "New version, passed at 94",
-     "for": "Granite Belt 3D",
-     "at": "2027-01-01T03:08:14Z"
-    },
-    {
-     "what": "New version, passed at 92",
-     "for": "Studio Hull",
-     "at": "2027-01-01T04:13:00Z"
-    }
-   ]
+   "items": []
   },
   {
    "id": "done",
