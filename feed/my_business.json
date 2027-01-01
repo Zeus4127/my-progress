@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T04:37:27Z",
+ "made_at": "2027-01-01T04:43:13Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -33,7 +33,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T04:37:24Z",
+   "heard_at": "2027-01-01T04:41:35Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -44,18 +44,8 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T04:37:24Z",
+   "heard_at": "2027-01-01T04:41:35Z",
    "jobs": [
-    {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-01T04:37:24Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "computer not recorded"
-    },
     {
      "what": "Working on the business systems",
      "for": "the business systems",
@@ -65,6 +55,16 @@
      "long": false,
      "by": "Builder AI",
      "where": "Main computer"
+    },
+    {
+     "what": "Checking the team brains",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-01T04:41:35Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Checker AI",
+     "where": "computer not recorded"
     }
    ],
    "checked_by": "A different AI, never its own"
@@ -261,10 +261,10 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T04:35:10Z",
-   "busy": 10,
-   "memory": 82,
-   "too_busy": false
+   "heard_at": "2027-01-01T04:42:17Z",
+   "busy": 55,
+   "memory": 87,
+   "too_busy": true
   },
   {
    "id": "second",
@@ -506,7 +506,7 @@
    "verdict": "pass",
    "checked_at": "2026-12-29T23:22:00Z",
    "change": 8,
-   "changed_since": false,
+   "changed_since": true,
    "parts": [],
    "note": "",
    "live": true
@@ -696,16 +696,6 @@
      "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
-     "since": "2027-01-01T04:37:24Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "computer not recorded"
-    },
-    {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
      "since": "2027-01-01T03:06:29Z",
      "checked_by": "Checker AI",
      "long": false,
@@ -718,6 +708,16 @@
    "id": "checking",
    "name": "Being checked",
    "items": [
+    {
+     "what": "Checking the team brains",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-01T04:41:35Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Checker AI",
+     "where": "computer not recorded"
+    },
     {
      "what": "Checking the plan",
      "for": "Studio Hull",
@@ -750,6 +750,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "computer not recorded",
+     "at": "2027-01-01T04:37:59Z",
+     "result": "Finished"
+    },
     {
      "what": "Working on the business systems",
      "for": "the business systems",
@@ -1424,14 +1433,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 36,
-   "read_at": "2027-01-01T04:35:10Z",
+   "read_at": "2027-01-01T04:42:17Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 75,
-   "read_at": "2027-01-01T04:35:10Z",
+   "read_at": "2027-01-01T04:42:17Z",
    "tone": "watch"
   }
  ],
