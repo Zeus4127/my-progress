@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T08:23:55Z",
+ "made_at": "2027-01-01T08:29:17Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "5 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
+  "detail": "7 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -23,7 +23,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T08:23:11Z",
+   "heard_at": "2027-01-01T08:28:18Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -32,10 +32,21 @@
    "name": "Health and business",
    "role": "Looks after the health scores, brains and business page",
    "group": "top",
-   "state": "quiet",
+   "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T05:59:32Z",
-   "jobs": [],
+   "heard_at": "2027-01-01T08:24:59Z",
+   "jobs": [
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T08:24:59Z",
+     "checked_by": "Builder AI",
+     "long": false,
+     "by": "Checker AI",
+     "where": "computer not recorded"
+    }
+   ],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -43,9 +54,9 @@
    "name": "Socials",
    "role": "Runs both channels and the posting app",
    "group": "top",
-   "state": "quiet",
+   "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-01T05:35:52Z",
+   "heard_at": "2027-01-01T08:28:18Z",
    "jobs": [
     {
      "what": "Working on a new version",
@@ -66,6 +77,16 @@
      "long": false,
      "by": "Builder AI",
      "where": "Main computer"
+    },
+    {
+     "what": "Working on the live channels",
+     "for": "Granite Storms",
+     "kind": "build",
+     "since": "2027-01-01T08:28:18Z",
+     "checked_by": "Builder AI",
+     "long": false,
+     "by": "Checker AI",
+     "where": "Second computer"
     }
    ],
    "checked_by": "A different AI, never its own"
@@ -273,10 +294,10 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T08:21:57Z",
-   "busy": 12,
-   "memory": 83,
-   "too_busy": false
+   "heard_at": "2027-01-01T08:26:49Z",
+   "busy": 14,
+   "memory": 85,
+   "too_busy": true
   },
   {
    "id": "second",
@@ -341,7 +362,7 @@
    "name": "Checker AI",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-01T08:23:11Z",
+   "heard_at": "2027-01-01T08:28:18Z",
    "jobs": [
     {
      "what": "Checking a new version",
@@ -349,6 +370,14 @@
      "kind": "check",
      "since": "2027-01-01T08:23:11Z",
      "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Working on the live channels",
+     "for": "Granite Storms",
+     "kind": "build",
+     "since": "2027-01-01T08:28:18Z",
+     "checked_by": "Builder AI",
      "long": false
     }
    ],
@@ -692,11 +721,6 @@
    "name": "Waiting",
    "items": [
     {
-     "what": "Fix it, then check it again",
-     "for": "Granite Storms",
-     "at": "2026-12-31T02:10:58Z"
-    },
-    {
      "what": "Check it again, it changed since its last check",
      "for": "Social Manager",
      "at": "2026-12-31T02:45:30Z"
@@ -766,6 +790,26 @@
      "long": false,
      "by": "Builder AI",
      "where": "Main computer"
+    },
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T08:24:59Z",
+     "checked_by": "Builder AI",
+     "long": false,
+     "by": "Checker AI",
+     "where": "computer not recorded"
+    },
+    {
+     "what": "Working on the live channels",
+     "for": "Granite Storms",
+     "kind": "build",
+     "since": "2027-01-01T08:28:18Z",
+     "checked_by": "Builder AI",
+     "long": false,
+     "by": "Checker AI",
+     "where": "Second computer"
     }
    ]
   },
@@ -1666,14 +1710,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 38,
-   "read_at": "2027-01-01T08:21:57Z",
+   "read_at": "2027-01-01T08:26:50Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 77,
-   "read_at": "2027-01-01T08:21:57Z",
+   "read_at": "2027-01-01T08:26:50Z",
    "tone": "watch"
   }
  ],
