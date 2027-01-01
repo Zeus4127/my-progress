@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T09:19:28Z",
+ "made_at": "2027-01-01T09:24:52Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "7 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
+  "detail": "6 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -118,21 +118,10 @@
    "name": "My Progress",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-01T09:13:45Z",
-   "jobs": [
-    {
-     "what": "Checking a new version",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-01T09:13:45Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Second computer"
-    }
-   ],
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-01T09:22:55Z",
+   "jobs": [],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -294,25 +283,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T09:19:01Z",
-   "busy": 22,
-   "memory": 86,
+   "heard_at": "2027-01-01T09:24:25Z",
+   "busy": 15,
+   "memory": 87,
    "too_busy": true
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T09:10:47Z",
-   "busy": 54,
-   "memory": 25,
+   "heard_at": "2027-01-01T09:20:12Z",
+   "busy": 18,
+   "memory": 26,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T09:05:11Z",
-   "busy": 22,
-   "memory": 62,
+   "heard_at": "2027-01-01T09:20:11Z",
+   "busy": 64,
+   "memory": 64,
    "too_busy": false
   }
  ],
@@ -371,16 +360,8 @@
    "name": "Checker AI",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-01T09:19:19Z",
+   "heard_at": "2027-01-01T09:22:55Z",
    "jobs": [
-    {
-     "what": "Checking a new version",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-01T09:13:45Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
     {
      "what": "Checking a video clip",
      "for": "Granite Storms",
@@ -817,16 +798,6 @@
    "name": "Being checked",
    "items": [
     {
-     "what": "Checking a new version",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-01T09:13:45Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Second computer"
-    },
-    {
      "what": "Checking a video clip",
      "for": "Granite Storms",
      "kind": "check",
@@ -847,6 +818,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking a new version",
+     "for": "My Progress",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Second computer",
+     "at": "2027-01-01T09:22:55Z",
+     "result": "Check finished"
+    },
     {
      "what": "Working on a video clip",
      "for": "Granite Storms",
@@ -1764,14 +1744,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 39,
-   "read_at": "2027-01-01T09:19:01Z",
+   "read_at": "2027-01-01T09:24:25Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 78,
-   "read_at": "2027-01-01T09:19:01Z",
+   "read_at": "2027-01-01T09:24:25Z",
    "tone": "watch"
   }
  ],
