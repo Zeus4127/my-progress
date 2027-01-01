@@ -1,5 +1,10 @@
 [
   {
+    "project": "appfinder",
+    "when": "Needs fix",
+    "text": "App Finder: Live website: not passed, 83 out of 100, checked 1 Jan. App on the phone: not passed, 82 out of 100, checked 30 Dec."
+  },
+  {
     "project": "print",
     "when": "Needs fix",
     "text": "Granite Belt 3D: Live website: not passed, 78 out of 100, checked 30 Dec. It has changed since that check. New website: passed, 94 out of 100, checked 1 Jan. On hold, nothing to approve."
