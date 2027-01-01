@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T14:27:17Z",
+ "made_at": "2027-01-01T14:32:41Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "9 active jobs. 2 on the work list failed the newest check: Granite Storms, Granite Thunder. 3 parked with a known fault: Granite Belt 3D, Shares & Crypto, App Finder. Nothing needs you."
+  "detail": "8 active jobs. 2 on the work list failed the newest check: Granite Storms, Granite Thunder. 3 parked with a known fault: Granite Belt 3D, Shares & Crypto, App Finder. Nothing needs you."
  },
  "needs_you": [],
  "managers": [
@@ -17,7 +17,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T14:22:56Z",
+   "heard_at": "2027-01-01T14:32:13Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -58,9 +58,9 @@
    "name": "Socials",
    "role": "Runs both channels and the posting app",
    "group": "top",
-   "state": "quiet",
+   "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-01T12:40:26Z",
+   "heard_at": "2027-01-01T14:29:19Z",
    "jobs": [
     {
      "what": "Working on sample clips",
@@ -70,16 +70,6 @@
      "checked_by": "Checker AI",
      "long": true,
      "by": "Builder AI",
-     "where": "computer not recorded"
-    },
-    {
-     "what": "Checking a video clip",
-     "for": "Granite Storms",
-     "kind": "check",
-     "since": "2027-01-01T12:40:26Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
      "where": "computer not recorded"
     }
    ],
@@ -156,10 +146,21 @@
    "name": "Shares & Crypto",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "waiting",
-   "note": "Parked with a known fault.",
-   "heard_at": "2027-01-01T11:53:56Z",
-   "jobs": [],
+   "state": "working",
+   "note": "Parked with a known fault. A job on it is still open.",
+   "heard_at": "2027-01-01T14:32:13Z",
+   "jobs": [
+    {
+     "what": "Working on a new version",
+     "for": "Shares & Crypto",
+     "kind": "build",
+     "since": "2027-01-01T14:32:13Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Third computer (laptop)"
+    }
+   ],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -348,21 +349,13 @@
    "name": "Builder AI",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-01T14:04:19Z",
+   "heard_at": "2027-01-01T14:29:19Z",
    "jobs": [
     {
      "what": "Working on the shared rule files",
      "for": "the business systems",
      "kind": "build",
      "since": "2027-01-01T14:04:19Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
-    {
-     "what": "Working on new designs",
-     "for": "Your own 3D designs",
-     "kind": "build",
-     "since": "2027-01-01T12:06:53Z",
      "checked_by": "Checker AI",
      "long": false
     },
@@ -393,7 +386,7 @@
    "name": "Builder AI",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-01T14:22:56Z",
+   "heard_at": "2027-01-01T14:32:13Z",
    "jobs": [
     {
      "what": "Checking a new version",
@@ -401,6 +394,14 @@
      "kind": "check",
      "since": "2027-01-01T14:22:56Z",
      "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Working on a new version",
+     "for": "Shares & Crypto",
+     "kind": "build",
+     "since": "2027-01-01T14:32:13Z",
+     "checked_by": "Checker AI",
      "long": false
     }
    ],
@@ -731,12 +732,17 @@
    "name": "Waiting",
    "items": [
     {
+     "what": "Fix it, then check it again",
+     "for": "Granite Storms",
+     "at": "2026-12-31T02:10:58Z"
+    },
+    {
      "what": "Parked with a known fault. A passed version is being kept.",
      "for": "Granite Belt 3D (parked, known fault)",
      "at": "2026-12-30T09:20:49Z"
     },
     {
-     "what": "Parked with a known fault.",
+     "what": "Parked with a known fault. It changed since its last check.",
      "for": "Shares & Crypto (parked, known fault)",
      "at": "2026-12-31T10:08:00Z"
     }
@@ -777,6 +783,16 @@
      "where": "computer not recorded"
     },
     {
+     "what": "Working on a new version",
+     "for": "Shares & Crypto",
+     "kind": "build",
+     "since": "2027-01-01T14:32:13Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Third computer (laptop)"
+    },
+    {
      "what": "Working on sample clips",
      "for": "Granite Thunder",
      "kind": "build",
@@ -791,16 +807,6 @@
      "for": "the business systems",
      "kind": "build",
      "since": "2027-01-01T14:04:19Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "Second computer"
-    },
-    {
-     "what": "Working on new designs",
-     "for": "Your own 3D designs",
-     "kind": "build",
-     "since": "2027-01-01T12:06:53Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
@@ -831,16 +837,6 @@
      "long": false,
      "by": "Builder AI",
      "where": "Third computer (laptop)"
-    },
-    {
-     "what": "Checking a video clip",
-     "for": "Granite Storms",
-     "kind": "check",
-     "since": "2027-01-01T12:40:26Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "computer not recorded"
     }
    ]
   },
@@ -853,6 +849,24 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking a video clip",
+     "for": "Granite Storms",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "computer not recorded",
+     "at": "2027-01-01T14:29:19Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Working on new designs",
+     "for": "Your own 3D designs",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Second computer",
+     "at": "2027-01-01T14:29:19Z",
+     "result": "Finished"
+    },
     {
      "what": "Working on the team brains",
      "for": "My Progress",
