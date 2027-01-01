@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T05:53:55Z",
+ "made_at": "2027-01-01T06:00:21Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "6 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
+  "detail": "4 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -34,29 +34,8 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T05:51:56Z",
-   "jobs": [
-    {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-01T05:47:35Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "computer not recorded"
-    },
-    {
-     "what": "Checking the business systems",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-01T05:51:56Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Second computer"
-    }
-   ],
+   "heard_at": "2027-01-01T05:59:32Z",
+   "jobs": [],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -350,18 +329,9 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "second",
-   "state": "working",
-   "heard_at": "2027-01-01T05:51:56Z",
-   "jobs": [
-    {
-     "what": "Checking the business systems",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-01T05:51:56Z",
-     "checked_by": "This job is the check",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-01T05:59:32Z",
+   "jobs": [],
    "problems": 0
   },
   {
@@ -753,16 +723,6 @@
      "where": "Third computer (laptop)"
     },
     {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-01T05:47:35Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "computer not recorded"
-    },
-    {
      "what": "Working on a new version",
      "for": "Social Manager",
      "kind": "build",
@@ -787,18 +747,7 @@
   {
    "id": "checking",
    "name": "Being checked",
-   "items": [
-    {
-     "what": "Checking the business systems",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-01T05:51:56Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Second computer"
-    }
-   ]
+   "items": []
   },
   {
    "id": "ready",
@@ -809,6 +758,24 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "computer not recorded",
+     "at": "2027-01-01T05:59:32Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Second computer",
+     "at": "2027-01-01T05:59:32Z",
+     "result": "Check finished"
+    },
     {
      "what": "Working on a new version",
      "for": "World Recipe Book",
