@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T03:05:54Z",
+ "made_at": "2027-01-01T03:06:55Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "4 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
+  "detail": "5 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -23,7 +23,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T03:00:20Z",
+   "heard_at": "2027-01-01T03:06:29Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -34,13 +34,23 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T02:45:01Z",
+   "heard_at": "2027-01-01T03:06:29Z",
    "jobs": [
     {
      "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
      "since": "2027-01-01T02:20:04Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Main computer"
+    },
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T03:06:29Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
@@ -292,13 +302,21 @@
    "name": "Builder AI",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-01T03:00:20Z",
+   "heard_at": "2027-01-01T03:06:29Z",
    "jobs": [
     {
      "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
      "since": "2027-01-01T02:20:04Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T03:06:29Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -719,6 +737,16 @@
      "for": "the business systems",
      "kind": "build",
      "since": "2027-01-01T02:20:04Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Main computer"
+    },
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T03:06:29Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
