@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T15:05:16Z",
+ "made_at": "2027-01-01T15:10:43Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "11 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. Nothing needs you."
+  "detail": "12 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. Nothing needs you."
  },
  "needs_you": [],
  "managers": [
@@ -17,7 +17,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T15:00:29Z",
+   "heard_at": "2027-01-01T15:07:21Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -90,10 +90,21 @@
    "name": "Private project",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-01T15:00:22Z",
-   "jobs": [],
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-01T15:06:57Z",
+   "jobs": [
+    {
+     "what": "Working on a private project",
+     "for": "a private project",
+     "kind": "build",
+     "since": "2027-01-01T15:06:57Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "computer not recorded"
+    }
+   ],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -255,19 +266,19 @@
    "name": "World Recipe Book",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "quiet",
+   "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T12:06:56Z",
+   "heard_at": "2027-01-01T15:07:21Z",
    "jobs": [
     {
      "what": "Working on a new version",
      "for": "World Recipe Book",
      "kind": "build",
-     "since": "2027-01-01T12:06:56Z",
+     "since": "2027-01-01T15:07:21Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
-     "where": "computer not recorded"
+     "where": "Second computer"
     }
    ],
    "checked_by": "A different AI, never its own"
@@ -332,26 +343,26 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T15:05:11Z",
-   "busy": 14,
-   "memory": 83,
+   "heard_at": "2027-01-01T15:07:04Z",
+   "busy": 12,
+   "memory": 82,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T14:50:12Z",
-   "busy": 44,
-   "memory": 27,
+   "heard_at": "2027-01-01T15:05:12Z",
+   "busy": 45,
+   "memory": 29,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T14:50:15Z",
-   "busy": 92,
-   "memory": 68,
-   "too_busy": true
+   "heard_at": "2027-01-01T15:05:12Z",
+   "busy": 54,
+   "memory": 62,
+   "too_busy": false
   }
  ],
  "workers": [
@@ -381,7 +392,7 @@
    "name": "Builder AI",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-01T14:53:25Z",
+   "heard_at": "2027-01-01T15:07:21Z",
    "jobs": [
     {
      "what": "Working on a new version",
@@ -396,6 +407,14 @@
      "for": "App Finder",
      "kind": "build",
      "since": "2027-01-01T12:51:16Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
+    {
+     "what": "Working on a new version",
+     "for": "World Recipe Book",
+     "kind": "build",
+     "since": "2027-01-01T15:07:21Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -545,10 +564,10 @@
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-01T14:50:12Z",
+   "checked_at": "2027-01-01T15:05:12Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 1:50 am, 2 Jan: 6 of 9 good. Problem: Coordinator on the laptop (no answer when last asked); Builder AI and Checker AI on the laptop (its computer is too busy).",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 2:05 am, 2 Jan: 6 of 9 good. Problem: all three seats on the laptop (its copy of the shared rules differs).",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -575,7 +594,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-01T15:35:12Z",
+   "good_until": "2027-01-01T15:50:12Z",
    "live": false
   },
   {
@@ -797,16 +816,6 @@
    "name": "Being built",
    "items": [
     {
-     "what": "Working on a new version",
-     "for": "World Recipe Book",
-     "kind": "build",
-     "since": "2027-01-01T12:06:56Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "computer not recorded"
-    },
-    {
      "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
@@ -847,6 +856,16 @@
      "where": "Third computer (laptop)"
     },
     {
+     "what": "Working on a private project",
+     "for": "a private project",
+     "kind": "build",
+     "since": "2027-01-01T15:06:57Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "computer not recorded"
+    },
+    {
      "what": "Working on a new version",
      "for": "Studio Hull",
      "kind": "build",
@@ -881,6 +900,16 @@
      "for": "App Finder",
      "kind": "build",
      "since": "2027-01-01T12:51:16Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Second computer"
+    },
+    {
+     "what": "Working on a new version",
+     "for": "World Recipe Book",
+     "kind": "build",
+     "since": "2027-01-01T15:07:21Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
@@ -923,6 +952,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on a new version",
+     "for": "World Recipe Book",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "computer not recorded",
+     "at": "2027-01-01T15:06:56Z",
+     "result": "Finished"
+    },
     {
      "what": "Checking a private project",
      "for": "a private project",
@@ -1039,14 +1077,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 44,
-   "read_at": "2027-01-01T15:05:12Z",
+   "read_at": "2027-01-01T15:07:04Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 81,
-   "read_at": "2027-01-01T15:05:12Z",
+   "read_at": "2027-01-01T15:07:04Z",
    "tone": "bad"
   }
  ],
