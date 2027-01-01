@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T23:28:44Z",
+ "made_at": "2027-01-01T23:36:07Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "3 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. 2 things need you."
+  "detail": "4 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. 2 things need you."
  },
  "needs_you": [
   {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T23:28:12Z",
+   "heard_at": "2027-01-01T23:35:20Z",
    "jobs": [],
-   "now": "Looking after 3 open jobs",
+   "now": "Looking after 4 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Shares & Crypto",
-     "at": "2027-01-01T23:28:12Z",
+     "result": "Granite Thunder",
+     "at": "2027-01-01T23:35:20Z",
      "where": null
     }
    ],
@@ -87,7 +87,7 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-01T23:12:31Z",
+   "heard_at": "2027-01-01T23:35:20Z",
    "jobs": [
     {
      "what": "Working on a video clip, last try",
@@ -98,6 +98,16 @@
      "long": false,
      "by": "Laptop Builder",
      "where": "Laptop"
+    },
+    {
+     "what": "Checking the plan",
+     "for": "Granite Thunder",
+     "kind": "check",
+     "since": "2027-01-01T23:35:20Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
     }
    ],
    "now": null,
@@ -542,25 +552,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T23:20:11Z",
-   "busy": 10,
-   "memory": 85,
-   "too_busy": true
+   "heard_at": "2027-01-01T23:35:12Z",
+   "busy": 13,
+   "memory": 57,
+   "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T23:20:12Z",
-   "busy": 2,
-   "memory": 30,
+   "heard_at": "2027-01-01T23:35:12Z",
+   "busy": 8,
+   "memory": 25,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T23:20:11Z",
-   "busy": 3,
-   "memory": 51,
+   "heard_at": "2027-01-01T23:35:11Z",
+   "busy": 4,
+   "memory": 50,
    "too_busy": false
   }
  ],
@@ -570,7 +580,7 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-01T23:28:12Z",
+   "heard_at": "2027-01-01T23:35:20Z",
    "jobs": [
     {
      "what": "Working on the 30-minute rule",
@@ -586,6 +596,14 @@
      "kind": "build",
      "since": "2027-01-01T23:28:12Z",
      "checked_by": "Checker AI",
+     "long": false
+    },
+    {
+     "what": "Checking the plan",
+     "for": "Granite Thunder",
+     "kind": "check",
+     "since": "2027-01-01T23:35:20Z",
+     "checked_by": "This job is the check",
      "long": false
     }
    ],
@@ -794,18 +812,18 @@
    "id": "brains",
    "name": "Brains",
    "ring": {
-    "n": 6,
+    "n": 8,
     "of": 9,
-    "warn": 3,
+    "warn": 0,
     "bad": 0,
-    "unknown": 0
+    "unknown": 1
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-01T22:50:12Z",
+   "checked_at": "2027-01-01T23:35:11Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 9:50 am, 2 Jan: 6 of 9 good. Problem: all three seats on the main computer (its computer is too busy).",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 10:35 am, 2 Jan: 8 of 9 good. Not heard from: Coordinator on the main computer.",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -832,7 +850,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-01T23:35:12Z",
+   "good_until": "2027-01-02T00:20:11Z",
    "live": false
   },
   {
@@ -1038,11 +1056,6 @@
    "name": "Waiting",
    "items": [
     {
-     "what": "Fix it, then check it again",
-     "for": "Granite Thunder",
-     "at": "2026-12-31T20:23:22Z"
-    },
-    {
      "what": "Check it again, it changed since its last check",
      "for": "My Progress",
      "at": "2026-12-31T12:49:15Z"
@@ -1118,7 +1131,18 @@
   {
    "id": "checking",
    "name": "Being checked",
-   "items": []
+   "items": [
+    {
+     "what": "Checking the plan",
+     "for": "Granite Thunder",
+     "kind": "check",
+     "since": "2027-01-01T23:35:20Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
+    }
+   ]
   },
   {
    "id": "ready",
