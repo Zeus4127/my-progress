@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T20:33:24Z",
+ "made_at": "2027-01-01T20:39:01Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "8 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. Nothing needs you."
+  "detail": "7 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. Nothing needs you."
  },
  "needs_you": [],
  "managers": [
@@ -17,7 +17,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T20:25:54Z",
+   "heard_at": "2027-01-01T20:36:53Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -28,7 +28,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T20:29:15Z",
+   "heard_at": "2027-01-01T20:36:53Z",
    "jobs": [
     {
      "what": "Working on the business systems",
@@ -39,6 +39,16 @@
      "long": true,
      "by": "Builder AI",
      "where": "computer not recorded"
+    },
+    {
+     "what": "Working on the shared rule files",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T20:36:53Z",
+     "checked_by": "Builder AI",
+     "long": false,
+     "by": "Checker AI",
+     "where": "Third computer (laptop)"
     }
    ],
    "checked_by": "A different AI, never its own"
@@ -113,21 +123,10 @@
    "name": "Studio Hull",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "working",
-   "note": "Parked. A job on it is still open.",
-   "heard_at": "2027-01-01T20:20:15Z",
-   "jobs": [
-    {
-     "what": "Checking a new version",
-     "for": "Studio Hull",
-     "kind": "check",
-     "since": "2027-01-01T20:20:15Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "computer not recorded"
-    }
-   ],
+   "state": "waiting",
+   "note": "Parked.",
+   "heard_at": "2027-01-01T20:37:05Z",
+   "jobs": [],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -223,21 +222,10 @@
    "name": "World Recipe Book",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-01T20:21:36Z",
-   "jobs": [
-    {
-     "what": "Checking a new version",
-     "for": "World Recipe Book",
-     "kind": "check",
-     "since": "2027-01-01T20:21:36Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Second computer"
-    }
-   ],
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-01T20:36:00Z",
+   "jobs": [],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -300,25 +288,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T20:20:11Z",
-   "busy": 13,
-   "memory": 83,
-   "too_busy": false
+   "heard_at": "2027-01-01T20:35:11Z",
+   "busy": 8,
+   "memory": 92,
+   "too_busy": true
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T20:20:12Z",
-   "busy": 5,
-   "memory": 25,
+   "heard_at": "2027-01-01T20:35:12Z",
+   "busy": 2,
+   "memory": 26,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T20:20:11Z",
-   "busy": 4,
-   "memory": 55,
+   "heard_at": "2027-01-01T20:35:11Z",
+   "busy": 84,
+   "memory": 61,
    "too_busy": false
   }
  ],
@@ -358,18 +346,9 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "second",
-   "state": "working",
-   "heard_at": "2027-01-01T20:29:46Z",
-   "jobs": [
-    {
-     "what": "Checking a new version",
-     "for": "World Recipe Book",
-     "kind": "check",
-     "since": "2027-01-01T20:21:36Z",
-     "checked_by": "This job is the check",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-01T20:36:00Z",
+   "jobs": [],
    "problems": 0
   },
   {
@@ -397,8 +376,16 @@
    "name": "Checker AI",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-01T20:20:13Z",
+   "heard_at": "2027-01-01T20:36:53Z",
    "jobs": [
+    {
+     "what": "Working on the shared rule files",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T20:36:53Z",
+     "checked_by": "Builder AI",
+     "long": false
+    },
     {
      "what": "Checking a new version",
      "for": "Shares & Crypto",
@@ -481,18 +468,18 @@
    "id": "brains",
    "name": "Brains",
    "ring": {
-    "n": 6,
+    "n": 3,
     "of": 9,
-    "warn": 3,
+    "warn": 6,
     "bad": 0,
     "unknown": 0
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-01T20:20:11Z",
+   "checked_at": "2027-01-01T20:35:11Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 7:20 am, 2 Jan: 6 of 9 good. Problem: all three seats on the laptop (its copy of the shared rules differs).",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 7:35 am, 2 Jan: 3 of 9 good. Problem: all three seats on the main computer (its computer is too busy); all three seats on the laptop (its copy of the shared rules differs).",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -519,7 +506,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-01T21:05:11Z",
+   "good_until": "2027-01-01T21:20:11Z",
    "live": false
   },
   {
@@ -776,6 +763,16 @@
      "where": "Third computer (laptop)"
     },
     {
+     "what": "Working on the shared rule files",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T20:36:53Z",
+     "checked_by": "Builder AI",
+     "long": false,
+     "by": "Checker AI",
+     "where": "Third computer (laptop)"
+    },
+    {
      "what": "Working on a private project",
      "for": "a private project",
      "kind": "build",
@@ -810,26 +807,6 @@
      "long": false,
      "by": "Checker AI",
      "where": "Third computer (laptop)"
-    },
-    {
-     "what": "Checking a new version",
-     "for": "Studio Hull",
-     "kind": "check",
-     "since": "2027-01-01T20:20:15Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "computer not recorded"
-    },
-    {
-     "what": "Checking a new version",
-     "for": "World Recipe Book",
-     "kind": "check",
-     "since": "2027-01-01T20:21:36Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Second computer"
     }
    ]
   },
@@ -842,6 +819,24 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking a new version",
+     "for": "Studio Hull",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "computer not recorded",
+     "at": "2027-01-01T20:37:05Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Checking a new version",
+     "for": "World Recipe Book",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Second computer",
+     "at": "2027-01-01T20:36:00Z",
+     "result": "Check finished"
+    },
     {
      "what": "Checking a new version",
      "for": "Granite Belt 3D",
@@ -1111,14 +1106,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 45,
-   "read_at": "2027-01-01T20:20:12Z",
+   "read_at": "2027-01-01T20:35:12Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 82,
-   "read_at": "2027-01-01T20:20:12Z",
+   "read_at": "2027-01-01T20:35:12Z",
    "tone": "bad"
   }
  ],
