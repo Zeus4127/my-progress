@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T12:05:43Z",
+ "made_at": "2027-01-01T12:11:10Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "6 active jobs. 5 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto, App Finder. 1 thing needs you."
+  "detail": "9 active jobs. 5 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto, App Finder. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -23,7 +23,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T12:04:04Z",
+   "heard_at": "2027-01-01T12:08:12Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -56,7 +56,7 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-01T11:36:05Z",
+   "heard_at": "2027-01-01T12:08:12Z",
    "jobs": [
     {
      "what": "Working on a video clip",
@@ -66,6 +66,16 @@
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
+     "where": "Third computer (laptop)"
+    },
+    {
+     "what": "Checking the live version",
+     "for": "Social Manager",
+     "kind": "check",
+     "since": "2027-01-01T12:08:12Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Checker AI",
      "where": "Third computer (laptop)"
     },
     {
@@ -141,10 +151,21 @@
    "name": "Granite Belt 3D",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "stuck",
-   "note": "Failed its newest check and nobody is on it",
-   "heard_at": "2027-01-01T11:59:48Z",
-   "jobs": [],
+   "state": "working",
+   "note": "Failed its newest check",
+   "heard_at": "2027-01-01T12:06:53Z",
+   "jobs": [
+    {
+     "what": "Working on a new version",
+     "for": "Granite Belt 3D",
+     "kind": "build",
+     "since": "2027-01-01T12:06:53Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Second computer"
+    }
+   ],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -218,10 +239,21 @@
    "name": "World Recipe Book",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-01T05:51:48Z",
-   "jobs": [],
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-01T12:06:56Z",
+   "jobs": [
+    {
+     "what": "Working on a new version",
+     "for": "World Recipe Book",
+     "kind": "build",
+     "since": "2027-01-01T12:06:56Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "computer not recorded"
+    }
+   ],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -284,9 +316,9 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T12:05:11Z",
-   "busy": 20,
-   "memory": 88,
+   "heard_at": "2027-01-01T12:07:36Z",
+   "busy": 30,
+   "memory": 90,
    "too_busy": true
   },
   {
@@ -333,8 +365,16 @@
    "name": "Builder AI",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-01T12:02:43Z",
+   "heard_at": "2027-01-01T12:06:53Z",
    "jobs": [
+    {
+     "what": "Working on a new version",
+     "for": "Granite Belt 3D",
+     "kind": "build",
+     "since": "2027-01-01T12:06:53Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
     {
      "what": "Working on a new version",
      "for": "My Progress",
@@ -398,13 +438,21 @@
    "name": "Checker AI",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-01T11:43:06Z",
+   "heard_at": "2027-01-01T12:08:12Z",
    "jobs": [
     {
      "what": "Checking a private project",
      "for": "a private project",
      "kind": "check",
      "since": "2027-01-01T11:43:06Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Checking the live version",
+     "for": "Social Manager",
+     "kind": "check",
+     "since": "2027-01-01T12:08:12Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -720,7 +768,7 @@
    "name": "Waiting",
    "items": [
     {
-     "what": "Fix it, then check it again",
+     "what": "Check it again, it changed since its last check",
      "for": "Granite Belt 3D",
      "at": "2026-12-30T09:20:49Z"
     },
@@ -741,6 +789,16 @@
    "name": "Being built",
    "items": [
     {
+     "what": "Working on a new version",
+     "for": "World Recipe Book",
+     "kind": "build",
+     "since": "2027-01-01T12:06:56Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "computer not recorded"
+    },
+    {
      "what": "Working on a video clip",
      "for": "Granite Storms",
      "kind": "build",
@@ -759,6 +817,16 @@
      "long": false,
      "by": "Builder AI",
      "where": "computer not recorded"
+    },
+    {
+     "what": "Working on a new version",
+     "for": "Granite Belt 3D",
+     "kind": "build",
+     "since": "2027-01-01T12:06:53Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Second computer"
     },
     {
      "what": "Working on a new version",
@@ -791,6 +859,16 @@
      "for": "a private project",
      "kind": "check",
      "since": "2027-01-01T11:43:06Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Checker AI",
+     "where": "Third computer (laptop)"
+    },
+    {
+     "what": "Checking the live version",
+     "for": "Social Manager",
+     "kind": "check",
+     "since": "2027-01-01T12:08:12Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Checker AI",
@@ -1887,14 +1965,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 41,
-   "read_at": "2027-01-01T12:05:12Z",
+   "read_at": "2027-01-01T12:07:36Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 79,
-   "read_at": "2027-01-01T12:05:12Z",
+   "read_at": "2027-01-01T12:07:36Z",
    "tone": "watch"
   }
  ],
