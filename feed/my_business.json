@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T04:43:13Z",
+ "made_at": "2027-01-01T04:48:40Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "3 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 3 things need you."
+  "detail": "2 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 3 things need you."
  },
  "needs_you": [
   {
@@ -33,7 +33,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T04:41:35Z",
+   "heard_at": "2027-01-01T04:46:16Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -44,26 +44,16 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T04:41:35Z",
+   "heard_at": "2027-01-01T04:47:23Z",
    "jobs": [
     {
      "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
-     "since": "2027-01-01T03:06:29Z",
+     "since": "2027-01-01T04:46:16Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
-     "where": "Main computer"
-    },
-    {
-     "what": "Checking the team brains",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-01T04:41:35Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
      "where": "computer not recorded"
     }
    ],
@@ -261,9 +251,9 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T04:42:17Z",
-   "busy": 55,
-   "memory": 87,
+   "heard_at": "2027-01-01T04:45:40Z",
+   "busy": 65,
+   "memory": 85,
    "too_busy": true
   },
   {
@@ -289,18 +279,9 @@
    "ai": "builder",
    "name": "Builder AI",
    "computer": "main",
-   "state": "working",
-   "heard_at": "2027-01-01T04:05:06Z",
-   "jobs": [
-    {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-01T03:06:29Z",
-     "checked_by": "Checker AI",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-01T04:46:16Z",
+   "jobs": [],
    "problems": 2
   },
   {
@@ -696,11 +677,11 @@
      "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
-     "since": "2027-01-01T03:06:29Z",
+     "since": "2027-01-01T04:46:16Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
-     "where": "Main computer"
+     "where": "computer not recorded"
     }
    ]
   },
@@ -708,16 +689,6 @@
    "id": "checking",
    "name": "Being checked",
    "items": [
-    {
-     "what": "Checking the team brains",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-01T04:41:35Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "computer not recorded"
-    },
     {
      "what": "Checking the plan",
      "for": "Studio Hull",
@@ -750,6 +721,24 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the team brains",
+     "for": "the business systems",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "computer not recorded",
+     "at": "2027-01-01T04:47:23Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2027-01-01T04:46:16Z",
+     "result": "Finished"
+    },
     {
      "what": "Working on the business systems",
      "for": "the business systems",
@@ -1433,14 +1422,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 36,
-   "read_at": "2027-01-01T04:42:17Z",
+   "read_at": "2027-01-01T04:45:40Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 75,
-   "read_at": "2027-01-01T04:42:17Z",
+   "read_at": "2027-01-01T04:45:40Z",
    "tone": "watch"
   }
  ],
