@@ -5,12 +5,12 @@
   "stage": "live",
   "pass": 80,
   "updated": "2027-01-01",
-  "checked_at": "",
+  "checked_at": "2027-01-01T22:27:37+11:00",
   "goal": "Pass a separate check at 80/100 or more",
-  "time_to_goal": "Needs a passing live website check.",
-  "next_step": "Run a fresh check on the current live website.",
-  "working_now": "Last live website check: passed, 95 out of 100, checked 31 Dec. It has changed since, so it needs a fresh check. Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 31 Dec.",
-  "next_up": "Run a fresh check on the current live website.",
+  "time_to_goal": "Live website passed.",
+  "next_step": "Keep live checks up to date.",
+  "working_now": "Live website: passed, 93 out of 100, checked 1 Jan. Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 31 Dec.",
+  "next_up": "Keep live checks up to date.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "",
@@ -19,16 +19,21 @@
     {
       "name": "Social Manager live website",
       "type": "app",
-      "score": null,
-      "score_kind": "outdated",
+      "score": 93,
+      "score_kind": "chk",
       "stage": "live",
-      "score_words": "Last live website check: passed, 95 out of 100, checked 31 Dec. It has changed since, so it needs a fresh check.",
-      "state": "Last live website check: passed, 95 out of 100, checked 31 Dec. It has changed since, so it needs a fresh check. Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 31 Dec.",
-      "live_link": "zeus4127.github.io/social-manager",
-      "last_score": 95
+      "score_words": "Live website: passed, 93 out of 100, checked 1 Jan.",
+      "state": "Live website: passed, 93 out of 100, checked 1 Jan. Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 31 Dec.",
+      "live_link": "zeus4127.github.io/social-manager"
     }
   ],
-  "score_history": [],
+  "score_history": [
+    {
+      "date": "2027-01-01",
+      "score": 93,
+      "what": "Live website check"
+    }
+  ],
   "report": [
     {
       "date": "2027-01-01",
@@ -43,8 +48,8 @@
       "text": "Started a better-looking design. Not finished yet."
     },
     {
-      "date": "2026-12-31",
-      "text": "Last live website check: passed, 95 out of 100, checked 31 Dec. It has changed since, so it needs a fresh check."
+      "date": "2027-01-01",
+      "text": "Live website: passed, 93 out of 100, checked 1 Jan."
     },
     {
       "date": "2026-12-31",
@@ -54,7 +59,7 @@
   "ideas": [],
   "ready_score": null,
   "metrics": {
-    "look": null,
+    "look": 93,
     "gate": 59
   }
 }

@@ -1,5 +1,6 @@
 {
   "projects": [
+    "social-manager",
     "bargain",
     "hill",
     "my-progress",
@@ -10,7 +11,6 @@
     "travel",
     "world-recipe-book",
     "granite-thunder",
-    "social-manager",
     "acreage",
     "appfinder",
     "print",

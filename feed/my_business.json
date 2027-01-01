@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T11:26:42Z",
+ "made_at": "2027-01-01T11:32:09Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -23,7 +23,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T11:25:39Z",
+   "heard_at": "2027-01-01T11:30:00Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -56,7 +56,7 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-01T11:25:39Z",
+   "heard_at": "2027-01-01T11:29:49Z",
    "jobs": [
     {
      "what": "Working on a video clip",
@@ -77,16 +77,6 @@
      "long": false,
      "by": "Builder AI",
      "where": "computer not recorded"
-    },
-    {
-     "what": "Checking the live version",
-     "for": "Social Manager",
-     "kind": "check",
-     "since": "2027-01-01T11:20:23Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Second computer"
     }
    ],
    "checked_by": "A different AI, never its own"
@@ -217,10 +207,21 @@
    "name": "App Finder",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2026-12-31T02:27:13Z",
-   "jobs": [],
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-01T11:30:00Z",
+   "jobs": [
+    {
+     "what": "Checking the live version",
+     "for": "App Finder",
+     "kind": "check",
+     "since": "2027-01-01T11:30:00Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Checker AI",
+     "where": "Second computer"
+    }
+   ],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -373,7 +374,7 @@
    "name": "Checker AI",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-01T11:20:27Z",
+   "heard_at": "2027-01-01T11:30:00Z",
    "jobs": [
     {
      "what": "Checking the live version",
@@ -385,9 +386,9 @@
     },
     {
      "what": "Checking the live version",
-     "for": "Social Manager",
+     "for": "App Finder",
      "kind": "check",
-     "since": "2027-01-01T11:20:23Z",
+     "since": "2027-01-01T11:30:00Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -469,14 +470,14 @@
     },
     {
      "name": "Social Manager",
-     "score": 95,
+     "score": 93,
      "verdict": "pass",
-     "checked_at": "2026-12-31T02:45:30Z",
-     "change": 2,
-     "changed_since": true
+     "checked_at": "2027-01-01T11:27:37Z",
+     "change": -2,
+     "changed_since": false
     }
    ],
-   "note": "",
+   "note": "The three below were checked after this overall score was worked out, so it is due again.",
    "light": "bad",
    "good_until": "2027-01-03T05:13:37Z",
    "live": false
@@ -842,9 +843,9 @@
     },
     {
      "what": "Checking the live version",
-     "for": "Social Manager",
+     "for": "App Finder",
      "kind": "check",
-     "since": "2027-01-01T11:20:23Z",
+     "since": "2027-01-01T11:30:00Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Checker AI",
@@ -861,6 +862,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the live version",
+     "for": "Social Manager",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Second computer",
+     "at": "2027-01-01T11:29:49Z",
+     "result": "Passed at 93"
+    },
     {
      "what": "Checking the shared rule files",
      "for": "the business systems",
@@ -1862,7 +1872,7 @@
   }
  ],
  "checks_today": {
-  "passed": 17,
+  "passed": 18,
   "failed": 10
  },
  "records_missing": 0
