@@ -5,14 +5,14 @@
   "stage": "live",
   "pass": 85,
   "updated": "2027-01-01",
-  "checked_at": "2027-01-01T14:17:35+11:00",
+  "checked_at": "2027-01-01T15:13:00+11:00",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Live website passed.",
-  "next_step": "Fix the new website and run a new check.",
-  "working_now": "Live website: passed, 96 out of 100, checked 30 Dec. New website, not live yet: not passed, 84 out of 100, checked 1 Jan.",
-  "next_up": "Fix the new website and run a new check.",
-  "needs_owner": "",
-  "say_to_approve": "",
+  "next_step": "Waiting for your yes to put the new website live.",
+  "working_now": "Live website: passed, 96 out of 100, checked 30 Dec. New website ready: passed, 92 out of 100, waiting for your yes.",
+  "next_up": "Waiting for your yes to put the new website live.",
+  "needs_owner": "New website ready: passed, 92 out of 100, waiting for your yes. Type: yes push: Studio Hull",
+  "say_to_approve": "yes push: Studio Hull",
   "picture": "hull-studio",
   "live_link": "zeus4127.github.io/hull-studio",
   "items": [
@@ -23,7 +23,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "Live website: passed, 96 out of 100, checked 30 Dec.",
-      "state": "Live website: passed, 96 out of 100, checked 30 Dec. New website, not live yet: not passed, 84 out of 100, checked 1 Jan.",
+      "state": "Live website: passed, 96 out of 100, checked 30 Dec. New website ready: passed, 92 out of 100, waiting for your yes.",
       "live_link": "zeus4127.github.io/hull-studio"
     }
   ],
@@ -37,7 +37,7 @@
   "report": [
     {
       "date": "2027-01-01",
-      "text": "New website, not live yet: not passed, 84 out of 100, checked 1 Jan."
+      "text": "New website ready: passed, 92 out of 100, waiting for your yes."
     },
     {
       "date": "2026-12-30",
@@ -45,7 +45,7 @@
     }
   ],
   "ideas": [],
-  "ready_score": null,
+  "ready_score": 92,
   "metrics": {
     "look": 96,
     "gate": 82

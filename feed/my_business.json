@@ -1,18 +1,23 @@
 {
  "version": 1,
- "made_at": "2027-01-01T04:12:01Z",
+ "made_at": "2027-01-01T04:17:26Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "2 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 2 things need you."
+  "detail": "1 active job. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 3 things need you."
  },
  "needs_you": [
   {
    "title": "Granite Belt 3D: a new version passed and is ready",
    "why": "It scored 94 out of 100 in a separate check.",
    "say": "yes push: Granite Belt 3D"
+  },
+  {
+   "title": "Studio Hull: a new version passed and is ready",
+   "why": "It scored 92 out of 100 in a separate check.",
+   "say": "yes push: Studio Hull"
   },
   {
    "title": "Look at the answers on your enquiry forms",
@@ -92,21 +97,10 @@
    "name": "Studio Hull",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-01T03:48:25Z",
-   "jobs": [
-    {
-     "what": "Checking a new version",
-     "for": "Studio Hull",
-     "kind": "check",
-     "since": "2027-01-01T03:48:25Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Main computer"
-    }
-   ],
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-01T04:15:29Z",
+   "jobs": [],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -293,18 +287,9 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "main",
-   "state": "working",
-   "heard_at": "2027-01-01T04:11:05Z",
-   "jobs": [
-    {
-     "what": "Checking a new version",
-     "for": "Studio Hull",
-     "kind": "check",
-     "since": "2027-01-01T03:48:25Z",
-     "checked_by": "This job is the check",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-01T04:15:29Z",
+   "jobs": [],
    "problems": 1
   },
   {
@@ -701,18 +686,7 @@
   {
    "id": "checking",
    "name": "Being checked",
-   "items": [
-    {
-     "what": "Checking a new version",
-     "for": "Studio Hull",
-     "kind": "check",
-     "since": "2027-01-01T03:48:25Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Main computer"
-    }
-   ]
+   "items": []
   },
   {
    "id": "ready",
@@ -722,6 +696,11 @@
      "what": "New version, passed at 94",
      "for": "Granite Belt 3D",
      "at": "2027-01-01T03:08:14Z"
+    },
+    {
+     "what": "New version, passed at 92",
+     "for": "Studio Hull",
+     "at": "2027-01-01T04:13:00Z"
     }
    ]
   },
@@ -729,6 +708,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking a new version",
+     "for": "Studio Hull",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Main computer",
+     "at": "2027-01-01T04:15:29Z",
+     "result": "Passed at 92"
+    },
     {
      "what": "Checking the business systems",
      "for": "the business systems",
@@ -1388,7 +1376,7 @@
   }
  ],
  "checks_today": {
-  "passed": 15,
+  "passed": 16,
   "failed": 10
  },
  "records_missing": 0
