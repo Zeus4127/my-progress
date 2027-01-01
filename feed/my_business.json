@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T06:41:13Z",
+ "made_at": "2027-01-01T06:52:39Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "4 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
+  "detail": "5 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -23,7 +23,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T05:51:56Z",
+   "heard_at": "2027-01-01T06:51:45Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -108,10 +108,21 @@
    "name": "Studio Hull",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-01T05:47:25Z",
-   "jobs": [],
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-01T06:51:45Z",
+   "jobs": [
+    {
+     "what": "Working on a new version",
+     "for": "Studio Hull",
+     "kind": "build",
+     "since": "2027-01-01T06:51:45Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "computer not recorded"
+    }
+   ],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -119,7 +130,7 @@
    "name": "Granite Belt 3D",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "working",
+   "state": "quiet",
    "note": "Failed its newest check",
    "heard_at": "2027-01-01T05:47:14Z",
    "jobs": [
@@ -262,15 +273,15 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T06:35:11Z",
-   "busy": 18,
-   "memory": 84,
+   "heard_at": "2027-01-01T06:50:11Z",
+   "busy": 11,
+   "memory": 81,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T06:35:12Z",
+   "heard_at": "2027-01-01T06:50:12Z",
    "busy": 3,
    "memory": 23,
    "too_busy": false
@@ -278,9 +289,9 @@
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T06:35:11Z",
-   "busy": 11,
-   "memory": 56,
+   "heard_at": "2027-01-01T06:50:11Z",
+   "busy": 27,
+   "memory": 57,
    "too_busy": false
   }
  ],
@@ -290,7 +301,7 @@
    "ai": "builder",
    "name": "Builder AI",
    "computer": "main",
-   "state": "working",
+   "state": "quiet",
    "heard_at": "2027-01-01T05:46:15Z",
    "jobs": [
     {
@@ -309,7 +320,7 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "main",
-   "state": "waiting",
+   "state": "quiet",
    "heard_at": "2027-01-01T05:46:15Z",
    "jobs": [],
    "problems": 1
@@ -319,7 +330,7 @@
    "ai": "builder",
    "name": "Builder AI",
    "computer": "second",
-   "state": "waiting",
+   "state": "quiet",
    "heard_at": "2027-01-01T05:51:48Z",
    "jobs": [],
    "problems": 0
@@ -741,6 +752,16 @@
      "long": false,
      "by": "Builder AI",
      "where": "Main computer"
+    },
+    {
+     "what": "Working on a new version",
+     "for": "Studio Hull",
+     "kind": "build",
+     "since": "2027-01-01T06:51:45Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "computer not recorded"
     }
    ]
   },
@@ -1585,14 +1606,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 37,
-   "read_at": "2027-01-01T06:35:12Z",
+   "read_at": "2027-01-01T06:50:12Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 76,
-   "read_at": "2027-01-01T06:35:12Z",
+   "read_at": "2027-01-01T06:50:12Z",
    "tone": "watch"
   }
  ],
