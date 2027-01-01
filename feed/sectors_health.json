@@ -1,22 +1,22 @@
 {
   "schema_version": "3.2.0",
   "updated": "2027-01-01",
-  "scored_at": "2027-01-01T01:55:48Z",
-  "stale_after": "2027-01-03T01:55:48Z",
-  "red_after": "2027-01-08T01:55:48Z",
+  "scored_at": "2027-01-01T05:13:37Z",
+  "stale_after": "2027-01-03T05:13:37Z",
+  "red_after": "2027-01-08T05:13:37Z",
   "overall_score": 74,
   "target_score": 94,
   "traffic_light": "RED",
-  "status_text": "11 of 16 live projects passed (4 not passed, 1 checked an older version, paused left out, 1 private left out).",
+  "status_text": "9 of 16 live projects passed (4 not passed, 3 checked an older version, paused left out, 1 private left out).",
   "home_summary": {
-    "live_passed": 11,
+    "live_passed": 9,
     "live_total": 16,
     "live_failed": 4,
-    "live_outdated": 1,
+    "live_outdated": 3,
     "live_unconfirmed": 0,
     "live_not_checked": 0,
     "paused_excluded": 0,
-    "wording": "11 of 16 live projects passed (4 not passed, 1 checked an older version, paused left out, 1 private left out)."
+    "wording": "9 of 16 live projects passed (4 not passed, 3 checked an older version, paused left out, 1 private left out)."
   },
   "cadence": "Fail-closed staleness: AMBER >48h \u00b7 RED >168h",
   "projects_sorted": 18,
@@ -37,7 +37,7 @@
     },
     {
       "name": "Independent Checks",
-      "score": 5,
+      "score": 0,
       "max": 20
     },
     {
@@ -66,9 +66,9 @@
       "traps_locked": 4,
       "standards_locked": 18,
       "checks": "186/186 PASS \u00b7 RED",
-      "measured_at": "2027-01-01T01:55:48Z",
-      "stale_after": "2027-01-03T01:55:48Z",
-      "red_after": "2027-01-08T01:55:48Z",
+      "measured_at": "2027-01-01T05:13:37Z",
+      "stale_after": "2027-01-03T05:13:37Z",
+      "red_after": "2027-01-08T05:13:37Z",
       "projects": "Granite Storms \u00b7 Granite Thunder \u00b7 Social Manager",
       "note": "Backed by automated checks and separate reviews.",
       "guards": [
@@ -82,7 +82,7 @@
       "canonical_id": "s2_web_apps",
       "code": "S2",
       "name": "Websites & Apps",
-      "score": 82,
+      "score": 77,
       "traffic_light": "AMBER",
       "status": "MEASURED",
       "checks_passed": 34,
@@ -90,9 +90,9 @@
       "traps_locked": 4,
       "standards_locked": 15,
       "checks": "34/34 PASS \u00b7 AMBER",
-      "measured_at": "2027-01-01T01:55:48Z",
-      "stale_after": "2027-01-03T01:55:48Z",
-      "red_after": "2027-01-08T01:55:48Z",
+      "measured_at": "2027-01-01T05:13:37Z",
+      "stale_after": "2027-01-03T05:13:37Z",
+      "red_after": "2027-01-08T05:13:37Z",
       "projects": "Studio Hull \u00b7 Granite Belt 3D \u00b7 Hill View \u00b7 Client job (private) \u00b7 Survival \u00b7 Travel \u00b7 Pulse Routine \u00b7 Pitches \u00b7 Progress",
       "note": "Backed by automated website checks and separate reviews.",
       "guards": [
@@ -114,9 +114,9 @@
       "traps_locked": 5,
       "standards_locked": 11,
       "checks": "24/24 PASS \u00b7 AMBER",
-      "measured_at": "2027-01-01T01:55:48Z",
-      "stale_after": "2027-01-03T01:55:48Z",
-      "red_after": "2027-01-08T01:55:48Z",
+      "measured_at": "2027-01-01T05:13:37Z",
+      "stale_after": "2027-01-03T05:13:37Z",
+      "red_after": "2027-01-08T05:13:37Z",
       "projects": "Shares & Crypto \u00b7 Track Edge \u00b7 SVL ASX",
       "note": "Practice-only data checks with live and test builds kept apart.",
       "guards": [
@@ -130,17 +130,17 @@
       "canonical_id": "s4_finders_privacy",
       "code": "S4",
       "name": "Finders & Privacy",
-      "score": 85,
-      "traffic_light": "GREEN",
+      "score": 82,
+      "traffic_light": "AMBER",
       "status": "MEASURED",
       "checks_passed": 20,
       "checks_total": 20,
       "traps_locked": 4,
       "standards_locked": 12,
-      "checks": "20/20 PASS \u00b7 GREEN",
-      "measured_at": "2027-01-01T01:55:48Z",
-      "stale_after": "2027-01-03T01:55:48Z",
-      "red_after": "2027-01-08T01:55:48Z",
+      "checks": "20/20 PASS \u00b7 AMBER",
+      "measured_at": "2027-01-01T05:13:37Z",
+      "stale_after": "2027-01-03T05:13:37Z",
+      "red_after": "2027-01-08T05:13:37Z",
       "projects": "Bargain Finder \u00b7 Acreage Finder \u00b7 App Finder",
       "note": "Politeness, honest pricing, and daily-scan checks.",
       "guards": [
@@ -162,9 +162,9 @@
       "traps_locked": 4,
       "standards_locked": 10,
       "checks": "34/34 PASS \u00b7 RED",
-      "measured_at": "2027-01-01T01:55:48Z",
-      "stale_after": "2027-01-03T01:55:48Z",
-      "red_after": "2027-01-08T01:55:48Z",
+      "measured_at": "2027-01-01T05:13:37Z",
+      "stale_after": "2027-01-03T05:13:37Z",
+      "red_after": "2027-01-08T05:13:37Z",
       "projects": "Granite Belt 3D",
       "note": "Safe temperature, support spacing, and selling-licence checks.",
       "guards": [
@@ -207,11 +207,11 @@
   ],
   "alerts": [
     "4 live project(s) failed their latest separate check.",
-    "1 live project(s) changed since their last check."
+    "3 live project(s) changed since their last check."
   ],
   "reasons": [
     "4 live project(s) failed their latest separate check.",
-    "1 live project(s) changed since their last check."
+    "3 live project(s) changed since their last check."
   ],
   "tests_note": "327 of 327 system tests passed. That includes tests of the health system itself, and some tests count for two areas, so the areas below do not add up to it."
 }
