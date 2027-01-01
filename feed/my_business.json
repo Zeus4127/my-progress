@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T11:54:53Z",
+ "made_at": "2027-01-01T12:00:18Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -23,7 +23,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T11:52:06Z",
+   "heard_at": "2027-01-01T11:59:52Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -141,21 +141,10 @@
    "name": "Granite Belt 3D",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "quiet",
-   "note": "Failed its newest check",
-   "heard_at": "2027-01-01T05:47:14Z",
-   "jobs": [
-    {
-     "what": "Working on the shop items, one by one",
-     "for": "Granite Belt 3D",
-     "kind": "build",
-     "since": "2027-01-01T05:47:14Z",
-     "checked_by": "Checker AI",
-     "long": true,
-     "by": "Builder AI",
-     "where": "computer not recorded"
-    }
-   ],
+   "state": "stuck",
+   "note": "Failed its newest check and nobody is on it",
+   "heard_at": "2027-01-01T11:59:48Z",
+   "jobs": [],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -273,10 +262,21 @@
    "name": "Pitch sites",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2026-12-29T03:38:32Z",
-   "jobs": [],
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-01T11:59:52Z",
+   "jobs": [
+    {
+     "what": "Working on a new version",
+     "for": "Pitch sites",
+     "kind": "build",
+     "since": "2027-01-01T11:59:52Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "computer not recorded"
+    }
+   ],
    "checked_by": "A different AI, never its own"
   }
  ],
@@ -284,9 +284,9 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T11:50:11Z",
-   "busy": 10,
-   "memory": 87,
+   "heard_at": "2027-01-01T11:58:25Z",
+   "busy": 11,
+   "memory": 86,
    "too_busy": true
   },
   {
@@ -711,7 +711,7 @@
    "name": "Waiting",
    "items": [
     {
-     "what": "Check it again, it changed since its last check",
+     "what": "Fix it, then check it again",
      "for": "Granite Belt 3D",
      "at": "2026-12-30T09:20:49Z"
     },
@@ -732,16 +732,6 @@
    "name": "Being built",
    "items": [
     {
-     "what": "Working on the shop items, one by one",
-     "for": "Granite Belt 3D",
-     "kind": "build",
-     "since": "2027-01-01T05:47:14Z",
-     "checked_by": "Checker AI",
-     "long": true,
-     "by": "Builder AI",
-     "where": "computer not recorded"
-    },
-    {
      "what": "Working on a video clip",
      "for": "Granite Storms",
      "kind": "build",
@@ -750,6 +740,16 @@
      "long": false,
      "by": "Builder AI",
      "where": "Third computer (laptop)"
+    },
+    {
+     "what": "Working on a new version",
+     "for": "Pitch sites",
+     "kind": "build",
+     "since": "2027-01-01T11:59:52Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "computer not recorded"
     },
     {
      "what": "Working on the live channels",
@@ -1869,14 +1869,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 41,
-   "read_at": "2027-01-01T11:50:12Z",
+   "read_at": "2027-01-01T11:58:25Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 79,
-   "read_at": "2027-01-01T11:50:12Z",
+   "read_at": "2027-01-01T11:58:25Z",
    "tone": "watch"
   }
  ],
