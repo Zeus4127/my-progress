@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T13:29:12Z",
+ "made_at": "2027-01-01T13:49:35Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -26,7 +26,7 @@
    "name": "Health and business",
    "role": "Looks after the health scores, brains and business page",
    "group": "top",
-   "state": "working",
+   "state": "quiet",
    "note": "",
    "heard_at": "2027-01-01T12:48:23Z",
    "jobs": [
@@ -48,7 +48,7 @@
    "name": "Socials",
    "role": "Runs both channels and the posting app",
    "group": "top",
-   "state": "working",
+   "state": "quiet",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
    "heard_at": "2027-01-01T12:40:26Z",
    "jobs": [
@@ -234,7 +234,7 @@
    "name": "Travel Hull",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "working",
+   "state": "quiet",
    "note": "Parked. A job on it is still open.",
    "heard_at": "2027-01-01T12:48:21Z",
    "jobs": [
@@ -289,25 +289,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T13:20:11Z",
-   "busy": 13,
-   "memory": 81,
+   "heard_at": "2027-01-01T13:35:11Z",
+   "busy": 5,
+   "memory": 80,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T13:20:12Z",
-   "busy": 38,
-   "memory": 26,
+   "heard_at": "2027-01-01T13:35:12Z",
+   "busy": 8,
+   "memory": 25,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T13:20:11Z",
-   "busy": 5,
-   "memory": 51,
+   "heard_at": "2027-01-01T13:35:11Z",
+   "busy": 3,
+   "memory": 52,
    "too_busy": false
   }
  ],
@@ -372,7 +372,7 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "second",
-   "state": "waiting",
+   "state": "quiet",
    "heard_at": "2027-01-01T12:40:12Z",
    "jobs": [],
    "problems": 0
@@ -382,7 +382,7 @@
    "ai": "builder",
    "name": "Builder AI",
    "computer": "third",
-   "state": "waiting",
+   "state": "quiet",
    "heard_at": "2027-01-01T12:40:12Z",
    "jobs": [],
    "problems": 0
@@ -843,15 +843,15 @@
   {
    "id": "builder",
    "name": "Builder AI",
-   "used": 42,
-   "read_at": "2027-01-01T13:20:11Z",
+   "used": 43,
+   "read_at": "2027-01-01T13:35:11Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
-   "used": 80,
-   "read_at": "2027-01-01T13:20:11Z",
+   "used": 81,
+   "read_at": "2027-01-01T13:35:11Z",
    "tone": "bad"
   }
  ],
