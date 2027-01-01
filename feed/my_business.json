@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T23:15:12Z",
+ "made_at": "2027-01-01T23:28:44Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "2 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. 2 things need you."
+  "detail": "3 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. 2 things need you."
  },
  "needs_you": [
   {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T22:36:42Z",
+   "heard_at": "2027-01-01T23:28:12Z",
    "jobs": [],
-   "now": "Looking after 2 open jobs",
+   "now": "Looking after 3 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Granite Storms",
-     "at": "2027-01-01T22:36:42Z",
+     "result": "Shares & Crypto",
+     "at": "2027-01-01T23:28:12Z",
      "where": null
     }
    ],
@@ -264,11 +264,22 @@
    "name": "Shares and Crypto Manager",
    "role": "The shares and crypto site and app, with pretend money only",
    "group": "project",
-   "state": "stuck",
-   "note": "Failed its newest check and nobody is on it",
-   "heard_at": "2027-01-01T22:22:14Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "Failed its newest check",
+   "heard_at": "2027-01-01T23:28:12Z",
+   "jobs": [
+    {
+     "what": "Working on the company size numbers, on a private copy",
+     "for": "Shares & Crypto",
+     "kind": "build",
+     "since": "2027-01-01T23:28:12Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -283,7 +294,7 @@
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "Fix it, then check it again",
+   "next": "A separate check by a different AI",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -531,25 +542,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T23:05:12Z",
+   "heard_at": "2027-01-01T23:20:11Z",
    "busy": 10,
-   "memory": 86,
+   "memory": 85,
    "too_busy": true
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T23:05:12Z",
-   "busy": 10,
+   "heard_at": "2027-01-01T23:20:12Z",
+   "busy": 2,
    "memory": 30,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T23:05:11Z",
-   "busy": 29,
-   "memory": 57,
+   "heard_at": "2027-01-01T23:20:11Z",
+   "busy": 3,
+   "memory": 51,
    "too_busy": false
   }
  ],
@@ -558,14 +569,22 @@
    "id": "builder-main",
    "ai": "builder",
    "computer": "main",
-   "state": "quiet",
-   "heard_at": "2027-01-01T22:03:24Z",
+   "state": "working",
+   "heard_at": "2027-01-01T23:28:12Z",
    "jobs": [
     {
      "what": "Working on the 30-minute rule",
      "for": "the business systems",
      "kind": "build",
      "since": "2027-01-01T20:47:04Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
+    {
+     "what": "Working on the company size numbers, on a private copy",
+     "for": "Shares & Crypto",
+     "kind": "build",
+     "since": "2027-01-01T23:28:12Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -633,7 +652,7 @@
    "id": "checker-second",
    "ai": "checker",
    "computer": "second",
-   "state": "waiting",
+   "state": "quiet",
    "heard_at": "2027-01-01T22:22:14Z",
    "jobs": [],
    "problems": 0,
@@ -1034,7 +1053,7 @@
      "at": "2026-12-30T09:20:49Z"
     },
     {
-     "what": "Fix it, then check it again",
+     "what": "Check it again, it changed since its last check",
      "for": "Shares & Crypto",
      "at": "2026-12-31T10:08:00Z"
     },
@@ -1083,6 +1102,16 @@
      "long": false,
      "by": "Laptop Builder",
      "where": "Laptop"
+    },
+    {
+     "what": "Working on the company size numbers, on a private copy",
+     "for": "Shares & Crypto",
+     "kind": "build",
+     "since": "2027-01-01T23:28:12Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
     }
    ]
   },
