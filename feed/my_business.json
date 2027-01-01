@@ -1,54 +1,91 @@
 {
  "version": 1,
- "made_at": "2027-01-01T21:29:22Z",
+ "made_at": "2027-01-01T21:49:56Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "5 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. Nothing needs you."
+  "detail": "5 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. 2 things need you."
  },
- "needs_you": [],
+ "needs_you": [
+  {
+   "title": "Gold Cloud Ribbon needs your decision",
+   "why": "It needs your answer in chat before the time shown. Answer by 11:30 am, 6 Jan.",
+   "say": ""
+  },
+  {
+   "title": "Is the print plate empty and clean?",
+   "why": "A yes or no in chat is enough.",
+   "say": ""
+  }
+ ],
  "managers": [
   {
    "id": "main",
    "name": "Main Coordinator",
-   "role": "Decides whose turn it is and gives you the updates",
+   "role": "Decides whose turn it is, opens the jobs and gives you the updates",
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T21:28:30Z",
+   "heard_at": "2027-01-01T21:39:11Z",
    "jobs": [],
+   "now": "Looking after 5 open jobs",
+   "last": [
+    {
+     "what": "Newest job opened",
+     "result": "My Progress",
+     "at": "2027-01-01T21:39:11Z",
+     "where": null
+    }
+   ],
+   "next": "The next project on the list cannot be named on this page",
    "checked_by": "You"
   },
   {
    "id": "health",
-   "name": "Health and business",
-   "role": "Looks after the health scores, brains and business page",
+   "name": "Health and Business Manager",
+   "role": "The health scores, the team brains and this business page",
    "group": "top",
    "state": "working",
    "note": "",
    "heard_at": "2027-01-01T21:17:55Z",
    "jobs": [
     {
-     "what": "Working on the shared rule files",
+     "what": "Working on the 30-minute rule",
      "for": "the business systems",
      "kind": "build",
      "since": "2027-01-01T20:47:04Z",
      "checked_by": "Checker AI",
      "long": false,
-     "by": "Builder AI",
-     "where": "computer not recorded"
+     "by": "Main Computer Builder",
+     "where": "Main computer"
     }
    ],
+   "now": null,
+   "last": [
+    {
+     "what": "Health score for the system only, checked daily at 7:30 am",
+     "result": "79 out of 100",
+     "at": "2027-01-01T20:50:51Z",
+     "where": null
+    },
+    {
+     "what": "Work on link checks and web research, changing nothing",
+     "result": "Finished",
+     "at": "2027-01-01T21:17:55Z",
+     "where": "Small laptop"
+    }
+   ],
+   "next": "A separate check by a different AI",
    "checked_by": "A different AI, never its own"
   },
   {
    "id": "socials",
-   "name": "Socials",
-   "role": "Runs both channels and the posting app",
+   "name": "Socials Manager",
+   "role": "Granite Storms, Granite Thunder and the posting app",
    "group": "top",
-   "state": "working",
+   "state": "quiet",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
    "heard_at": "2027-01-01T20:47:21Z",
    "jobs": [
@@ -59,8 +96,8 @@
      "since": "2027-01-01T20:24:26Z",
      "checked_by": "Checker AI",
      "long": false,
-     "by": "Builder AI",
-     "where": "Third computer (laptop)"
+     "by": "Laptop Builder",
+     "where": "Laptop"
     },
     {
      "what": "Checking a video clip",
@@ -69,197 +106,456 @@
      "since": "2027-01-01T20:47:21Z",
      "checked_by": "This job is the check",
      "long": false,
-     "by": "Builder AI",
+     "by": "Main Computer Builder",
      "where": "Main computer"
     }
    ],
+   "now": null,
+   "last": [
+    {
+     "what": "Granite Storms live check",
+     "at": "2026-12-31T02:10:58Z",
+     "where": null,
+     "result": "Did not pass at 56"
+    },
+    {
+     "what": "Granite Thunder live check",
+     "at": "2026-12-31T20:23:22Z",
+     "where": null,
+     "result": "Did not pass at 72"
+    },
+    {
+     "what": "Social Manager live check",
+     "at": "2027-01-01T12:12:54Z",
+     "where": null,
+     "result": "Passed at 93"
+    },
+    {
+     "what": "Work on sample clips matched to the song (Granite Thunder)",
+     "result": "Finished",
+     "at": "2027-01-01T20:47:21Z",
+     "where": "Main computer"
+    }
+   ],
+   "next": "A separate check by a different AI",
    "checked_by": "A different AI, never its own"
   },
   {
    "id": "private",
-   "name": "Private project",
-   "role": "Runs this project start to finish",
+   "name": "Private Project Manager",
+   "role": "One private project. Its name stays off this page",
    "group": "project",
    "state": "waiting",
    "note": "Waiting its turn",
    "heard_at": "2027-01-01T21:17:55Z",
    "jobs": [],
+   "now": "Nothing running",
+   "last": [
+    {
+     "what": "Check of a private project",
+     "result": "Check finished",
+     "at": "2027-01-01T15:00:22Z",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "next": "Kept private",
    "checked_by": "A different AI, never its own"
   },
   {
    "id": "my-progress",
-   "name": "My Progress",
-   "role": "Runs this project start to finish",
-   "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-01T15:42:51Z",
-   "jobs": [],
-   "checked_by": "A different AI, never its own"
-  },
-  {
-   "id": "studio-hull",
-   "name": "Studio Hull",
-   "role": "Runs this project start to finish",
-   "group": "project",
-   "state": "waiting",
-   "note": "Parked.",
-   "heard_at": "2027-01-01T20:46:59Z",
-   "jobs": [],
-   "checked_by": "A different AI, never its own"
-  },
-  {
-   "id": "granite-belt-3d",
-   "name": "Granite Belt 3D",
-   "role": "Runs this project start to finish",
-   "group": "project",
-   "state": "waiting",
-   "note": "Parked with a known fault. A passed version is being kept.",
-   "heard_at": "2027-01-01T20:29:46Z",
-   "jobs": [],
-   "checked_by": "A different AI, never its own"
-  },
-  {
-   "id": "track-edge",
-   "name": "Track Edge",
-   "role": "Runs this project start to finish",
-   "group": "project",
-   "state": "waiting",
-   "note": "Parked.",
-   "heard_at": "2026-12-31T06:52:59Z",
-   "jobs": [],
-   "checked_by": "A different AI, never its own"
-  },
-  {
-   "id": "shares",
-   "name": "Shares & Crypto",
-   "role": "Runs this project start to finish",
+   "name": "My Progress Manager",
+   "role": "This app: the project cards, the scores and this business map",
    "group": "project",
    "state": "working",
-   "note": "Failed its newest check",
-   "heard_at": "2027-01-01T20:45:17Z",
+   "note": "",
+   "heard_at": "2027-01-01T21:39:11Z",
    "jobs": [
     {
-     "what": "Working on a new version",
-     "for": "Shares & Crypto",
+     "what": "Working on the lettering and names on this page",
+     "for": "My Progress",
      "kind": "build",
-     "since": "2027-01-01T20:45:17Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "Third computer (laptop)"
-    }
-   ],
-   "checked_by": "A different AI, never its own"
-  },
-  {
-   "id": "acreage-finder",
-   "name": "Acreage Finder",
-   "role": "Runs this project start to finish",
-   "group": "project",
-   "state": "waiting",
-   "note": "Parked.",
-   "heard_at": "2027-01-01T11:34:55Z",
-   "jobs": [],
-   "checked_by": "A different AI, never its own"
-  },
-  {
-   "id": "app-finder",
-   "name": "App Finder",
-   "role": "Runs this project start to finish",
-   "group": "project",
-   "state": "working",
-   "note": "Failed its newest check",
-   "heard_at": "2027-01-01T21:28:30Z",
-   "jobs": [
-    {
-     "what": "Working on the live version",
-     "for": "App Finder",
-     "kind": "build",
-     "since": "2027-01-01T21:28:30Z",
+     "since": "2027-01-01T21:39:11Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "AI worker",
      "where": "Main computer"
     }
    ],
+   "now": null,
+   "last": [
+    {
+     "what": "Live check",
+     "at": "2026-12-31T12:49:15Z",
+     "where": null,
+     "result": "Passed at 94"
+    },
+    {
+     "what": "A job this page has no exact words for",
+     "result": "Passed at 89",
+     "at": "2027-01-01T15:42:51Z",
+     "where": "Laptop"
+    }
+   ],
+   "next": "A separate check by a different AI",
+   "checked_by": "A different AI, never its own"
+  },
+  {
+   "id": "studio-hull",
+   "name": "Studio Hull Manager",
+   "role": "The website design business: its site, sample designs and app",
+   "group": "project",
+   "state": "waiting",
+   "note": "Parked.",
+   "heard_at": "2027-01-01T20:46:59Z",
+   "jobs": [],
+   "now": "Nothing running",
+   "last": [
+    {
+     "what": "Live check",
+     "at": "2027-01-01T04:57:20Z",
+     "where": null,
+     "result": "Passed at 96"
+    },
+    {
+     "what": "A job this page has no exact words for",
+     "result": "Check finished",
+     "at": "2027-01-01T20:37:05Z",
+     "where": "Main computer"
+    }
+   ],
+   "next": "Nothing while it is parked",
+   "checked_by": "A different AI, never its own"
+  },
+  {
+   "id": "granite-belt-3d",
+   "name": "3D Shop Manager",
+   "role": "The 3D printing shop: its website and its app",
+   "group": "project",
+   "state": "waiting",
+   "note": "Parked with a known fault. A passed version is being kept.",
+   "heard_at": "2027-01-01T20:29:46Z",
+   "jobs": [],
+   "now": "Nothing running",
+   "last": [
+    {
+     "what": "Live check",
+     "at": "2026-12-30T09:20:49Z",
+     "where": null,
+     "result": "Did not pass at 78"
+    },
+    {
+     "what": "Check of your own 3D print designs",
+     "result": "Check finished",
+     "at": "2027-01-01T20:29:46Z",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "next": "Nothing while it is parked. A known fault is still to fix",
+   "checked_by": "A different AI, never its own"
+  },
+  {
+   "id": "track-edge",
+   "name": "Track Edge Manager",
+   "role": "The race numbers site and app, for practice only",
+   "group": "project",
+   "state": "waiting",
+   "note": "Parked.",
+   "heard_at": "2026-12-31T06:52:59Z",
+   "jobs": [],
+   "now": "Nothing running",
+   "last": [
+    {
+     "what": "Live check",
+     "at": "2026-12-30T00:11:00Z",
+     "where": null,
+     "result": "Passed at 97"
+    },
+    {
+     "what": "A job this page has no exact words for",
+     "result": "Finished",
+     "at": "2026-12-31T06:52:59Z",
+     "where": "Main computer"
+    }
+   ],
+   "next": "Nothing while it is parked",
+   "checked_by": "A different AI, never its own"
+  },
+  {
+   "id": "shares",
+   "name": "Shares and Crypto Manager",
+   "role": "The shares and crypto site and app, with pretend money only",
+   "group": "project",
+   "state": "quiet",
+   "note": "Failed its newest check",
+   "heard_at": "2027-01-01T20:45:17Z",
+   "jobs": [
+    {
+     "what": "Working on Shares & Crypto, no exact words for this job yet, on a private copy",
+     "for": "Shares & Crypto",
+     "kind": "build",
+     "since": "2027-01-01T20:45:17Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Laptop Builder",
+     "where": "Laptop"
+    }
+   ],
+   "now": null,
+   "last": [
+    {
+     "what": "Live check",
+     "at": "2026-12-31T10:08:00Z",
+     "where": null,
+     "result": "Did not pass at 77"
+    },
+    {
+     "what": "Check of the company size numbers",
+     "result": "Check finished",
+     "at": "2027-01-01T20:42:06Z",
+     "where": "Laptop"
+    }
+   ],
+   "next": "A separate check by a different AI",
+   "checked_by": "A different AI, never its own"
+  },
+  {
+   "id": "acreage-finder",
+   "name": "Acreage Finder Manager",
+   "role": "The finder for rural land that tells you the catch first",
+   "group": "project",
+   "state": "waiting",
+   "note": "Parked.",
+   "heard_at": "2027-01-01T11:34:55Z",
+   "jobs": [],
+   "now": "Nothing running",
+   "last": [
+    {
+     "what": "Live check",
+     "at": "2027-01-01T11:33:22Z",
+     "where": null,
+     "result": "Passed at 88"
+    }
+   ],
+   "next": "Nothing while it is parked",
+   "checked_by": "A different AI, never its own"
+  },
+  {
+   "id": "app-finder",
+   "name": "App Finder Manager",
+   "role": "The finder for honest phone apps in Australia",
+   "group": "project",
+   "state": "stuck",
+   "note": "Failed its newest check and nobody is on it",
+   "heard_at": "2027-01-01T21:39:11Z",
+   "jobs": [],
+   "now": "Nothing running",
+   "last": [
+    {
+     "what": "Live check",
+     "at": "2027-01-01T11:45:21Z",
+     "where": null,
+     "result": "Did not pass at 83"
+    },
+    {
+     "what": "A job this page has no exact words for",
+     "result": "Finished",
+     "at": "2027-01-01T21:39:11Z",
+     "where": "Main computer"
+    }
+   ],
+   "next": "Fix it, then check it again",
    "checked_by": "A different AI, never its own"
   },
   {
    "id": "bargain-finder",
-   "name": "Bargain Finder",
-   "role": "Runs this project start to finish",
+   "name": "Bargain Finder Manager",
+   "role": "The finder for cheap vehicles and items worth reselling",
    "group": "project",
    "state": "waiting",
    "note": "Parked.",
    "heard_at": "2026-12-30T22:38:54Z",
    "jobs": [],
+   "now": "Nothing running",
+   "last": [
+    {
+     "what": "Live check",
+     "at": "2026-12-30T22:38:00Z",
+     "where": null,
+     "result": "Passed at 92"
+    }
+   ],
+   "next": "Nothing while it is parked",
    "checked_by": "A different AI, never its own"
   },
   {
    "id": "survival",
-   "name": "Survive Offline",
-   "role": "Runs this project start to finish",
+   "name": "Survive Offline Manager",
+   "role": "The survival guide site and apps that work with no internet",
    "group": "project",
    "state": "waiting",
    "note": "Parked.",
    "heard_at": "2026-12-30T08:25:32Z",
    "jobs": [],
+   "now": "Nothing running",
+   "last": [
+    {
+     "what": "Live check",
+     "at": "2026-12-30T08:25:32Z",
+     "where": null,
+     "result": "Passed at 96"
+    },
+    {
+     "what": "Check of the live version",
+     "result": "Check finished",
+     "at": "2026-12-30T06:31:37Z",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "next": "Nothing while it is parked",
    "checked_by": "A different AI, never its own"
   },
   {
    "id": "world-recipe-book",
-   "name": "World Recipe Book",
-   "role": "Runs this project start to finish",
+   "name": "World Recipe Book Manager",
+   "role": "The world recipe book that works with no internet",
    "group": "project",
    "state": "waiting",
    "note": "Waiting its turn",
    "heard_at": "2027-01-01T21:28:11Z",
    "jobs": [],
+   "now": "Nothing running",
+   "last": [
+    {
+     "what": "Live check",
+     "at": "2026-12-30T22:40:55Z",
+     "where": null,
+     "result": "Passed at 96"
+    },
+    {
+     "what": "A job this page has no exact words for",
+     "result": "Finished",
+     "at": "2027-01-01T21:28:11Z",
+     "where": "Main computer"
+    }
+   ],
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
    "id": "travel-hull",
-   "name": "Travel Hull",
-   "role": "Runs this project start to finish",
+   "name": "Travel Hull Manager",
+   "role": "The Australian travel guide site and app, with Quiet Flights",
    "group": "project",
    "state": "waiting",
    "note": "Waiting its turn",
    "heard_at": "2027-01-01T21:17:55Z",
    "jobs": [],
+   "now": "Nothing running",
+   "last": [
+    {
+     "what": "Live check",
+     "at": "2026-12-30T05:38:53Z",
+     "where": null,
+     "result": "Passed at 88"
+    },
+    {
+     "what": "Work on old facts on the travel site, on a private copy",
+     "result": "Finished",
+     "at": "2027-01-01T21:17:55Z",
+     "where": "Small laptop"
+    }
+   ],
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
    "id": "hill-view",
-   "name": "Hill View",
-   "role": "Runs this project start to finish",
+   "name": "Hill View Manager",
+   "role": "The nature refuge website and app",
    "group": "project",
    "state": "waiting",
    "note": "Parked.",
    "heard_at": "2026-12-31T12:35:31Z",
    "jobs": [],
+   "now": "Nothing running",
+   "last": [
+    {
+     "what": "Live check",
+     "at": "2026-12-31T12:35:15Z",
+     "where": null,
+     "result": "Passed at 90"
+    }
+   ],
+   "next": "Nothing while it is parked",
    "checked_by": "A different AI, never its own"
   },
   {
    "id": "pulse-routine",
-   "name": "Pulse Routine",
-   "role": "Runs this project start to finish",
+   "name": "Pulse Routine Manager",
+   "role": "The Vibe phone app for your daily routines",
    "group": "project",
    "state": "waiting",
    "note": "Parked.",
    "heard_at": "2026-12-30T11:18:22Z",
    "jobs": [],
+   "now": "Nothing running",
+   "last": [
+    {
+     "what": "Live check",
+     "at": "2026-12-30T11:17:00Z",
+     "where": null,
+     "result": "Passed at 94"
+    }
+   ],
+   "next": "Nothing while it is parked",
    "checked_by": "A different AI, never its own"
   },
   {
    "id": "pitch-sites",
-   "name": "Pitch sites",
-   "role": "Runs this project start to finish",
+   "name": "Pitch Sites Manager",
+   "role": "Sample websites made for local businesses",
    "group": "project",
    "state": "waiting",
    "note": "Parked.",
    "heard_at": "2027-01-01T12:40:12Z",
    "jobs": [],
+   "now": "Nothing running",
+   "last": [
+    {
+     "what": "Live check",
+     "at": "2026-12-29T03:38:32Z",
+     "where": null,
+     "result": "Passed at 92"
+    },
+    {
+     "what": "Work on a list of the weakest photos",
+     "result": "Finished",
+     "at": "2027-01-01T12:40:12Z",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "next": "Nothing while it is parked",
+   "checked_by": "A different AI, never its own"
+  },
+  {
+   "id": "own-3d-designs",
+   "name": "3D Design Maker",
+   "role": "Your own original 3D print designs",
+   "group": "project",
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-01T14:29:19Z",
+   "jobs": [],
+   "now": "Nothing running",
+   "last": [
+    {
+     "what": "Work on new designs",
+     "result": "Finished",
+     "at": "2027-01-01T14:29:19Z",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   }
  ],
@@ -267,25 +563,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T21:20:11Z",
-   "busy": 7,
-   "memory": 86,
+   "heard_at": "2027-01-01T21:39:51Z",
+   "busy": 14,
+   "memory": 89,
    "too_busy": true
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T21:20:12Z",
-   "busy": 8,
+   "heard_at": "2027-01-01T21:35:12Z",
+   "busy": 6,
    "memory": 25,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T21:20:11Z",
-   "busy": 61,
-   "memory": 66,
+   "heard_at": "2027-01-01T21:35:11Z",
+   "busy": 14,
+   "memory": 56,
    "too_busy": false
   }
  ],
@@ -293,11 +589,18 @@
   {
    "id": "builder-main",
    "ai": "builder",
-   "name": "Builder AI",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-01T20:47:21Z",
+   "heard_at": "2027-01-01T21:28:11Z",
    "jobs": [
+    {
+     "what": "Working on the 30-minute rule",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T20:47:04Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
     {
      "what": "Checking a video clip",
      "for": "Granite Thunder",
@@ -307,48 +610,96 @@
      "long": false
     }
    ],
-   "problems": 2
+   "problems": 2,
+   "name": "Main Computer Builder",
+   "role": "Builds and fixes things on the main computer",
+   "checked_by": "Checker AI, a different AI",
+   "now": null,
+   "last": [
+    {
+     "what": "A job this page has no exact words for (World Recipe Book)",
+     "result": "Finished",
+     "at": "2027-01-01T21:28:11Z",
+     "where": "Main computer"
+    }
+   ],
+   "next": "Hands it over for a separate check"
   },
   {
    "id": "checker-main",
    "ai": "checker",
-   "name": "Checker AI",
    "computer": "main",
    "state": "quiet",
-   "heard_at": "2027-01-01T05:46:15Z",
+   "heard_at": "2027-01-01T20:37:05Z",
    "jobs": [],
-   "problems": 1
+   "problems": 1,
+   "name": "Main Computer Checker",
+   "role": "Checks other AIs' work, and does small jobs, on the main computer",
+   "checked_by": "Builder AI, for anything it builds",
+   "now": "Nothing running",
+   "last": [
+    {
+     "what": "A job this page has no exact words for (Studio Hull)",
+     "result": "Check finished",
+     "at": "2027-01-01T20:37:05Z",
+     "where": "Main computer"
+    }
+   ],
+   "next": "No next job on record"
   },
   {
    "id": "builder-second",
    "ai": "builder",
-   "name": "Builder AI",
    "computer": "second",
    "state": "quiet",
    "heard_at": "2027-01-01T20:17:03Z",
    "jobs": [],
-   "problems": 0
+   "problems": 0,
+   "name": "Desktop Builder",
+   "role": "Builds and fixes things on the desktop, the second computer",
+   "checked_by": "Checker AI, a different AI",
+   "now": "Nothing running",
+   "last": [
+    {
+     "what": "Work on your own 3D print designs (Granite Belt 3D)",
+     "result": "Finished",
+     "at": "2027-01-01T20:17:03Z",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "next": "No next job on record"
   },
   {
    "id": "checker-second",
    "ai": "checker",
-   "name": "Checker AI",
    "computer": "second",
-   "state": "waiting",
+   "state": "quiet",
    "heard_at": "2027-01-01T20:46:59Z",
    "jobs": [],
-   "problems": 0
+   "problems": 0,
+   "name": "Desktop Checker",
+   "role": "Checks other AIs' work, and does small jobs, on the desktop, the second computer",
+   "checked_by": "Builder AI, for anything it builds",
+   "now": "Nothing running",
+   "last": [
+    {
+     "what": "Check of the cooking app for the phone (World Recipe Book)",
+     "result": "Check finished",
+     "at": "2027-01-01T20:36:00Z",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "next": "No next job on record"
   },
   {
    "id": "builder-third",
    "ai": "builder",
-   "name": "Builder AI",
    "computer": "third",
-   "state": "working",
+   "state": "quiet",
    "heard_at": "2027-01-01T20:45:17Z",
    "jobs": [
     {
-     "what": "Working on a new version",
+     "what": "Working on Shares & Crypto, no exact words for this job yet, on a private copy",
      "for": "Shares & Crypto",
      "kind": "build",
      "since": "2027-01-01T20:45:17Z",
@@ -364,17 +715,42 @@
      "long": false
     }
    ],
-   "problems": 0
+   "problems": 0,
+   "name": "Laptop Builder",
+   "role": "Builds and fixes things on the laptop",
+   "checked_by": "Checker AI, a different AI",
+   "now": null,
+   "last": [
+    {
+     "what": "Work on the clip editor and new trial clips (Granite Storms)",
+     "result": "Finished",
+     "at": "2027-01-01T20:24:10Z",
+     "where": "Laptop"
+    }
+   ],
+   "next": "Hands it over for a separate check"
   },
   {
    "id": "checker-third",
    "ai": "checker",
-   "name": "Checker AI",
    "computer": "third",
-   "state": "waiting",
+   "state": "quiet",
    "heard_at": "2027-01-01T20:42:06Z",
    "jobs": [],
-   "problems": 0
+   "problems": 0,
+   "name": "Laptop Checker",
+   "role": "Checks other AIs' work, and does small jobs, on the laptop",
+   "checked_by": "Builder AI, for anything it builds",
+   "now": "Nothing running",
+   "last": [
+    {
+     "what": "Check of the company size numbers (Shares & Crypto)",
+     "result": "Check finished",
+     "at": "2027-01-01T20:42:06Z",
+     "where": "Laptop"
+    }
+   ],
+   "next": "No next job on record"
   }
  ],
  "scores": [
@@ -432,14 +808,14 @@
   {
    "id": "health",
    "name": "Health",
-   "score": 72,
+   "score": 79,
    "verdict": "fail",
    "checked_at": "2027-01-01T20:50:51Z",
-   "change": 6,
+   "change": 13,
    "changed_since": false,
    "parts": [],
-   "note": "Held down until every live check passes.",
-   "light": "bad",
+   "note": "The system only, checked daily at 7:30 am. Projects are shown separately.",
+   "light": "watch",
    "good_until": "2027-01-03T20:50:51Z",
    "live": false
   },
@@ -455,10 +831,10 @@
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-01T21:20:11Z",
+   "checked_at": "2027-01-01T21:35:11Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 8:20 am, 2 Jan: 6 of 9 good. Problem: all three seats on the main computer (its computer is too busy).",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 8:35 am, 2 Jan: 6 of 9 good. Problem: all three seats on the main computer (its computer is too busy).",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -485,7 +861,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-01T22:05:11Z",
+   "good_until": "2027-01-01T22:20:11Z",
    "live": false
   },
   {
@@ -493,8 +869,8 @@
    "name": "Business structures",
    "ring": {
     "n": 7,
-    "of": 12,
-    "warn": 5,
+    "of": 7,
+    "warn": 0,
     "bad": 0,
     "unknown": 0
    },
@@ -503,7 +879,7 @@
    "checked_at": null,
    "change": null,
    "changed_since": false,
-   "note": "Of 12 business parts, 7 are in place, 5 are partly there and 0 are missing. That list is a draft and still needs its own check.",
+   "note": "7 of 7 parts needed now are in place. Very important, later: money and costs, customers and enquiries, legal and licences, backups, weekly review. Not done yet. The list is a draft and needs its own check.",
    "parts": [
     {
      "name": "Automatic weekly page (stopped)",
@@ -595,7 +971,7 @@
    "verdict": "fail",
    "checked_at": "2027-01-01T11:45:21Z",
    "change": -5,
-   "changed_since": false,
+   "changed_since": true,
    "parts": [],
    "note": "",
    "live": true
@@ -704,6 +1080,11 @@
      "what": "Parked. It changed since its last check.",
      "for": "Acreage Finder (parked)",
      "at": "2027-01-01T11:33:22Z"
+    },
+    {
+     "what": "Fix it, then check it again",
+     "for": "App Finder",
+     "at": "2027-01-01T11:45:21Z"
     }
    ]
   },
@@ -712,34 +1093,24 @@
    "name": "Being built",
    "items": [
     {
-     "what": "Working on the live version",
-     "for": "App Finder",
-     "kind": "build",
-     "since": "2027-01-01T21:28:30Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "AI worker",
-     "where": "Main computer"
-    },
-    {
-     "what": "Working on the shared rule files",
+     "what": "Working on the 30-minute rule",
      "for": "the business systems",
      "kind": "build",
      "since": "2027-01-01T20:47:04Z",
      "checked_by": "Checker AI",
      "long": false,
-     "by": "Builder AI",
-     "where": "computer not recorded"
+     "by": "Main Computer Builder",
+     "where": "Main computer"
     },
     {
-     "what": "Working on a new version",
+     "what": "Working on Shares & Crypto, no exact words for this job yet, on a private copy",
      "for": "Shares & Crypto",
      "kind": "build",
      "since": "2027-01-01T20:45:17Z",
      "checked_by": "Checker AI",
      "long": false,
-     "by": "Builder AI",
-     "where": "Third computer (laptop)"
+     "by": "Laptop Builder",
+     "where": "Laptop"
     },
     {
      "what": "Working on a video clip",
@@ -748,8 +1119,18 @@
      "since": "2027-01-01T20:24:26Z",
      "checked_by": "Checker AI",
      "long": false,
-     "by": "Builder AI",
-     "where": "Third computer (laptop)"
+     "by": "Laptop Builder",
+     "where": "Laptop"
+    },
+    {
+     "what": "Working on the lettering and names on this page",
+     "for": "My Progress",
+     "kind": "build",
+     "since": "2027-01-01T21:39:11Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "AI worker",
+     "where": "Main computer"
     }
    ]
   },
@@ -764,7 +1145,7 @@
      "since": "2027-01-01T20:47:21Z",
      "checked_by": "This job is the check",
      "long": false,
-     "by": "Builder AI",
+     "by": "Main Computer Builder",
      "where": "Main computer"
     }
    ]
@@ -779,47 +1160,56 @@
    "name": "Done today",
    "items": [
     {
-     "what": "Working on a new version",
+     "what": "Working on App Finder, no exact words for this job yet",
+     "for": "App Finder",
+     "kind": "build",
+     "by": "AI worker",
+     "where": "Main computer",
+     "at": "2027-01-01T21:39:11Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Working on World Recipe Book, no exact words for this job yet",
      "for": "World Recipe Book",
      "kind": "build",
-     "by": "Builder AI",
-     "where": "computer not recorded",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
      "at": "2027-01-01T21:28:11Z",
      "result": "Finished"
     },
     {
-     "what": "Working on the business systems",
+     "what": "Working on link checks and web research, changing nothing",
      "for": "the business systems",
      "kind": "build",
-     "by": "Builder AI",
-     "where": "computer not recorded",
+     "by": "Small Laptop Builder",
+     "where": "Small laptop",
      "at": "2027-01-01T21:17:55Z",
      "result": "Finished"
     },
     {
-     "what": "Working on a new version",
+     "what": "Working on old facts on the travel site, on a private copy",
      "for": "Travel Hull",
      "kind": "build",
-     "by": "Builder AI",
-     "where": "computer not recorded",
+     "by": "Small Laptop Builder",
+     "where": "Small laptop",
      "at": "2027-01-01T21:17:55Z",
      "result": "Finished"
     },
     {
-     "what": "Working on sample clips",
+     "what": "Working on sample clips matched to the song",
      "for": "Granite Thunder",
      "kind": "build",
-     "by": "Builder AI",
-     "where": "computer not recorded",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
      "at": "2027-01-01T20:47:21Z",
      "result": "Finished"
     },
     {
-     "what": "Checking a new version",
+     "what": "Checking the company size numbers",
      "for": "Shares & Crypto",
      "kind": "check",
-     "by": "Checker AI",
-     "where": "Third computer (laptop)",
+     "by": "Laptop Checker",
+     "where": "Laptop",
      "at": "2027-01-01T20:42:06Z",
      "result": "Check finished"
     },
@@ -827,116 +1217,116 @@
      "what": "Working on the shared rule files",
      "for": "the business systems",
      "kind": "build",
-     "by": "Checker AI",
-     "where": "Third computer (laptop)",
+     "by": "Laptop Checker",
+     "where": "Laptop",
      "at": "2027-01-01T20:40:14Z",
      "result": "Finished"
     },
     {
-     "what": "Checking a new version",
+     "what": "Checking Studio Hull, no exact words for this job yet",
      "for": "Studio Hull",
      "kind": "check",
-     "by": "Checker AI",
-     "where": "computer not recorded",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
      "at": "2027-01-01T20:37:05Z",
      "result": "Check finished"
     },
     {
-     "what": "Checking a new version",
+     "what": "Checking the cooking app for the phone",
      "for": "World Recipe Book",
      "kind": "check",
-     "by": "Checker AI",
-     "where": "Second computer",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
      "at": "2027-01-01T20:36:00Z",
      "result": "Check finished"
     },
     {
-     "what": "Checking a new version",
+     "what": "Checking your own 3D print designs",
      "for": "Granite Belt 3D",
      "kind": "check",
-     "by": "Checker AI",
-     "where": "Second computer",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
      "at": "2027-01-01T20:29:46Z",
      "result": "Check finished"
     },
     {
-     "what": "Checking the business systems",
+     "what": "Checking the business systems, no exact words for this job yet",
      "for": "the business systems",
      "kind": "check",
-     "by": "Checker AI",
-     "where": "Second computer",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
      "at": "2027-01-01T20:29:15Z",
      "result": "Passed at 96"
     },
     {
-     "what": "Working on a video clip",
+     "what": "Working on the clip editor and new trial clips",
      "for": "Granite Storms",
      "kind": "build",
-     "by": "Builder AI",
-     "where": "Third computer (laptop)",
+     "by": "Laptop Builder",
+     "where": "Laptop",
      "at": "2027-01-01T20:24:10Z",
      "result": "Finished"
     },
     {
-     "what": "Working on a new version",
+     "what": "Working on your own 3D print designs",
      "for": "Granite Belt 3D",
      "kind": "build",
-     "by": "Builder AI",
-     "where": "Second computer",
+     "by": "Desktop Builder",
+     "where": "Desktop (second computer)",
      "at": "2027-01-01T20:17:03Z",
      "result": "Finished"
     },
     {
-     "what": "Working on a new version",
+     "what": "Working on the company size numbers",
      "for": "Shares & Crypto",
      "kind": "build",
-     "by": "Builder AI",
-     "where": "Third computer (laptop)",
+     "by": "Laptop Builder",
+     "where": "Laptop",
      "at": "2027-01-01T15:51:40Z",
      "result": "Finished"
     },
     {
-     "what": "Checking a new version",
+     "what": "Checking App Finder, no exact words for this job yet",
      "for": "App Finder",
      "kind": "check",
-     "by": "Checker AI",
-     "where": "Second computer",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
      "at": "2027-01-01T15:48:19Z",
      "result": "Check finished"
     },
     {
-     "what": "Checking the shared rule files",
+     "what": "Checking the 30-minute rule",
      "for": "the business systems",
      "kind": "check",
-     "by": "Checker AI",
-     "where": "Second computer",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
      "at": "2027-01-01T15:47:07Z",
      "result": "Passed at 89"
     },
     {
-     "what": "Checking a new version",
+     "what": "Checking My Progress, no exact words for this job yet",
      "for": "My Progress",
      "kind": "check",
-     "by": "Checker AI",
-     "where": "Third computer (laptop)",
+     "by": "Laptop Checker",
+     "where": "Laptop",
      "at": "2027-01-01T15:42:51Z",
      "result": "Passed at 89"
     },
     {
-     "what": "Checking a new version",
+     "what": "Checking World Recipe Book, no exact words for this job yet",
      "for": "World Recipe Book",
      "kind": "check",
-     "by": "Checker AI",
-     "where": "computer not recorded",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
      "at": "2027-01-01T15:41:59Z",
      "result": "Check finished"
     },
     {
-     "what": "Working on a new version",
+     "what": "Working on Studio Hull, no exact words for this job yet",
      "for": "Studio Hull",
      "kind": "build",
-     "by": "Checker AI",
-     "where": "Second computer",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
      "at": "2027-01-01T15:41:37Z",
      "result": "Finished"
     },
@@ -944,62 +1334,62 @@
      "what": "Checking the list of people with new ideas",
      "for": "My Progress",
      "kind": "check",
-     "by": "Builder AI",
-     "where": "Third computer (laptop)",
+     "by": "Laptop Builder",
+     "where": "Laptop",
      "at": "2027-01-01T15:34:55Z",
      "result": "Check finished"
     },
     {
-     "what": "Working on a new version",
+     "what": "Working on World Recipe Book, no exact words for this job yet, last try",
      "for": "World Recipe Book",
      "kind": "build",
-     "by": "Builder AI",
-     "where": "Second computer",
+     "by": "Desktop Builder",
+     "where": "Desktop (second computer)",
      "at": "2027-01-01T15:33:24Z",
      "result": "Finished"
     },
     {
-     "what": "Checking a new version",
+     "what": "Checking the lettering and names on this page",
      "for": "My Progress",
      "kind": "check",
-     "by": "Checker AI",
-     "where": "Third computer (laptop)",
+     "by": "Laptop Checker",
+     "where": "Laptop",
      "at": "2027-01-01T15:27:18Z",
      "result": "Passed at 85"
     },
     {
-     "what": "Working on a new version",
+     "what": "Working on Studio Hull, no exact words for this job yet",
      "for": "Studio Hull",
      "kind": "build",
-     "by": "Builder AI",
-     "where": "computer not recorded",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
      "at": "2027-01-01T15:23:12Z",
      "result": "Finished"
     },
     {
-     "what": "Working on the live version",
+     "what": "Working on the faults on the live site, on a private copy",
      "for": "App Finder",
      "kind": "build",
-     "by": "Builder AI",
-     "where": "Second computer",
+     "by": "Desktop Builder",
+     "where": "Desktop (second computer)",
      "at": "2027-01-01T15:18:10Z",
      "result": "Finished"
     },
     {
-     "what": "Checking a new version",
+     "what": "Working on the lettering and names on this page",
      "for": "My Progress",
-     "kind": "check",
-     "by": "Builder AI",
-     "where": "Third computer (laptop)",
+     "kind": "build",
+     "by": "Laptop Builder",
+     "where": "Laptop",
      "at": "2027-01-01T15:13:21Z",
-     "result": "Check finished"
+     "result": "Finished"
     },
     {
-     "what": "Working on a new version",
+     "what": "Working on the cooking app for the phone",
      "for": "World Recipe Book",
      "kind": "build",
-     "by": "Builder AI",
-     "where": "computer not recorded",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
      "at": "2027-01-01T15:06:56Z",
      "result": "Finished"
     },
@@ -1007,53 +1397,53 @@
      "what": "Checking a private project",
      "for": "a private project",
      "kind": "check",
-     "by": "Checker AI",
-     "where": "Second computer",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
      "at": "2027-01-01T15:00:22Z",
      "result": "Check finished"
     },
     {
-     "what": "Checking the business systems",
+     "what": "Checking the sky camera app",
      "for": "the business systems",
      "kind": "check",
-     "by": "Checker AI",
-     "where": "computer not recorded",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
      "at": "2027-01-01T14:56:39Z",
      "result": "Check finished"
     },
     {
-     "what": "Working on the shared rule files",
+     "what": "Working on the 30-minute rule, last try",
      "for": "the business systems",
      "kind": "build",
-     "by": "Builder AI",
-     "where": "Second computer",
+     "by": "Desktop Builder",
+     "where": "Desktop (second computer)",
      "at": "2027-01-01T14:53:25Z",
      "result": "Finished"
     },
     {
-     "what": "Working on the business systems",
+     "what": "Working on what is using the disk space",
      "for": "the business systems",
      "kind": "build",
-     "by": "Checker AI",
-     "where": "Third computer (laptop)",
+     "by": "Laptop Checker",
+     "where": "Laptop",
      "at": "2027-01-01T14:52:54Z",
      "result": "Finished"
     },
     {
-     "what": "Checking a new version",
+     "what": "Checking your own 3D print designs",
      "for": "Granite Belt 3D",
      "kind": "check",
-     "by": "Checker AI",
-     "where": "computer not recorded",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
      "at": "2027-01-01T14:44:22Z",
      "result": "Check finished"
     },
     {
-     "what": "Checking a video clip",
+     "what": "Checking the sky clip and its opening",
      "for": "Granite Storms",
      "kind": "check",
-     "by": "Checker AI",
-     "where": "computer not recorded",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
      "at": "2027-01-01T14:29:19Z",
      "result": "Check finished"
     },
@@ -1061,53 +1451,53 @@
      "what": "Working on new designs",
      "for": "Your own 3D designs",
      "kind": "build",
-     "by": "Builder AI",
-     "where": "Second computer",
+     "by": "Desktop Builder",
+     "where": "Desktop (second computer)",
      "at": "2027-01-01T14:29:19Z",
      "result": "Finished"
     },
     {
-     "what": "Working on the team brains",
+     "what": "Working on the live Brains number",
      "for": "My Progress",
      "kind": "build",
-     "by": "Builder AI",
+     "by": "Main Computer Builder",
      "where": "Main computer",
      "at": "2027-01-01T14:22:35Z",
      "result": "Finished"
     },
     {
-     "what": "Checking the team brains",
+     "what": "Checking the live Brains number",
      "for": "My Progress",
      "kind": "check",
-     "by": "Checker AI",
-     "where": "Third computer (laptop)",
+     "by": "Laptop Checker",
+     "where": "Laptop",
      "at": "2027-01-01T14:16:01Z",
      "result": "Passed at 88"
     },
     {
-     "what": "Working on the team brains",
+     "what": "Working on the live Brains number",
      "for": "My Progress",
      "kind": "build",
-     "by": "Builder AI",
-     "where": "Second computer",
+     "by": "Desktop Builder",
+     "where": "Desktop (second computer)",
      "at": "2027-01-01T14:03:33Z",
      "result": "Finished"
     },
     {
-     "what": "Working on a new version",
+     "what": "Working on how parked projects are shown",
      "for": "My Progress",
      "kind": "build",
-     "by": "Builder AI",
+     "by": "Main Computer Builder",
      "where": "Main computer",
      "at": "2027-01-01T13:26:31Z",
      "result": "Finished"
     },
     {
-     "what": "Checking a new version",
+     "what": "Checking how parked projects are shown",
      "for": "My Progress",
      "kind": "check",
-     "by": "Checker AI",
-     "where": "Third computer (laptop)",
+     "by": "Laptop Checker",
+     "where": "Laptop",
      "at": "2027-01-01T13:18:09Z",
      "result": "Passed at 86"
     }
@@ -1118,16 +1508,16 @@
   {
    "id": "builder",
    "name": "Builder AI",
-   "used": 45,
-   "read_at": "2027-01-01T21:20:11Z",
+   "used": 46,
+   "read_at": "2027-01-01T21:32:00Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 83,
-   "read_at": "2027-01-01T21:20:11Z",
-   "tone": "bad"
+   "read_at": "2027-01-01T21:33:00Z",
+   "tone": "watch"
   }
  ],
  "checks_today": {
