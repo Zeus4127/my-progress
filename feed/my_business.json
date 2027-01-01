@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T05:46:09Z",
+ "made_at": "2027-01-01T05:48:30Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "7 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
+  "detail": "5 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -23,7 +23,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T05:40:09Z",
+   "heard_at": "2027-01-01T05:47:35Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -34,27 +34,17 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T05:40:09Z",
+   "heard_at": "2027-01-01T05:47:35Z",
    "jobs": [
     {
      "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
-     "since": "2027-01-01T05:39:48Z",
+     "since": "2027-01-01T05:47:35Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
-     "where": "Main computer"
-    },
-    {
-     "what": "Checking the shared rule files",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-01T05:40:09Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Main computer"
+     "where": "computer not recorded"
     }
    ],
    "checked_by": "A different AI, never its own"
@@ -129,21 +119,10 @@
    "name": "Studio Hull",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-01T04:50:12Z",
-   "jobs": [
-    {
-     "what": "Checking the live version",
-     "for": "Studio Hull",
-     "kind": "check",
-     "since": "2027-01-01T04:50:12Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Second computer"
-    }
-   ],
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-01T05:47:25Z",
+   "jobs": [],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -153,13 +132,13 @@
    "group": "project",
    "state": "working",
    "note": "Failed its newest check",
-   "heard_at": "2027-01-01T05:28:38Z",
+   "heard_at": "2027-01-01T05:47:14Z",
    "jobs": [
     {
-     "what": "Working on a new version",
+     "what": "Working on the shop items, one by one",
      "for": "Granite Belt 3D",
      "kind": "build",
-     "since": "2027-01-01T05:28:38Z",
+     "since": "2027-01-01T05:47:14Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
@@ -294,9 +273,9 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T05:40:09Z",
+   "heard_at": "2027-01-01T05:47:35Z",
    "busy": 31,
-   "memory": 83,
+   "memory": 82,
    "too_busy": false
   },
   {
@@ -323,16 +302,8 @@
    "name": "Builder AI",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-01T05:39:48Z",
+   "heard_at": "2027-01-01T05:46:15Z",
    "jobs": [
-    {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-01T05:39:48Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
     {
      "what": "Working on a video clip",
      "for": "Granite Thunder",
@@ -349,18 +320,9 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "main",
-   "state": "working",
-   "heard_at": "2027-01-01T05:40:09Z",
-   "jobs": [
-    {
-     "what": "Checking the shared rule files",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-01T05:40:09Z",
-     "checked_by": "This job is the check",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-01T05:46:15Z",
+   "jobs": [],
    "problems": 1
   },
   {
@@ -378,18 +340,9 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "second",
-   "state": "working",
-   "heard_at": "2027-01-01T05:28:41Z",
-   "jobs": [
-    {
-     "what": "Checking the live version",
-     "for": "Studio Hull",
-     "kind": "check",
-     "since": "2027-01-01T04:50:12Z",
-     "checked_by": "This job is the check",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-01T05:47:25Z",
+   "jobs": [],
    "problems": 0
   },
   {
@@ -572,9 +525,9 @@
    "name": "Studio Hull",
    "score": 96,
    "verdict": "pass",
-   "checked_at": "2026-12-29T23:22:00Z",
-   "change": 8,
-   "changed_since": true,
+   "checked_at": "2027-01-01T04:57:20Z",
+   "change": 0,
+   "changed_since": false,
    "parts": [],
    "note": "",
    "live": true
@@ -761,6 +714,16 @@
    "name": "Being built",
    "items": [
     {
+     "what": "Working on the shop items, one by one",
+     "for": "Granite Belt 3D",
+     "kind": "build",
+     "since": "2027-01-01T05:47:14Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "computer not recorded"
+    },
+    {
      "what": "Working on a private project",
      "for": "a private project",
      "kind": "build",
@@ -774,17 +737,7 @@
      "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
-     "since": "2027-01-01T05:39:48Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "Main computer"
-    },
-    {
-     "what": "Working on a new version",
-     "for": "Granite Belt 3D",
-     "kind": "build",
-     "since": "2027-01-01T05:28:38Z",
+     "since": "2027-01-01T05:47:35Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
@@ -815,28 +768,7 @@
   {
    "id": "checking",
    "name": "Being checked",
-   "items": [
-    {
-     "what": "Checking the shared rule files",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-01T05:40:09Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Main computer"
-    },
-    {
-     "what": "Checking the live version",
-     "for": "Studio Hull",
-     "kind": "check",
-     "since": "2027-01-01T04:50:12Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Second computer"
-    }
-   ]
+   "items": []
   },
   {
    "id": "ready",
@@ -847,6 +779,42 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the live version",
+     "for": "Studio Hull",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Second computer",
+     "at": "2027-01-01T05:47:25Z",
+     "result": "Passed at 96"
+    },
+    {
+     "what": "Working on a new version",
+     "for": "Granite Belt 3D",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "computer not recorded",
+     "at": "2027-01-01T05:47:14Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2027-01-01T05:46:15Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Checking the shared rule files",
+     "for": "the business systems",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Main computer",
+     "at": "2027-01-01T05:46:15Z",
+     "result": "Check finished"
+    },
     {
      "what": "Working on the business systems",
      "for": "the business systems",
@@ -1623,7 +1591,7 @@
   }
  ],
  "checks_today": {
-  "passed": 16,
+  "passed": 17,
   "failed": 10
  },
  "records_missing": 0
