@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T15:10:43Z",
+ "made_at": "2027-01-01T15:16:07Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -17,7 +17,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T15:07:21Z",
+   "heard_at": "2027-01-01T15:13:21Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -114,16 +114,16 @@
    "group": "project",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T14:22:56Z",
+   "heard_at": "2027-01-01T15:13:21Z",
    "jobs": [
     {
      "what": "Checking a new version",
      "for": "My Progress",
      "kind": "check",
-     "since": "2027-01-01T14:22:56Z",
+     "since": "2027-01-01T15:13:21Z",
      "checked_by": "This job is the check",
      "long": false,
-     "by": "Builder AI",
+     "by": "Checker AI",
      "where": "Third computer (laptop)"
     }
    ],
@@ -343,10 +343,10 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T15:07:04Z",
-   "busy": 12,
-   "memory": 82,
-   "too_busy": false
+   "heard_at": "2027-01-01T15:15:22Z",
+   "busy": 16,
+   "memory": 86,
+   "too_busy": true
   },
   {
    "id": "second",
@@ -446,16 +446,8 @@
    "name": "Builder AI",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-01T14:34:25Z",
+   "heard_at": "2027-01-01T15:13:21Z",
    "jobs": [
-    {
-     "what": "Checking a new version",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-01T14:22:56Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
     {
      "what": "Working on a new version",
      "for": "Shares & Crypto",
@@ -480,9 +472,18 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "third",
-   "state": "waiting",
-   "heard_at": "2027-01-01T14:52:54Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-01T15:13:21Z",
+   "jobs": [
+    {
+     "what": "Checking a new version",
+     "for": "My Progress",
+     "kind": "check",
+     "since": "2027-01-01T15:13:21Z",
+     "checked_by": "This job is the check",
+     "long": false
+    }
+   ],
    "problems": 0
   }
  ],
@@ -556,9 +557,9 @@
    "id": "brains",
    "name": "Brains",
    "ring": {
-    "n": 6,
+    "n": 3,
     "of": 9,
-    "warn": 3,
+    "warn": 6,
     "bad": 0,
     "unknown": 0
    },
@@ -567,7 +568,7 @@
    "checked_at": "2027-01-01T15:05:12Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 2:05 am, 2 Jan: 6 of 9 good. Problem: all three seats on the laptop (its copy of the shared rules differs).",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 2:05 am, 2 Jan: 3 of 9 good. Problem: all three seats on the main computer (its computer is too busy); all three seats on the laptop (its copy of the shared rules differs).",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -925,10 +926,10 @@
      "what": "Checking a new version",
      "for": "My Progress",
      "kind": "check",
-     "since": "2027-01-01T14:22:56Z",
+     "since": "2027-01-01T15:13:21Z",
      "checked_by": "This job is the check",
      "long": false,
-     "by": "Builder AI",
+     "by": "Checker AI",
      "where": "Third computer (laptop)"
     },
     {
@@ -952,6 +953,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking a new version",
+     "for": "My Progress",
+     "kind": "check",
+     "by": "Builder AI",
+     "where": "Third computer (laptop)",
+     "at": "2027-01-01T15:13:21Z",
+     "result": "Check finished"
+    },
     {
      "what": "Working on a new version",
      "for": "World Recipe Book",
@@ -1077,14 +1087,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 44,
-   "read_at": "2027-01-01T15:07:04Z",
+   "read_at": "2027-01-01T15:15:22Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 81,
-   "read_at": "2027-01-01T15:07:04Z",
+   "read_at": "2027-01-01T15:15:22Z",
    "tone": "bad"
   }
  ],
