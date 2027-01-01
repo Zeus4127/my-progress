@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T07:18:29Z",
+ "made_at": "2027-01-01T07:23:51Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -262,25 +262,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T07:05:11Z",
-   "busy": 16,
-   "memory": 83,
-   "too_busy": false
+   "heard_at": "2027-01-01T07:20:11Z",
+   "busy": 15,
+   "memory": 88,
+   "too_busy": true
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T07:05:12Z",
-   "busy": 14,
+   "heard_at": "2027-01-01T07:20:12Z",
+   "busy": 3,
    "memory": 23,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T07:05:11Z",
-   "busy": 9,
-   "memory": 55,
+   "heard_at": "2027-01-01T07:20:11Z",
+   "busy": 35,
+   "memory": 62,
    "too_busy": false
   }
  ],
@@ -1604,14 +1604,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 37,
-   "read_at": "2027-01-01T07:05:12Z",
+   "read_at": "2027-01-01T07:20:12Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 76,
-   "read_at": "2027-01-01T07:05:12Z",
+   "read_at": "2027-01-01T07:20:12Z",
    "tone": "watch"
   }
  ],
