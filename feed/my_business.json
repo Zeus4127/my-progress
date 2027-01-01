@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T14:09:25Z",
+ "made_at": "2027-01-01T14:21:51Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -17,7 +17,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T14:04:19Z",
+   "heard_at": "2027-01-01T14:16:41Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -103,17 +103,17 @@
    "group": "project",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T14:03:52Z",
+   "heard_at": "2027-01-01T14:16:41Z",
    "jobs": [
     {
-     "what": "Checking the team brains",
+     "what": "Working on the team brains",
      "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-01T14:03:52Z",
-     "checked_by": "This job is the check",
+     "kind": "build",
+     "since": "2027-01-01T14:16:41Z",
+     "checked_by": "Checker AI",
      "long": false,
-     "by": "Checker AI",
-     "where": "Third computer (laptop)"
+     "by": "Builder AI",
+     "where": "Main computer"
     }
    ],
    "checked_by": "A different AI, never its own"
@@ -299,25 +299,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T14:05:11Z",
-   "busy": 7,
+   "heard_at": "2027-01-01T14:20:11Z",
+   "busy": 12,
    "memory": 79,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T14:05:12Z",
-   "busy": 11,
+   "heard_at": "2027-01-01T14:20:12Z",
+   "busy": 24,
    "memory": 25,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T14:05:11Z",
-   "busy": 24,
-   "memory": 55,
+   "heard_at": "2027-01-01T14:20:11Z",
+   "busy": 3,
+   "memory": 51,
    "too_busy": false
   }
  ],
@@ -327,9 +327,18 @@
    "ai": "builder",
    "name": "Builder AI",
    "computer": "main",
-   "state": "waiting",
-   "heard_at": "2027-01-01T13:26:31Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-01T14:16:41Z",
+   "jobs": [
+    {
+     "what": "Working on the team brains",
+     "for": "My Progress",
+     "kind": "build",
+     "since": "2027-01-01T14:16:41Z",
+     "checked_by": "Checker AI",
+     "long": false
+    }
+   ],
    "problems": 2
   },
   {
@@ -402,18 +411,9 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "third",
-   "state": "working",
-   "heard_at": "2027-01-01T14:03:52Z",
-   "jobs": [
-    {
-     "what": "Checking the team brains",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-01T14:03:52Z",
-     "checked_by": "This job is the check",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-01T14:16:01Z",
+   "jobs": [],
    "problems": 0
   }
  ],
@@ -486,13 +486,19 @@
   {
    "id": "brains",
    "name": "Brains",
-   "ring": null,
+   "ring": {
+    "n": 6,
+    "of": 9,
+    "warn": 3,
+    "bad": 0,
+    "unknown": 0
+   },
    "score": null,
    "verdict": "none",
-   "checked_at": null,
+   "checked_at": "2027-01-01T14:20:11Z",
    "change": null,
    "changed_since": false,
-   "note": "The brains have no single score. These parts were checked. The last team check is too old to use.",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 1:20 am, 2 Jan: 6 of 9 good. Problem: all three seats on the laptop (its copy of the shared rules differs).",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -519,7 +525,7 @@
      "changed_since": false
     }
    ],
-   "good_until": null,
+   "good_until": "2027-01-01T15:05:11Z",
    "live": false
   },
   {
@@ -771,6 +777,16 @@
      "where": "computer not recorded"
     },
     {
+     "what": "Working on the team brains",
+     "for": "My Progress",
+     "kind": "build",
+     "since": "2027-01-01T14:16:41Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Main computer"
+    },
+    {
      "what": "Working on sample clips",
      "for": "Granite Thunder",
      "kind": "build",
@@ -817,16 +833,6 @@
    "name": "Being checked",
    "items": [
     {
-     "what": "Checking the team brains",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-01T14:03:52Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Third computer (laptop)"
-    },
-    {
      "what": "Checking a video clip",
      "for": "Granite Storms",
      "kind": "check",
@@ -847,6 +853,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the team brains",
+     "for": "My Progress",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Third computer (laptop)",
+     "at": "2027-01-01T14:16:01Z",
+     "result": "Passed at 88"
+    },
     {
      "what": "Working on the team brains",
      "for": "My Progress",
@@ -882,19 +897,19 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 43,
-   "read_at": "2027-01-01T14:05:12Z",
+   "read_at": "2027-01-01T14:20:12Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
-   "used": 80,
-   "read_at": "2027-01-01T14:05:12Z",
+   "used": 81,
+   "read_at": "2027-01-01T14:20:12Z",
    "tone": "bad"
   }
  ],
  "checks_today": {
-  "passed": 1,
+  "passed": 2,
   "failed": 0
  },
  "records_missing": 0
