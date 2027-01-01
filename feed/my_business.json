@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T14:21:51Z",
+ "made_at": "2027-01-01T14:27:17Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -17,7 +17,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T14:16:41Z",
+   "heard_at": "2027-01-01T14:22:56Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -103,17 +103,17 @@
    "group": "project",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T14:16:41Z",
+   "heard_at": "2027-01-01T14:22:56Z",
    "jobs": [
     {
-     "what": "Working on the team brains",
+     "what": "Checking a new version",
      "for": "My Progress",
-     "kind": "build",
-     "since": "2027-01-01T14:16:41Z",
-     "checked_by": "Checker AI",
+     "kind": "check",
+     "since": "2027-01-01T14:22:56Z",
+     "checked_by": "This job is the check",
      "long": false,
      "by": "Builder AI",
-     "where": "Main computer"
+     "where": "Third computer (laptop)"
     }
    ],
    "checked_by": "A different AI, never its own"
@@ -327,18 +327,9 @@
    "ai": "builder",
    "name": "Builder AI",
    "computer": "main",
-   "state": "working",
-   "heard_at": "2027-01-01T14:16:41Z",
-   "jobs": [
-    {
-     "what": "Working on the team brains",
-     "for": "My Progress",
-     "kind": "build",
-     "since": "2027-01-01T14:16:41Z",
-     "checked_by": "Checker AI",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-01T14:22:35Z",
+   "jobs": [],
    "problems": 2
   },
   {
@@ -401,9 +392,18 @@
    "ai": "builder",
    "name": "Builder AI",
    "computer": "third",
-   "state": "quiet",
-   "heard_at": "2027-01-01T12:40:12Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-01T14:22:56Z",
+   "jobs": [
+    {
+     "what": "Checking a new version",
+     "for": "My Progress",
+     "kind": "check",
+     "since": "2027-01-01T14:22:56Z",
+     "checked_by": "This job is the check",
+     "long": false
+    }
+   ],
    "problems": 0
   },
   {
@@ -777,16 +777,6 @@
      "where": "computer not recorded"
     },
     {
-     "what": "Working on the team brains",
-     "for": "My Progress",
-     "kind": "build",
-     "since": "2027-01-01T14:16:41Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "Main computer"
-    },
-    {
      "what": "Working on sample clips",
      "for": "Granite Thunder",
      "kind": "build",
@@ -833,6 +823,16 @@
    "name": "Being checked",
    "items": [
     {
+     "what": "Checking a new version",
+     "for": "My Progress",
+     "kind": "check",
+     "since": "2027-01-01T14:22:56Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Third computer (laptop)"
+    },
+    {
      "what": "Checking a video clip",
      "for": "Granite Storms",
      "kind": "check",
@@ -853,6 +853,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on the team brains",
+     "for": "My Progress",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2027-01-01T14:22:35Z",
+     "result": "Finished"
+    },
     {
      "what": "Checking the team brains",
      "for": "My Progress",
