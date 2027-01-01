@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T12:22:05Z",
+ "made_at": "2027-01-01T12:27:30Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "9 active jobs. 5 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto, App Finder. 1 thing needs you."
+  "detail": "7 active jobs. 5 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto, App Finder. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -23,7 +23,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T12:19:17Z",
+   "heard_at": "2027-01-01T12:23:23Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -34,29 +34,8 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T12:19:17Z",
-   "jobs": [
-    {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-01T12:19:17Z",
-     "checked_by": "Builder AI",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Third computer (laptop)"
-    },
-    {
-     "what": "Checking the shared rule files",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-01T12:02:43Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Second computer"
-    }
-   ],
+   "heard_at": "2027-01-01T12:22:19Z",
+   "jobs": [],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -120,17 +99,17 @@
    "group": "project",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T11:52:06Z",
+   "heard_at": "2027-01-01T12:23:23Z",
    "jobs": [
     {
-     "what": "Working on a new version",
+     "what": "Checking a new version",
      "for": "My Progress",
-     "kind": "build",
-     "since": "2027-01-01T11:52:06Z",
-     "checked_by": "Checker AI",
+     "kind": "check",
+     "since": "2027-01-01T12:23:23Z",
+     "checked_by": "This job is the check",
      "long": false,
-     "by": "Builder AI",
-     "where": "Second computer"
+     "by": "Checker AI",
+     "where": "Third computer (laptop)"
     }
    ],
    "checked_by": "A different AI, never its own"
@@ -365,21 +344,13 @@
    "name": "Builder AI",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-01T12:06:53Z",
+   "heard_at": "2027-01-01T12:23:23Z",
    "jobs": [
     {
      "what": "Working on a new version",
      "for": "Granite Belt 3D",
      "kind": "build",
      "since": "2027-01-01T12:06:53Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
-    {
-     "what": "Working on a new version",
-     "for": "My Progress",
-     "kind": "build",
-     "since": "2027-01-01T11:52:06Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -392,16 +363,8 @@
    "name": "Checker AI",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-01T12:04:04Z",
+   "heard_at": "2027-01-01T12:22:19Z",
    "jobs": [
-    {
-     "what": "Checking the shared rule files",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-01T12:02:43Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
     {
      "what": "Working on a new version",
      "for": "Pitch sites",
@@ -438,21 +401,21 @@
    "name": "Checker AI",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-01T12:19:17Z",
+   "heard_at": "2027-01-01T12:23:23Z",
    "jobs": [
-    {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-01T12:19:17Z",
-     "checked_by": "Builder AI",
-     "long": false
-    },
     {
      "what": "Checking a private project",
      "for": "a private project",
      "kind": "check",
      "since": "2027-01-01T11:43:06Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Checking a new version",
+     "for": "My Progress",
+     "kind": "check",
+     "since": "2027-01-01T12:23:23Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -809,16 +772,6 @@
      "where": "Third computer (laptop)"
     },
     {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-01T12:19:17Z",
-     "checked_by": "Builder AI",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Third computer (laptop)"
-    },
-    {
      "what": "Working on the live channels",
      "for": "Granite Thunder",
      "kind": "build",
@@ -833,16 +786,6 @@
      "for": "Granite Belt 3D",
      "kind": "build",
      "since": "2027-01-01T12:06:53Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "Second computer"
-    },
-    {
-     "what": "Working on a new version",
-     "for": "My Progress",
-     "kind": "build",
-     "since": "2027-01-01T11:52:06Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
@@ -875,14 +818,14 @@
      "where": "Third computer (laptop)"
     },
     {
-     "what": "Checking the shared rule files",
-     "for": "the business systems",
+     "what": "Checking a new version",
+     "for": "My Progress",
      "kind": "check",
-     "since": "2027-01-01T12:02:43Z",
+     "since": "2027-01-01T12:23:23Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Checker AI",
-     "where": "Second computer"
+     "where": "Third computer (laptop)"
     }
    ]
   },
@@ -895,6 +838,33 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on a new version",
+     "for": "My Progress",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Second computer",
+     "at": "2027-01-01T12:23:23Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Checking the shared rule files",
+     "for": "the business systems",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Second computer",
+     "at": "2027-01-01T12:22:19Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Checker AI",
+     "where": "Third computer (laptop)",
+     "at": "2027-01-01T12:22:10Z",
+     "result": "Finished"
+    },
     {
      "what": "Checking the live version",
      "for": "Social Manager",
