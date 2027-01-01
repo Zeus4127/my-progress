@@ -1,10 +1,5 @@
 [
   {
-    "project": "studio",
-    "when": "Ready",
-    "text": "Studio Hull: New website ready: passed, 92 out of 100, waiting for your yes. Type: yes push: Studio Hull"
-  },
-  {
     "project": "print",
     "when": "Ready",
     "text": "Granite Belt 3D: New website ready: passed, 94 out of 100, waiting for your yes. Type: yes push: Granite Belt 3D"

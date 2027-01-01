@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T04:23:50Z",
+ "made_at": "2027-01-01T04:37:27Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "2 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 3 things need you."
+  "detail": "3 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 3 things need you."
  },
  "needs_you": [
   {
@@ -33,7 +33,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T04:23:31Z",
+   "heard_at": "2027-01-01T04:37:24Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -44,17 +44,17 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T04:23:31Z",
+   "heard_at": "2027-01-01T04:37:24Z",
    "jobs": [
     {
      "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
-     "since": "2027-01-01T04:23:31Z",
+     "since": "2027-01-01T04:37:24Z",
      "checked_by": "Checker AI",
      "long": false,
-     "by": "AI worker",
-     "where": "Main computer"
+     "by": "Builder AI",
+     "where": "computer not recorded"
     },
     {
      "what": "Working on the business systems",
@@ -107,10 +107,21 @@
    "name": "Studio Hull",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-01T04:15:29Z",
-   "jobs": [],
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-01T04:37:21Z",
+   "jobs": [
+    {
+     "what": "Checking the plan",
+     "for": "Studio Hull",
+     "kind": "check",
+     "since": "2027-01-01T04:37:21Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Checker AI",
+     "where": "computer not recorded"
+    }
+   ],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -250,25 +261,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T04:20:11Z",
-   "busy": 18,
-   "memory": 75,
+   "heard_at": "2027-01-01T04:35:10Z",
+   "busy": 10,
+   "memory": 82,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T04:20:12Z",
-   "busy": 5,
+   "heard_at": "2027-01-01T04:35:12Z",
+   "busy": 8,
    "memory": 23,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T04:20:11Z",
-   "busy": 5,
-   "memory": 57,
+   "heard_at": "2027-01-01T04:35:11Z",
+   "busy": 6,
+   "memory": 59,
    "too_busy": false
   }
  ],
@@ -685,11 +696,11 @@
      "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
-     "since": "2027-01-01T04:23:31Z",
+     "since": "2027-01-01T04:37:24Z",
      "checked_by": "Checker AI",
      "long": false,
-     "by": "AI worker",
-     "where": "Main computer"
+     "by": "Builder AI",
+     "where": "computer not recorded"
     },
     {
      "what": "Working on the business systems",
@@ -706,7 +717,18 @@
   {
    "id": "checking",
    "name": "Being checked",
-   "items": []
+   "items": [
+    {
+     "what": "Checking the plan",
+     "for": "Studio Hull",
+     "kind": "check",
+     "since": "2027-01-01T04:37:21Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Checker AI",
+     "where": "computer not recorded"
+    }
+   ]
   },
   {
    "id": "ready",
@@ -728,6 +750,24 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "AI worker",
+     "where": "Main computer",
+     "at": "2027-01-01T04:36:52Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "computer not recorded",
+     "at": "2027-01-01T04:35:17Z",
+     "result": "Finished"
+    },
     {
      "what": "Checking a new version",
      "for": "Studio Hull",
@@ -1384,14 +1424,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 36,
-   "read_at": "2027-01-01T04:20:12Z",
+   "read_at": "2027-01-01T04:35:10Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 75,
-   "read_at": "2027-01-01T04:20:12Z",
+   "read_at": "2027-01-01T04:35:10Z",
    "tone": "watch"
   }
  ],
