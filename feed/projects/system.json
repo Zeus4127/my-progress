@@ -9,7 +9,7 @@
  "next_step": "Keeps checking by itself.",
  "working_now": "",
  "next_up": "Keeps checking by itself.",
- "needs_owner": "Nightly second copy did not finish on time.",
+ "needs_owner": "",
  "picture": "",
  "live_link": "",
  "items": [],
@@ -41,11 +41,15 @@
   },
   {
    "date": "2027-01-01",
-   "text": "Main computer jobs: Nightly second copy did not finish on time"
+   "text": "Main computer jobs: No problems reported."
   },
   {
    "date": "2027-01-01",
-   "text": "Overall: needs a look: Main computer jobs."
+   "text": "Overall: everything checked is running."
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Earlier: needed a look: Main computer jobs."
   },
   {
    "date": "2027-01-01",
