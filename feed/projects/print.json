@@ -8,11 +8,11 @@
   "checked_at": "2027-01-01T14:08:14+11:00",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Live website not passed.",
-  "next_step": "Waiting for your yes to put the new website live.",
-  "working_now": "Live website: not passed, 78 out of 100, checked 30 Dec. It has changed since that check. New website ready: passed, 94 out of 100, waiting for your yes.",
-  "next_up": "Waiting for your yes to put the new website live.",
-  "needs_owner": "New website ready: passed, 94 out of 100, waiting for your yes. Type: yes push: Granite Belt 3D",
-  "say_to_approve": "yes push: Granite Belt 3D",
+  "next_step": "Check the current live website again and fix any faults still there.",
+  "working_now": "Live website: not passed, 78 out of 100, checked 30 Dec. It has changed since that check. New website: passed, 94 out of 100, checked 1 Jan. On hold, nothing to approve.",
+  "next_up": "Check the current live website again and fix any faults still there.",
+  "needs_owner": "",
+  "say_to_approve": "",
   "picture": "granite-belt-3d",
   "live_link": "zeus4127.github.io/granite-belt-3d",
   "items": [
@@ -23,7 +23,7 @@
       "score_kind": "fail",
       "stage": "live",
       "score_words": "Live website: not passed, 78 out of 100, checked 30 Dec. It has changed since that check.",
-      "state": "Live website: not passed, 78 out of 100, checked 30 Dec. It has changed since that check. New website ready: passed, 94 out of 100, waiting for your yes.",
+      "state": "Live website: not passed, 78 out of 100, checked 30 Dec. It has changed since that check. New website: passed, 94 out of 100, checked 1 Jan. On hold, nothing to approve.",
       "live_link": "zeus4127.github.io/granite-belt-3d",
       "fail_score": 78
     }
@@ -32,7 +32,7 @@
   "report": [
     {
       "date": "2027-01-01",
-      "text": "New website ready: passed, 94 out of 100, waiting for your yes."
+      "text": "New website: passed, 94 out of 100, checked 1 Jan. On hold, nothing to approve."
     },
     {
       "date": "2026-12-30",
@@ -40,7 +40,7 @@
     }
   ],
   "ideas": [],
-  "ready_score": 94,
+  "ready_score": null,
   "metrics": {
     "look": null,
     "gate": 74
