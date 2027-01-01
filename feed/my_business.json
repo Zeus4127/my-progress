@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T03:22:39Z",
+ "made_at": "2027-01-01T03:32:15Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -28,7 +28,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T03:19:01Z",
+   "heard_at": "2027-01-01T03:31:26Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -159,16 +159,16 @@
    "group": "project",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T03:00:20Z",
+   "heard_at": "2027-01-01T03:31:26Z",
    "jobs": [
     {
-     "what": "Checking the shared rule files",
+     "what": "Working on the shared rule files",
      "for": "Acreage Finder",
-     "kind": "check",
-     "since": "2027-01-01T03:00:20Z",
-     "checked_by": "This job is the check",
+     "kind": "build",
+     "since": "2027-01-01T03:31:26Z",
+     "checked_by": "Checker AI",
      "long": false,
-     "by": "Checker AI",
+     "by": "Builder AI",
      "where": "Main computer"
     }
    ],
@@ -296,8 +296,16 @@
    "name": "Builder AI",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-01T03:19:01Z",
+   "heard_at": "2027-01-01T03:31:26Z",
    "jobs": [
+    {
+     "what": "Working on the shared rule files",
+     "for": "Acreage Finder",
+     "kind": "build",
+     "since": "2027-01-01T03:31:26Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
     {
      "what": "Working on the business systems",
      "for": "the business systems",
@@ -330,18 +338,9 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "main",
-   "state": "working",
-   "heard_at": "2027-01-01T03:19:00Z",
-   "jobs": [
-    {
-     "what": "Checking the shared rule files",
-     "for": "Acreage Finder",
-     "kind": "check",
-     "since": "2027-01-01T03:00:20Z",
-     "checked_by": "This job is the check",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-01T03:31:26Z",
+   "jobs": [],
    "problems": 1
   },
   {
@@ -724,6 +723,16 @@
    "name": "Being built",
    "items": [
     {
+     "what": "Working on the shared rule files",
+     "for": "Acreage Finder",
+     "kind": "build",
+     "since": "2027-01-01T03:31:26Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Main computer"
+    },
+    {
      "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
@@ -758,18 +767,7 @@
   {
    "id": "checking",
    "name": "Being checked",
-   "items": [
-    {
-     "what": "Checking the shared rule files",
-     "for": "Acreage Finder",
-     "kind": "check",
-     "since": "2027-01-01T03:00:20Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Checker AI",
-     "where": "Main computer"
-    }
-   ]
+   "items": []
   },
   {
    "id": "ready",
@@ -786,6 +784,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the shared rule files",
+     "for": "Acreage Finder",
+     "kind": "check",
+     "by": "Checker AI",
+     "where": "Main computer",
+     "at": "2027-01-01T03:31:26Z",
+     "result": "Did not pass"
+    },
     {
      "what": "Checking a new version",
      "for": "Studio Hull",
