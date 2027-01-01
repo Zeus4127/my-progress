@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T22:28:01Z",
+ "made_at": "2027-01-01T22:33:21Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "2 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. 2 things need you."
+  "detail": "3 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. 2 things need you."
  },
  "needs_you": [
   {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T22:04:55Z",
+   "heard_at": "2027-01-01T22:29:50Z",
    "jobs": [],
-   "now": "Looking after 2 open jobs",
+   "now": "Looking after 3 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "My Progress",
-     "at": "2027-01-01T22:04:55Z",
+     "result": "Granite Thunder",
+     "at": "2027-01-01T22:29:50Z",
      "where": null
     }
    ],
@@ -87,8 +87,18 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-01T22:03:24Z",
+   "heard_at": "2027-01-01T22:29:50Z",
    "jobs": [
+    {
+     "what": "Working on the plan",
+     "for": "Granite Thunder",
+     "kind": "build",
+     "since": "2027-01-01T22:29:50Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Laptop Builder",
+     "where": "Laptop"
+    },
     {
      "what": "Working on a video clip",
      "for": "Granite Storms",
@@ -656,8 +666,16 @@
    "ai": "builder",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-01T22:01:51Z",
+   "heard_at": "2027-01-01T22:29:50Z",
    "jobs": [
+    {
+     "what": "Working on the plan",
+     "for": "Granite Thunder",
+     "kind": "build",
+     "since": "2027-01-01T22:29:50Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
     {
      "what": "Working on a video clip",
      "for": "Granite Storms",
@@ -1019,11 +1037,6 @@
    "name": "Waiting",
    "items": [
     {
-     "what": "Fix it, then check it again",
-     "for": "Granite Thunder",
-     "at": "2026-12-31T20:23:22Z"
-    },
-    {
      "what": "Check it again, it changed since its last check",
      "for": "My Progress",
      "at": "2026-12-31T12:49:15Z"
@@ -1068,6 +1081,16 @@
      "long": false,
      "by": "Main Computer Builder",
      "where": "Main computer"
+    },
+    {
+     "what": "Working on the plan",
+     "for": "Granite Thunder",
+     "kind": "build",
+     "since": "2027-01-01T22:29:50Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Laptop Builder",
+     "where": "Laptop"
     },
     {
      "what": "Working on a video clip",
