@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T10:35:29Z",
+ "made_at": "2027-01-01T10:40:54Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "3 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
+  "detail": "4 active jobs. 4 live things failed the newest check: Granite Storms, Granite Thunder, Granite Belt 3D, Shares & Crypto. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -23,7 +23,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T10:19:54Z",
+   "heard_at": "2027-01-01T10:36:06Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -34,8 +34,19 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T10:34:58Z",
-   "jobs": [],
+   "heard_at": "2027-01-01T10:36:06Z",
+   "jobs": [
+    {
+     "what": "Checking the shared rule files",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-01T10:36:06Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Checker AI",
+     "where": "Second computer"
+    }
+   ],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -310,9 +321,18 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "second",
-   "state": "waiting",
-   "heard_at": "2027-01-01T10:23:15Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-01T10:36:06Z",
+   "jobs": [
+    {
+     "what": "Checking the shared rule files",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-01T10:36:06Z",
+     "checked_by": "This job is the check",
+     "long": false
+    }
+   ],
    "problems": 0
   },
   {
@@ -718,7 +738,18 @@
   {
    "id": "checking",
    "name": "Being checked",
-   "items": []
+   "items": [
+    {
+     "what": "Checking the shared rule files",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-01T10:36:06Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Checker AI",
+     "where": "Second computer"
+    }
+   ]
   },
   {
    "id": "ready",
