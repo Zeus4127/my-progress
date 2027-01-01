@@ -1,25 +1,25 @@
 {
   "projects": [
     "social-manager",
+    "my-progress",
+    "survival",
+    "world-recipe-book",
+    "granite-thunder",
+    "granite-storms",
+    "client-job",
+    "system-checks",
     "acreage",
     "bargain",
     "hill",
-    "my-progress",
     "pulse-routine",
     "studio",
-    "survival",
     "track",
     "travel",
-    "world-recipe-book",
-    "granite-thunder",
     "appfinder",
     "print",
-    "granite-storms",
-    "shares",
-    "client-job",
     "pitchsites",
-    "system-checks",
     "parked",
+    "shares",
     "system"
   ]
 }
