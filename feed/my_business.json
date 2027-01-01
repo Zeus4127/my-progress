@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T14:32:41Z",
+ "made_at": "2027-01-01T14:38:06Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "8 active jobs. 2 on the work list failed the newest check: Granite Storms, Granite Thunder. 3 parked with a known fault: Granite Belt 3D, Shares & Crypto, App Finder. Nothing needs you."
+  "detail": "10 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. Nothing needs you."
  },
  "needs_you": [],
  "managers": [
@@ -17,7 +17,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T14:32:13Z",
+   "heard_at": "2027-01-01T14:34:36Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -60,8 +60,18 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-01T14:29:19Z",
+   "heard_at": "2027-01-01T14:34:25Z",
    "jobs": [
+    {
+     "what": "Working on a video clip",
+     "for": "Granite Storms",
+     "kind": "build",
+     "since": "2027-01-01T14:34:25Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Third computer (laptop)"
+    },
     {
      "what": "Working on sample clips",
      "for": "Granite Thunder",
@@ -124,10 +134,21 @@
    "name": "Granite Belt 3D",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "waiting",
-   "note": "Parked with a known fault. A passed version is being kept.",
-   "heard_at": "2027-01-01T11:59:48Z",
-   "jobs": [],
+   "state": "working",
+   "note": "Parked with a known fault. A passed version is being kept. A job on it is still open.",
+   "heard_at": "2027-01-01T14:34:36Z",
+   "jobs": [
+    {
+     "what": "Checking a new version",
+     "for": "Granite Belt 3D",
+     "kind": "check",
+     "since": "2027-01-01T14:34:36Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Checker AI",
+     "where": "computer not recorded"
+    }
+   ],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -147,7 +168,7 @@
    "role": "Runs this project start to finish",
    "group": "project",
    "state": "working",
-   "note": "Parked with a known fault. A job on it is still open.",
+   "note": "Failed its newest check",
    "heard_at": "2027-01-01T14:32:13Z",
    "jobs": [
     {
@@ -180,7 +201,7 @@
    "role": "Runs this project start to finish",
    "group": "project",
    "state": "quiet",
-   "note": "Parked with a known fault. A job on it is still open.",
+   "note": "Failed its newest check",
    "heard_at": "2027-01-01T12:51:16Z",
    "jobs": [
     {
@@ -246,7 +267,7 @@
    "role": "Runs this project start to finish",
    "group": "project",
    "state": "quiet",
-   "note": "Parked. A job on it is still open.",
+   "note": "",
    "heard_at": "2027-01-01T12:48:21Z",
    "jobs": [
     {
@@ -300,25 +321,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T14:20:11Z",
-   "busy": 12,
-   "memory": 79,
+   "heard_at": "2027-01-01T14:35:11Z",
+   "busy": 16,
+   "memory": 82,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T14:20:12Z",
-   "busy": 24,
-   "memory": 25,
+   "heard_at": "2027-01-01T14:35:12Z",
+   "busy": 58,
+   "memory": 26,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T14:20:11Z",
-   "busy": 3,
-   "memory": 51,
+   "heard_at": "2027-01-01T14:35:11Z",
+   "busy": 59,
+   "memory": 60,
    "too_busy": false
   }
  ],
@@ -386,7 +407,7 @@
    "name": "Builder AI",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-01T14:32:13Z",
+   "heard_at": "2027-01-01T14:34:25Z",
    "jobs": [
     {
      "what": "Checking a new version",
@@ -401,6 +422,14 @@
      "for": "Shares & Crypto",
      "kind": "build",
      "since": "2027-01-01T14:32:13Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
+    {
+     "what": "Working on a video clip",
+     "for": "Granite Storms",
+     "kind": "build",
+     "since": "2027-01-01T14:34:25Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -496,10 +525,10 @@
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-01T14:20:11Z",
+   "checked_at": "2027-01-01T14:35:11Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 1:20 am, 2 Jan: 6 of 9 good. Problem: all three seats on the laptop (its copy of the shared rules differs).",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 1:35 am, 2 Jan: 6 of 9 good. Problem: all three seats on the laptop (its copy of the shared rules differs).",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -526,7 +555,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-01T15:05:11Z",
+   "good_until": "2027-01-01T15:20:11Z",
    "live": false
   },
   {
@@ -614,7 +643,7 @@
    "change": -12,
    "changed_since": true,
    "parts": [],
-   "note": "Parked with a known fault.",
+   "note": "",
    "live": true
   },
   {
@@ -638,7 +667,7 @@
    "change": -5,
    "changed_since": false,
    "parts": [],
-   "note": "Parked with a known fault.",
+   "note": "",
    "live": true
   },
   {
@@ -686,7 +715,7 @@
    "change": 0,
    "changed_since": false,
    "parts": [],
-   "note": "Parked.",
+   "note": "",
    "live": true
   },
   {
@@ -732,18 +761,8 @@
    "name": "Waiting",
    "items": [
     {
-     "what": "Fix it, then check it again",
-     "for": "Granite Storms",
-     "at": "2026-12-31T02:10:58Z"
-    },
-    {
-     "what": "Parked with a known fault. A passed version is being kept.",
-     "for": "Granite Belt 3D (parked, known fault)",
-     "at": "2026-12-30T09:20:49Z"
-    },
-    {
-     "what": "Parked with a known fault. It changed since its last check.",
-     "for": "Shares & Crypto (parked, known fault)",
+     "what": "Check it again, it changed since its last check",
+     "for": "Shares & Crypto",
      "at": "2026-12-31T10:08:00Z"
     }
    ]
@@ -787,6 +806,16 @@
      "for": "Shares & Crypto",
      "kind": "build",
      "since": "2027-01-01T14:32:13Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Third computer (laptop)"
+    },
+    {
+     "what": "Working on a video clip",
+     "for": "Granite Storms",
+     "kind": "build",
+     "since": "2027-01-01T14:34:25Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Builder AI",
@@ -837,6 +866,16 @@
      "long": false,
      "by": "Builder AI",
      "where": "Third computer (laptop)"
+    },
+    {
+     "what": "Checking a new version",
+     "for": "Granite Belt 3D",
+     "kind": "check",
+     "since": "2027-01-01T14:34:36Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Checker AI",
+     "where": "computer not recorded"
     }
    ]
   },
@@ -920,14 +959,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 43,
-   "read_at": "2027-01-01T14:20:12Z",
+   "read_at": "2027-01-01T14:35:12Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 81,
-   "read_at": "2027-01-01T14:20:12Z",
+   "read_at": "2027-01-01T14:35:12Z",
    "tone": "bad"
   }
  ],

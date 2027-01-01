@@ -1,13 +1,23 @@
 [
   {
+    "project": "appfinder",
+    "when": "Needs fix",
+    "text": "App Finder: Live website: not passed, 83 out of 100, checked 1 Jan. App on the phone: not passed, 82 out of 100, checked 30 Dec."
+  },
+  {
     "project": "granite-storms",
     "when": "Needs fix",
-    "text": "Granite Storms: No job is running now. No clips passed and waiting for your yes. Clips not ready: 4 (made but not passed). Booked: 6 Jan at 11:30 am on Facebook (no proof of a pass). Clip list from 1 Jan, 11:04 pm. Live channel: not passed, 56 out of 100, checked 31 Dec. Violet clip is live: not passed, 42 out of 100, checked 1 Jan. A later cut, not posted: not passed, 70 out of 100, checked 1 Jan. New clip: not passed, 68 out of 100, checked 29 Dec."
+    "text": "Granite Storms: Running now: working on a video clip, started 2 Jan, 1:34 am. No clips passed and waiting for your yes. Clips not ready: 4 (made but not passed). Booked: 6 Jan at 11:30 am on Facebook (no proof of a pass). Clip list from 1 Jan, 11:04 pm. Live channel: not passed, 56 out of 100, checked 31 Dec. Violet clip is live: not passed, 42 out of 100, checked 1 Jan. A later cut, not posted: not passed, 70 out of 100, checked 1 Jan. New clip: not passed, 68 out of 100, checked 29 Dec."
   },
   {
     "project": "granite-thunder",
     "when": "Needs fix",
     "text": "Granite Thunder: Job open: working on sample clips, started 1 Jan, 9:14 pm. No word from it in the last hour. No clips passed and waiting for your yes. Clips not ready: 5 (3 made but not passed, 2 still being made or planned). Booked: nothing. Clip list from 1 Jan, 11:04 pm. Live channel: not passed, 72 out of 100, checked 1 Jan. New clip: not passed, 82 out of 100, checked 29 Dec."
+  },
+  {
+    "project": "shares",
+    "when": "Needs fix",
+    "text": "Shares & Crypto: Live website: not passed, 77 out of 100, checked 31 Dec. It has changed since that check. New website, not live yet: not passed, 58 out of 100, checked 31 Dec."
   },
   {
     "project": "sky-app",
@@ -20,18 +30,8 @@
     "text": "Your own 3D designs: Open, nothing running here now."
   },
   {
-    "project": "appfinder",
-    "when": "Parked",
-    "text": "App Finder: Parked with a known fault. Live website: not passed, 83 out of 100, checked 1 Jan. App on the phone: not passed, 82 out of 100, checked 30 Dec. The website is still online and the app is still on the phone. Job open: working on the live version, started 1 Jan, 11:51 pm. No word from it in the last hour."
-  },
-  {
     "project": "print",
     "when": "Parked",
-    "text": "Granite Belt 3D: Parked with a known fault. Live website: not passed, 78 out of 100, checked 30 Dec. It has changed since that check. New website: passed, 94 out of 100, checked 1 Jan. On hold, nothing to approve. The website is still online and the app is still on the phone. No new work until you pick it."
-  },
-  {
-    "project": "shares",
-    "when": "Parked",
-    "text": "Shares & Crypto: Parked with a known fault. Live website: not passed, 77 out of 100, checked 31 Dec. It has changed since that check. New website, not live yet: not passed, 58 out of 100, checked 31 Dec. The website is still online and the app is still on the phone. Running now: working on this project, started 2 Jan, 1:32 am."
+    "text": "Granite Belt 3D: Parked with a known fault. Live website: not passed, 78 out of 100, checked 30 Dec. It has changed since that check. New website: passed, 94 out of 100, checked 1 Jan. On hold, nothing to approve. The website is still online and the app is still on the phone. Running now: working on this project, started 2 Jan, 1:34 am."
   }
 ]
