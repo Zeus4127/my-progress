@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T09:24:52Z",
+ "made_at": "2027-01-01T09:48:25Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -23,7 +23,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T09:19:19Z",
+   "heard_at": "2027-01-01T09:41:26Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -56,7 +56,7 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-01T09:19:19Z",
+   "heard_at": "2027-01-01T09:40:51Z",
    "jobs": [
     {
      "what": "Working on a new version",
@@ -67,16 +67,6 @@
      "long": true,
      "by": "Builder AI",
      "where": "computer not recorded"
-    },
-    {
-     "what": "Working on a video clip",
-     "for": "Granite Thunder",
-     "kind": "build",
-     "since": "2027-01-01T05:35:52Z",
-     "checked_by": "Checker AI",
-     "long": true,
-     "by": "Builder AI",
-     "where": "Main computer"
     },
     {
      "what": "Checking a video clip",
@@ -118,10 +108,21 @@
    "name": "My Progress",
    "role": "Runs this project start to finish",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-01T09:22:55Z",
-   "jobs": [],
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-01T09:41:26Z",
+   "jobs": [
+    {
+     "what": "Working on a new version",
+     "for": "My Progress",
+     "kind": "build",
+     "since": "2027-01-01T09:41:26Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Main computer"
+    }
+   ],
    "checked_by": "A different AI, never its own"
   },
   {
@@ -283,7 +284,7 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T09:24:25Z",
+   "heard_at": "2027-01-01T09:45:02Z",
    "busy": 15,
    "memory": 87,
    "too_busy": true
@@ -291,17 +292,17 @@
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T09:20:12Z",
-   "busy": 18,
+   "heard_at": "2027-01-01T09:35:12Z",
+   "busy": 16,
    "memory": 26,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T09:20:11Z",
-   "busy": 64,
-   "memory": 64,
+   "heard_at": "2027-01-01T09:35:12Z",
+   "busy": 22,
+   "memory": 57,
    "too_busy": false
   }
  ],
@@ -311,16 +312,16 @@
    "ai": "builder",
    "name": "Builder AI",
    "computer": "main",
-   "state": "quiet",
-   "heard_at": "2027-01-01T05:46:15Z",
+   "state": "working",
+   "heard_at": "2027-01-01T09:41:26Z",
    "jobs": [
     {
-     "what": "Working on a video clip",
-     "for": "Granite Thunder",
+     "what": "Working on a new version",
+     "for": "My Progress",
      "kind": "build",
-     "since": "2027-01-01T05:35:52Z",
+     "since": "2027-01-01T09:41:26Z",
      "checked_by": "Checker AI",
-     "long": true
+     "long": false
     }
    ],
    "problems": 2
@@ -711,6 +712,11 @@
    "name": "Waiting",
    "items": [
     {
+     "what": "Fix it, then check it again",
+     "for": "Granite Thunder",
+     "at": "2026-12-31T20:23:22Z"
+    },
+    {
      "what": "Check it again, it changed since its last check",
      "for": "Social Manager",
      "at": "2026-12-31T02:45:30Z"
@@ -763,6 +769,16 @@
     },
     {
      "what": "Working on a new version",
+     "for": "My Progress",
+     "kind": "build",
+     "since": "2027-01-01T09:41:26Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Main computer"
+    },
+    {
+     "what": "Working on a new version",
      "for": "Social Manager",
      "kind": "build",
      "since": "2027-01-01T05:32:37Z",
@@ -770,16 +786,6 @@
      "long": true,
      "by": "Builder AI",
      "where": "computer not recorded"
-    },
-    {
-     "what": "Working on a video clip",
-     "for": "Granite Thunder",
-     "kind": "build",
-     "since": "2027-01-01T05:35:52Z",
-     "checked_by": "Checker AI",
-     "long": true,
-     "by": "Builder AI",
-     "where": "Main computer"
     },
     {
      "what": "Working on the shared rule files",
@@ -818,6 +824,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on a video clip",
+     "for": "Granite Thunder",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "Main computer",
+     "at": "2027-01-01T09:40:51Z",
+     "result": "Did not pass"
+    },
     {
      "what": "Checking a new version",
      "for": "My Progress",
@@ -1744,14 +1759,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 39,
-   "read_at": "2027-01-01T09:24:25Z",
+   "read_at": "2027-01-01T09:45:02Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 78,
-   "read_at": "2027-01-01T09:24:25Z",
+   "read_at": "2027-01-01T09:45:02Z",
    "tone": "watch"
   }
  ],

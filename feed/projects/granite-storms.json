@@ -9,7 +9,7 @@
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Live channel not passed.",
   "next_step": "Fix live channel faults and run a new check.",
-  "working_now": "Live channel: not passed, 56 out of 100, checked 31 Dec. New violet clip, not live yet: not passed, 70 out of 100, checked 1 Jan. New clip: not passed, 68 out of 100, checked 29 Dec.",
+  "working_now": "Live channel: not passed, 56 out of 100, checked 31 Dec. Violet clip is live: not passed, 42 out of 100, checked 1 Jan. A later cut, not posted: not passed, 70 out of 100, checked 1 Jan. New clip: not passed, 68 out of 100, checked 29 Dec.",
   "next_up": "Fix live channel faults and run a new check.",
   "needs_owner": "",
   "say_to_approve": "",
@@ -23,7 +23,7 @@
       "score_kind": "fail",
       "stage": "live",
       "score_words": "Live channel: not passed, 56 out of 100, checked 31 Dec.",
-      "state": "Live channel: not passed, 56 out of 100, checked 31 Dec. New violet clip, not live yet: not passed, 70 out of 100, checked 1 Jan. New clip: not passed, 68 out of 100, checked 29 Dec.",
+      "state": "Live channel: not passed, 56 out of 100, checked 31 Dec. Violet clip is live: not passed, 42 out of 100, checked 1 Jan. A later cut, not posted: not passed, 70 out of 100, checked 1 Jan. New clip: not passed, 68 out of 100, checked 29 Dec.",
       "live_link": "",
       "fail_score": 56
     }
@@ -32,7 +32,7 @@
   "report": [
     {
       "date": "2027-01-01",
-      "text": "New violet clip, not live yet: not passed, 70 out of 100, checked 1 Jan."
+      "text": "Violet clip is live: not passed, 42 out of 100, checked 1 Jan. A later cut, not posted: not passed, 70 out of 100, checked 1 Jan."
     },
     {
       "date": "2026-12-31",
