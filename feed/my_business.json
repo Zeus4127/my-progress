@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-01T14:04:01Z",
+ "made_at": "2027-01-01T14:09:25Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "8 active jobs. 2 on the work list failed the newest check: Granite Storms, Granite Thunder. 3 parked with a known fault: Granite Belt 3D, Shares & Crypto, App Finder. Nothing needs you."
+  "detail": "9 active jobs. 2 on the work list failed the newest check: Granite Storms, Granite Thunder. 3 parked with a known fault: Granite Belt 3D, Shares & Crypto, App Finder. Nothing needs you."
  },
  "needs_you": [],
  "managers": [
@@ -17,7 +17,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T14:03:52Z",
+   "heard_at": "2027-01-01T14:04:19Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -26,9 +26,9 @@
    "name": "Health and business",
    "role": "Looks after the health scores, brains and business page",
    "group": "top",
-   "state": "quiet",
+   "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T12:48:23Z",
+   "heard_at": "2027-01-01T14:04:19Z",
    "jobs": [
     {
      "what": "Working on the business systems",
@@ -39,6 +39,16 @@
      "long": false,
      "by": "Builder AI",
      "where": "computer not recorded"
+    },
+    {
+     "what": "Working on the shared rule files",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T14:04:19Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Second computer"
     }
    ],
    "checked_by": "A different AI, never its own"
@@ -289,25 +299,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T13:50:11Z",
-   "busy": 6,
-   "memory": 80,
+   "heard_at": "2027-01-01T14:05:11Z",
+   "busy": 7,
+   "memory": 79,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T13:50:12Z",
-   "busy": 7,
+   "heard_at": "2027-01-01T14:05:12Z",
+   "busy": 11,
    "memory": 25,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T13:50:11Z",
-   "busy": 3,
-   "memory": 51,
+   "heard_at": "2027-01-01T14:05:11Z",
+   "busy": 24,
+   "memory": 55,
    "too_busy": false
   }
  ],
@@ -338,8 +348,16 @@
    "name": "Builder AI",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-01T14:03:33Z",
+   "heard_at": "2027-01-01T14:04:19Z",
    "jobs": [
+    {
+     "what": "Working on the shared rule files",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T14:04:19Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
     {
      "what": "Working on new designs",
      "for": "Your own 3D designs",
@@ -763,6 +781,16 @@
      "where": "computer not recorded"
     },
     {
+     "what": "Working on the shared rule files",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-01T14:04:19Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Builder AI",
+     "where": "Second computer"
+    },
+    {
      "what": "Working on new designs",
      "for": "Your own 3D designs",
      "kind": "build",
@@ -854,14 +882,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 43,
-   "read_at": "2027-01-01T13:50:12Z",
+   "read_at": "2027-01-01T14:05:12Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
-   "used": 81,
-   "read_at": "2027-01-01T13:50:12Z",
+   "used": 80,
+   "read_at": "2027-01-01T14:05:12Z",
    "tone": "bad"
   }
  ],
