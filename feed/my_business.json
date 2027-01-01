@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-01T08:12:33Z",
+ "made_at": "2027-01-01T08:23:55Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -23,7 +23,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T08:08:06Z",
+   "heard_at": "2027-01-01T08:23:11Z",
    "jobs": [],
    "checked_by": "You"
   },
@@ -99,17 +99,17 @@
    "group": "project",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-01T08:08:06Z",
+   "heard_at": "2027-01-01T08:23:11Z",
    "jobs": [
     {
-     "what": "Working on a new version",
+     "what": "Checking a new version",
      "for": "My Progress",
-     "kind": "build",
-     "since": "2027-01-01T08:08:06Z",
-     "checked_by": "Checker AI",
+     "kind": "check",
+     "since": "2027-01-01T08:23:11Z",
+     "checked_by": "This job is the check",
      "long": false,
-     "by": "Builder AI",
-     "where": "computer not recorded"
+     "by": "Checker AI",
+     "where": "Second computer"
     }
    ],
    "checked_by": "A different AI, never its own"
@@ -273,25 +273,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-01T08:11:47Z",
-   "busy": 9,
+   "heard_at": "2027-01-01T08:21:57Z",
+   "busy": 12,
    "memory": 83,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-01T08:05:12Z",
-   "busy": 4,
+   "heard_at": "2027-01-01T08:20:12Z",
+   "busy": 2,
    "memory": 23,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-01T08:05:11Z",
-   "busy": 12,
-   "memory": 56,
+   "heard_at": "2027-01-01T08:20:11Z",
+   "busy": 42,
+   "memory": 61,
    "too_busy": false
   }
  ],
@@ -340,9 +340,18 @@
    "ai": "checker",
    "name": "Checker AI",
    "computer": "second",
-   "state": "quiet",
-   "heard_at": "2027-01-01T05:59:32Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-01T08:23:11Z",
+   "jobs": [
+    {
+     "what": "Checking a new version",
+     "for": "My Progress",
+     "kind": "check",
+     "since": "2027-01-01T08:23:11Z",
+     "checked_by": "This job is the check",
+     "long": false
+    }
+   ],
    "problems": 0
   },
   {
@@ -740,16 +749,6 @@
     },
     {
      "what": "Working on a new version",
-     "for": "My Progress",
-     "kind": "build",
-     "since": "2027-01-01T08:08:06Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Builder AI",
-     "where": "computer not recorded"
-    },
-    {
-     "what": "Working on a new version",
      "for": "Social Manager",
      "kind": "build",
      "since": "2027-01-01T05:32:37Z",
@@ -773,7 +772,18 @@
   {
    "id": "checking",
    "name": "Being checked",
-   "items": []
+   "items": [
+    {
+     "what": "Checking a new version",
+     "for": "My Progress",
+     "kind": "check",
+     "since": "2027-01-01T08:23:11Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Checker AI",
+     "where": "Second computer"
+    }
+   ]
   },
   {
    "id": "ready",
@@ -784,6 +794,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on a new version",
+     "for": "My Progress",
+     "kind": "build",
+     "by": "Builder AI",
+     "where": "computer not recorded",
+     "at": "2027-01-01T08:23:11Z",
+     "result": "Finished"
+    },
     {
      "what": "Checking a private project",
      "for": "a private project",
@@ -1647,14 +1666,14 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 38,
-   "read_at": "2027-01-01T08:11:47Z",
+   "read_at": "2027-01-01T08:21:57Z",
    "tone": "good"
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 77,
-   "read_at": "2027-01-01T08:11:47Z",
+   "read_at": "2027-01-01T08:21:57Z",
    "tone": "watch"
   }
  ],
