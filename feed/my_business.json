@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-02T01:43:13Z",
+ "made_at": "2027-01-02T01:48:39Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -23,14 +23,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T01:35:31Z",
+   "heard_at": "2027-01-02T01:47:38Z",
    "jobs": [],
    "now": "Looking after 11 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "the business systems",
-     "at": "2027-01-02T01:35:31Z",
+     "result": "Travel Hull",
+     "at": "2027-01-02T01:47:38Z",
      "where": null
     }
    ],
@@ -403,22 +403,11 @@
    "name": "Bargain Finder Manager",
    "role": "The finder for cheap vehicles and items worth reselling",
    "group": "project",
-   "state": "working",
-   "note": "Parked with a known fault. A job on it is still open.",
-   "heard_at": "2027-01-02T01:24:40Z",
-   "jobs": [
-    {
-     "what": "Working on Bargain Finder, no exact words for this job yet, on a private copy",
-     "for": "Bargain Finder",
-     "kind": "build",
-     "since": "2027-01-02T01:24:40Z",
-     "checked_by": "Builder AI",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Parked with a known fault.",
+   "heard_at": "2027-01-02T01:47:38Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -427,13 +416,13 @@
      "result": "Did not pass at 44"
     },
     {
-     "what": "Work on the plan",
+     "what": "A job this page has no exact words for",
      "result": "Finished",
-     "at": "2027-01-02T01:18:37Z",
+     "at": "2027-01-02T01:47:38Z",
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "A separate check by a different AI",
+   "next": "Nothing while it is parked. A known fault is still to fix",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -495,11 +484,22 @@
    "name": "Travel Hull Manager",
    "role": "The Australian travel guide site and app, with Quiet Flights",
    "group": "project",
-   "state": "stuck",
-   "note": "Failed its newest check and nobody is on it",
-   "heard_at": "2027-01-02T01:37:14Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "Failed its newest check",
+   "heard_at": "2027-01-02T01:47:38Z",
+   "jobs": [
+    {
+     "what": "Checking Travel Hull, no exact words for this job yet",
+     "for": "Travel Hull",
+     "kind": "check",
+     "since": "2027-01-02T01:47:38Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -514,7 +514,7 @@
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "Fix it, then check it again",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -760,21 +760,21 @@
    "ai": "checker",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T01:35:31Z",
+   "heard_at": "2027-01-02T01:47:38Z",
    "jobs": [
-    {
-     "what": "Working on Bargain Finder, no exact words for this job yet, on a private copy",
-     "for": "Bargain Finder",
-     "kind": "build",
-     "since": "2027-01-02T01:24:40Z",
-     "checked_by": "Builder AI",
-     "long": false
-    },
     {
      "what": "Checking the 30-minute rule",
      "for": "the business systems",
      "kind": "check",
      "since": "2027-01-02T01:35:31Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Checking Travel Hull, no exact words for this job yet",
+     "for": "Travel Hull",
+     "kind": "check",
+     "since": "2027-01-02T01:47:38Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -786,13 +786,13 @@
    "now": null,
    "last": [
     {
-     "what": "Work on the plan (Bargain Finder)",
+     "what": "A job this page has no exact words for (Bargain Finder)",
      "result": "Finished",
-     "at": "2027-01-02T01:18:37Z",
+     "at": "2027-01-02T01:47:38Z",
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "Hands it over for a separate check"
+   "next": "Writes down pass or fail"
   },
   {
    "id": "builder-third",
@@ -1225,9 +1225,9 @@
      "at": "2026-12-30T09:20:49Z"
     },
     {
-     "what": "Fix it, then check it again",
-     "for": "Travel Hull",
-     "at": "2027-01-02T01:13:00Z"
+     "what": "Parked with a known fault.",
+     "for": "Bargain Finder (parked, known fault)",
+     "at": "2027-01-02T00:54:48Z"
     },
     {
      "what": "Check it again, it changed since its last check",
@@ -1306,16 +1306,6 @@
      "where": "Main computer"
     },
     {
-     "what": "Working on Bargain Finder, no exact words for this job yet, on a private copy",
-     "for": "Bargain Finder",
-     "kind": "build",
-     "since": "2027-01-02T01:24:40Z",
-     "checked_by": "Builder AI",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    },
-    {
      "what": "Working on Track Edge, no exact words for this job yet",
      "for": "Track Edge",
      "kind": "build",
@@ -1360,6 +1350,16 @@
      "long": false,
      "by": "Desktop Checker",
      "where": "Desktop (second computer)"
+    },
+    {
+     "what": "Checking Travel Hull, no exact words for this job yet",
+     "for": "Travel Hull",
+     "kind": "check",
+     "since": "2027-01-02T01:47:38Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
     }
    ]
   },
@@ -1372,6 +1372,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on Bargain Finder, no exact words for this job yet, on a private copy",
+     "for": "Bargain Finder",
+     "kind": "build",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T01:47:38Z",
+     "result": "Finished"
+    },
     {
      "what": "Checking My Progress, no exact words for this job yet",
      "for": "My Progress",
@@ -2158,8 +2167,8 @@
   }
  ],
  "checks_today": {
-  "passed": 29,
-  "failed": 29,
+  "passed": 30,
+  "failed": 30,
   "unread": 1
  },
  "records_missing": 0
