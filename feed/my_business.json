@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T06:05:43Z",
+ "made_at": "2027-01-02T06:11:18Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "6 active jobs. 12 of 16 live projects passed their newest check, 4 not passed. 1 thing needs you."
+  "detail": "7 active jobs. 12 of 16 live projects passed their newest check, 4 not passed. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -23,14 +23,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T06:04:38Z",
+   "heard_at": "2027-01-02T06:09:12Z",
    "jobs": [],
-   "now": "Looking after 6 open jobs",
+   "now": "Looking after 7 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "My Progress",
-     "at": "2027-01-02T06:04:38Z",
+     "result": "Acreage Finder",
+     "at": "2027-01-02T06:09:12Z",
      "where": null
     }
    ],
@@ -42,7 +42,7 @@
    "name": "Health and Business Manager",
    "role": "The health scores, the team brains and this business page",
    "group": "top",
-   "state": "working",
+   "state": "quiet",
    "note": "",
    "heard_at": "2027-01-02T05:09:14Z",
    "jobs": [],
@@ -318,11 +318,22 @@
    "name": "Acreage Finder Manager",
    "role": "The finder for rural land that tells you the catch first",
    "group": "project",
-   "state": "waiting",
-   "note": "Parked.",
-   "heard_at": "2027-01-02T05:54:22Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "Parked. A job on it is still open.",
+   "heard_at": "2027-01-02T06:09:12Z",
+   "jobs": [
+    {
+     "what": "Checking Acreage Finder",
+     "for": "Acreage Finder",
+     "kind": "check",
+     "since": "2027-01-02T06:09:12Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -337,7 +348,7 @@
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "Nothing while it is parked",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -697,14 +708,23 @@
    "id": "checker-second",
    "ai": "checker",
    "computer": "second",
-   "state": "waiting",
-   "heard_at": "2027-01-02T05:53:19Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-02T06:09:12Z",
+   "jobs": [
+    {
+     "what": "Checking Acreage Finder",
+     "for": "Acreage Finder",
+     "kind": "check",
+     "since": "2027-01-02T06:09:12Z",
+     "checked_by": "This job is the check",
+     "long": false
+    }
+   ],
    "problems": 0,
    "name": "Desktop Checker",
    "role": "Checks other AIs' work, and does small jobs, on the desktop, the second computer",
    "checked_by": "Builder AI, for anything it builds",
-   "now": "Nothing running",
+   "now": null,
    "last": [
     {
      "what": "Check of the live version (Hill View)",
@@ -713,7 +733,7 @@
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "No next job on record"
+   "next": "Writes down pass or fail"
   },
   {
    "id": "builder-third",
@@ -838,10 +858,10 @@
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-02T05:50:12Z",
+   "checked_at": "2027-01-02T06:05:11Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 4:50 pm, 2 Jan: 9 of 9 good.",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 5:05 pm, 2 Jan: 9 of 9 good.",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -868,7 +888,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-02T06:35:12Z",
+   "good_until": "2027-01-02T06:50:11Z",
    "live": false
   },
   {
@@ -1164,7 +1184,18 @@
   {
    "id": "checking",
    "name": "Being checked",
-   "items": []
+   "items": [
+    {
+     "what": "Checking Acreage Finder",
+     "for": "Acreage Finder",
+     "kind": "check",
+     "since": "2027-01-02T06:09:12Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    }
+   ]
   },
   {
    "id": "ready",
