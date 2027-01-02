@@ -1,27 +1,27 @@
 {
   "schema_version": "3.2.0",
-  "scored_at": "2027-01-02T00:28:31Z",
-  "stale_after": "2027-01-04T00:28:31Z",
-  "red_after": "2027-01-09T00:28:31Z",
+  "scored_at": "2027-01-02T01:09:05Z",
+  "stale_after": "2027-01-04T01:09:05Z",
+  "red_after": "2027-01-09T01:09:05Z",
   "total_score": 74,
   "traffic_light": "RED",
-  "action": "10 of 16 live projects passed (5 not passed, 1 checked an older version, paused left out, 1 private left out).",
+  "action": "11 of 16 live projects passed (3 not passed, 2 checked an older version, paused left out, 1 private left out).",
   "reasons": [
-    "5 live project(s) failed their latest separate check.",
-    "1 live project(s) changed since their last check.",
+    "3 live project(s) failed their latest separate check.",
+    "2 live project(s) changed since their last check.",
     "Computer load is not measured."
   ],
   "sector_scores": {
     "socials": 59,
     "web_apps": 77,
-    "quant_paper": 79,
-    "finders": 82,
+    "quant_paper": 87,
+    "finders": 89,
     "printing_x2d": 74
   },
   "pillars": {
     "cleanliness": 20,
     "research_and_gates": 20,
-    "independent_checks_and_rework": 2,
+    "independent_checks_and_rework": 5,
     "api_and_live_health": 20,
     "focus_wip": 15
   },
