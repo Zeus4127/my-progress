@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T09:57:53Z",
+ "made_at": "2027-01-02T10:03:23Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "11 active jobs. 12 of 16 live projects passed their newest check, 3 not passed, 1 changed since the last check. 2 things need you. The Health mark is for the system only."
+  "detail": "7 active jobs. 12 of 16 live projects passed their newest check, 3 not passed, 1 changed since the last check. 2 things need you. The Health mark is for the system only."
  },
  "needs_you": [
   {
@@ -30,7 +30,7 @@
    "note": "",
    "heard_at": "2027-01-02T09:55:33Z",
    "jobs": [],
-   "now": "Looking after 11 open jobs",
+   "now": "Looking after 7 open jobs",
    "last": [
     {
      "what": "Newest job opened",
@@ -105,32 +105,11 @@
    "name": "Socials Manager",
    "role": "Granite Storms, Granite Thunder and the posting app",
    "group": "top",
-   "state": "working",
-   "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-02T09:45:48Z",
-   "jobs": [
-    {
-     "what": "Working on Social Manager",
-     "for": "Social Manager",
-     "kind": "build",
-     "since": "2027-01-02T08:47:24Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Laptop Builder",
-     "where": "Laptop"
-    },
-    {
-     "what": "Working on a picture clip for a song",
-     "for": "Granite Thunder",
-     "kind": "build",
-     "since": "2027-01-02T09:45:48Z",
-     "checked_by": "Builder AI",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
-    }
-   ],
-   "now": null,
+   "state": "stuck",
+   "note": "Failed its newest check and nobody is on it",
+   "heard_at": "2027-01-02T09:58:28Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Granite Storms live check",
@@ -151,13 +130,13 @@
      "result": "Passed at 93"
     },
     {
-     "what": "Work on a picture clip for a song (Granite Thunder)",
+     "what": "Work on Social Manager",
      "result": "Finished",
-     "at": "2027-01-02T09:45:38Z",
-     "where": "Main computer"
+     "at": "2027-01-02T09:58:28Z",
+     "where": "Laptop"
     }
    ],
-   "next": "A separate check by a different AI",
+   "next": "Granite Storms: fix it, then check it again. Granite Thunder: fix it, then check it again",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -373,31 +352,26 @@
    "name": "Bargain Finder Manager",
    "role": "The finder for cheap vehicles and items worth reselling",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T09:35:53Z",
-   "jobs": [
-    {
-     "what": "Checking Bargain Finder",
-     "for": "Bargain Finder",
-     "kind": "check",
-     "since": "2027-01-02T09:35:53Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T09:58:28Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
      "at": "2027-01-02T04:21:55Z",
      "where": null,
      "result": "Passed at 93"
+    },
+    {
+     "what": "Check of Bargain Finder",
+     "result": "Check finished",
+     "at": "2027-01-02T09:58:28Z",
+     "where": "Main computer"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -426,22 +400,11 @@
    "name": "World Recipe Book Manager",
    "role": "The world recipe book that works with no internet",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T09:35:44Z",
-   "jobs": [
-    {
-     "what": "Checking World Recipe Book",
-     "for": "World Recipe Book",
-     "kind": "check",
-     "since": "2027-01-02T09:35:44Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Laptop Checker",
-     "where": "Laptop"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T09:58:28Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -450,13 +413,13 @@
      "result": "Passed at 92"
     },
     {
-     "what": "Check of the cooking app for the phone",
-     "result": "Did not pass at 72",
-     "at": "2027-01-02T05:53:19Z",
-     "where": "Main computer"
+     "what": "Check of World Recipe Book",
+     "result": "Check finished",
+     "at": "2027-01-02T09:58:28Z",
+     "where": "Laptop"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -664,24 +627,8 @@
    "ai": "checker",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T09:55:33Z",
+   "heard_at": "2027-01-02T09:58:28Z",
    "jobs": [
-    {
-     "what": "Checking Bargain Finder",
-     "for": "Bargain Finder",
-     "kind": "check",
-     "since": "2027-01-02T09:35:53Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
-    {
-     "what": "Working on a picture clip for a song",
-     "for": "Granite Thunder",
-     "kind": "build",
-     "since": "2027-01-02T09:45:48Z",
-     "checked_by": "Builder AI",
-     "long": false
-    },
     {
      "what": "Checking the counts of checks and AI use",
      "for": "My Progress",
@@ -698,13 +645,13 @@
    "now": null,
    "last": [
     {
-     "what": "Check of the live version (Studio Hull)",
-     "result": "Passed at 93",
-     "at": "2027-01-02T09:41:54Z",
+     "what": "Check of Bargain Finder",
+     "result": "Check finished",
+     "at": "2027-01-02T09:58:28Z",
      "where": "Main computer"
     }
    ],
-   "next": "Hands it over for a separate check"
+   "next": "Writes down pass or fail"
   },
   {
    "id": "builder-second",
@@ -779,22 +726,14 @@
    "id": "builder-third",
    "ai": "builder",
    "computer": "third",
-   "state": "quiet",
-   "heard_at": "2027-01-02T08:47:24Z",
+   "state": "working",
+   "heard_at": "2027-01-02T09:58:28Z",
    "jobs": [
     {
      "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
      "since": "2027-01-02T07:22:00Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
-    {
-     "what": "Working on Social Manager",
-     "for": "Social Manager",
-     "kind": "build",
-     "since": "2027-01-02T08:47:24Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -806,9 +745,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on a video clip (the business systems)",
+     "what": "Work on Social Manager",
      "result": "Finished",
-     "at": "2027-01-02T08:45:55Z",
+     "at": "2027-01-02T09:58:28Z",
      "where": "Laptop"
     }
    ],
@@ -818,32 +757,23 @@
    "id": "checker-third",
    "ai": "checker",
    "computer": "third",
-   "state": "working",
-   "heard_at": "2027-01-02T09:35:44Z",
-   "jobs": [
-    {
-     "what": "Checking World Recipe Book",
-     "for": "World Recipe Book",
-     "kind": "check",
-     "since": "2027-01-02T09:35:44Z",
-     "checked_by": "This job is the check",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-02T09:58:28Z",
+   "jobs": [],
    "problems": 0,
    "name": "Laptop Checker",
    "role": "Checks other AIs' work, and does small jobs, on the laptop",
    "checked_by": "Builder AI, for anything it builds",
-   "now": null,
+   "now": "Nothing running",
    "last": [
     {
-     "what": "Work on Granite Thunder",
-     "result": "Finished",
-     "at": "2027-01-02T09:35:40Z",
+     "what": "Check of World Recipe Book",
+     "result": "Check finished",
+     "at": "2027-01-02T09:58:28Z",
      "where": "Laptop"
     }
    ],
-   "next": "Writes down pass or fail"
+   "next": "No next job on record"
   },
   {
    "id": "builder-fourth",
@@ -1196,6 +1126,11 @@
      "at": "2027-01-02T06:39:45Z"
     },
     {
+     "what": "Fix it, then check it again",
+     "for": "Granite Thunder",
+     "at": "2026-12-31T20:23:22Z"
+    },
+    {
      "what": "Check it again, it changed since its last check",
      "for": "Shares & Crypto",
      "at": "2027-01-02T07:55:25Z"
@@ -1222,16 +1157,6 @@
      "where": "Laptop"
     },
     {
-     "what": "Working on Social Manager",
-     "for": "Social Manager",
-     "kind": "build",
-     "since": "2027-01-02T08:47:24Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Laptop Builder",
-     "where": "Laptop"
-    },
-    {
      "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
@@ -1250,16 +1175,6 @@
      "long": false,
      "by": "Main Computer Builder",
      "where": "Main computer"
-    },
-    {
-     "what": "Working on a picture clip for a song",
-     "for": "Granite Thunder",
-     "kind": "build",
-     "since": "2027-01-02T09:45:48Z",
-     "checked_by": "Builder AI",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
     }
    ]
   },
@@ -1267,26 +1182,6 @@
    "id": "checking",
    "name": "Being checked",
    "items": [
-    {
-     "what": "Checking World Recipe Book",
-     "for": "World Recipe Book",
-     "kind": "check",
-     "since": "2027-01-02T09:35:44Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Laptop Checker",
-     "where": "Laptop"
-    },
-    {
-     "what": "Checking Bargain Finder",
-     "for": "Bargain Finder",
-     "kind": "check",
-     "since": "2027-01-02T09:35:53Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
-    },
     {
      "what": "Checking the counts of checks and AI use",
      "for": "My Progress",
@@ -1344,6 +1239,42 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on Social Manager",
+     "for": "Social Manager",
+     "kind": "build",
+     "by": "Laptop Builder",
+     "where": "Laptop",
+     "at": "2027-01-02T09:58:28Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Checking World Recipe Book",
+     "for": "World Recipe Book",
+     "kind": "check",
+     "by": "Laptop Checker",
+     "where": "Laptop",
+     "at": "2027-01-02T09:58:28Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Checking Bargain Finder",
+     "for": "Bargain Finder",
+     "kind": "check",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
+     "at": "2027-01-02T09:58:28Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Working on a picture clip for a song",
+     "for": "Granite Thunder",
+     "kind": "build",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
+     "at": "2027-01-02T09:58:28Z",
+     "result": "Finished"
+    },
     {
      "what": "Working on the counts of checks and AI use",
      "for": "My Progress",
