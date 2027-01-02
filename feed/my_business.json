@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T08:12:07Z",
+ "made_at": "2027-01-02T08:17:39Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "8 active jobs. 11 of 16 live projects passed their newest check, 4 not passed, 1 changed since the last check. 2 things need you."
+  "detail": "8 active jobs. 12 of 16 live projects passed their newest check, 3 not passed, 1 changed since the last check. 2 things need you."
  },
  "needs_you": [
   {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T08:04:35Z",
+   "heard_at": "2027-01-02T08:17:05Z",
    "jobs": [],
    "now": "Looking after 8 open jobs",
    "last": [
     {
      "what": "Newest job opened",
      "result": "the business systems",
-     "at": "2027-01-02T08:04:35Z",
+     "at": "2027-01-02T08:17:05Z",
      "where": null
     }
    ],
@@ -49,7 +49,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T08:04:35Z",
+   "heard_at": "2027-01-02T08:17:05Z",
    "jobs": [
     {
      "what": "Working on a video clip",
@@ -72,13 +72,13 @@
      "where": "Laptop"
     },
     {
-     "what": "Checking the business systems",
+     "what": "Working on the business systems",
      "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-02T08:04:35Z",
-     "checked_by": "This job is the check",
+     "kind": "build",
+     "since": "2027-01-02T08:17:05Z",
+     "checked_by": "Checker AI",
      "long": false,
-     "by": "Main Computer Checker",
+     "by": "Main Computer Builder",
      "where": "Main computer"
     }
    ],
@@ -91,10 +91,10 @@
      "where": null
     },
     {
-     "what": "Check of a video clip",
-     "result": "Check finished",
-     "at": "2027-01-02T07:49:38Z",
-     "where": "Desktop (second computer)"
+     "what": "Check of the business systems",
+     "result": "Did not pass at 72",
+     "at": "2027-01-02T08:16:59Z",
+     "where": "Main computer"
     }
    ],
    "next": "A separate check by a different AI",
@@ -252,8 +252,8 @@
    "role": "The 3D printing shop: its website and its app",
    "group": "project",
    "state": "working",
-   "note": "Parked. A passed version is being kept. A job on it is still open.",
-   "heard_at": "2027-01-02T07:48:02Z",
+   "note": "Parked. A job on it is still open.",
+   "heard_at": "2027-01-02T08:10:49Z",
    "jobs": [
     {
      "what": "Checking the live version",
@@ -270,9 +270,9 @@
    "last": [
     {
      "what": "Live check",
-     "at": "2027-01-02T05:28:51Z",
+     "at": "2027-01-02T08:10:49Z",
      "where": null,
-     "result": "Passed at 89"
+     "result": "Passed at 93"
     },
     {
      "what": "Check of Granite Belt 3D",
@@ -316,26 +316,20 @@
    "name": "Shares and Crypto Manager",
    "role": "The shares and crypto site and app, with pretend money only",
    "group": "project",
-   "state": "stuck",
-   "note": "Failed its newest check and nobody is on it",
+   "state": "waiting",
+   "note": "Waiting its turn",
    "heard_at": "2027-01-02T07:58:20Z",
    "jobs": [],
    "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
-     "at": "2027-01-02T04:39:40Z",
+     "at": "2027-01-02T07:55:25Z",
      "where": null,
-     "result": "Did not pass at 83"
-    },
-    {
-     "what": "Check of the live version",
-     "result": "Check finished",
-     "at": "2027-01-02T07:58:20Z",
-     "where": "Desktop (second computer)"
+     "result": "Passed at 90"
     }
    ],
-   "next": "Fix it, then check it again",
+   "next": "Check it again, it changed since its last check",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -618,7 +612,7 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T07:47:57Z",
+   "heard_at": "2027-01-02T08:17:05Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
@@ -633,6 +627,14 @@
      "for": "My Progress",
      "kind": "build",
      "since": "2027-01-02T07:33:56Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-02T08:17:05Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -657,7 +659,7 @@
    "ai": "checker",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T08:04:35Z",
+   "heard_at": "2027-01-02T08:16:59Z",
    "jobs": [
     {
      "what": "Working on Social Manager",
@@ -665,14 +667,6 @@
      "kind": "build",
      "since": "2027-01-02T07:58:44Z",
      "checked_by": "Builder AI",
-     "long": false
-    },
-    {
-     "what": "Checking the business systems",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-02T08:04:35Z",
-     "checked_by": "This job is the check",
      "long": false
     }
    ],
@@ -683,9 +677,9 @@
    "now": null,
    "last": [
     {
-     "what": "Check of Social Manager",
-     "result": "Check finished",
-     "at": "2027-01-02T07:58:20Z",
+     "what": "Check of the business systems",
+     "result": "Did not pass at 72",
+     "at": "2027-01-02T08:16:59Z",
      "where": "Main computer"
     }
    ],
@@ -980,13 +974,13 @@
   {
    "id": "granite-belt-3d",
    "name": "Granite Belt 3D",
-   "score": 89,
+   "score": 93,
    "verdict": "pass",
-   "checked_at": "2027-01-02T05:28:51Z",
-   "change": 11,
-   "changed_since": true,
+   "checked_at": "2027-01-02T08:10:49Z",
+   "change": 4,
+   "changed_since": false,
    "parts": [],
-   "note": "Parked. A passed version is being kept.",
+   "note": "Parked.",
    "live": true
   },
   {
@@ -1004,10 +998,10 @@
   {
    "id": "shares",
    "name": "Shares & Crypto",
-   "score": 83,
-   "verdict": "fail",
-   "checked_at": "2027-01-02T04:39:40Z",
-   "change": 5,
+   "score": 90,
+   "verdict": "pass",
+   "checked_at": "2027-01-02T07:55:25Z",
+   "change": 7,
    "changed_since": true,
    "parts": [],
    "note": "",
@@ -1138,9 +1132,9 @@
      "at": "2027-01-02T05:02:14Z"
     },
     {
-     "what": "Fix it, then check it again",
+     "what": "Check it again, it changed since its last check",
      "for": "Shares & Crypto",
-     "at": "2027-01-02T04:39:40Z"
+     "at": "2027-01-02T07:55:25Z"
     },
     {
      "what": "Next main project to start",
@@ -1194,6 +1188,16 @@
      "where": "Main computer"
     },
     {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-02T08:17:05Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
+    },
+    {
      "what": "Working on Social Manager",
      "for": "Social Manager",
      "kind": "build",
@@ -1228,16 +1232,6 @@
      "long": false,
      "by": "Laptop Checker",
      "where": "Laptop"
-    },
-    {
-     "what": "Checking the business systems",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-02T08:04:35Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
     }
    ]
   },
@@ -1256,6 +1250,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
+     "at": "2027-01-02T08:16:59Z",
+     "result": "Did not pass at 72"
+    },
     {
      "what": "Checking Granite Storms",
      "for": "Granite Storms",
@@ -1308,7 +1311,7 @@
      "by": "Desktop Checker",
      "where": "Desktop (second computer)",
      "at": "2027-01-02T07:58:20Z",
-     "result": "Check finished"
+     "result": "Passed at 90"
     },
     {
      "what": "Checking a video clip",
@@ -2951,8 +2954,8 @@
   }
  ],
  "checks_today": {
-  "passed": 71,
-  "failed": 56,
+  "passed": 72,
+  "failed": 57,
   "unread": 9
  },
  "records_missing": 0

@@ -20,11 +20,6 @@
     "text": "My Progress: Live website: not passed, 78 out of 100, checked 2 Jan. It has changed since that check. New same counts everywhere, not live yet: not passed, 76 out of 100, checked 2 Jan. Earlier test copy of the page part for number and wording, not the live one: passed, 90 out of 100, checked 2 Jan. Earlier test copy of the number and wording fixes, not the live one: passed, 94 out of 100, checked 2 Jan. Earlier test copy of the page part that shows if each AI will last the week, not the live one: passed, 88 out of 100, checked 2 Jan. Earlier test copy of the counts of checks and AI use, not the live one: passed, 94 out of 100, checked 2 Jan. Earlier test copy of the page, not the live one: passed, 89 out of 100, checked 2 Jan. Earlier test copy of the data, not the live one: passed, 92 out of 100, checked 2 Jan."
   },
   {
-    "project": "shares",
-    "when": "Needs fix",
-    "text": "Shares & Crypto: Live website: not passed, 83 out of 100, checked 2 Jan. It has changed since that check. Big text greens and numbers, already live: passed, 91 out of 100, checked 2 Jan. Earlier test copy of the private link fix, not the live one: passed, 86 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: not passed, 58 out of 100, checked 31 Dec."
-  },
-  {
     "project": "sky-app",
     "when": "Open",
     "text": "Sky app: Open, nothing running here now."

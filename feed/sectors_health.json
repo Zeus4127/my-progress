@@ -7,16 +7,16 @@
   "overall_score": 74,
   "target_score": 94,
   "traffic_light": "RED",
-  "status_text": "9 of 16 passed. Now: 11 of 16 live projects passed (4 not passed, 1 checked an older version, 1 private left out).",
+  "status_text": "9 of 16 passed. Now: 12 of 16 live projects passed (3 not passed, 1 checked an older version, 1 private left out).",
   "home_summary": {
-    "live_passed": 11,
+    "live_passed": 12,
     "live_total": 16,
-    "live_failed": 4,
+    "live_failed": 3,
     "live_outdated": 1,
     "live_unconfirmed": 0,
     "live_not_checked": 0,
     "paused_excluded": 0,
-    "wording": "11 of 16 live projects passed (4 not passed, 1 checked an older version, 1 private left out)."
+    "wording": "12 of 16 live projects passed (3 not passed, 1 checked an older version, 1 private left out)."
   },
   "cadence": "Turns amber when it is over 2 days old and red after 7 days.",
   "projects_sorted": 18,
@@ -211,12 +211,12 @@
     ]
   ],
   "alerts": [
-    "4 live project(s) failed their latest separate check.",
+    "3 live project(s) failed their latest separate check.",
     "1 live project(s) changed since their last check.",
     "No fresh computer load reading when scored: Main computer, Second computer, Small laptop."
   ],
   "reasons": [
-    "4 live project(s) failed their latest separate check.",
+    "3 live project(s) failed their latest separate check.",
     "1 live project(s) changed since their last check.",
     "No fresh computer load reading when scored: Main computer, Second computer, Small laptop."
   ],
