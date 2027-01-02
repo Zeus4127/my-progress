@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T07:06:04Z",
+ "made_at": "2027-01-02T07:13:41Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "11 active jobs. 11 of 16 live projects passed their newest check, 4 not passed, 1 changed since the last check. 2 things need you."
+  "detail": "10 active jobs. 11 of 16 live projects passed their newest check, 4 not passed, 1 changed since the last check. 2 things need you."
  },
  "needs_you": [
   {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T07:04:57Z",
+   "heard_at": "2027-01-02T07:13:13Z",
    "jobs": [],
-   "now": "Looking after 11 open jobs",
+   "now": "Looking after 10 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Track Edge",
-     "at": "2027-01-02T07:04:57Z",
+     "result": "Social Manager",
+     "at": "2027-01-02T07:13:13Z",
      "where": null
     }
    ],
@@ -97,7 +97,7 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-02T06:54:08Z",
+   "heard_at": "2027-01-02T07:13:13Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
@@ -118,6 +118,16 @@
      "long": false,
      "by": "Main Computer Builder",
      "where": "Main computer"
+    },
+    {
+     "what": "Checking Social Manager",
+     "for": "Social Manager",
+     "kind": "check",
+     "since": "2027-01-02T07:13:13Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
     }
    ],
    "now": null,
@@ -290,22 +300,11 @@
    "name": "Track Edge Manager",
    "role": "The race numbers site and app, for practice only",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T07:04:57Z",
-   "jobs": [
-    {
-     "what": "Working on Track Edge",
-     "for": "Track Edge",
-     "kind": "build",
-     "since": "2027-01-02T07:04:57Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Main Computer Builder",
-     "where": "Main computer"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T07:13:28Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -314,13 +313,13 @@
      "result": "Passed at 97"
     },
     {
-     "what": "Check of Track Edge",
-     "result": "Passed at 91",
-     "at": "2027-01-02T06:53:07Z",
+     "what": "Work on Track Edge",
+     "result": "Finished",
+     "at": "2027-01-02T07:13:28Z",
      "where": "Main computer"
     }
    ],
-   "next": "A separate check by a different AI",
+   "next": "Your yes: a checked version is ready",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -366,22 +365,11 @@
    "name": "Acreage Finder Manager",
    "role": "The finder for rural land that tells you the catch first",
    "group": "project",
-   "state": "working",
-   "note": "Parked. A passed version is being kept. A job on it is still open.",
-   "heard_at": "2027-01-02T06:53:07Z",
-   "jobs": [
-    {
-     "what": "Checking the live version",
-     "for": "Acreage Finder",
-     "kind": "check",
-     "since": "2027-01-02T06:53:07Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Parked. A passed version is being kept.",
+   "heard_at": "2027-01-02T07:13:12Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -390,13 +378,13 @@
      "result": "Passed at 88"
     },
     {
-     "what": "Check of Acreage Finder",
-     "result": "Passed at 92",
-     "at": "2027-01-02T06:34:55Z",
+     "what": "Check of the live version",
+     "result": "Check finished",
+     "at": "2027-01-02T07:13:12Z",
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Nothing while it is parked",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -652,7 +640,7 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T07:04:57Z",
+   "heard_at": "2027-01-02T07:13:28Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
@@ -669,14 +657,6 @@
      "since": "2027-01-02T06:54:08Z",
      "checked_by": "Checker AI",
      "long": false
-    },
-    {
-     "what": "Working on Track Edge",
-     "for": "Track Edge",
-     "kind": "build",
-     "since": "2027-01-02T07:04:57Z",
-     "checked_by": "Checker AI",
-     "long": false
     }
    ],
    "problems": 2,
@@ -686,9 +666,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on the counts of checks and AI use (My Progress)",
+     "what": "Work on Track Edge",
      "result": "Finished",
-     "at": "2027-01-02T06:53:07Z",
+     "at": "2027-01-02T07:13:28Z",
      "where": "Main computer"
     }
    ],
@@ -769,21 +749,21 @@
    "ai": "checker",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T06:53:10Z",
+   "heard_at": "2027-01-02T07:13:13Z",
    "jobs": [
-    {
-     "what": "Checking the live version",
-     "for": "Acreage Finder",
-     "kind": "check",
-     "since": "2027-01-02T06:53:07Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
     {
      "what": "Checking Granite Belt 3D",
      "for": "Granite Belt 3D",
      "kind": "check",
      "since": "2027-01-02T06:53:10Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Checking Social Manager",
+     "for": "Social Manager",
+     "kind": "check",
+     "since": "2027-01-02T07:13:13Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -795,9 +775,9 @@
    "now": null,
    "last": [
     {
-     "what": "Check of Acreage Finder",
-     "result": "Passed at 92",
-     "at": "2027-01-02T06:34:55Z",
+     "what": "Check of the live version (Acreage Finder)",
+     "result": "Check finished",
+     "at": "2027-01-02T07:13:12Z",
      "where": "Desktop (second computer)"
     }
    ],
@@ -1080,7 +1060,7 @@
    "verdict": "pass",
    "checked_at": "2027-01-01T11:33:22Z",
    "change": -1,
-   "changed_since": false,
+   "changed_since": true,
    "parts": [],
    "note": "Parked. A passed version is being kept.",
    "live": true
@@ -1188,6 +1168,11 @@
    "name": "Waiting",
    "items": [
     {
+     "what": "Parked. A passed version is being kept. It changed since its last check.",
+     "for": "Acreage Finder (parked)",
+     "at": "2027-01-01T11:33:22Z"
+    },
+    {
      "what": "Next main project to start",
      "for": "Track Edge",
      "at": null
@@ -1233,16 +1218,6 @@
      "for": "Granite Storms",
      "kind": "build",
      "since": "2027-01-02T06:54:08Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Main Computer Builder",
-     "where": "Main computer"
-    },
-    {
-     "what": "Working on Track Edge",
-     "for": "Track Edge",
-     "kind": "build",
-     "since": "2027-01-02T07:04:57Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Main Computer Builder",
@@ -1295,20 +1270,20 @@
      "where": "Main computer"
     },
     {
-     "what": "Checking the live version",
-     "for": "Acreage Finder",
+     "what": "Checking Granite Belt 3D",
+     "for": "Granite Belt 3D",
      "kind": "check",
-     "since": "2027-01-02T06:53:07Z",
+     "since": "2027-01-02T06:53:10Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Desktop Checker",
      "where": "Desktop (second computer)"
     },
     {
-     "what": "Checking Granite Belt 3D",
-     "for": "Granite Belt 3D",
+     "what": "Checking Social Manager",
+     "for": "Social Manager",
      "kind": "check",
-     "since": "2027-01-02T06:53:10Z",
+     "since": "2027-01-02T07:13:13Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Desktop Checker",
@@ -1331,6 +1306,24 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on Track Edge",
+     "for": "Track Edge",
+     "kind": "build",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
+     "at": "2027-01-02T07:13:28Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Checking the live version",
+     "for": "Acreage Finder",
+     "kind": "check",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T07:13:12Z",
+     "result": "Check finished"
+    },
     {
      "what": "Working on the counts of checks and AI use",
      "for": "My Progress",
@@ -2846,7 +2839,7 @@
   }
  ],
  "checks_today": {
-  "passed": 62,
+  "passed": 64,
   "failed": 51,
   "unread": 6
  },
