@@ -9,7 +9,7 @@
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Live channel not passed.",
   "next_step": "Fix live channel faults and run a new check.",
-  "working_now": "Running now: working on a video clip, started 2 Jan, 12:25 pm. No clips passed and waiting for your yes. Clips not ready: 5 (3 made but not passed, 2 still being made or planned). Booked: nothing. Clip list from 1 Jan, 11:04 pm. Live channel: not passed, 72 out of 100, checked 1 Jan. New clip: not passed, 82 out of 100, checked 29 Dec.",
+  "working_now": "Job open: working on a video clip, started 2 Jan, 12:25 pm. No word from it in the last hour. No clips passed and waiting for your yes. Clips not ready: 5 (3 made but not passed, 2 still being made or planned). Booked: nothing. Clip list from 1 Jan, 11:04 pm. Live channel: not passed, 72 out of 100, checked 1 Jan. New clip: not passed, 82 out of 100, checked 29 Dec.",
   "next_up": "Fix live channel faults and run a new check.",
   "needs_owner": "",
   "say_to_approve": "",
