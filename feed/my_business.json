@@ -1,19 +1,14 @@
 {
  "version": 1,
- "made_at": "2027-01-02T00:22:37Z",
+ "made_at": "2027-01-02T00:28:26Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "8 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. 2 things need you."
+  "detail": "8 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. 1 thing needs you."
  },
  "needs_you": [
-  {
-   "title": "Gold Cloud Ribbon needs your decision",
-   "why": "It needs your answer in chat before the time shown. Answer by 11:30 am, 6 Jan.",
-   "say": ""
-  },
   {
    "title": "Is the print plate empty and clean?",
    "why": "A yes or no in chat is enough.",
@@ -39,7 +34,7 @@
      "where": null
     }
    ],
-   "next": "Track Edge is next on the list, but it is parked now",
+   "next": "Track Edge is next on the list",
    "checked_by": "You"
   },
   {
@@ -214,7 +209,7 @@
    "role": "The website design business: its site, sample designs and app",
    "group": "project",
    "state": "working",
-   "note": "Parked. A job on it is still open.",
+   "note": "",
    "heard_at": "2027-01-02T00:19:42Z",
    "jobs": [
     {
@@ -279,7 +274,7 @@
    "role": "The race numbers site and app, for practice only",
    "group": "project",
    "state": "working",
-   "note": "Parked. A job on it is still open.",
+   "note": "",
    "heard_at": "2027-01-02T00:20:04Z",
    "jobs": [
     {
@@ -316,7 +311,7 @@
    "name": "Shares and Crypto Manager",
    "role": "The shares and crypto site and app, with pretend money only",
    "group": "project",
-   "state": "working",
+   "state": "quiet",
    "note": "Failed its newest check",
    "heard_at": "2027-01-01T23:28:12Z",
    "jobs": [
@@ -969,7 +964,7 @@
    "change": 0,
    "changed_since": false,
    "parts": [],
-   "note": "Parked.",
+   "note": "",
    "live": true
   },
   {
@@ -993,7 +988,7 @@
    "change": 5,
    "changed_since": false,
    "parts": [],
-   "note": "Parked.",
+   "note": "",
    "live": true
   },
   {
@@ -1146,6 +1141,11 @@
      "what": "Check it again, it changed since its last check",
      "for": "World Recipe Book",
      "at": "2026-12-30T22:40:55Z"
+    },
+    {
+     "what": "Next main project to start",
+     "for": "Track Edge",
+     "at": null
     }
    ]
   },

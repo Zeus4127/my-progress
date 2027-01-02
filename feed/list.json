@@ -1,7 +1,9 @@
 {
   "projects": [
     "social-manager",
+    "studio",
     "survival",
+    "track",
     "travel",
     "world-recipe-book",
     "granite-thunder",
@@ -15,8 +17,6 @@
     "bargain",
     "hill",
     "pulse-routine",
-    "studio",
-    "track",
     "print",
     "pitchsites",
     "parked",
