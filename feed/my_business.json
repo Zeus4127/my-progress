@@ -1,14 +1,19 @@
 {
  "version": 1,
- "made_at": "2027-01-02T06:53:51Z",
+ "made_at": "2027-01-02T06:59:28Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "8 active jobs. 11 of 16 live projects passed their newest check, 4 not passed, 1 changed since the last check. 1 thing needs you."
+  "detail": "10 active jobs. 11 of 16 live projects passed their newest check, 4 not passed, 1 changed since the last check. 2 things need you."
  },
  "needs_you": [
+  {
+   "title": "Track Edge: a new version passed and is ready",
+   "why": "It scored 91 out of 100 in a separate check.",
+   "say": "yes push: Track Edge"
+  },
   {
    "title": "Is the print plate empty and clean?",
    "why": "A yes or no in chat is enough.",
@@ -23,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T06:53:13Z",
+   "heard_at": "2027-01-02T06:54:08Z",
    "jobs": [],
-   "now": "Looking after 8 open jobs",
+   "now": "Looking after 10 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "My Progress",
-     "at": "2027-01-02T06:53:13Z",
+     "result": "Granite Storms",
+     "at": "2027-01-02T06:54:08Z",
      "where": null
     }
    ],
@@ -92,7 +97,7 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-02T06:47:56Z",
+   "heard_at": "2027-01-02T06:54:08Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
@@ -101,6 +106,16 @@
      "since": "2027-01-02T03:40:23Z",
      "checked_by": "Checker AI",
      "long": true,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
+    },
+    {
+     "what": "Working on a video clip",
+     "for": "Granite Storms",
+     "kind": "build",
+     "since": "2027-01-02T06:54:08Z",
+     "checked_by": "Checker AI",
+     "long": false,
      "by": "Main Computer Builder",
      "where": "Main computer"
     }
@@ -199,7 +214,7 @@
    "name": "Studio Hull Manager",
    "role": "The website design business: its site, sample designs and app",
    "group": "project",
-   "state": "working",
+   "state": "quiet",
    "note": "",
    "heard_at": "2027-01-02T05:54:00Z",
    "jobs": [
@@ -289,12 +304,12 @@
     },
     {
      "what": "Check of Track Edge",
-     "result": "Check finished",
+     "result": "Passed at 91",
      "at": "2027-01-02T06:53:07Z",
      "where": "Main computer"
     }
    ],
-   "next": "Next main project to start",
+   "next": "Your yes: a checked version is ready",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -302,11 +317,22 @@
    "name": "Shares and Crypto Manager",
    "role": "The shares and crypto site and app, with pretend money only",
    "group": "project",
-   "state": "stuck",
-   "note": "Failed its newest check and nobody is on it",
-   "heard_at": "2027-01-02T06:52:58Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "Failed its newest check",
+   "heard_at": "2027-01-02T06:53:54Z",
+   "jobs": [
+    {
+     "what": "Checking Shares & Crypto",
+     "for": "Shares & Crypto",
+     "kind": "check",
+     "since": "2027-01-02T06:53:54Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Checker",
+     "where": "Main computer"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -321,7 +347,7 @@
      "where": "Main computer"
     }
    ],
-   "next": "Fix it, then check it again",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -330,7 +356,7 @@
    "role": "The finder for rural land that tells you the catch first",
    "group": "project",
    "state": "working",
-   "note": "Parked. A job on it is still open.",
+   "note": "Parked. A passed version is being kept. A job on it is still open.",
    "heard_at": "2027-01-02T06:53:07Z",
    "jobs": [
     {
@@ -354,7 +380,7 @@
     },
     {
      "what": "Check of Acreage Finder",
-     "result": "Check finished",
+     "result": "Passed at 92",
      "at": "2027-01-02T06:34:55Z",
      "where": "Desktop (second computer)"
     }
@@ -579,8 +605,8 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T06:50:11Z",
-   "busy": 19,
+   "heard_at": "2027-01-02T06:54:08Z",
+   "busy": 12,
    "memory": 63,
    "too_busy": false
   },
@@ -615,7 +641,7 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T06:53:07Z",
+   "heard_at": "2027-01-02T06:54:08Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
@@ -624,6 +650,14 @@
      "since": "2027-01-02T03:40:23Z",
      "checked_by": "Checker AI",
      "long": true
+    },
+    {
+     "what": "Working on a video clip",
+     "for": "Granite Storms",
+     "kind": "build",
+     "since": "2027-01-02T06:54:08Z",
+     "checked_by": "Checker AI",
+     "long": false
     }
    ],
    "problems": 2,
@@ -646,13 +680,21 @@
    "ai": "checker",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T06:53:13Z",
+   "heard_at": "2027-01-02T06:53:54Z",
    "jobs": [
     {
      "what": "Checking the counts of checks and AI use",
      "for": "My Progress",
      "kind": "check",
      "since": "2027-01-02T06:53:13Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Checking Shares & Crypto",
+     "for": "Shares & Crypto",
+     "kind": "check",
+     "since": "2027-01-02T06:53:54Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -665,7 +707,7 @@
    "last": [
     {
      "what": "Check of Track Edge",
-     "result": "Check finished",
+     "result": "Passed at 91",
      "at": "2027-01-02T06:53:07Z",
      "where": "Main computer"
     }
@@ -735,7 +777,7 @@
    "last": [
     {
      "what": "Check of Acreage Finder",
-     "result": "Check finished",
+     "result": "Passed at 92",
      "at": "2027-01-02T06:34:55Z",
      "where": "Desktop (second computer)"
     }
@@ -891,7 +933,7 @@
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-02T06:50:11Z",
+   "checked_at": "2027-01-02T06:50:12Z",
    "change": null,
    "changed_since": false,
    "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 5:50 pm, 2 Jan: 9 of 9 good.",
@@ -921,7 +963,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-02T07:35:11Z",
+   "good_until": "2027-01-02T07:35:12Z",
    "live": false
   },
   {
@@ -1021,7 +1063,7 @@
    "change": -1,
    "changed_since": false,
    "parts": [],
-   "note": "Parked.",
+   "note": "Parked. A passed version is being kept.",
    "live": true
   },
   {
@@ -1127,16 +1169,6 @@
    "name": "Waiting",
    "items": [
     {
-     "what": "Fix it, then check it again",
-     "for": "Granite Storms",
-     "at": "2026-12-31T02:10:58Z"
-    },
-    {
-     "what": "Fix it, then check it again",
-     "for": "Shares & Crypto",
-     "at": "2027-01-02T04:39:40Z"
-    },
-    {
      "what": "Next main project to start",
      "for": "Track Edge",
      "at": null
@@ -1178,6 +1210,16 @@
      "where": "Main computer"
     },
     {
+     "what": "Working on a video clip",
+     "for": "Granite Storms",
+     "kind": "build",
+     "since": "2027-01-02T06:54:08Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
+    },
+    {
      "what": "Working on Studio Hull",
      "for": "Studio Hull",
      "kind": "build",
@@ -1214,6 +1256,16 @@
      "where": "Main computer"
     },
     {
+     "what": "Checking Shares & Crypto",
+     "for": "Shares & Crypto",
+     "kind": "check",
+     "since": "2027-01-02T06:53:54Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Checker",
+     "where": "Main computer"
+    },
+    {
      "what": "Checking the live version",
      "for": "Acreage Finder",
      "kind": "check",
@@ -1238,7 +1290,13 @@
   {
    "id": "ready",
    "name": "Ready for you",
-   "items": []
+   "items": [
+    {
+     "what": "New version, passed at 91",
+     "for": "Track Edge",
+     "at": "2027-01-02T06:46:28Z"
+    }
+   ]
   },
   {
    "id": "done",
@@ -1260,7 +1318,7 @@
      "by": "Main Computer Checker",
      "where": "Main computer",
      "at": "2027-01-02T06:53:07Z",
-     "result": "Check finished"
+     "result": "Passed at 91"
     },
     {
      "what": "Working on Shares & Crypto, on a private copy",
@@ -1314,7 +1372,7 @@
      "by": "Desktop Checker",
      "where": "Desktop (second computer)",
      "at": "2027-01-02T06:34:55Z",
-     "result": "Check finished"
+     "result": "Passed at 92"
     },
     {
      "what": "Working on Track Edge, on a private copy",

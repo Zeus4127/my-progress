@@ -1,8 +1,13 @@
 [
   {
+    "project": "track",
+    "when": "Ready",
+    "text": "Track Edge: New track edge paper engine ready: passed, 91 out of 100, waiting for your yes. Type: yes push: Track Edge"
+  },
+  {
     "project": "granite-storms",
     "when": "Needs fix",
-    "text": "Granite Storms: No job is running now. No clips passed and waiting for your yes. Clips not ready: 4 (made but not passed). Booked: 6 Jan at 11:30 am on Facebook (no proof of a pass). Clip list from 1 Jan, 11:04 pm. Live channel: not passed, 56 out of 100, checked 31 Dec. Violet clip is live: not passed, 42 out of 100, checked 1 Jan. A later cut, not posted: not passed, 70 out of 100, checked 1 Jan. New clip: not passed, 68 out of 100, checked 29 Dec."
+    "text": "Granite Storms: Running now: working on a video clip, started 2 Jan, 5:54 pm. No clips passed and waiting for your yes. Clips not ready: 4 (made but not passed). Booked: 6 Jan at 11:30 am on Facebook (no proof of a pass). Clip list from 1 Jan, 11:04 pm. Live channel: not passed, 56 out of 100, checked 31 Dec. Violet clip is live: not passed, 42 out of 100, checked 1 Jan. A later cut, not posted: not passed, 70 out of 100, checked 1 Jan. New clip: not passed, 68 out of 100, checked 29 Dec."
   },
   {
     "project": "granite-thunder",
