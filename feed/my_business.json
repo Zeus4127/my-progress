@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T14:24:56Z",
+ "made_at": "2027-01-02T14:30:37Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "11 active jobs. 13 of 16 live projects passed their newest check, 2 not passed, 1 changed since the last check. 2 things need you. The Health mark is for the system only."
+  "detail": "9 active jobs. 13 of 16 live projects passed their newest check, 2 not passed, 1 changed since the last check. 2 things need you. The Health mark is for the system only."
  },
  "needs_you": [
   {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T14:21:59Z",
+   "heard_at": "2027-01-02T14:29:06Z",
    "jobs": [],
-   "now": "Looking after 11 open jobs",
+   "now": "Looking after 9 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Granite Thunder",
-     "at": "2027-01-02T14:21:59Z",
+     "result": "the business systems",
+     "at": "2027-01-02T14:29:06Z",
      "where": null
     }
    ],
@@ -49,7 +49,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T14:19:08Z",
+   "heard_at": "2027-01-02T14:29:06Z",
    "jobs": [
     {
      "what": "Working on the business systems",
@@ -76,6 +76,16 @@
      "for": "the business systems",
      "kind": "build",
      "since": "2027-01-02T13:41:44Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
+    },
+    {
+     "what": "Working on the sky camera app",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-02T14:29:06Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Main Computer Builder",
@@ -117,18 +127,8 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-02T14:21:59Z",
+   "heard_at": "2027-01-02T14:28:50Z",
    "jobs": [
-    {
-     "what": "Working on Granite Thunder",
-     "for": "Granite Thunder",
-     "kind": "build",
-     "since": "2027-01-02T14:18:53Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Main Computer Builder",
-     "where": "Main computer"
-    },
     {
      "what": "Checking the wording",
      "for": "Granite Thunder",
@@ -140,10 +140,10 @@
      "where": "Main computer"
     },
     {
-     "what": "Checking a picture clip for a song",
+     "what": "Checking Granite Thunder",
      "for": "Granite Thunder",
      "kind": "check",
-     "since": "2027-01-02T13:29:45Z",
+     "since": "2027-01-02T14:28:50Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Main Computer Checker",
@@ -181,9 +181,9 @@
      "result": "Passed at 90"
     },
     {
-     "what": "Work on the shared rule files (Granite Thunder)",
+     "what": "Work on Granite Thunder",
      "result": "Finished",
-     "at": "2027-01-02T14:21:50Z",
+     "at": "2027-01-02T14:28:39Z",
      "where": "Main computer"
     }
    ],
@@ -354,22 +354,11 @@
    "name": "App Finder Manager",
    "role": "The finder for honest phone apps in Australia",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T14:04:15Z",
-   "jobs": [
-    {
-     "what": "Checking App Finder",
-     "for": "App Finder",
-     "kind": "check",
-     "since": "2027-01-02T14:04:15Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T14:28:13Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -380,11 +369,11 @@
     {
      "what": "Check of App Finder",
      "result": "Check finished",
-     "at": "2027-01-02T12:48:54Z",
-     "where": "Laptop"
+     "at": "2027-01-02T14:28:13Z",
+     "where": "Desktop (second computer)"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -493,31 +482,26 @@
    "name": "Hill View Manager",
    "role": "The nature refuge website and app",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T14:04:41Z",
-   "jobs": [
-    {
-     "what": "Checking Hill View",
-     "for": "Hill View",
-     "kind": "check",
-     "since": "2027-01-02T14:04:41Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T14:28:13Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
      "at": "2027-01-02T12:35:00Z",
      "where": null,
      "result": "Passed at 91"
+    },
+    {
+     "what": "Check of Hill View",
+     "result": "Check finished",
+     "at": "2027-01-02T14:28:13Z",
+     "where": "Desktop (second computer)"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -594,9 +578,9 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T14:20:11Z",
-   "busy": 26,
-   "memory": 64,
+   "heard_at": "2027-01-02T14:29:06Z",
+   "busy": 40,
+   "memory": 74,
    "too_busy": false
   },
   {
@@ -630,7 +614,7 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T14:21:50Z",
+   "heard_at": "2027-01-02T14:29:06Z",
    "jobs": [
     {
      "what": "Working on the video checker, on a private copy, last try",
@@ -641,10 +625,10 @@
      "long": false
     },
     {
-     "what": "Working on Granite Thunder",
-     "for": "Granite Thunder",
+     "what": "Working on the sky camera app",
+     "for": "the business systems",
      "kind": "build",
-     "since": "2027-01-02T14:18:53Z",
+     "since": "2027-01-02T14:29:06Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -656,9 +640,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on the shared rule files (Granite Thunder)",
+     "what": "Work on Granite Thunder",
      "result": "Finished",
-     "at": "2027-01-02T14:21:50Z",
+     "at": "2027-01-02T14:28:39Z",
      "where": "Main computer"
     }
    ],
@@ -669,7 +653,7 @@
    "ai": "checker",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T14:21:59Z",
+   "heard_at": "2027-01-02T14:28:50Z",
    "jobs": [
     {
      "what": "Checking the wording",
@@ -680,18 +664,18 @@
      "long": false
     },
     {
-     "what": "Checking a picture clip for a song",
-     "for": "Granite Thunder",
-     "kind": "check",
-     "since": "2027-01-02T13:29:45Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
-    {
      "what": "Checking the business systems",
      "for": "the business systems",
      "kind": "check",
      "since": "2027-01-02T14:19:08Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Checking Granite Thunder",
+     "for": "Granite Thunder",
+     "kind": "check",
+     "since": "2027-01-02T14:28:50Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -703,9 +687,9 @@
    "now": null,
    "last": [
     {
-     "what": "Check of the shared rule files (Granite Thunder)",
+     "what": "Check of a picture clip for a song (Granite Thunder)",
      "result": "Check finished",
-     "at": "2027-01-02T14:17:58Z",
+     "at": "2027-01-02T14:28:39Z",
      "where": "Main computer"
     }
    ],
@@ -738,24 +722,8 @@
    "ai": "checker",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T14:19:12Z",
+   "heard_at": "2027-01-02T14:28:13Z",
    "jobs": [
-    {
-     "what": "Checking App Finder",
-     "for": "App Finder",
-     "kind": "check",
-     "since": "2027-01-02T14:04:15Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
-    {
-     "what": "Checking Hill View",
-     "for": "Hill View",
-     "kind": "check",
-     "since": "2027-01-02T14:04:41Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
     {
      "what": "Checking World Recipe Book",
      "for": "World Recipe Book",
@@ -780,9 +748,9 @@
    "now": null,
    "last": [
     {
-     "what": "Check of the wording (Acreage Finder)",
+     "what": "Check of App Finder",
      "result": "Check finished",
-     "at": "2027-01-02T14:04:34Z",
+     "at": "2027-01-02T14:28:13Z",
      "where": "Desktop (second computer)"
     }
    ],
@@ -1233,10 +1201,10 @@
      "where": "Main computer"
     },
     {
-     "what": "Working on Granite Thunder",
-     "for": "Granite Thunder",
+     "what": "Working on the sky camera app",
+     "for": "the business systems",
      "kind": "build",
-     "since": "2027-01-02T14:18:53Z",
+     "since": "2027-01-02T14:29:06Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Main Computer Builder",
@@ -1269,16 +1237,6 @@
      "where": "Main computer"
     },
     {
-     "what": "Checking a picture clip for a song",
-     "for": "Granite Thunder",
-     "kind": "check",
-     "since": "2027-01-02T13:29:45Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
-    },
-    {
      "what": "Checking the business systems",
      "for": "the business systems",
      "kind": "check",
@@ -1289,24 +1247,14 @@
      "where": "Main computer"
     },
     {
-     "what": "Checking App Finder",
-     "for": "App Finder",
+     "what": "Checking Granite Thunder",
+     "for": "Granite Thunder",
      "kind": "check",
-     "since": "2027-01-02T14:04:15Z",
+     "since": "2027-01-02T14:28:50Z",
      "checked_by": "This job is the check",
      "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    },
-    {
-     "what": "Checking Hill View",
-     "for": "Hill View",
-     "kind": "check",
-     "since": "2027-01-02T14:04:41Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
+     "by": "Main Computer Checker",
+     "where": "Main computer"
     },
     {
      "what": "Checking World Recipe Book",
@@ -1335,6 +1283,42 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on Granite Thunder",
+     "for": "Granite Thunder",
+     "kind": "build",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
+     "at": "2027-01-02T14:28:39Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Checking a picture clip for a song",
+     "for": "Granite Thunder",
+     "kind": "check",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
+     "at": "2027-01-02T14:28:39Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Checking App Finder",
+     "for": "App Finder",
+     "kind": "check",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T14:28:13Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Checking Hill View",
+     "for": "Hill View",
+     "kind": "check",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T14:28:13Z",
+     "result": "Check finished"
+    },
     {
      "what": "Working on the shared rule files",
      "for": "Granite Thunder",
@@ -1581,9 +1565,9 @@
   }
  ],
  "checks_today": {
-  "passed": 8,
-  "failed": 5,
-  "unread": 2
+  "passed": 10,
+  "failed": 6,
+  "unread": 3
  },
  "records_missing": 0
 }
