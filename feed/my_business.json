@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T04:55:31Z",
+ "made_at": "2027-01-02T05:01:02Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "11 active jobs. 9 of 16 live projects passed their newest check, 6 not passed, 1 changed since the last check. 1 thing needs you."
+  "detail": "10 active jobs. 8 of 16 live projects passed their newest check, 6 not passed, 2 changed since the last check. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -23,14 +23,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T04:50:12Z",
+   "heard_at": "2027-01-02T04:59:23Z",
    "jobs": [],
-   "now": "Looking after 11 open jobs",
+   "now": "Looking after 10 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Shares & Crypto",
-     "at": "2027-01-02T04:50:12Z",
+     "result": "Hill View",
+     "at": "2027-01-02T04:59:23Z",
      "where": null
     }
    ],
@@ -189,22 +189,11 @@
    "name": "Studio Hull Manager",
    "role": "The website design business: its site, sample designs and app",
    "group": "project",
-   "state": "quiet",
-   "note": "",
-   "heard_at": "2027-01-02T00:19:42Z",
-   "jobs": [
-    {
-     "what": "Working on the new prices, on a private copy",
-     "for": "Studio Hull",
-     "kind": "build",
-     "since": "2027-01-02T00:19:42Z",
-     "checked_by": "Checker AI",
-     "long": true,
-     "by": "Laptop Builder",
-     "where": "Laptop"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T04:58:35Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -213,13 +202,13 @@
      "result": "Passed at 96"
     },
     {
-     "what": "Check of the price plan",
-     "result": "Check finished",
-     "at": "2027-01-02T00:17:20Z",
+     "what": "Work on the new prices, on a private copy",
+     "result": "Finished",
+     "at": "2027-01-02T04:58:35Z",
      "where": "Laptop"
     }
    ],
-   "next": "A separate check by a different AI",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -335,22 +324,11 @@
    "name": "Acreage Finder Manager",
    "role": "The finder for rural land that tells you the catch first",
    "group": "project",
-   "state": "working",
-   "note": "Parked. A job on it is still open.",
-   "heard_at": "2027-01-02T04:38:14Z",
-   "jobs": [
-    {
-     "what": "Checking the price guide and hazard wording",
-     "for": "Acreage Finder",
-     "kind": "check",
-     "since": "2027-01-02T04:38:14Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Parked.",
+   "heard_at": "2027-01-02T04:56:00Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -359,13 +337,13 @@
      "result": "Passed at 88"
     },
     {
-     "what": "Work on the website fixes",
-     "result": "Finished",
-     "at": "2027-01-02T04:38:02Z",
-     "where": "Laptop"
+     "what": "Check of the price guide and hazard wording",
+     "result": "Check finished",
+     "at": "2027-01-02T04:56:00Z",
+     "where": "Desktop (second computer)"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Nothing while it is parked",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -485,11 +463,22 @@
    "name": "Travel Hull Manager",
    "role": "The Australian travel guide site and app, with Quiet Flights",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-02T04:50:33Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-02T04:58:35Z",
+   "jobs": [
+    {
+     "what": "Checking the live version",
+     "for": "Travel Hull",
+     "kind": "check",
+     "since": "2027-01-02T04:58:35Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -504,7 +493,7 @@
      "where": "Laptop"
     }
    ],
-   "next": "No next step on record",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -514,16 +503,16 @@
    "group": "project",
    "state": "working",
    "note": "Parked with a known fault. A job on it is still open.",
-   "heard_at": "2027-01-02T04:38:22Z",
+   "heard_at": "2027-01-02T04:59:23Z",
    "jobs": [
     {
-     "what": "Working on the wording",
+     "what": "Checking the live site and the plan for it",
      "for": "Hill View",
-     "kind": "build",
-     "since": "2027-01-02T04:38:22Z",
-     "checked_by": "Checker AI",
+     "kind": "check",
+     "since": "2027-01-02T04:59:23Z",
+     "checked_by": "This job is the check",
      "long": false,
-     "by": "Main Computer Builder",
+     "by": "Main Computer Checker",
      "where": "Main computer"
     }
    ],
@@ -536,13 +525,13 @@
      "result": "Did not pass at 78"
     },
     {
-     "what": "Check of the live site and the plan for it",
-     "result": "Did not pass at 78",
-     "at": "2027-01-02T04:29:46Z",
-     "where": "Laptop"
+     "what": "Work on the wording",
+     "result": "Finished",
+     "at": "2027-01-02T04:59:12Z",
+     "where": "Main computer"
     }
    ],
-   "next": "A separate check by a different AI",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -619,9 +608,9 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T04:50:11Z",
-   "busy": 18,
-   "memory": 66,
+   "heard_at": "2027-01-02T04:59:23Z",
+   "busy": 17,
+   "memory": 70,
    "too_busy": false
   },
   {
@@ -655,21 +644,13 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T04:50:12Z",
+   "heard_at": "2027-01-02T04:59:12Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
      "for": "Granite Thunder",
      "kind": "build",
      "since": "2027-01-02T03:40:23Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
-    {
-     "what": "Working on the wording",
-     "for": "Hill View",
-     "kind": "build",
-     "since": "2027-01-02T04:38:22Z",
      "checked_by": "Checker AI",
      "long": false
     },
@@ -697,9 +678,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on the website locks (Granite Belt 3D)",
+     "what": "Work on the wording (Hill View)",
      "result": "Finished",
-     "at": "2027-01-02T04:46:17Z",
+     "at": "2027-01-02T04:59:12Z",
      "where": "Main computer"
     }
    ],
@@ -710,8 +691,16 @@
    "ai": "checker",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T04:48:54Z",
+   "heard_at": "2027-01-02T04:59:23Z",
    "jobs": [
+    {
+     "what": "Checking the live site and the plan for it",
+     "for": "Hill View",
+     "kind": "check",
+     "since": "2027-01-02T04:59:23Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
     {
      "what": "Checking Granite Belt 3D",
      "for": "Granite Belt 3D",
@@ -763,16 +752,8 @@
    "ai": "checker",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T04:48:41Z",
+   "heard_at": "2027-01-02T04:58:35Z",
    "jobs": [
-    {
-     "what": "Checking the price guide and hazard wording",
-     "for": "Acreage Finder",
-     "kind": "check",
-     "since": "2027-01-02T04:38:14Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
     {
      "what": "Checking the sky camera app",
      "for": "the business systems",
@@ -788,6 +769,14 @@
      "since": "2027-01-02T04:48:41Z",
      "checked_by": "This job is the check",
      "long": false
+    },
+    {
+     "what": "Checking the live version",
+     "for": "Travel Hull",
+     "kind": "check",
+     "since": "2027-01-02T04:58:35Z",
+     "checked_by": "This job is the check",
+     "long": false
     }
    ],
    "problems": 0,
@@ -797,9 +786,9 @@
    "now": null,
    "last": [
     {
-     "what": "Check of the live version (App Finder)",
-     "result": "Passed at 92",
-     "at": "2027-01-02T04:43:07Z",
+     "what": "Check of the price guide and hazard wording (Acreage Finder)",
+     "result": "Check finished",
+     "at": "2027-01-02T04:56:00Z",
      "where": "Desktop (second computer)"
     }
    ],
@@ -809,32 +798,23 @@
    "id": "builder-third",
    "ai": "builder",
    "computer": "third",
-   "state": "working",
-   "heard_at": "2027-01-02T04:38:02Z",
-   "jobs": [
-    {
-     "what": "Working on the new prices, on a private copy",
-     "for": "Studio Hull",
-     "kind": "build",
-     "since": "2027-01-02T00:19:42Z",
-     "checked_by": "Checker AI",
-     "long": true
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-02T04:58:35Z",
+   "jobs": [],
    "problems": 0,
    "name": "Laptop Builder",
    "role": "Builds and fixes things on the laptop",
    "checked_by": "Checker AI, a different AI",
-   "now": null,
+   "now": "Nothing running",
    "last": [
     {
-     "what": "Work on the website fixes (Acreage Finder)",
+     "what": "Work on the new prices, on a private copy (Studio Hull)",
      "result": "Finished",
-     "at": "2027-01-02T04:38:02Z",
+     "at": "2027-01-02T04:58:35Z",
      "where": "Laptop"
     }
    ],
-   "next": "Hands it over for a separate check"
+   "next": "No next job on record"
   },
   {
    "id": "checker-third",
@@ -1234,16 +1214,6 @@
    "name": "Being built",
    "items": [
     {
-     "what": "Working on the new prices, on a private copy",
-     "for": "Studio Hull",
-     "kind": "build",
-     "since": "2027-01-02T00:19:42Z",
-     "checked_by": "Checker AI",
-     "long": true,
-     "by": "Laptop Builder",
-     "where": "Laptop"
-    },
-    {
      "what": "Working on the cooking app for the phone, last try",
      "for": "World Recipe Book",
      "kind": "build",
@@ -1258,16 +1228,6 @@
      "for": "Granite Thunder",
      "kind": "build",
      "since": "2027-01-02T03:40:23Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Main Computer Builder",
-     "where": "Main computer"
-    },
-    {
-     "what": "Working on the wording",
-     "for": "Hill View",
-     "kind": "build",
-     "since": "2027-01-02T04:38:22Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Main Computer Builder",
@@ -1310,6 +1270,16 @@
      "where": "Laptop"
     },
     {
+     "what": "Checking the live site and the plan for it",
+     "for": "Hill View",
+     "kind": "check",
+     "since": "2027-01-02T04:59:23Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Checker",
+     "where": "Main computer"
+    },
+    {
      "what": "Checking Granite Belt 3D",
      "for": "Granite Belt 3D",
      "kind": "check",
@@ -1318,16 +1288,6 @@
      "long": false,
      "by": "Main Computer Checker",
      "where": "Main computer"
-    },
-    {
-     "what": "Checking the price guide and hazard wording",
-     "for": "Acreage Finder",
-     "kind": "check",
-     "since": "2027-01-02T04:38:14Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
     },
     {
      "what": "Checking the sky camera app",
@@ -1348,6 +1308,16 @@
      "long": false,
      "by": "Desktop Checker",
      "where": "Desktop (second computer)"
+    },
+    {
+     "what": "Checking the live version",
+     "for": "Travel Hull",
+     "kind": "check",
+     "since": "2027-01-02T04:58:35Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
     }
    ]
   },
@@ -1360,6 +1330,33 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on the wording",
+     "for": "Hill View",
+     "kind": "build",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
+     "at": "2027-01-02T04:59:12Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Working on the new prices, on a private copy",
+     "for": "Studio Hull",
+     "kind": "build",
+     "by": "Laptop Builder",
+     "where": "Laptop",
+     "at": "2027-01-02T04:58:35Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Checking the price guide and hazard wording",
+     "for": "Acreage Finder",
+     "kind": "check",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T04:56:00Z",
+     "result": "Check finished"
+    },
     {
      "what": "Checking small channel fixes",
      "for": "Travel Hull",
