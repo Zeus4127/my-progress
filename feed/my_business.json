@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T03:51:22Z",
+ "made_at": "2027-01-02T03:56:51Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "10 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, My Progress, Travel Hull. 2 parked with a known fault: Granite Belt 3D, Bargain Finder. 1 thing needs you."
+  "detail": "11 active jobs. 3 on the work list failed the newest check: Granite Storms, Granite Thunder, My Progress. 2 parked with a known fault: Granite Belt 3D, Bargain Finder. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -23,14 +23,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T03:40:38Z",
+   "heard_at": "2027-01-02T03:52:06Z",
    "jobs": [],
-   "now": "Looking after 10 open jobs",
+   "now": "Looking after 11 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "World Recipe Book",
-     "at": "2027-01-02T03:40:38Z",
+     "result": "Track Edge",
+     "at": "2027-01-02T03:52:06Z",
      "where": null
     }
    ],
@@ -258,11 +258,22 @@
    "name": "Track Edge Manager",
    "role": "The race numbers site and app, for practice only",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-02T03:47:48Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-02T03:52:06Z",
+   "jobs": [
+    {
+     "what": "Working on Track Edge, no exact words for this job yet, on a private copy",
+     "for": "Track Edge",
+     "kind": "build",
+     "since": "2027-01-02T03:52:06Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -277,7 +288,7 @@
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "Next main project to start",
+   "next": "A separate check by a different AI",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -312,7 +323,7 @@
    "name": "Acreage Finder Manager",
    "role": "The finder for rural land that tells you the catch first",
    "group": "project",
-   "state": "working",
+   "state": "quiet",
    "note": "Parked. A job on it is still open.",
    "heard_at": "2027-01-02T02:56:46Z",
    "jobs": [
@@ -404,7 +415,7 @@
    "name": "Survive Offline Manager",
    "role": "The survival guide site and apps that work with no internet",
    "group": "project",
-   "state": "working",
+   "state": "quiet",
    "note": "Parked. A job on it is still open.",
    "heard_at": "2027-01-02T02:56:25Z",
    "jobs": [
@@ -481,7 +492,7 @@
    "role": "The Australian travel guide site and app, with Quiet Flights",
    "group": "project",
    "state": "working",
-   "note": "Failed its newest check",
+   "note": "",
    "heard_at": "2027-01-02T03:36:52Z",
    "jobs": [
     {
@@ -499,15 +510,9 @@
    "last": [
     {
      "what": "Live check",
-     "at": "2027-01-02T01:13:00Z",
+     "at": "2027-01-02T03:28:00Z",
      "where": null,
-     "result": "Did not pass at 78"
-    },
-    {
-     "what": "Check of the live version",
-     "result": "Check finished",
-     "at": "2027-01-02T03:29:45Z",
-     "where": "Laptop"
+     "result": "Passed at 89"
     }
    ],
    "next": "A separate check by a different AI",
@@ -647,7 +652,7 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T03:40:23Z",
+   "heard_at": "2027-01-02T03:52:06Z",
    "jobs": [
     {
      "what": "Working on a video clip",
@@ -662,6 +667,14 @@
      "for": "My Progress",
      "kind": "build",
      "since": "2027-01-02T03:10:20Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
+    {
+     "what": "Working on Track Edge, no exact words for this job yet, on a private copy",
+     "for": "Track Edge",
+     "kind": "build",
+     "since": "2027-01-02T03:52:06Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -845,7 +858,7 @@
    "last": [
     {
      "what": "Check of the live version (Travel Hull)",
-     "result": "Check finished",
+     "result": "Passed at 89",
      "at": "2027-01-02T03:29:45Z",
      "where": "Laptop"
     }
@@ -1146,11 +1159,11 @@
   {
    "id": "travel-hull",
    "name": "Travel Hull",
-   "score": 78,
-   "verdict": "fail",
-   "checked_at": "2027-01-02T01:13:00Z",
-   "change": -10,
-   "changed_since": true,
+   "score": 89,
+   "verdict": "pass",
+   "checked_at": "2027-01-02T03:28:00Z",
+   "change": 11,
+   "changed_since": false,
    "parts": [],
    "note": "",
    "live": true
@@ -1223,11 +1236,6 @@
      "at": "2027-01-02T00:54:48Z"
     },
     {
-     "what": "Check it again, it changed since its last check",
-     "for": "Travel Hull",
-     "at": "2027-01-02T01:13:00Z"
-    },
-    {
      "what": "Next main project to start",
      "for": "Track Edge",
      "at": null
@@ -1293,6 +1301,16 @@
      "for": "My Progress",
      "kind": "build",
      "since": "2027-01-02T03:10:20Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
+    },
+    {
+     "what": "Working on Track Edge, no exact words for this job yet, on a private copy",
+     "for": "Track Edge",
+     "kind": "build",
+     "since": "2027-01-02T03:52:06Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Main Computer Builder",
@@ -1416,7 +1434,7 @@
      "by": "Laptop Checker",
      "where": "Laptop",
      "at": "2027-01-02T03:29:45Z",
-     "result": "Check finished"
+     "result": "Passed at 89"
     },
     {
      "what": "Working on the shared rule files",
@@ -2466,7 +2484,7 @@
  ],
  "checks_today": {
   "passed": 44,
-  "failed": 38,
+  "failed": 39,
   "unread": 4
  },
  "records_missing": 0

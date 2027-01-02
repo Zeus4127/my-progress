@@ -5,12 +5,12 @@
   "stage": "live",
   "pass": 85,
   "updated": "2027-01-02",
-  "checked_at": "2027-01-02T12:56:23+11:00",
+  "checked_at": "2027-01-02T14:28:00+11:00",
   "goal": "Pass a separate check at 85/100 or more",
-  "time_to_goal": "Live website not passed.",
-  "next_step": "Check the current live website again and fix any faults still there.",
-  "working_now": "Live website: not passed, 78 out of 100, checked 2 Jan. It has changed since that check. New website fixes: passed, 91 out of 100, checked 2 Jan. On hold, nothing to approve. Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 30 Dec. Earlier test copy of the data, not the live one: not passed, 89 out of 100, checked 30 Dec.",
-  "next_up": "Check the current live website again and fix any faults still there.",
+  "time_to_goal": "Live website passed.",
+  "next_step": "Keep live checks up to date.",
+  "working_now": "Live website: passed, 89 out of 100, checked 2 Jan. Earlier test copy of the website fixes, not the live one: passed, 91 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 30 Dec. Earlier test copy of the data, not the live one: not passed, 89 out of 100, checked 30 Dec.",
+  "next_up": "Keep live checks up to date.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "travel-hull",
@@ -19,24 +19,29 @@
     {
       "name": "Travel Hull & Quiet Flights live website",
       "type": "app",
-      "score": null,
-      "score_kind": "fail",
+      "score": 89,
+      "score_kind": "chk",
       "stage": "live",
-      "score_words": "Live website: not passed, 78 out of 100, checked 2 Jan. It has changed since that check.",
-      "state": "Live website: not passed, 78 out of 100, checked 2 Jan. It has changed since that check. New website fixes: passed, 91 out of 100, checked 2 Jan. On hold, nothing to approve. Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 30 Dec. Earlier test copy of the data, not the live one: not passed, 89 out of 100, checked 30 Dec.",
-      "live_link": "zeus4127.github.io/quiet-flights",
-      "fail_score": 78
+      "score_words": "Live website: passed, 89 out of 100, checked 2 Jan.",
+      "state": "Live website: passed, 89 out of 100, checked 2 Jan. Earlier test copy of the website fixes, not the live one: passed, 91 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 30 Dec. Earlier test copy of the data, not the live one: not passed, 89 out of 100, checked 30 Dec.",
+      "live_link": "zeus4127.github.io/quiet-flights"
     }
   ],
-  "score_history": [],
+  "score_history": [
+    {
+      "date": "2027-01-02",
+      "score": 89,
+      "what": "Live website check"
+    }
+  ],
   "report": [
     {
       "date": "2027-01-02",
-      "text": "New website fixes: passed, 91 out of 100, checked 2 Jan. On hold, nothing to approve."
+      "text": "Live website: passed, 89 out of 100, checked 2 Jan."
     },
     {
       "date": "2027-01-02",
-      "text": "Live website: not passed, 78 out of 100, checked 2 Jan. It has changed since that check."
+      "text": "Earlier test copy of the website fixes, not the live one: passed, 91 out of 100, checked 2 Jan."
     },
     {
       "date": "2026-12-30",
@@ -50,7 +55,7 @@
   "ideas": [],
   "ready_score": null,
   "metrics": {
-    "look": null,
+    "look": 89,
     "gate": 71
   }
 }

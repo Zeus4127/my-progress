@@ -20,11 +20,6 @@
     "text": "Shares & Crypto: Live website: not passed, 78 out of 100, checked 2 Jan. It has changed since that check. New private link fix, not live yet: not passed, 75 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: not passed, 58 out of 100, checked 31 Dec."
   },
   {
-    "project": "travel",
-    "when": "Needs fix",
-    "text": "Travel Hull & Quiet Flights: Live website: not passed, 78 out of 100, checked 2 Jan. It has changed since that check. New website fixes: passed, 91 out of 100, checked 2 Jan. On hold, nothing to approve. Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 30 Dec. Earlier test copy of the data, not the live one: not passed, 89 out of 100, checked 30 Dec."
-  },
-  {
     "project": "sky-app",
     "when": "Open",
     "text": "Sky app: Open, nothing running here now."
