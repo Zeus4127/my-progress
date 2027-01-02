@@ -16,6 +16,20 @@ const bzClock=v=>{
  return sydDay(t)==sydDay(Date.now())?time:f({day:"numeric",month:"short"})+", "+time;
 };
 const bzSpan=v=>{const t=bzMs(v);if(t==null)return"";const m=Math.max(0,Math.floor((Date.now()-t)/6e4)),h=Math.floor(m/60);return m<60?`${m} min`:h<48?`${h} h ${m%60} min`:`${Math.floor(h/24)} days`};
+/* A stuck updater can't say so on this page, so the page says it: no new numbers for over an hour, its night rest (2:50 to 7:00 am) not counted. Gone by itself after the next good update. */
+const bzLate=()=>{
+ const t=BIZ&&bzMs(BIZ.made_at);if(t==null)return"";
+ const [h,m]=new Intl.DateTimeFormat("en-GB",{timeZone:SYD_TZ,hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(new Date()).split(":").map(Number),now=h*60+m,age=(Date.now()-t)/6e4,rest=Math.max(0,Math.min(now,420)-Math.max(now-age,170));
+ return age-rest>60?`No fresh numbers since ${bzClock(BIZ.made_at)}. This page still shows the last good ones.`:"";
+};
+/* the top of a screen that is not redrawn: its line, its chip and its notice are made fresh, so "waiting" and "Old:" come and go together everywhere */
+const bzLateBar=()=>{
+ const line=document.querySelector(".wip");if(!line||location.hash=="#business")return;
+ const t=document.createElement("template");t.innerHTML=topbar();
+ const now=s=>document.querySelector(s),next=s=>t.content.querySelector(s),same=(a,b)=>{if(a&&b&&a.outerHTML!=b.outerHTML){a.className=b.className;a.innerHTML=b.innerHTML}};
+ same(line,next(".wip"));same(now(".top .chip"),next(".top .chip"));
+ const bar=now(".feed-warn"),say=next(".feed-warn");if(bar&&say)same(bar,say);else if(bar)bar.remove();else if(say)line.after(say);
+};
 /* jobs for you that are not a yes: a yes is always read from the project cards, so the two can never disagree */
 const bzJobs=()=>bzList(BIZ&&BIZ.needs_you).filter(n=>!n.say&&String(n.title||"").trim());
 /* the page owns the one list; an older saved page without it still gets a list, never a crash */
@@ -37,7 +51,7 @@ main:'<rect x="4" y="5" width="16" height="11" rx="1.500"/><path d="M2 20h20"/>'
 storm:'<path d="M7 15a4 4 0 0 1 .5-8 5 5 0 0 1 9.500 1.500 3.300 3.300 0 0 1 0 6.500M13 11l-3 5h4l-3 5"/>',music:'<circle cx="7" cy="18" r="2.500"/><circle cx="17" cy="16" r="2.500"/><path d="M9.500 18V6l10-2v12"/>',post:'<path d="M4 11v3l11 5V6zM15 9a4 4 0 0 1 0 7M7 15v4h3"/>',ring:'<path d="M12 4a8 8 0 1 0 8 8M12 8a4 4 0 1 0 4 4M12 12l7-7"/>',lock:'<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
 house:'<path d="M4 11l8-7 8 7v9H4zM10 20v-6h4v6"/>',cube:'<path d="M12 3l8 4.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"/>',dog:'<path d="M4 20V5M4 5h13l-3 4 3 4H4"/>',chart:'<path d="M4 19V5M4 19h16M8 15l4-5 3 3 5-7"/>',land:'<path d="M3 19l6-10 4 6 3-4 5 8z"/>',phone:'<rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/>',tag:'<path d="M4 4h8l8 8-8 8-8-8zM8.500 8.500h.01"/>',shield:'<path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM12 8v7M8.500 11.500h7"/>',food:'<path d="M7 3v18M4 3v5a3 3 0 0 0 6 0V3M17 3c-3 2-3 8 0 9v9"/>',plane:'<path d="M3 13l18-9-6 17-4-7zM11 14l10-10"/>',tent:'<path d="M12 4L3 20h18zM12 11l-4 9M12 11l4 9"/>',fit:'<path d="M3 12h18M6 7v10M18 7v10M3 10v4M21 10v4"/>',page:'<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 9h16M9 9v11"/>'};
 const bzIc=k=>`<svg class="bi" viewBox="0 0 24 24" aria-hidden="true">${BI[k]||BI.page}</svg>`;
-const BZ_SHORT={"Granite Storms":["Storms","storm"],"Granite Thunder":["Thunder","music"],"Social Manager":["Social app","post"],"My Progress":["Progress","ring"],"Studio Hull":["Studio","house"],"Granite Belt 3D":["3D shop","cube"],"Track Edge":["Track","dog"],"Shares & Crypto":["Shares","chart"],"Acreage Finder":["Acreage","land"],"App Finder":["Apps","phone"],"Bargain Finder":["Bargains","tag"],"Survive Offline":["Survive","shield"],"World Recipe Book":["Recipes","food"],"Travel Hull":["Travel","plane"],"Hill View":["Hill View","tent"],"Pulse Routine":["Vibe","fit"],"Pitch sites":["Pitches","page"],"Private project":["Private","lock"]};
+const BZ_SHORT={"Granite Storms":["Storms","storm"],"Granite Thunder":["Thunder","music"],"Social Manager":["Social app","post"],"My Progress":["Progress","ring"],"Studio Hull":["Studio","house"],"Granite Belt 3D":["3D shop","cube"],"Track Edge":["Track","dog"],"Shares & Crypto":["Shares","chart"],"Acreage Finder":["Acreage","land"],"App Finder":["Apps","phone"],"Bargain Finder":["Bargains","tag"],"Survive Offline":["Survive","shield"],"World Recipe Book":["Recipes","food"],"Travel Hull":["Travel","plane"],"Hill View":["Hill View","tent"],"Pulse Routine":["Pulse","fit"],"Pitch sites":["Pitches","page"],"Private project":["Private","lock"]};
 
 const KIND={build:"building",check:"checking",manage:"looking after"};
 /* ---------- who is who: one row for each manager and each AI, all of it from the feed. Nothing is worked out here. ---------- */
@@ -85,13 +99,18 @@ const bzRing=(pct,icon,t)=>`<span class="bm-ring" style="--p:${pct==null?0:Math.
 /* one spoken name per box, and a mark on every box that is not good, so colour is never the only sign */
 const bzNode=(id,o,said,inner,cls="")=>`<button type="button" class="bm-n ${o.t} ${cls}" data-bm="${esc(id)}" aria-expanded="${BIZ_TAP==id}" aria-label="${esc(`${o.name}, ${said}, ${TONES[o.t][0]}`)}">${o.t=="good"?"":bzMark(o.t)}${inner}</button>`;
 /* wires: from the boxes above, into one line, out to the boxes below. Each drop takes the colour of the box it feeds. */
-const bzWire=(up,down,label="")=>{
+const bzWire=(up,down,label="",pairs="")=>{
+ /* small phones: the computers sit two by two, so the lines meet the two boxes of the row they touch, not four boxes side by side */
+ const last=up.length%2?[{on:up.some(u=>u.on)}]:[0,1].map(c=>({on:up.some((u,i)=>i%2==c&&u.on)}));
+ return `<div class="bm-link${pairs?" pairs":""}">${bzWireSvg(up,down)}${pairs?bzWireSvg(pairs=="up"?last:up,pairs=="down"?down.slice(0,2):down," two"):""}${label?`<span>${label}</span>`:""}</div>`;
+};
+const bzWireSvg=(up,down,cls="")=>{
  const x=(i,n)=>(i+.5)*300/n,W=[];
  up.forEach((u,i)=>W.push(`<path class="none${u.on&&!bzFileOld()?" on":""}" d="M${x(i,up.length)} 0V13"/>`));
  const xs=[...up.map((_,i)=>x(i,up.length)),...down.map((_,i)=>x(i,down.length))];
  if(xs.length>2||xs[0]!=xs[1])W.push(`<path class="none" d="M${Math.min(...xs)} 13H${Math.max(...xs)}"/>`);
  down.forEach((d,i)=>W.push(`<path class="${d.t}${d.on&&!bzFileOld()?" on":""}" d="M${x(i,down.length)} 13V26"/>`));
- return `<div class="bm-link"><svg class="bm-wire" viewBox="0 0 300 26" preserveAspectRatio="none" aria-hidden="true">${W.join("")}</svg>${label?`<span>${label}</span>`:""}</div>`;
+ return `<svg class="bm-wire${cls}" viewBox="0 0 300 26" preserveAspectRatio="none" aria-hidden="true">${W.join("")}</svg>`;
 };
 
 /* ---------- everything on the map, worked out once ---------- */
@@ -161,12 +180,12 @@ const bzMap=()=>{
  ${bzWire([{}],[T("boss")],"your yes ↓ ↑ updates")}
  <div class="bm-row one">${bzNode("boss",g("boss"),g("boss").num+" jobs",`${bzIc("boss")}<b>Coordinator</b><strong>${g("boss").num}<small> jobs</small></strong>`,"big")}</div>${bzSheet(m,["boss"])}
  ${bzWire([{}],mg.map(T),"watches")}
- <div class="bm-row four">${mg.map(k=>bzNode(k,g(k),g(k).said,`${bzRing(g(k).pct,g(k).ic,g(k).t)}<strong>${g(k).num}</strong><b>${g(k).name}</b>${g(k).read?`<small class="bm-at">at ${g(k).read}</small>`:""}`)).join("")}</div>${bzSheet(m,mg)}
+ <div class="bm-row four">${mg.map(k=>bzNode(k,g(k),g(k).said,`${bzRing(g(k).pct,g(k).ic,g(k).t)}<strong>${g(k).num}</strong><b>${g(k).name}</b>${g(k).read?`<small class="bm-at">at ${g(k).read}</small>`:k=="health"?`<small class="bm-at two">system only</small>`:""}`)).join("")}</div>${bzSheet(m,mg)}
  ${bzWire([{on:g("boss").on}],fu.map(T),"jobs go to")}
  <div class="bm-row two">${fu.map(k=>bzNode(k,g(k),g(k).said,`<span class="bm-top"><b>${g(k).name}</b><strong>${g(k).pct==null?"?":g(k).pct+"<small>%</small>"}</strong></span><span class="bm-bar"><i style="width:${g(k).pct||0}%"></i></span><small>used this week</small>`,"fuel")).join("")}</div>${bzSheet(m,fu)}
- ${bzWire(fu.map(k=>({on:g(k).on})),pc.map(T),"work on")}
+ ${bzWire(fu.map(k=>({on:g(k).on})),pc.map(T),"work on","down")}
  <div class="bm-row four pcs">${pc.map(k=>{const o=g(k);return bzNode(k,o,o.said,`${bzIc(o.ic)}<strong>${o.num}</strong><b>${o.name}</b>${bar("CPU",o.c.busy)}${bar("Mem",o.c.memory)}`,"pc")}).join("")}</div>${bzSheet(m,pc)}
- ${bzWire(pc.map(k=>({on:g(k).on})),[T("s-build")],"work flows")}
+ ${bzWire(pc.map(k=>({on:g(k).on})),[T("s-build")],"work flows","up")}
  <div class="bm-pipe">${st.map(k=>bzNode(k,g(k),g(k).said,`<strong>${g(k).num}</strong><b>${g(k).name}</b>`,"step")).join("")}</div>
  <div class="bm-back ${rt}"><svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0V12H30V3"/><path class="tip" d="M24 8L30 2L36 8"/></svg><span>${m.ok==null?"No fresh count of today's checks":rt=="none"?"No check results today":`Checks today: <b class="good">${m.ok}</b> passed · <b class="bad">${m.bad}</b> failed, back to fix`}</span></div>${bzSheet(m,st)}
  ${bzWire([{on:g("s-build").on}],[{t:sick[0]?sick[0].t:fine[0]?"good":"none"}],"projects")}
@@ -191,7 +210,7 @@ function businessView(){
 /* other screens are not redrawn, but the number on Home in the menu still has to be right */
 const bzBadge=()=>{const n=bzYou().length;for(const [sel,tag] of [['.tabs [data-go="home"]',"em"],['.menu [data-go="home"]',"i"]]){const b=document.querySelector(sel);if(!b)continue;const e=b.querySelector(tag);if(!n){if(e)e.remove()}else if(e)e.textContent=n;else b.insertAdjacentHTML("beforeend",`<${tag}>${n}</${tag}>`)}};
 const bzRedraw=()=>{
- if(!["#home","#business"].includes(location.hash||"#home"))return bzBadge();
+ if(!["#home","#business"].includes(location.hash||"#home")){bzLateBar();return bzBadge()}
  const y=scrollY,el=document.activeElement,can='button,a[href],input,select,summary,[tabindex]',key=e=>[e.tagName,e.dataset.bw||e.dataset.bm||e.dataset.go||"",e.dataset.bw||e.dataset.bm?"":e.className,e.dataset.bw||e.dataset.bm?"":(e.getAttribute("aria-label")||e.textContent.trim())].join("|");
  const held=el&&el!=document.body&&el.dataset?key(el):"",nth=held?[...document.querySelectorAll(can)].filter(e=>key(e)==held).indexOf(el):-1;
  draw();scrollTo(0,y);

@@ -64,3 +64,9 @@
 @media(prefers-reduced-motion:reduce){.bm-wire .on{animation:none}}
 /* bigger phone text on a small phone: the two top boxes wrap instead of running off the side */
 .bm-n.big{flex-wrap:wrap;max-width:100%;min-width:min(220px,100%)}
+/* small phones: the four computers sit two by two, so CPU and Mem keep to one line. The note under Health may use two lines */
+.bm-wire.two{display:none}
+@media(max-width:430px){.bm-row.four.pcs>.bm-n{flex:1 1 calc(50% - 4px);padding:10px 8px}
+ .pairs .bm-wire{display:none}.pairs .bm-wire.two{display:block}
+ .bm-row.pcs{row-gap:16px}.bm-row.pcs>.bm-n:nth-child(n+3):before{content:"";position:absolute;left:50%;bottom:100%;width:3px;height:16px;margin:0 0 2px -1.5px;background:var(--k)}}
+.bm-at.two{white-space:normal}

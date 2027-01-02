@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-YUEud5nfvWlJW/8z/8BfC5mwu/AbrJRNVwesuukY16Y='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-pq/JlMeyW9dJptoAteAA9ViMQaZVdg6pgl6wlo48aCw='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
 <title>My Progress</title>
 <meta name="description" content="Private progress tracker for live sites, apps, games and system health. Honest checker scores, current work queue, and Design options.">
 <link rel="icon" href="data:,">
@@ -531,11 +531,11 @@ div.th{display:grid;place-items:center;font:800 20px var(--disp);color:var(--k);
 @media(max-width:859px){h1,h2{overflow-wrap:break-word}.gl .kv{display:flex;flex-wrap:wrap}.gl .kv>div{flex:1 1 calc(50% - 6px);min-width:min-content}.idea .r1,.it .r1,.sec{flex-wrap:wrap}.idea .r1 small{flex:1 1 0;min-width:min-content}.idea .r1 .tag,.sec>span{max-width:100%;white-space:normal}.top{flex-wrap:wrap}.top .chip{max-width:100%;white-space:normal}.b-live,.sec .tag{white-space:normal;max-width:100%}.sh-card-top{display:flex;flex-wrap:wrap;justify-content:space-between}.mr1{flex-wrap:wrap}}
 @media(min-width:860px){.tabs,.tabs-gap{display:none}}
 </style>
-<link rel="stylesheet" href="business.css?v=20270102b"></head><body>
+<link rel="stylesheet" href="business.css?v=20270102d"></head><body>
 <div id="app"></div>
 <div class="shade" id="shade" role="dialog" aria-modal="true" aria-label="Options"><div class="sheet" id="sheet"></div></div>
 <script src="data.js"></script>
-<script src="business.js?v=20270102b"></script>
+<script src="business.js?v=20270102d"></script>
 <script>
 /* ---------- defensive globals, agreed schema & ONE shared Sydney clock ---------- */
 if(typeof P==="undefined")window.P=[];
@@ -659,7 +659,8 @@ const cleanHealth=h=>{
  };
 };
 const avg=a=>a.length?Math.round(a.reduce((x,y)=>x+y,0)/a.length):null;
-const isLiveFail=p=>!!(p&&p.g=="live"&&(p.it.some(d=>d.k=="fail")||/^live [^:]+:\s*not passed/i.test(p.now||"")));
+/* the check's own mark decides, never the words: a new version that is not live yet can say "not passed" in the same line */
+const isLiveFail=p=>!!(p&&p.g=="live"&&p.it.some(d=>d.k=="fail"));
 const failScoreOf=p=>{const d=p&&p.it.find(x=>x.k=="fail"&&x.fs!=null);return d?Math.round(d.fs):null};
 const lastScoreOf=p=>{const d=p&&p.it.find(x=>x.k=="outdated"&&x.ls!=null);return d?Math.round(d.ls):null};
 /* a parked project still counts among the live ones, so its fail is counted and named too */
@@ -797,7 +798,7 @@ const topbar=(back,extra,active)=>{
  const st=FEED_STATE.status;
  const isOffline=st==="offline"||navigator.onLine===false;
  const isErr=st==="error"||st==="partial";
- const isFreshLive=st==="ok"&&!age.stale&&!isOffline;
+ const isFreshLive=st==="ok"&&!age.stale&&!isOffline,late=bzLate();
  let wipTxt,chipCls="",chipTxt;
  if(isOffline){
   wipTxt=`MY PROGRESS · offline copy · ${age.stale?age.ageText:"from "+age.dateLabel}`;
@@ -811,6 +812,10 @@ const topbar=(back,extra,active)=>{
   wipTxt=`MY PROGRESS · data ${age.ageText} (not live)`;
   chipCls=age.veryStale?"err":"stale";
   chipTxt=`Data ${age.ageText}`;
+ }else if(late){
+  wipTxt="MY PROGRESS · waiting for fresh numbers";
+  chipCls="stale";
+  chipTxt=`Old: ${bzClock(BIZ.made_at)}`;
  }else if(isFreshLive){
   wipTxt=`MY PROGRESS · checked ${age.dateLabel}`;
   chipCls="";
@@ -833,6 +838,8 @@ const topbar=(back,extra,active)=>{
   ?`<div class="feed-warn" role="status">${FEED_STATE.failed.length} project ${FEED_STATE.failed.length==1?"file":"files"} could not load — kept from the built-in copy.</div>`
   :age.stale
   ?`<div class="feed-warn" role="status">Data is ${esc(age.ageText)} (last updated ${esc(age.dateLabel)}) — not live right now.</div>`
+  :late
+  ?`<div class="feed-warn late" role="status">${esc(late)}</div>`
   :"";
  return `<div class="wip">${esc(wipTxt)}</div>${cur=="business"?"":warnBanner}<div class="top">${back?`<button class="back" data-go="${back}">‹ Back</button><b></b>${menu(cur)}${extra||""}`:`<button class="logo" data-go="home" aria-label="Home"></button><b>Progress</b>${menu(cur)}<span class="chip ${chipCls}"><i class="dot"></i>${esc(chipTxt)}</span>`}</div>`;
 };
@@ -912,8 +919,10 @@ const cardBadgesHtml=p=>{
 const poster=p=>{const k=kc(p),n=p.pct==null?0:Math.round(p.pct/100*24),ai=cardAgeInfo(p),activeNow=!!p.now&&!ai.stale&&p.g!="paused",lf=isLiveFail(p),fs=failScoreOf(p),isWait=!!(p.need&&p.id!="system"),isNotice=!!(p.need&&p.id=="system"),say=sayCmdOf(p);return `<button class="po ${k}" data-go="p-${p.id}"><div class="po-top"><span class="st ${cardStateCls(p)}">${PINS.includes(p.id)?"★ Pinned · ":""}${esc(cardStateTxt(p))}${isWait?" · waiting on you":""}</span>${ageTag(p)}</div><div class="po-hd"><div class="po-meta"><h4>${esc(p.n)}</h4>${cardBadgesHtml(p)}<div class="big">${lf?(fs!=null?fs+"%":"–"):p.pct==null?(lastScoreOf(p)!=null?lastScoreOf(p)+"%":"–"):p.pct+"%"}<small>${lf?"NOT PASSED":p.pct==null?(isLiveOutdated(p)?"OLDER CHECK":p.g=="paused"?"PARKED":p.g=="build"?"NOT LIVE YET":"NOT CHECKED"):p.pct>=100?(p.gs?"REACHED":"PASSED"):toGoal(p).toUpperCase()}</small></div></div>${p.i?`<div class="po-thumb"><img src="img/${p.i}.jpg" alt="" loading="lazy"></div>`:`<div class="po-thumb po-mono" aria-hidden="true">${esc(p.n[0])}</div>`}</div>${miniBarsHtml(p)}<div class="segs">${Array.from({length:24},(_,i)=>`<i class="${i<n?"on":""}"></i>`).join("")}</div><div class="nn">${isWait?`<div class="nr wait"><span class="nt"><b>Waiting</b>${esc(waitBodyOf(p))}${say?`<br><span class="nr-cmd">Type: ${esc(say)}</span>`:""}</span></div>`:""}${isNotice?`<div class="nr off"><span class="nt"><b>Notice</b>${esc(p.need)}</span></div>`:""}<div class="nr ${activeNow?"on":"off"}"><span class="nt"><i></i><b>${activeNow?"Now":"Status"}</b>${esc(p.now||"Nothing running")}</span></div><div class="nr"><span class="nt"><b>Next</b>${esc(p.nxt||p.next||"Not set")}</span></div></div><div class="ft">${p.pct!=null&&p.pct>=100?esc(p.eta):esc(p.eta)}</div></button>`};
 const mcard=p=>{const k=kc(p),si=scoreInfoOf(p),lf=isLiveFail(p),fs=failScoreOf(p),bv=p.g=="paused"?si.paused:si.live,bCls=lf?"b":isLiveOutdated(p)?"m":barCls(bv);return `<button class="mcard ${k}" data-go="p-${p.id}"><div class="mr1"><span class="mst">${esc(cardStateTxt(p))}</span><span class="mbig">${lf?(fs==null?"–":fs):(bv??lastScoreOf(p)??"–")}<small style="font-size:.42em;opacity:.8">/100</small></span></div><h4>${esc(p.n)}</h4><div class="mbadges"><span class="b-live ${bCls}">${esc(cardBadgeText(p,si,true))}</span>${si.unreleased!=null?`<span class="b-ready">${si.unreleased} · new version, not live yet</span>`:""}</div><span class="mbar"><i style="width:${lf?(fs??0):(bv??0)}%"></i></span><span class="mnext">${esc(p.now||p.nxt||p.next||p.eta||"Open details")}</span></button>`};
 const race=()=>`<div class="chart race"><div class="gh"><span>START</span><span>GOAL ▸</span></div>${P.filter(p=>p.pct!=null).sort((a,b)=>b.pct-a.pct).map(p=>`<button class="rr ${kc(p)}" data-go="p-${p.id}">${p.i?`<img src="img/${p.i}.jpg" alt="">`:`<span class="av">${esc(p.n[0])}</span>`}<span><span class="nm">${esc(p.n)}</span><span class="tr"><i data-w="${p.pct}"></i></span></span><b>${p.pct}%</b></button>`).join("")}</div>`;
+const parkedLive=()=>P.filter(p=>p.g=="paused").reduce((a,p)=>a+p.it.length,0);
+const liveSplit=()=>parkedLive()?`<p class="note" style="margin:10px 0 0;padding:0">${ALL.length} are live: ${ALL.length-parkedLive()} being worked on and ${parkedLive()} parked but still online.</p>`:"";
 function stage(){const col={live:"var(--ok)",build:"var(--acc)",paused:"var(--mid)",idea:"var(--none)"},PROJS=P.filter(x=>x.id!="system"),n=g=>PROJS.filter(x=>x.g==g).length;
- return `<div class="chart"><span class="lbl" style="margin-bottom:8px">All ${PROJS.length} projects by stage</span><div class="stage">${Object.keys(SG).filter(g=>n(g)>0).map(g=>`<i style="flex:${n(g)};background:${col[g]}">${n(g)}</i>`).join("")}</div><div class="leg">${Object.keys(SG).filter(g=>n(g)>0).map(g=>`<span><i style="background:${col[g]}"></i>${g=="paused"?"Parked & paused":SG[g]} (${n(g)})</span>`).join("")}</div>
+ return `<div class="chart"><span class="lbl" style="margin-bottom:8px">All ${PROJS.length} projects by stage</span><div class="stage">${Object.keys(SG).filter(g=>n(g)>0).map(g=>`<i style="flex:${n(g)};background:${col[g]}">${n(g)}</i>`).join("")}</div><div class="leg">${Object.keys(SG).filter(g=>n(g)>0).map(g=>`<span><i style="background:${col[g]}"></i>${g=="paused"?"Parked & paused":SG[g]} (${n(g)})</span>`).join("")}</div>${liveSplit()}
  <span class="lbl" style="margin:16px 0 2px">Every passing live score on one line</span>${spread()}</div>`}
 function spread(){const W=340,x=s=>14+s*3.12,seen={};let dots="";
  SCORED.slice().sort((a,b)=>a.s-b.s).forEach((d,i)=>{const n=seen[d.s]=(seen[d.s]||0)+1;dots+=`<circle class="dotp" style="animation-delay:${i*35}ms;fill:var(--${({g:"ok",m:"mid",b:"bad"})[c(d.s,d.pm)]})" cx="${x(d.s)}" cy="${96-(n-1)*13}" r="4.6" stroke="var(--panel)" stroke-width="1.5"><title>${esc(d.n)}: ${d.s}/${d.pm}</title></circle>`});
@@ -944,6 +953,7 @@ const capPart=p=>`<div><h2>${esc(p.n)}</h2><div class="bits"><span>${esc(cardSta
 function liveTop(verdict,moves){const L=reelList(),p=L.find(x=>x.id==pick)||L[0];if(!p)return"";const liveProj=ALL.length,buildProj=P.filter(x=>x.g=="build").length;requestAnimationFrame(wireTop);
  return `<div class="lh"><div class="say"><div><div class="dt">All your work · ${sydHeaderDate(Date.now())}</div>
  <h1><span>${liveProj} live.</span><span>${buildProj} being built.</span></h1>
+ ${parkedLive()?`<p class="sum">${liveProj-parkedLive()} live now, ${parkedLive()} parked but still online.</p>`:""}
  <p class="sum">${verdict}</p></div>
  <div class="jump"><button class="hot" data-sc="need"><b>${forYouN()}</b>${forYouN()==1?"quick job":"quick jobs"}</button><button data-sc="news"><b>${moves}</b>${moves==1?"new move":"new moves"}</button><button data-sc="pj"><b>${AT90} of ${ALL.length}</b>passed</button></div></div>
  <div class="stg"><a class="big1" id="big1" ${siteAttrs(p)} aria-label="Open ${esc(p.n)}">${bigPart(p)}</a>
@@ -1131,7 +1141,7 @@ let allMode="clean";
 function cleanItems(){
  return P.filter(p=>p.id!="system"&&p.it.length&&(p.g=="live"||p.g=="build")).map(p=>{
   const primary=(p.g=="live"?p.it.find(d=>d.g=="live"&&d.s!=null):null)||p.it[0];
-  return {n:p.n,t:primary.t,s:liveScoreOf(p),k:liveScoreOf(p)!=null?primary.k:(primary.k||"none"),fs:primary.fs??null,g:p.g,q:primary.q,st:p.now||primary.st,u:p.u||primary.u,i:p.i||primary.i,p:p,pm:p.pm};
+  return {n:p.n,t:primary.t,s:liveScoreOf(p),ls:primary.ls??null,k:liveScoreOf(p)!=null?primary.k:(primary.k||"none"),fs:primary.fs??null,g:p.g,q:primary.q,st:p.now||primary.st,u:p.u||primary.u,i:p.i||primary.i,p:p,pm:p.pm};
  });
 }
 function list(){
