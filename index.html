@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-pq/JlMeyW9dJptoAteAA9ViMQaZVdg6pgl6wlo48aCw='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-dQ9YFtnbKbYFqj/9SBld/tKKPQqBo9jsbZKjOE/i/zY='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
 <title>My Progress</title>
 <meta name="description" content="Private progress tracker for live sites, apps, games and system health. Honest checker scores, current work queue, and Design options.">
 <link rel="icon" href="data:,">
@@ -531,11 +531,11 @@ div.th{display:grid;place-items:center;font:800 20px var(--disp);color:var(--k);
 @media(max-width:859px){h1,h2{overflow-wrap:break-word}.gl .kv{display:flex;flex-wrap:wrap}.gl .kv>div{flex:1 1 calc(50% - 6px);min-width:min-content}.idea .r1,.it .r1,.sec{flex-wrap:wrap}.idea .r1 small{flex:1 1 0;min-width:min-content}.idea .r1 .tag,.sec>span{max-width:100%;white-space:normal}.top{flex-wrap:wrap}.top .chip{max-width:100%;white-space:normal}.b-live,.sec .tag{white-space:normal;max-width:100%}.sh-card-top{display:flex;flex-wrap:wrap;justify-content:space-between}.mr1{flex-wrap:wrap}}
 @media(min-width:860px){.tabs,.tabs-gap{display:none}}
 </style>
-<link rel="stylesheet" href="business.css?v=20270102d"></head><body>
+<link rel="stylesheet" href="business.css?v=20270102f"></head><body>
 <div id="app"></div>
 <div class="shade" id="shade" role="dialog" aria-modal="true" aria-label="Options"><div class="sheet" id="sheet"></div></div>
 <script src="data.js"></script>
-<script src="business.js?v=20270102d"></script>
+<script src="business.js?v=20270102f"></script>
 <script>
 /* ---------- defensive globals, agreed schema & ONE shared Sydney clock ---------- */
 if(typeof P==="undefined")window.P=[];
@@ -1222,6 +1222,21 @@ function draw(){
  syncFolds();
  grow();
 }
+/* the same screen drawn again with fresh numbers: the place on the page, the held button, the typing spot and opened folds all stay */
+const words=e=>(e.textContent||"").replace(/\d+/g,"").trim(),spotKey=e=>{const d=Object.entries(e.dataset).filter(([k])=>k!="ut"&&k!="w").map(x=>x.join("=")).join("&"),own=e.id||d||e.getAttribute("href");return[e.tagName,own||e.getAttribute("aria-label")||words(e.querySelector("b")||e)].join("|")};
+function redraw(){
+ const app=document.getElementById("app"),can="button,a[href],input,select,textarea,summary,[tabindex]",all=s=>[...app.querySelectorAll(s)],x=scrollX,y=scrollY;
+ const mark=e=>{if(!e||!app.contains(e))return null;const k=spotKey(e);return{k,n:all(can).filter(o=>spotKey(o)==k).indexOf(e)}},find2=m=>{const L=all(can).filter(o=>spotKey(o)==m.k);return L[m.n]||L[0]};
+ const el=document.activeElement,held=mark(el),back=mark(prevFocus),caret=held&&el.tagName=="INPUT"?[el.selectionStart,el.selectionEnd]:null;
+ const folds=all("details.mp-fold").filter(d=>d.dataset.ut).map(d=>[spotKey(d.querySelector("summary")),d.open]),side=all(".reel,.strip,.swipe").map(e=>e.scrollLeft);
+ draw();
+ all("details.mp-fold").forEach(d=>{const f=folds.find(f=>f[0]==spotKey(d.querySelector("summary")));if(f){d.dataset.ut="1";d.open=f[1]}});
+ syncProjToggle();
+ all(".reel,.strip,.swipe").forEach((e,i)=>{if(side[i])e.scrollTo({left:side[i],behavior:"instant"})});
+ if(held){const b=find2(held);if(b){b.focus({preventScroll:true});if(caret)try{b.setSelectionRange(...caret)}catch(e){}}}
+ if(back)prevFocus=find2(back)||prevFocus;
+ if(scrollY!=y||scrollX!=x)scrollTo({left:x,top:y,behavior:"instant"});
+}
 const SPOT={};let backTo=false;
 addEventListener("hashchange",()=>{
  const h=location.hash||"#home";
@@ -1277,7 +1292,7 @@ const PILLAR_NAMES={cleanliness:"Clean files & rules",research_and_gates:"Automa
 async function getJSON(base,f){const r=await fetch(base+f+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}
 async function live(){
  if(location.protocol==="file:"){FEED_STATE={status:"local",failed:[],loadedAt:null,note:""};return}
- if(navigator.onLine===false){FEED_STATE={status:"offline",failed:[],loadedAt:null,note:"Offline"};draw();return}
+ if(navigator.onLine===false){FEED_STATE={status:"offline",failed:[],loadedAt:null,note:"Offline"};redraw();return}
  const origById=new Map(P.map(x=>[x.id,x]));
  try{
   const base="feed/";
@@ -1328,13 +1343,13 @@ async function live(){
   LIVEAT=new Date();
   FEED_STATE={status:failed.length?"partial":"ok",failed,loadedAt:LIVEAT,note:""};
   recompute();
-  draw();
+  redraw();
  }catch(e){
   FEED_STATE={status:navigator.onLine===false?"offline":"error",failed:["feed"],loadedAt:null,note:String(e&&e.message||"")};
-  draw();
+  redraw();
  }
 }
-addEventListener("offline",()=>{FEED_STATE.status="offline";draw()});
+addEventListener("offline",()=>{FEED_STATE.status="offline";redraw()});
 addEventListener("online",()=>{live()});
 theme();draw();live();setInterval(live,5*60*1000);
 if("serviceWorker" in navigator&&location.protocol!=="file:"){

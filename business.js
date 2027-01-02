@@ -211,10 +211,7 @@ function businessView(){
 const bzBadge=()=>{const n=bzYou().length;for(const [sel,tag] of [['.tabs [data-go="home"]',"em"],['.menu [data-go="home"]',"i"]]){const b=document.querySelector(sel);if(!b)continue;const e=b.querySelector(tag);if(!n){if(e)e.remove()}else if(e)e.textContent=n;else b.insertAdjacentHTML("beforeend",`<${tag}>${n}</${tag}>`)}};
 const bzRedraw=()=>{
  if(!["#home","#business"].includes(location.hash||"#home")){bzLateBar();return bzBadge()}
- const y=scrollY,el=document.activeElement,can='button,a[href],input,select,summary,[tabindex]',key=e=>[e.tagName,e.dataset.bw||e.dataset.bm||e.dataset.go||"",e.dataset.bw||e.dataset.bm?"":e.className,e.dataset.bw||e.dataset.bm?"":(e.getAttribute("aria-label")||e.textContent.trim())].join("|");
- const held=el&&el!=document.body&&el.dataset?key(el):"",nth=held?[...document.querySelectorAll(can)].filter(e=>key(e)==held).indexOf(el):-1;
- draw();scrollTo(0,y);
- if(held&&!document.contains(el)){const same=[...document.querySelectorAll(can)].filter(e=>key(e)==held),b=same[nth]||same[0];if(b)b.focus({preventScroll:true})}
+ redraw();
 };
 async function bizLoad(){
  if(location.protocol==="file:"){BIZ_ERR=true;return bzRedraw()}
