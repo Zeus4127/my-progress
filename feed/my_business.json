@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T05:01:02Z",
+ "made_at": "2027-01-02T05:06:34Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "10 active jobs. 8 of 16 live projects passed their newest check, 6 not passed, 2 changed since the last check. 1 thing needs you."
+  "detail": "9 active jobs. 8 of 16 live projects passed their newest check, 6 not passed, 2 changed since the last check. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -25,7 +25,7 @@
    "note": "",
    "heard_at": "2027-01-02T04:59:23Z",
    "jobs": [],
-   "now": "Looking after 10 open jobs",
+   "now": "Looking after 9 open jobs",
    "last": [
     {
      "what": "Newest job opened",
@@ -151,22 +151,11 @@
    "name": "My Progress Manager",
    "role": "This app: the project cards, the scores and this business map",
    "group": "project",
-   "state": "working",
-   "note": "Failed its newest check",
-   "heard_at": "2027-01-02T04:50:09Z",
-   "jobs": [
-    {
-     "what": "Checking the live page on your phone",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-02T04:50:09Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Laptop Checker",
-     "where": "Laptop"
-    }
-   ],
-   "now": null,
+   "state": "stuck",
+   "note": "Failed its newest check and nobody is on it",
+   "heard_at": "2027-01-02T05:02:47Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -175,13 +164,13 @@
      "result": "Did not pass at 76"
     },
     {
-     "what": "Work on the numbers and words on this page",
-     "result": "Finished",
-     "at": "2027-01-02T04:44:47Z",
-     "where": "Main computer"
+     "what": "Check of the live page on your phone",
+     "result": "Check finished",
+     "at": "2027-01-02T05:02:47Z",
+     "where": "Laptop"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Fix it, then check it again",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -608,25 +597,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T04:59:23Z",
-   "busy": 17,
-   "memory": 70,
+   "heard_at": "2027-01-02T05:05:11Z",
+   "busy": 20,
+   "memory": 72,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-02T04:50:12Z",
-   "busy": 33,
-   "memory": 31,
+   "heard_at": "2027-01-02T05:05:12Z",
+   "busy": 29,
+   "memory": 33,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-02T04:50:11Z",
-   "busy": 3,
-   "memory": 62,
+   "heard_at": "2027-01-02T05:05:11Z",
+   "busy": 4,
+   "memory": 58,
    "too_busy": false
   },
   {
@@ -820,32 +809,23 @@
    "id": "checker-third",
    "ai": "checker",
    "computer": "third",
-   "state": "working",
-   "heard_at": "2027-01-02T04:50:33Z",
-   "jobs": [
-    {
-     "what": "Checking the live page on your phone",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-02T04:50:09Z",
-     "checked_by": "This job is the check",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-02T05:02:47Z",
+   "jobs": [],
    "problems": 0,
    "name": "Laptop Checker",
    "role": "Checks other AIs' work, and does small jobs, on the laptop",
    "checked_by": "Builder AI, for anything it builds",
-   "now": null,
+   "now": "Nothing running",
    "last": [
     {
-     "what": "Check of small channel fixes (Travel Hull)",
+     "what": "Check of the live page on your phone (My Progress)",
      "result": "Check finished",
-     "at": "2027-01-02T04:50:33Z",
+     "at": "2027-01-02T05:02:47Z",
      "where": "Laptop"
     }
    ],
-   "next": "Writes down pass or fail"
+   "next": "No next job on record"
   },
   {
    "id": "builder-fourth",
@@ -957,10 +937,10 @@
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-02T04:50:11Z",
+   "checked_at": "2027-01-02T05:05:11Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 3:50 pm, 2 Jan: 9 of 9 good.",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 4:05 pm, 2 Jan: 9 of 9 good.",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -987,7 +967,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-02T05:35:11Z",
+   "good_until": "2027-01-02T05:50:11Z",
    "live": false
   },
   {
@@ -1198,6 +1178,11 @@
      "at": "2026-12-31T02:10:58Z"
     },
     {
+     "what": "Fix it, then check it again",
+     "for": "My Progress",
+     "at": "2027-01-02T02:52:30Z"
+    },
+    {
      "what": "Check it again, it changed since its last check",
      "for": "Shares & Crypto",
      "at": "2027-01-02T04:39:40Z"
@@ -1260,16 +1245,6 @@
    "name": "Being checked",
    "items": [
     {
-     "what": "Checking the live page on your phone",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-02T04:50:09Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Laptop Checker",
-     "where": "Laptop"
-    },
-    {
      "what": "Checking the live site and the plan for it",
      "for": "Hill View",
      "kind": "check",
@@ -1330,6 +1305,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the live page on your phone",
+     "for": "My Progress",
+     "kind": "check",
+     "by": "Laptop Checker",
+     "where": "Laptop",
+     "at": "2027-01-02T05:02:47Z",
+     "result": "Check finished"
+    },
     {
      "what": "Working on the wording",
      "for": "Hill View",
@@ -2589,19 +2573,19 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 53,
-   "read_at": "2027-01-02T04:46:00Z",
+   "read_at": "2027-01-02T05:01:00Z",
    "tone": "watch",
    "forecast": {
     "state": "runs_out",
     "percent": null,
-    "at": "2027-01-04T11:30:00Z"
+    "at": "2027-01-04T11:37:00Z"
    }
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 6,
-   "read_at": "2027-01-02T04:46:00Z",
+   "read_at": "2027-01-02T04:56:00Z",
    "tone": "good",
    "forecast": {
     "state": "unproven",
@@ -2611,8 +2595,8 @@
   }
  ],
  "checks_today": {
-  "passed": 52,
-  "failed": 43,
+  "passed": 53,
+  "failed": 44,
   "unread": 6
  },
  "records_missing": 0
