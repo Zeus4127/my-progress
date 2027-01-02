@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T07:33:29Z",
+ "made_at": "2027-01-02T07:38:59Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "8 active jobs. 12 of 16 live projects passed their newest check, 4 not passed. 2 things need you."
+  "detail": "9 active jobs. 12 of 16 live projects passed their newest check, 4 not passed. 2 things need you."
  },
  "needs_you": [
   {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T07:33:09Z",
+   "heard_at": "2027-01-02T07:33:56Z",
    "jobs": [],
-   "now": "Looking after 8 open jobs",
+   "now": "Looking after 9 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "the business systems",
-     "at": "2027-01-02T07:33:09Z",
+     "result": "My Progress",
+     "at": "2027-01-02T07:33:56Z",
      "where": null
     }
    ],
@@ -196,11 +196,22 @@
    "name": "My Progress Manager",
    "role": "This app: the project cards, the scores and this business map",
    "group": "project",
-   "state": "stuck",
-   "note": "Failed its newest check and nobody is on it",
-   "heard_at": "2027-01-02T07:15:59Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "Failed its newest check",
+   "heard_at": "2027-01-02T07:33:56Z",
+   "jobs": [
+    {
+     "what": "Working on the counts of checks and AI use",
+     "for": "My Progress",
+     "kind": "build",
+     "since": "2027-01-02T07:33:56Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -215,7 +226,7 @@
      "where": "Main computer"
     }
    ],
-   "next": "Fix it, then check it again",
+   "next": "A separate check by a different AI",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -581,25 +592,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T07:20:11Z",
-   "busy": 11,
-   "memory": 65,
+   "heard_at": "2027-01-02T07:35:11Z",
+   "busy": 12,
+   "memory": 66,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-02T07:20:12Z",
+   "heard_at": "2027-01-02T07:35:12Z",
    "busy": 23,
-   "memory": 31,
+   "memory": 32,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-02T07:20:13Z",
-   "busy": 43,
-   "memory": 48,
+   "heard_at": "2027-01-02T07:35:11Z",
+   "busy": 29,
+   "memory": 50,
    "too_busy": false
   },
   {
@@ -617,7 +628,7 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T07:23:55Z",
+   "heard_at": "2027-01-02T07:33:56Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
@@ -626,6 +637,14 @@
      "since": "2027-01-02T03:40:23Z",
      "checked_by": "Checker AI",
      "long": true
+    },
+    {
+     "what": "Working on the counts of checks and AI use",
+     "for": "My Progress",
+     "kind": "build",
+     "since": "2027-01-02T07:33:56Z",
+     "checked_by": "Checker AI",
+     "long": false
     },
     {
      "what": "Working on Social Manager",
@@ -892,10 +911,10 @@
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-02T07:20:11Z",
+   "checked_at": "2027-01-02T07:35:11Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 6:20 pm, 2 Jan: 9 of 9 good.",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 6:35 pm, 2 Jan: 9 of 9 good.",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -922,7 +941,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-02T08:05:11Z",
+   "good_until": "2027-01-02T08:20:11Z",
    "live": false
   },
   {
@@ -1128,7 +1147,7 @@
    "name": "Waiting",
    "items": [
     {
-     "what": "Fix it, then check it again",
+     "what": "Check it again, it changed since its last check",
      "for": "My Progress",
      "at": "2027-01-02T05:02:14Z"
     },
@@ -1175,6 +1194,16 @@
      "since": "2027-01-02T03:40:23Z",
      "checked_by": "Checker AI",
      "long": true,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
+    },
+    {
+     "what": "Working on the counts of checks and AI use",
+     "for": "My Progress",
+     "kind": "build",
+     "since": "2027-01-02T07:33:56Z",
+     "checked_by": "Checker AI",
+     "long": false,
      "by": "Main Computer Builder",
      "where": "Main computer"
     },
@@ -2843,19 +2872,19 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 56,
-   "read_at": "2027-01-02T07:17:00Z",
+   "read_at": "2027-01-02T07:32:00Z",
    "tone": "watch",
    "forecast": {
     "state": "runs_out",
     "percent": null,
-    "at": "2027-01-04T07:22:00Z"
+    "at": "2027-01-04T07:30:00Z"
    }
   },
   {
    "id": "checker",
    "name": "Checker AI",
-   "used": 9,
-   "read_at": "2027-01-02T07:16:00Z",
+   "used": 10,
+   "read_at": "2027-01-02T07:31:00Z",
    "tone": "good",
    "forecast": {
     "state": "unproven",
