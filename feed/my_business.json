@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T05:59:10Z",
+ "made_at": "2027-01-02T06:01:04Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "6 active jobs. 11 of 16 live projects passed their newest check, 4 not passed, 1 changed since the last check. 1 thing needs you."
+  "detail": "6 active jobs. 12 of 16 live projects passed their newest check, 4 not passed. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -203,7 +203,7 @@
     },
     {
      "what": "Check of Studio Hull",
-     "result": "Check finished",
+     "result": "Did not pass at 83",
      "at": "2027-01-02T05:53:19Z",
      "where": "Desktop (second computer)"
     }
@@ -273,7 +273,7 @@
     },
     {
      "what": "Check of Track Edge",
-     "result": "Check finished",
+     "result": "Did not pass at 76",
      "at": "2027-01-02T05:35:01Z",
      "where": "Main computer"
     }
@@ -422,7 +422,7 @@
     },
     {
      "what": "Check of the cooking app for the phone",
-     "result": "Check finished",
+     "result": "Did not pass at 72",
      "at": "2027-01-02T05:53:19Z",
      "where": "Main computer"
     }
@@ -443,18 +443,12 @@
    "last": [
     {
      "what": "Live check",
-     "at": "2027-01-02T03:28:00Z",
+     "at": "2027-01-02T05:23:00Z",
      "where": null,
-     "result": "Passed at 89"
-    },
-    {
-     "what": "Check of the live version",
-     "result": "Check finished",
-     "at": "2027-01-02T05:25:27Z",
-     "where": "Desktop (second computer)"
+     "result": "Passed at 91"
     }
    ],
-   "next": "Check it again, it changed since its last check",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -654,7 +648,7 @@
    "last": [
     {
      "what": "Check of the cooking app for the phone (World Recipe Book)",
-     "result": "Check finished",
+     "result": "Did not pass at 72",
      "at": "2027-01-02T05:53:19Z",
      "where": "Main computer"
     }
@@ -1029,11 +1023,11 @@
   {
    "id": "travel-hull",
    "name": "Travel Hull",
-   "score": 89,
+   "score": 91,
    "verdict": "pass",
-   "checked_at": "2027-01-02T03:28:00Z",
-   "change": 11,
-   "changed_since": true,
+   "checked_at": "2027-01-02T05:23:00Z",
+   "change": 2,
+   "changed_since": false,
    "parts": [],
    "note": "",
    "live": true
@@ -1089,11 +1083,6 @@
      "what": "Check it again, it changed since its last check",
      "for": "Shares & Crypto",
      "at": "2027-01-02T04:39:40Z"
-    },
-    {
-     "what": "Check it again, it changed since its last check",
-     "for": "Travel Hull",
-     "at": "2027-01-02T03:28:00Z"
     },
     {
      "what": "Next main project to start",
@@ -1208,7 +1197,7 @@
      "by": "Main Computer Checker",
      "where": "Main computer",
      "at": "2027-01-02T05:53:19Z",
-     "result": "Check finished"
+     "result": "Did not pass at 72"
     },
     {
      "what": "Checking the live version",
@@ -1226,7 +1215,7 @@
      "by": "Desktop Checker",
      "where": "Desktop (second computer)",
      "at": "2027-01-02T05:53:19Z",
-     "result": "Check finished"
+     "result": "Did not pass at 83"
     },
     {
      "what": "Checking six new app styles",
@@ -1244,7 +1233,7 @@
      "by": "Main Computer Checker",
      "where": "Main computer",
      "at": "2027-01-02T05:35:01Z",
-     "result": "Check finished"
+     "result": "Did not pass at 76"
     },
     {
      "what": "Checking the live version",
@@ -1271,7 +1260,7 @@
      "by": "Desktop Checker",
      "where": "Desktop (second computer)",
      "at": "2027-01-02T05:25:27Z",
-     "result": "Check finished"
+     "result": "Passed at 91"
     },
     {
      "what": "Working on Track Edge, on a private copy",
@@ -1361,7 +1350,7 @@
      "by": "Laptop Checker",
      "where": "Laptop",
      "at": "2027-01-02T04:50:33Z",
-     "result": "Check finished"
+     "result": "Passed at 93"
     },
     {
      "what": "Working on the website locks",
