@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T12:12:30Z",
+ "made_at": "2027-01-02T12:14:19Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "9 active jobs. 12 of 16 live projects passed their newest check, 2 not passed, 2 changed since the last check. 2 things need you. The Health mark is for the system only."
+  "detail": "9 active jobs. 11 of 16 live projects passed their newest check, 2 not passed, 3 changed since the last check. 2 things need you. The Health mark is for the system only."
  },
  "needs_you": [
   {
