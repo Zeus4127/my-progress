@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T12:46:27Z",
+ "made_at": "2027-01-02T12:52:05Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "11 active jobs. 13 of 16 live projects passed their newest check, 2 not passed, 1 changed since the last check. 2 things need you. The Health mark is for the system only."
+  "detail": "8 active jobs. 13 of 16 live projects passed their newest check, 2 not passed, 1 changed since the last check. 2 things need you. The Health mark is for the system only."
  },
  "needs_you": [
   {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T12:44:58Z",
+   "heard_at": "2027-01-02T12:48:06Z",
    "jobs": [],
-   "now": "Looking after 11 open jobs",
+   "now": "Looking after 8 open jobs",
    "last": [
     {
      "what": "Newest job opened",
      "result": "the business systems",
-     "at": "2027-01-02T12:44:58Z",
+     "at": "2027-01-02T12:48:06Z",
      "where": null
     }
    ],
@@ -49,7 +49,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T12:44:58Z",
+   "heard_at": "2027-01-02T12:48:06Z",
    "jobs": [
     {
      "what": "Working on the business systems",
@@ -70,6 +70,16 @@
      "long": true,
      "by": "Small Laptop Builder",
      "where": "Small laptop"
+    },
+    {
+     "what": "Working on the business systems, on a private copy",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-02T12:48:06Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
     },
     {
      "what": "Working on the shared rule files",
@@ -186,37 +196,20 @@
    "name": "My Progress Manager",
    "role": "This app: the project cards, the scores and this business map",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T12:35:00Z",
-   "jobs": [
-    {
-     "what": "Checking the live version",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-02T12:23:19Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Laptop Checker",
-     "where": "Laptop"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T12:48:54Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
      "at": "2027-01-02T12:35:00Z",
      "where": null,
      "result": "Passed at 91"
-    },
-    {
-     "what": "Check of My Progress",
-     "result": "Check finished",
-     "at": "2027-01-02T11:57:06Z",
-     "where": "Main computer"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -331,31 +324,26 @@
    "name": "Acreage Finder Manager",
    "role": "The finder for rural land that tells you the catch first",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T12:32:57Z",
-   "jobs": [
-    {
-     "what": "Checking the wording",
-     "for": "Acreage Finder",
-     "kind": "check",
-     "since": "2027-01-02T12:32:57Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T12:48:54Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
      "at": "2027-01-02T07:08:07Z",
      "where": null,
      "result": "Passed at 94"
+    },
+    {
+     "what": "Check of the wording",
+     "result": "Check finished",
+     "at": "2027-01-02T12:48:54Z",
+     "where": "Desktop (second computer)"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -363,31 +351,26 @@
    "name": "App Finder Manager",
    "role": "The finder for honest phone apps in Australia",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T12:36:07Z",
-   "jobs": [
-    {
-     "what": "Checking App Finder",
-     "for": "App Finder",
-     "kind": "check",
-     "since": "2027-01-02T12:36:07Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Laptop Checker",
-     "where": "Laptop"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T12:48:54Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
      "at": "2027-01-02T04:42:07Z",
      "where": null,
      "result": "Passed at 92"
+    },
+    {
+     "what": "Check of App Finder",
+     "result": "Check finished",
+     "at": "2027-01-02T12:48:54Z",
+     "where": "Laptop"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -469,31 +452,26 @@
    "name": "Travel Hull Manager",
    "role": "The Australian travel guide site and app, with Quiet Flights",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T12:32:54Z",
-   "jobs": [
-    {
-     "what": "Checking Travel Hull",
-     "for": "Travel Hull",
-     "kind": "check",
-     "since": "2027-01-02T12:32:54Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T12:48:54Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
      "at": "2027-01-02T11:24:45Z",
      "where": null,
      "result": "Passed at 94"
+    },
+    {
+     "what": "Check of Travel Hull",
+     "result": "Check finished",
+     "at": "2027-01-02T12:48:54Z",
+     "where": "Desktop (second computer)"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -591,25 +569,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T12:44:50Z",
-   "busy": 15,
-   "memory": 71,
+   "heard_at": "2027-01-02T12:50:11Z",
+   "busy": 18,
+   "memory": 63,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-02T12:35:10Z",
-   "busy": 44,
-   "memory": 22,
+   "heard_at": "2027-01-02T12:50:10Z",
+   "busy": 7,
+   "memory": 19,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-02T12:35:11Z",
+   "heard_at": "2027-01-02T12:50:11Z",
    "busy": 4,
-   "memory": 51,
+   "memory": 49,
    "too_busy": false
   },
   {
@@ -627,13 +605,21 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T12:32:20Z",
+   "heard_at": "2027-01-02T12:48:06Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
      "for": "Granite Thunder",
      "kind": "build",
      "since": "2027-01-02T10:05:18Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
+    {
+     "what": "Working on the business systems, on a private copy",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-02T12:48:06Z",
      "checked_by": "Checker AI",
      "long": false
     },
@@ -735,40 +721,23 @@
    "id": "checker-second",
    "ai": "checker",
    "computer": "second",
-   "state": "working",
-   "heard_at": "2027-01-02T12:32:57Z",
-   "jobs": [
-    {
-     "what": "Checking the wording",
-     "for": "Acreage Finder",
-     "kind": "check",
-     "since": "2027-01-02T12:32:57Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
-    {
-     "what": "Checking Travel Hull",
-     "for": "Travel Hull",
-     "kind": "check",
-     "since": "2027-01-02T12:32:54Z",
-     "checked_by": "This job is the check",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-02T12:48:54Z",
+   "jobs": [],
    "problems": 0,
    "name": "Desktop Checker",
    "role": "Checks other AIs' work, and does small jobs, on the desktop, the second computer",
    "checked_by": "Builder AI, for anything it builds",
-   "now": null,
+   "now": "Nothing running",
    "last": [
     {
-     "what": "Check of Hill View",
+     "what": "Check of the wording (Acreage Finder)",
      "result": "Check finished",
-     "at": "2027-01-02T10:54:34Z",
+     "at": "2027-01-02T12:48:54Z",
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "Writes down pass or fail"
+   "next": "No next job on record"
   },
   {
    "id": "builder-third",
@@ -805,40 +774,23 @@
    "id": "checker-third",
    "ai": "checker",
    "computer": "third",
-   "state": "working",
-   "heard_at": "2027-01-02T12:36:07Z",
-   "jobs": [
-    {
-     "what": "Checking App Finder",
-     "for": "App Finder",
-     "kind": "check",
-     "since": "2027-01-02T12:36:07Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
-    {
-     "what": "Checking the live version",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-02T12:23:19Z",
-     "checked_by": "This job is the check",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-02T12:48:54Z",
+   "jobs": [],
    "problems": 0,
    "name": "Laptop Checker",
    "role": "Checks other AIs' work, and does small jobs, on the laptop",
    "checked_by": "Builder AI, for anything it builds",
-   "now": null,
+   "now": "Nothing running",
    "last": [
     {
-     "what": "Check of the live version (Hill View)",
-     "result": "Passed at 91",
-     "at": "2027-01-02T12:36:07Z",
+     "what": "Check of App Finder",
+     "result": "Check finished",
+     "at": "2027-01-02T12:48:54Z",
      "where": "Laptop"
     }
    ],
-   "next": "Writes down pass or fail"
+   "next": "No next job on record"
   },
   {
    "id": "builder-fourth",
@@ -950,10 +902,10 @@
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-02T12:35:10Z",
+   "checked_at": "2027-01-02T12:50:10Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 11:35 pm, 2 Jan: 9 of 9 good.",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 11:50 pm, 2 Jan: 9 of 9 good.",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -980,7 +932,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-02T13:20:10Z",
+   "good_until": "2027-01-02T13:35:10Z",
    "live": false
   },
   {
@@ -1237,6 +1189,16 @@
      "where": "Main computer"
     },
     {
+     "what": "Working on the business systems, on a private copy",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-02T12:48:06Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
+    },
+    {
      "what": "Working on the shared rule files",
      "for": "the business systems",
      "kind": "build",
@@ -1263,26 +1225,6 @@
    "name": "Being checked",
    "items": [
     {
-     "what": "Checking App Finder",
-     "for": "App Finder",
-     "kind": "check",
-     "since": "2027-01-02T12:36:07Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Laptop Checker",
-     "where": "Laptop"
-    },
-    {
-     "what": "Checking the live version",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-02T12:23:19Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Laptop Checker",
-     "where": "Laptop"
-    },
-    {
      "what": "Checking a lightning clip",
      "for": "the business systems",
      "kind": "check",
@@ -1301,26 +1243,6 @@
      "long": false,
      "by": "Main Computer Checker",
      "where": "Main computer"
-    },
-    {
-     "what": "Checking the wording",
-     "for": "Acreage Finder",
-     "kind": "check",
-     "since": "2027-01-02T12:32:57Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    },
-    {
-     "what": "Checking Travel Hull",
-     "for": "Travel Hull",
-     "kind": "check",
-     "since": "2027-01-02T12:32:54Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
     }
    ]
   },
@@ -1339,6 +1261,42 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking App Finder",
+     "for": "App Finder",
+     "kind": "check",
+     "by": "Laptop Checker",
+     "where": "Laptop",
+     "at": "2027-01-02T12:48:54Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Checking the live version",
+     "for": "My Progress",
+     "kind": "check",
+     "by": "Laptop Checker",
+     "where": "Laptop",
+     "at": "2027-01-02T12:48:54Z",
+     "result": "Passed at 91"
+    },
+    {
+     "what": "Checking the wording",
+     "for": "Acreage Finder",
+     "kind": "check",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T12:48:54Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Checking Travel Hull",
+     "for": "Travel Hull",
+     "kind": "check",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T12:48:54Z",
+     "result": "Check finished"
+    },
     {
      "what": "Checking the live version",
      "for": "Hill View",
@@ -3507,19 +3465,19 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 60,
-   "read_at": "2027-01-02T12:43:00Z",
+   "read_at": "2027-01-02T12:48:00Z",
    "tone": "watch",
    "forecast": {
     "state": "runs_out",
     "percent": null,
-    "at": "2027-01-04T08:58:00Z"
+    "at": "2027-01-04T08:50:00Z"
    }
   },
   {
    "id": "checker",
    "name": "Checker AI",
-   "used": 15,
-   "read_at": "2027-01-02T12:41:00Z",
+   "used": 16,
+   "read_at": "2027-01-02T12:46:00Z",
    "tone": "good",
    "forecast": {
     "state": "unproven",
@@ -3529,7 +3487,7 @@
   }
  ],
  "checks_today": {
-  "passed": 97,
+  "passed": 99,
   "failed": 66,
   "unread": 14
  },
