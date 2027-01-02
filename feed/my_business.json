@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-02T13:39:39Z",
+ "made_at": "2027-01-02T13:45:29Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T13:39:26Z",
+   "heard_at": "2027-01-02T13:44:57Z",
    "jobs": [],
    "now": "Looking after 10 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "the business systems",
-     "at": "2027-01-02T13:39:26Z",
+     "result": "World Recipe Book",
+     "at": "2027-01-02T13:44:57Z",
      "where": null
     }
    ],
@@ -49,7 +49,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T13:39:26Z",
+   "heard_at": "2027-01-02T13:41:44Z",
    "jobs": [
     {
      "what": "Working on the business systems",
@@ -72,20 +72,20 @@
      "where": "Small laptop"
     },
     {
-     "what": "Working on the business systems",
+     "what": "Working on the video checker, on a private copy, last try",
      "for": "the business systems",
      "kind": "build",
-     "since": "2027-01-02T13:19:06Z",
+     "since": "2027-01-02T13:41:44Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Main Computer Builder",
      "where": "Main computer"
     },
     {
-     "what": "Working on the business systems, on a private copy",
+     "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
-     "since": "2027-01-02T13:14:07Z",
+     "since": "2027-01-02T13:19:06Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Main Computer Builder",
@@ -111,9 +111,9 @@
      "where": null
     },
     {
-     "what": "Work on the shared rule files",
+     "what": "Work on the business systems, on a private copy",
      "result": "Finished",
-     "at": "2027-01-02T13:39:00Z",
+     "at": "2027-01-02T13:41:28Z",
      "where": "Main computer"
     }
    ],
@@ -440,18 +440,18 @@
    "name": "World Recipe Book Manager",
    "role": "The world recipe book that works with no internet",
    "group": "project",
-   "state": "quiet",
+   "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T12:26:38Z",
+   "heard_at": "2027-01-02T13:44:57Z",
    "jobs": [
     {
-     "what": "Working on the wording",
+     "what": "Checking the wording",
      "for": "World Recipe Book",
-     "kind": "build",
-     "since": "2027-01-02T12:26:38Z",
-     "checked_by": "Checker AI",
+     "kind": "check",
+     "since": "2027-01-02T13:44:57Z",
+     "checked_by": "This job is the check",
      "long": false,
-     "by": "Desktop Builder",
+     "by": "Desktop Checker",
      "where": "Desktop (second computer)"
     }
    ],
@@ -462,9 +462,15 @@
      "at": "2027-01-02T12:15:30Z",
      "where": null,
      "result": "Passed at 93"
+    },
+    {
+     "what": "Work on the wording",
+     "result": "Finished",
+     "at": "2027-01-02T13:44:56Z",
+     "where": "Desktop (second computer)"
     }
    ],
-   "next": "A separate check by a different AI",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -583,9 +589,9 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T13:39:20Z",
-   "busy": 20,
-   "memory": 70,
+   "heard_at": "2027-01-02T13:41:39Z",
+   "busy": 15,
+   "memory": 69,
    "too_busy": false
   },
   {
@@ -619,21 +625,21 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T13:39:00Z",
+   "heard_at": "2027-01-02T13:41:44Z",
    "jobs": [
+    {
+     "what": "Working on the video checker, on a private copy, last try",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-02T13:41:44Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
     {
      "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
      "since": "2027-01-02T13:19:06Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
-    {
-     "what": "Working on the business systems, on a private copy",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-02T13:14:07Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -645,9 +651,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on the shared rule files (the business systems)",
+     "what": "Work on the business systems, on a private copy (the business systems)",
      "result": "Finished",
-     "at": "2027-01-02T13:39:00Z",
+     "at": "2027-01-02T13:41:28Z",
      "where": "Main computer"
     }
    ],
@@ -704,40 +710,39 @@
    "id": "builder-second",
    "ai": "builder",
    "computer": "second",
-   "state": "working",
-   "heard_at": "2027-01-02T13:29:22Z",
-   "jobs": [
-    {
-     "what": "Working on the wording",
-     "for": "World Recipe Book",
-     "kind": "build",
-     "since": "2027-01-02T12:26:38Z",
-     "checked_by": "Checker AI",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-02T13:44:56Z",
+   "jobs": [],
    "problems": 0,
    "name": "Desktop Builder",
    "role": "Builds and fixes things on the desktop, the second computer",
    "checked_by": "Checker AI, a different AI",
-   "now": null,
+   "now": "Nothing running",
    "last": [
     {
-     "what": "Work on Granite Thunder",
+     "what": "Work on the wording (World Recipe Book)",
      "result": "Finished",
-     "at": "2027-01-02T13:29:22Z",
+     "at": "2027-01-02T13:44:56Z",
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "Hands it over for a separate check"
+   "next": "No next job on record"
   },
   {
    "id": "checker-second",
    "ai": "checker",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T13:38:35Z",
+   "heard_at": "2027-01-02T13:44:57Z",
    "jobs": [
+    {
+     "what": "Checking the wording",
+     "for": "World Recipe Book",
+     "kind": "check",
+     "since": "2027-01-02T13:44:57Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
     {
      "what": "Checking the privacy page",
      "for": "Granite Belt 3D",
@@ -1205,20 +1210,20 @@
      "where": "Small laptop"
     },
     {
-     "what": "Working on the business systems",
+     "what": "Working on the video checker, on a private copy, last try",
      "for": "the business systems",
      "kind": "build",
-     "since": "2027-01-02T13:19:06Z",
+     "since": "2027-01-02T13:41:44Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Main Computer Builder",
      "where": "Main computer"
     },
     {
-     "what": "Working on the business systems, on a private copy",
+     "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
-     "since": "2027-01-02T13:14:07Z",
+     "since": "2027-01-02T13:19:06Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Main Computer Builder",
@@ -1233,16 +1238,6 @@
      "long": false,
      "by": "Main Computer Checker",
      "where": "Main computer"
-    },
-    {
-     "what": "Working on the wording",
-     "for": "World Recipe Book",
-     "kind": "build",
-     "since": "2027-01-02T12:26:38Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Desktop Builder",
-     "where": "Desktop (second computer)"
     },
     {
      "what": "Working on Granite Storms",
@@ -1281,6 +1276,16 @@
      "where": "Main computer"
     },
     {
+     "what": "Checking the wording",
+     "for": "World Recipe Book",
+     "kind": "check",
+     "since": "2027-01-02T13:44:57Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    },
+    {
      "what": "Checking the privacy page",
      "for": "Granite Belt 3D",
      "kind": "check",
@@ -1307,6 +1312,24 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on the wording",
+     "for": "World Recipe Book",
+     "kind": "build",
+     "by": "Desktop Builder",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T13:44:56Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Working on the business systems, on a private copy",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
+     "at": "2027-01-02T13:41:28Z",
+     "result": "Finished"
+    },
     {
      "what": "Working on the shared rule files",
      "for": "the business systems",
@@ -1435,7 +1458,7 @@
    "id": "checker",
    "name": "Checker AI",
    "used": 16,
-   "read_at": "2027-01-02T13:36:00Z",
+   "read_at": "2027-01-02T13:41:00Z",
    "tone": "good",
    "forecast": {
     "state": "unproven",
