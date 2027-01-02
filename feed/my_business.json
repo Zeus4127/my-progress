@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T04:44:32Z",
+ "made_at": "2027-01-02T04:50:00Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "9 active jobs. 9 of 16 live projects passed their newest check, 6 not passed, 1 changed since the last check. 1 thing needs you."
+  "detail": "10 active jobs. 8 of 16 live projects passed their newest check, 6 not passed, 2 changed since the last check. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -23,14 +23,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T04:38:22Z",
+   "heard_at": "2027-01-02T04:48:54Z",
    "jobs": [],
-   "now": "Looking after 9 open jobs",
+   "now": "Looking after 10 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Hill View",
-     "at": "2027-01-02T04:38:22Z",
+     "result": "Granite Belt 3D",
+     "at": "2027-01-02T04:48:54Z",
      "where": null
     }
    ],
@@ -44,9 +44,20 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T04:28:51Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "heard_at": "2027-01-02T04:48:38Z",
+   "jobs": [
+    {
+     "what": "Checking the sky camera app",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-02T04:48:38Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Health score for the system only, checked daily at 7:30 am",
@@ -61,7 +72,7 @@
      "where": "Small laptop"
     }
    ],
-   "next": "The daily health check at 7:30 am",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -140,31 +151,26 @@
    "name": "My Progress Manager",
    "role": "This app: the project cards, the scores and this business map",
    "group": "project",
-   "state": "quiet",
-   "note": "Failed its newest check",
-   "heard_at": "2027-01-02T03:10:20Z",
-   "jobs": [
-    {
-     "what": "Working on the numbers and words on this page",
-     "for": "My Progress",
-     "kind": "build",
-     "since": "2027-01-02T03:10:20Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Main Computer Builder",
-     "where": "Main computer"
-    }
-   ],
-   "now": null,
+   "state": "stuck",
+   "note": "Failed its newest check and nobody is on it",
+   "heard_at": "2027-01-02T04:44:47Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
      "at": "2027-01-02T02:52:30Z",
      "where": null,
      "result": "Did not pass at 76"
+    },
+    {
+     "what": "Work on the numbers and words on this page",
+     "result": "Finished",
+     "at": "2027-01-02T04:44:47Z",
+     "where": "Main computer"
     }
    ],
-   "next": "A separate check by a different AI",
+   "next": "Fix it, then check it again",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -212,16 +218,16 @@
    "group": "project",
    "state": "working",
    "note": "Parked with a known fault. A passed version is being kept. A job on it is still open.",
-   "heard_at": "2027-01-02T04:03:07Z",
+   "heard_at": "2027-01-02T04:48:54Z",
    "jobs": [
     {
-     "what": "Working on the website locks",
+     "what": "Checking Granite Belt 3D",
      "for": "Granite Belt 3D",
-     "kind": "build",
-     "since": "2027-01-02T04:03:07Z",
-     "checked_by": "Checker AI",
+     "kind": "check",
+     "since": "2027-01-02T04:48:54Z",
+     "checked_by": "This job is the check",
      "long": false,
-     "by": "Main Computer Builder",
+     "by": "Main Computer Checker",
      "where": "Main computer"
     }
    ],
@@ -234,13 +240,13 @@
      "result": "Did not pass at 78"
     },
     {
-     "what": "Check of the smaller shop",
-     "result": "Check finished",
-     "at": "2027-01-02T03:40:38Z",
+     "what": "Work on the website locks",
+     "result": "Finished",
+     "at": "2027-01-02T04:46:17Z",
      "where": "Main computer"
     }
    ],
-   "next": "A separate check by a different AI",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -399,11 +405,22 @@
    "name": "Survive Offline Manager",
    "role": "The survival guide site and apps that work with no internet",
    "group": "project",
-   "state": "waiting",
-   "note": "Parked. A passed version is being kept.",
-   "heard_at": "2027-01-02T04:27:43Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "Parked. A passed version is being kept. A job on it is still open.",
+   "heard_at": "2027-01-02T04:48:41Z",
+   "jobs": [
+    {
+     "what": "Checking the live version",
+     "for": "Survive Offline",
+     "kind": "check",
+     "since": "2027-01-02T04:48:41Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -418,7 +435,7 @@
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "Nothing while it is parked",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -603,9 +620,9 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T04:35:11Z",
-   "busy": 15,
-   "memory": 65,
+   "heard_at": "2027-01-02T04:48:54Z",
+   "busy": 16,
+   "memory": 64,
    "too_busy": false
   },
   {
@@ -639,7 +656,7 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T04:38:22Z",
+   "heard_at": "2027-01-02T04:46:17Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
@@ -654,22 +671,6 @@
      "for": "Hill View",
      "kind": "build",
      "since": "2027-01-02T04:38:22Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
-    {
-     "what": "Working on the numbers and words on this page",
-     "for": "My Progress",
-     "kind": "build",
-     "since": "2027-01-02T03:10:20Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
-    {
-     "what": "Working on the website locks",
-     "for": "Granite Belt 3D",
-     "kind": "build",
-     "since": "2027-01-02T04:03:07Z",
      "checked_by": "Checker AI",
      "long": false
     },
@@ -689,9 +690,9 @@
    "now": null,
    "last": [
     {
-     "what": "Check of the business systems",
-     "result": "Check finished",
-     "at": "2027-01-02T04:07:51Z",
+     "what": "Work on the website locks (Granite Belt 3D)",
+     "result": "Finished",
+     "at": "2027-01-02T04:46:17Z",
      "where": "Main computer"
     }
    ],
@@ -701,14 +702,23 @@
    "id": "checker-main",
    "ai": "checker",
    "computer": "main",
-   "state": "waiting",
-   "heard_at": "2027-01-02T04:03:00Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-02T04:48:54Z",
+   "jobs": [
+    {
+     "what": "Checking Granite Belt 3D",
+     "for": "Granite Belt 3D",
+     "kind": "check",
+     "since": "2027-01-02T04:48:54Z",
+     "checked_by": "This job is the check",
+     "long": false
+    }
+   ],
    "problems": 1,
    "name": "Main Computer Checker",
    "role": "Checks other AIs' work, and does small jobs, on the main computer",
    "checked_by": "Builder AI, for anything it builds",
-   "now": "Nothing running",
+   "now": null,
    "last": [
     {
      "what": "Check of the cooking app for the phone (World Recipe Book)",
@@ -717,7 +727,7 @@
      "where": "Main computer"
     }
    ],
-   "next": "No next job on record"
+   "next": "Writes down pass or fail"
   },
   {
    "id": "builder-second",
@@ -746,13 +756,29 @@
    "ai": "checker",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T04:43:07Z",
+   "heard_at": "2027-01-02T04:48:41Z",
    "jobs": [
     {
      "what": "Checking the price guide and hazard wording",
      "for": "Acreage Finder",
      "kind": "check",
      "since": "2027-01-02T04:38:14Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Checking the sky camera app",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-02T04:48:38Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Checking the live version",
+     "for": "Survive Offline",
+     "kind": "check",
+     "since": "2027-01-02T04:48:41Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -1185,14 +1211,9 @@
      "at": "2026-12-31T02:10:58Z"
     },
     {
-     "what": "Check it again, it changed since its last check",
+     "what": "Fix it, then check it again",
      "for": "My Progress",
      "at": "2027-01-02T02:52:30Z"
-    },
-    {
-     "what": "Parked with a known fault. A passed version is being kept. It changed since its last check.",
-     "for": "Granite Belt 3D (parked, known fault)",
-     "at": "2026-12-30T09:20:49Z"
     },
     {
      "what": "Fix it, then check it again",
@@ -1251,26 +1272,6 @@
      "where": "Main computer"
     },
     {
-     "what": "Working on the numbers and words on this page",
-     "for": "My Progress",
-     "kind": "build",
-     "since": "2027-01-02T03:10:20Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Main Computer Builder",
-     "where": "Main computer"
-    },
-    {
-     "what": "Working on the website locks",
-     "for": "Granite Belt 3D",
-     "kind": "build",
-     "since": "2027-01-02T04:03:07Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Main Computer Builder",
-     "where": "Main computer"
-    },
-    {
      "what": "Working on Track Edge, on a private copy",
      "for": "Track Edge",
      "kind": "build",
@@ -1297,10 +1298,40 @@
      "where": "Laptop"
     },
     {
+     "what": "Checking Granite Belt 3D",
+     "for": "Granite Belt 3D",
+     "kind": "check",
+     "since": "2027-01-02T04:48:54Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Checker",
+     "where": "Main computer"
+    },
+    {
      "what": "Checking the price guide and hazard wording",
      "for": "Acreage Finder",
      "kind": "check",
      "since": "2027-01-02T04:38:14Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    },
+    {
+     "what": "Checking the sky camera app",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-02T04:48:38Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    },
+    {
+     "what": "Checking the live version",
+     "for": "Survive Offline",
+     "kind": "check",
+     "since": "2027-01-02T04:48:41Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Desktop Checker",
@@ -1317,6 +1348,24 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on the website locks",
+     "for": "Granite Belt 3D",
+     "kind": "build",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
+     "at": "2027-01-02T04:46:17Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Working on the numbers and words on this page",
+     "for": "My Progress",
+     "kind": "build",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
+     "at": "2027-01-02T04:44:47Z",
+     "result": "Finished"
+    },
     {
      "what": "Checking the live version",
      "for": "App Finder",
@@ -2544,7 +2593,7 @@
   }
  ],
  "checks_today": {
-  "passed": 51,
+  "passed": 52,
   "failed": 42,
   "unread": 6
  },
