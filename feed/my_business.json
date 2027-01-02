@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-02T05:54:39Z",
+ "made_at": "2027-01-02T05:59:10Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -726,7 +726,7 @@
    "id": "builder-third",
    "ai": "builder",
    "computer": "third",
-   "state": "waiting",
+   "state": "quiet",
    "heard_at": "2027-01-02T04:58:35Z",
    "jobs": [],
    "problems": 0,
