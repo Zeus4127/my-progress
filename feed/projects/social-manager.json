@@ -5,11 +5,11 @@
   "stage": "live",
   "pass": 80,
   "updated": "2027-01-02",
-  "checked_at": "2027-01-02T18:16:25+11:00",
+  "checked_at": "2027-01-02T21:40:10+11:00",
   "goal": "Pass a separate check at 80/100 or more",
-  "time_to_goal": "Needs a passing live website check.",
+  "time_to_goal": "Live website passed.",
   "next_step": "Fix the new new look sample and run a new check.",
-  "working_now": "Last live website check: passed, 93 out of 100, checked 1 Jan. It has changed since, so it needs a fresh check. New new look sample, not live yet: not passed, 74 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 31 Dec.",
+  "working_now": "Live website: passed, 90 out of 100, checked 2 Jan. New new look sample, not live yet: not passed, 74 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 31 Dec.",
   "next_up": "Fix the new new look sample and run a new check.",
   "needs_owner": "",
   "say_to_approve": "",
@@ -19,20 +19,29 @@
     {
       "name": "Social Manager live website",
       "type": "app",
-      "score": null,
-      "score_kind": "outdated",
+      "score": 90,
+      "score_kind": "chk",
       "stage": "live",
-      "score_words": "Last live website check: passed, 93 out of 100, checked 1 Jan. It has changed since, so it needs a fresh check.",
-      "state": "Last live website check: passed, 93 out of 100, checked 1 Jan. It has changed since, so it needs a fresh check. New new look sample, not live yet: not passed, 74 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 31 Dec.",
-      "live_link": "zeus4127.github.io/social-manager",
-      "last_score": 93
+      "score_words": "Live website: passed, 90 out of 100, checked 2 Jan.",
+      "state": "Live website: passed, 90 out of 100, checked 2 Jan. New new look sample, not live yet: not passed, 74 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 31 Dec.",
+      "live_link": "zeus4127.github.io/social-manager"
     }
   ],
-  "score_history": [],
+  "score_history": [
+    {
+      "date": "2027-01-02",
+      "score": 90,
+      "what": "Live website check"
+    }
+  ],
   "report": [
     {
       "date": "2027-01-02",
       "text": "New new look sample, not live yet: not passed, 74 out of 100, checked 2 Jan."
+    },
+    {
+      "date": "2027-01-02",
+      "text": "Live website: passed, 90 out of 100, checked 2 Jan."
     },
     {
       "date": "2027-01-01",
@@ -47,10 +56,6 @@
       "text": "Started a better-looking design. Not finished yet."
     },
     {
-      "date": "2027-01-01",
-      "text": "Last live website check: passed, 93 out of 100, checked 1 Jan. It has changed since, so it needs a fresh check."
-    },
-    {
       "date": "2026-12-31",
       "text": "Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 31 Dec."
     }
@@ -58,7 +63,7 @@
   "ideas": [],
   "ready_score": null,
   "metrics": {
-    "look": null,
+    "look": 90,
     "gate": 59
   }
 }
