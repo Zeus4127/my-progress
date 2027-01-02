@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-02T01:37:49Z",
+ "made_at": "2027-01-02T01:39:13Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -2147,19 +2147,30 @@
    "name": "Builder AI",
    "used": 49,
    "read_at": "2027-01-02T01:31:00Z",
-   "tone": "good"
+   "tone": "good",
+   "forecast": {
+    "state": "on_track",
+    "percent": 95,
+    "at": "2027-01-04T16:00:00Z"
+   }
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 2,
    "read_at": "2027-01-02T01:31:00Z",
-   "tone": "good"
+   "tone": "good",
+   "forecast": {
+    "state": "unproven",
+    "percent": null,
+    "at": null
+   }
   }
  ],
  "checks_today": {
-  "passed": 12,
-  "failed": 2
+  "passed": 29,
+  "failed": 28,
+  "unread": 1
  },
  "records_missing": 0
 }
