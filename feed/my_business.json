@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T09:03:46Z",
+ "made_at": "2027-01-02T09:09:11Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "6 active jobs. 12 of 16 live projects passed their newest check, 3 not passed, 1 changed since the last check. 2 things need you."
+  "detail": "8 active jobs. 12 of 16 live projects passed their newest check, 3 not passed, 1 changed since the last check. 2 things need you."
  },
  "needs_you": [
   {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T08:50:12Z",
+   "heard_at": "2027-01-02T09:06:23Z",
    "jobs": [],
-   "now": "Looking after 6 open jobs",
+   "now": "Looking after 8 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "the business systems",
-     "at": "2027-01-02T08:50:12Z",
+     "result": "Social Manager",
+     "at": "2027-01-02T09:06:23Z",
      "where": null
     }
    ],
@@ -107,7 +107,7 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-02T08:56:33Z",
+   "heard_at": "2027-01-02T09:06:23Z",
    "jobs": [
     {
      "what": "Working on Social Manager",
@@ -118,6 +118,26 @@
      "long": false,
      "by": "Laptop Builder",
      "where": "Laptop"
+    },
+    {
+     "what": "Working on Granite Thunder",
+     "for": "Granite Thunder",
+     "kind": "build",
+     "since": "2027-01-02T09:06:19Z",
+     "checked_by": "Builder AI",
+     "long": false,
+     "by": "Laptop Checker",
+     "where": "Laptop"
+    },
+    {
+     "what": "Working on the shared rule files",
+     "for": "Social Manager",
+     "kind": "build",
+     "since": "2027-01-02T09:06:23Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Desktop Builder",
+     "where": "Desktop (second computer)"
     },
     {
      "what": "Working on Granite Thunder",
@@ -542,25 +562,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T08:50:12Z",
-   "busy": 26,
-   "memory": 68,
+   "heard_at": "2027-01-02T09:05:11Z",
+   "busy": 5,
+   "memory": 60,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-02T08:50:12Z",
-   "busy": 27,
-   "memory": 39,
+   "heard_at": "2027-01-02T09:05:12Z",
+   "busy": 30,
+   "memory": 41,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-02T08:50:11Z",
+   "heard_at": "2027-01-02T09:05:11Z",
    "busy": 12,
-   "memory": 50,
+   "memory": 46,
    "too_busy": false
   },
   {
@@ -630,14 +650,23 @@
    "id": "builder-second",
    "ai": "builder",
    "computer": "second",
-   "state": "quiet",
-   "heard_at": "2027-01-02T07:59:19Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-02T09:06:23Z",
+   "jobs": [
+    {
+     "what": "Working on the shared rule files",
+     "for": "Social Manager",
+     "kind": "build",
+     "since": "2027-01-02T09:06:23Z",
+     "checked_by": "Checker AI",
+     "long": false
+    }
+   ],
    "problems": 0,
    "name": "Desktop Builder",
    "role": "Builds and fixes things on the desktop, the second computer",
    "checked_by": "Checker AI, a different AI",
-   "now": "Nothing running",
+   "now": null,
    "last": [
     {
      "what": "Work on Granite Storms, last try (Granite Storms)",
@@ -646,7 +675,7 @@
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "No next job on record"
+   "next": "Hands it over for a separate check"
   },
   {
    "id": "checker-second",
@@ -730,14 +759,23 @@
    "id": "checker-third",
    "ai": "checker",
    "computer": "third",
-   "state": "waiting",
-   "heard_at": "2027-01-02T08:33:20Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-02T09:06:19Z",
+   "jobs": [
+    {
+     "what": "Working on Granite Thunder",
+     "for": "Granite Thunder",
+     "kind": "build",
+     "since": "2027-01-02T09:06:19Z",
+     "checked_by": "Builder AI",
+     "long": false
+    }
+   ],
    "problems": 0,
    "name": "Laptop Checker",
    "role": "Checks other AIs' work, and does small jobs, on the laptop",
    "checked_by": "Builder AI, for anything it builds",
-   "now": "Nothing running",
+   "now": null,
    "last": [
     {
      "what": "Check of Survive Offline",
@@ -746,7 +784,7 @@
      "where": "Laptop"
     }
    ],
-   "next": "No next job on record"
+   "next": "Hands it over for a separate check"
   },
   {
    "id": "builder-fourth",
@@ -858,10 +896,10 @@
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-02T08:50:11Z",
+   "checked_at": "2027-01-02T09:05:11Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 7:50 pm, 2 Jan: 9 of 9 good.",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 8:05 pm, 2 Jan: 9 of 9 good.",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -888,7 +926,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-02T09:35:11Z",
+   "good_until": "2027-01-02T09:50:11Z",
    "live": false
   },
   {
@@ -1140,6 +1178,16 @@
      "where": "Laptop"
     },
     {
+     "what": "Working on Granite Thunder",
+     "for": "Granite Thunder",
+     "kind": "build",
+     "since": "2027-01-02T09:06:19Z",
+     "checked_by": "Builder AI",
+     "long": false,
+     "by": "Laptop Checker",
+     "where": "Laptop"
+    },
+    {
      "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
@@ -1148,6 +1196,16 @@
      "long": false,
      "by": "Small Laptop Builder",
      "where": "Small laptop"
+    },
+    {
+     "what": "Working on the shared rule files",
+     "for": "Social Manager",
+     "kind": "build",
+     "since": "2027-01-02T09:06:23Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Desktop Builder",
+     "where": "Desktop (second computer)"
     },
     {
      "what": "Working on Granite Thunder",
@@ -2983,19 +3041,19 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 57,
-   "read_at": "2027-01-02T08:47:00Z",
+   "read_at": "2027-01-02T09:02:00Z",
    "tone": "watch",
    "forecast": {
     "state": "runs_out",
     "percent": null,
-    "at": "2027-01-04T09:00:00Z"
+    "at": "2027-01-04T09:08:00Z"
    }
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 11,
-   "read_at": "2027-01-02T08:46:00Z",
+   "read_at": "2027-01-02T09:01:00Z",
    "tone": "good",
    "forecast": {
     "state": "unproven",
