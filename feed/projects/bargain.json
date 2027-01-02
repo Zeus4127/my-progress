@@ -9,7 +9,7 @@
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Live website passed.",
   "next_step": "Keep live checks up to date.",
-  "working_now": "Live website: passed, 91 out of 100, checked 2 Jan. Earlier test copy of the website fixes, not the live one: passed, 93 out of 100, checked 2 Jan. App on the phone: passed, 94 out of 100, checked 30 Dec.",
+  "working_now": "Live website: passed, 91 out of 100, checked 2 Jan. Website fixes, already live: passed, 93 out of 100, checked 2 Jan. App on the phone: passed, 94 out of 100, checked 30 Dec.",
   "next_up": "Keep live checks up to date.",
   "needs_owner": "",
   "say_to_approve": "",
@@ -23,7 +23,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "Live website: passed, 91 out of 100, checked 2 Jan.",
-      "state": "Live website: passed, 91 out of 100, checked 2 Jan. Earlier test copy of the website fixes, not the live one: passed, 93 out of 100, checked 2 Jan. App on the phone: passed, 94 out of 100, checked 30 Dec.",
+      "state": "Live website: passed, 91 out of 100, checked 2 Jan. Website fixes, already live: passed, 93 out of 100, checked 2 Jan. App on the phone: passed, 94 out of 100, checked 30 Dec.",
       "live_link": "zeus4127.github.io/bargain-finder"
     }
   ],
@@ -37,11 +37,11 @@
   "report": [
     {
       "date": "2027-01-02",
-      "text": "Live website: passed, 91 out of 100, checked 2 Jan."
+      "text": "Website fixes, already live: passed, 93 out of 100, checked 2 Jan."
     },
     {
       "date": "2027-01-02",
-      "text": "Earlier test copy of the website fixes, not the live one: passed, 93 out of 100, checked 2 Jan."
+      "text": "Live website: passed, 91 out of 100, checked 2 Jan."
     },
     {
       "date": "2026-12-30",

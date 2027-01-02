@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T12:04:50Z",
+ "made_at": "2027-01-02T12:11:06Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "10 active jobs. 13 of 16 live projects passed their newest check, 2 not passed, 1 changed since the last check. 2 things need you. The Health mark is for the system only."
+  "detail": "9 active jobs. 12 of 16 live projects passed their newest check, 2 not passed, 2 changed since the last check. 2 things need you. The Health mark is for the system only."
  },
  "needs_you": [
   {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T12:04:34Z",
+   "heard_at": "2027-01-02T12:10:12Z",
    "jobs": [],
-   "now": "Looking after 10 open jobs",
+   "now": "Looking after 9 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Granite Thunder",
-     "at": "2027-01-02T12:04:34Z",
+     "result": "Hill View",
+     "at": "2027-01-02T12:10:12Z",
      "where": null
     }
    ],
@@ -49,7 +49,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T11:35:45Z",
+   "heard_at": "2027-01-02T12:07:42Z",
    "jobs": [
     {
      "what": "Working on the business systems",
@@ -72,16 +72,6 @@
      "where": "Small laptop"
     },
     {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-02T10:46:59Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Small Laptop Builder",
-     "where": "Small laptop"
-    },
-    {
      "what": "Working on the shared rule files",
      "for": "the business systems",
      "kind": "build",
@@ -89,16 +79,6 @@
      "checked_by": "Checker AI",
      "long": false,
      "by": "Main Computer Builder",
-     "where": "Main computer"
-    },
-    {
-     "what": "Checking a lightning clip",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-02T11:35:45Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
      "where": "Main computer"
     }
    ],
@@ -111,10 +91,10 @@
      "where": null
     },
     {
-     "what": "Work on the shared rule files",
-     "result": "Finished",
-     "at": "2027-01-02T10:38:33Z",
-     "where": "Laptop"
+     "what": "Check of a lightning clip",
+     "result": "Did not pass",
+     "at": "2027-01-02T12:07:42Z",
+     "where": "Main computer"
     }
    ],
    "next": "A separate check by a different AI",
@@ -492,11 +472,22 @@
    "name": "Hill View Manager",
    "role": "The nature refuge website and app",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-02T11:57:06Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-02T12:10:12Z",
+   "jobs": [
+    {
+     "what": "Checking the live version",
+     "for": "Hill View",
+     "kind": "check",
+     "since": "2027-01-02T12:10:12Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Laptop Checker",
+     "where": "Laptop"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -511,7 +502,7 @@
      "where": "Laptop"
     }
    ],
-   "next": "No next step on record",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -588,9 +579,9 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T12:04:18Z",
-   "busy": 12,
-   "memory": 59,
+   "heard_at": "2027-01-02T12:05:11Z",
+   "busy": 19,
+   "memory": 63,
    "too_busy": false
   },
   {
@@ -604,9 +595,9 @@
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-02T11:50:11Z",
-   "busy": 5,
-   "memory": 50,
+   "heard_at": "2027-01-02T12:05:11Z",
+   "busy": 24,
+   "memory": 53,
    "too_busy": false
   },
   {
@@ -671,16 +662,8 @@
    "ai": "checker",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T12:03:52Z",
+   "heard_at": "2027-01-02T12:07:42Z",
    "jobs": [
-    {
-     "what": "Checking a lightning clip",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-02T11:35:45Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
     {
      "what": "Checking the live channels",
      "for": "Granite Storms",
@@ -697,9 +680,9 @@
    "now": null,
    "last": [
     {
-     "what": "Check of My Progress",
-     "result": "Check finished",
-     "at": "2027-01-02T11:57:06Z",
+     "what": "Check of a lightning clip (the business systems)",
+     "result": "Did not pass",
+     "at": "2027-01-02T12:07:42Z",
      "where": "Main computer"
     }
    ],
@@ -793,8 +776,16 @@
    "ai": "checker",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-02T12:03:48Z",
+   "heard_at": "2027-01-02T12:10:12Z",
    "jobs": [
+    {
+     "what": "Checking the live version",
+     "for": "Hill View",
+     "kind": "check",
+     "since": "2027-01-02T12:10:12Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
     {
      "what": "Checking the live version",
      "for": "World Recipe Book",
@@ -824,7 +815,7 @@
    "ai": "builder",
    "computer": "fourth",
    "state": "quiet",
-   "heard_at": "2027-01-02T10:46:59Z",
+   "heard_at": "2027-01-02T08:33:16Z",
    "jobs": [
     {
      "what": "Working on the business systems",
@@ -833,14 +824,6 @@
      "since": "2027-01-02T08:33:16Z",
      "checked_by": "Checker AI",
      "long": true
-    },
-    {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-02T10:46:59Z",
-     "checked_by": "Checker AI",
-     "long": false
     }
    ],
    "problems": 0,
@@ -1113,7 +1096,7 @@
    "verdict": "pass",
    "checked_at": "2027-01-02T04:22:08Z",
    "change": 3,
-   "changed_since": false,
+   "changed_since": true,
    "parts": [],
    "note": "",
    "live": true
@@ -1219,16 +1202,6 @@
      "where": "Small laptop"
     },
     {
-     "what": "Working on the business systems",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-02T10:46:59Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Small Laptop Builder",
-     "where": "Small laptop"
-    },
-    {
      "what": "Working on a picture clip for a song",
      "for": "Granite Thunder",
      "kind": "build",
@@ -1266,6 +1239,16 @@
    "items": [
     {
      "what": "Checking the live version",
+     "for": "Hill View",
+     "kind": "check",
+     "since": "2027-01-02T12:10:12Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Laptop Checker",
+     "where": "Laptop"
+    },
+    {
+     "what": "Checking the live version",
      "for": "World Recipe Book",
      "kind": "check",
      "since": "2027-01-02T12:03:48Z",
@@ -1273,16 +1256,6 @@
      "long": false,
      "by": "Laptop Checker",
      "where": "Laptop"
-    },
-    {
-     "what": "Checking a lightning clip",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-02T11:35:45Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
     },
     {
      "what": "Checking the live channels",
@@ -1311,6 +1284,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking a lightning clip",
+     "for": "the business systems",
+     "kind": "check",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
+     "at": "2027-01-02T12:07:42Z",
+     "result": "Did not pass"
+    },
     {
      "what": "Checking Hill View",
      "for": "Hill View",
@@ -3434,19 +3416,19 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 59,
-   "read_at": "2027-01-02T11:47:00Z",
+   "read_at": "2027-01-02T12:03:00Z",
    "tone": "watch",
    "forecast": {
     "state": "runs_out",
     "percent": null,
-    "at": "2027-01-04T09:05:00Z"
+    "at": "2027-01-04T09:18:00Z"
    }
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 14,
-   "read_at": "2027-01-02T11:46:00Z",
+   "read_at": "2027-01-02T12:01:00Z",
    "tone": "good",
    "forecast": {
     "state": "unproven",

@@ -9,7 +9,7 @@
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Live website passed.",
   "next_step": "Keep live checks up to date.",
-  "working_now": "Live website: passed, 93 out of 100, checked 2 Jan. Earlier test copy of the small 3d shop fixes patch, not the live one: passed, 94 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: passed, 91 out of 100, checked 2 Jan. Earlier test copy of the first look at the design, not the live one: passed, 90 out of 100, checked 2 Jan.",
+  "working_now": "Live website: passed, 93 out of 100, checked 2 Jan. Small 3d shop fixes patch, already live: passed, 94 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: passed, 91 out of 100, checked 2 Jan. Earlier test copy of the first look at the design, not the live one: passed, 90 out of 100, checked 2 Jan.",
   "next_up": "Keep live checks up to date.",
   "needs_owner": "",
   "say_to_approve": "",
@@ -23,7 +23,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "Live website: passed, 93 out of 100, checked 2 Jan.",
-      "state": "Live website: passed, 93 out of 100, checked 2 Jan. Earlier test copy of the small 3d shop fixes patch, not the live one: passed, 94 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: passed, 91 out of 100, checked 2 Jan. Earlier test copy of the first look at the design, not the live one: passed, 90 out of 100, checked 2 Jan.",
+      "state": "Live website: passed, 93 out of 100, checked 2 Jan. Small 3d shop fixes patch, already live: passed, 94 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: passed, 91 out of 100, checked 2 Jan. Earlier test copy of the first look at the design, not the live one: passed, 90 out of 100, checked 2 Jan.",
       "live_link": "zeus4127.github.io/granite-belt-3d"
     }
   ],
@@ -37,15 +37,15 @@
   "report": [
     {
       "date": "2027-01-02",
+      "text": "Small 3d shop fixes patch, already live: passed, 94 out of 100, checked 2 Jan."
+    },
+    {
+      "date": "2027-01-02",
       "text": "Live website: passed, 93 out of 100, checked 2 Jan."
     },
     {
       "date": "2027-01-02",
       "text": "Earlier test copy of the website, not the live one: passed, 91 out of 100, checked 2 Jan."
-    },
-    {
-      "date": "2027-01-02",
-      "text": "Earlier test copy of the small 3d shop fixes patch, not the live one: passed, 94 out of 100, checked 2 Jan."
     },
     {
       "date": "2027-01-02",
