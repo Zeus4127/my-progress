@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T00:37:02Z",
+ "made_at": "2027-01-02T00:42:28Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "10 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. 1 thing needs you."
+  "detail": "11 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -23,14 +23,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T00:35:43Z",
+   "heard_at": "2027-01-02T00:40:06Z",
    "jobs": [],
-   "now": "Looking after 10 open jobs",
+   "now": "Looking after 11 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Shares & Crypto",
-     "at": "2027-01-02T00:35:43Z",
+     "result": "Bargain Finder",
+     "at": "2027-01-02T00:40:06Z",
      "where": null
     }
    ],
@@ -91,8 +91,8 @@
    "last": [
     {
      "what": "Health score for the system only, checked daily at 7:30 am",
-     "result": "79 out of 100",
-     "at": "2027-01-01T20:50:51Z",
+     "result": "81 out of 100",
+     "at": "2027-01-02T00:28:31Z",
      "where": null
     },
     {
@@ -419,11 +419,22 @@
    "name": "Bargain Finder Manager",
    "role": "The finder for cheap vehicles and items worth reselling",
    "group": "project",
-   "state": "waiting",
-   "note": "Parked.",
-   "heard_at": "2026-12-30T22:38:54Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "Parked. A job on it is still open.",
+   "heard_at": "2027-01-02T00:40:06Z",
+   "jobs": [
+    {
+     "what": "Checking the live version",
+     "for": "Bargain Finder",
+     "kind": "check",
+     "since": "2027-01-02T00:40:06Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -432,7 +443,7 @@
      "result": "Passed at 92"
     }
    ],
-   "next": "Nothing while it is parked",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -619,9 +630,9 @@
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-02T00:35:12Z",
-   "busy": 25,
-   "memory": 27,
+   "heard_at": "2027-01-02T00:41:37Z",
+   "busy": 27,
+   "memory": 30,
    "too_busy": false
   },
   {
@@ -755,14 +766,23 @@
    "id": "checker-second",
    "ai": "checker",
    "computer": "second",
-   "state": "waiting",
-   "heard_at": "2027-01-02T00:20:04Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-02T00:40:06Z",
+   "jobs": [
+    {
+     "what": "Checking the live version",
+     "for": "Bargain Finder",
+     "kind": "check",
+     "since": "2027-01-02T00:40:06Z",
+     "checked_by": "This job is the check",
+     "long": false
+    }
+   ],
    "problems": 0,
    "name": "Desktop Checker",
    "role": "Checks other AIs' work, and does small jobs, on the desktop, the second computer",
    "checked_by": "Builder AI, for anything it builds",
-   "now": "Nothing running",
+   "now": null,
    "last": [
     {
      "what": "A job this page has no exact words for (Track Edge)",
@@ -771,7 +791,7 @@
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "No next job on record"
+   "next": "Writes down pass or fail"
   },
   {
    "id": "builder-third",
@@ -850,7 +870,7 @@
    "name": "Socials",
    "score": 59,
    "verdict": "fail",
-   "checked_at": "2027-01-01T20:50:51Z",
+   "checked_at": "2027-01-02T00:28:31Z",
    "change": 0,
    "changed_since": false,
    "parts": [
@@ -881,7 +901,7 @@
    ],
    "note": "",
    "light": "bad",
-   "good_until": "2027-01-03T20:50:51Z",
+   "good_until": "2027-01-04T00:28:31Z",
    "live": false
   },
   {
@@ -899,15 +919,15 @@
   {
    "id": "health",
    "name": "Health",
-   "score": 79,
+   "score": 81,
    "verdict": "fail",
-   "checked_at": "2027-01-01T20:50:51Z",
-   "change": 13,
+   "checked_at": "2027-01-02T00:28:31Z",
+   "change": 2,
    "changed_since": false,
    "parts": [],
    "note": "The system only, checked daily at 7:30 am. Projects are shown separately.",
    "light": "watch",
-   "good_until": "2027-01-03T20:50:51Z",
+   "good_until": "2027-01-04T00:28:31Z",
    "live": false
   },
   {
@@ -1293,6 +1313,16 @@
      "long": false,
      "by": "Main Computer Checker",
      "where": "Main computer"
+    },
+    {
+     "what": "Checking the live version",
+     "for": "Bargain Finder",
+     "kind": "check",
+     "since": "2027-01-02T00:40:06Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
     }
    ]
   },
