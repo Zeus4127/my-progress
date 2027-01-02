@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-02T14:05:06Z",
+ "made_at": "2027-01-02T14:10:43Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T14:04:41Z",
+   "heard_at": "2027-01-02T14:06:06Z",
    "jobs": [],
    "now": "Looking after 10 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Hill View",
-     "at": "2027-01-02T14:04:41Z",
+     "result": "Granite Thunder",
+     "at": "2027-01-02T14:06:06Z",
      "where": null
     }
    ],
@@ -117,16 +117,16 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-02T14:04:37Z",
+   "heard_at": "2027-01-02T14:06:06Z",
    "jobs": [
     {
-     "what": "Working on the shared rule files",
+     "what": "Checking the shared rule files",
      "for": "Granite Thunder",
-     "kind": "build",
-     "since": "2027-01-02T14:04:37Z",
-     "checked_by": "Checker AI",
+     "kind": "check",
+     "since": "2027-01-02T14:06:06Z",
+     "checked_by": "This job is the check",
      "long": false,
-     "by": "Main Computer Builder",
+     "by": "Main Computer Checker",
      "where": "Main computer"
     },
     {
@@ -181,9 +181,9 @@
      "result": "Passed at 90"
     },
     {
-     "what": "Check of the shared rule files (Granite Thunder)",
-     "result": "Check finished",
-     "at": "2027-01-02T14:04:07Z",
+     "what": "Work on the shared rule files (Granite Thunder)",
+     "result": "Finished",
+     "at": "2027-01-02T14:05:55Z",
      "where": "Main computer"
     }
    ],
@@ -583,17 +583,17 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T13:52:35Z",
-   "busy": 17,
-   "memory": 71,
+   "heard_at": "2027-01-02T14:05:12Z",
+   "busy": 14,
+   "memory": 67,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-02T13:50:10Z",
-   "busy": 10,
-   "memory": 18,
+   "heard_at": "2027-01-02T14:05:10Z",
+   "busy": 16,
+   "memory": 19,
    "too_busy": false
   },
   {
@@ -619,16 +619,8 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T14:04:37Z",
+   "heard_at": "2027-01-02T14:05:55Z",
    "jobs": [
-    {
-     "what": "Working on the shared rule files",
-     "for": "Granite Thunder",
-     "kind": "build",
-     "since": "2027-01-02T14:04:37Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
     {
      "what": "Working on the video checker, on a private copy, last try",
      "for": "the business systems",
@@ -653,9 +645,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on the business systems, on a private copy (the business systems)",
+     "what": "Work on the shared rule files (Granite Thunder)",
      "result": "Finished",
-     "at": "2027-01-02T13:41:28Z",
+     "at": "2027-01-02T14:05:55Z",
      "where": "Main computer"
     }
    ],
@@ -666,8 +658,16 @@
    "ai": "checker",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T14:04:07Z",
+   "heard_at": "2027-01-02T14:06:06Z",
    "jobs": [
+    {
+     "what": "Checking the shared rule files",
+     "for": "Granite Thunder",
+     "kind": "check",
+     "since": "2027-01-02T14:06:06Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
     {
      "what": "Checking a picture clip for a song",
      "for": "Granite Thunder",
@@ -932,10 +932,10 @@
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-02T13:50:10Z",
+   "checked_at": "2027-01-02T14:05:10Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 12:50 am, 3 Jan: 6 of 9 good. Not heard from: all three seats on the laptop.",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 1:05 am, 3 Jan: 6 of 9 good. Not heard from: all three seats on the laptop.",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -962,7 +962,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-02T14:35:10Z",
+   "good_until": "2027-01-02T14:50:10Z",
    "live": false
   },
   {
@@ -1204,16 +1204,6 @@
      "where": "Small laptop"
     },
     {
-     "what": "Working on the shared rule files",
-     "for": "Granite Thunder",
-     "kind": "build",
-     "since": "2027-01-02T14:04:37Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Main Computer Builder",
-     "where": "Main computer"
-    },
-    {
      "what": "Working on the video checker, on a private copy, last try",
      "for": "the business systems",
      "kind": "build",
@@ -1259,6 +1249,16 @@
    "id": "checking",
    "name": "Being checked",
    "items": [
+    {
+     "what": "Checking the shared rule files",
+     "for": "Granite Thunder",
+     "kind": "check",
+     "since": "2027-01-02T14:06:06Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Checker",
+     "where": "Main computer"
+    },
     {
      "what": "Checking a picture clip for a song",
      "for": "Granite Thunder",
@@ -1306,6 +1306,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on the shared rule files",
+     "for": "Granite Thunder",
+     "kind": "build",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
+     "at": "2027-01-02T14:05:55Z",
+     "result": "Finished"
+    },
     {
      "what": "Checking the wording",
      "for": "Acreage Finder",
@@ -1485,19 +1494,19 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 61,
-   "read_at": "2027-01-02T13:48:00Z",
+   "read_at": "2027-01-02T14:03:00Z",
    "tone": "watch",
    "forecast": {
     "state": "runs_out",
     "percent": null,
-    "at": "2027-01-04T08:40:00Z"
+    "at": "2027-01-04T08:48:00Z"
    }
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 16,
-   "read_at": "2027-01-02T13:51:00Z",
+   "read_at": "2027-01-02T14:01:00Z",
    "tone": "good",
    "forecast": {
     "state": "unproven",
