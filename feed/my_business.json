@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T05:23:00Z",
+ "made_at": "2027-01-02T05:28:29Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "9 active jobs. 8 of 16 live projects passed their newest check, 6 not passed, 2 changed since the last check. 1 thing needs you."
+  "detail": "8 active jobs. 8 of 16 live projects passed their newest check, 6 not passed, 2 changed since the last check. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -25,7 +25,7 @@
    "note": "",
    "heard_at": "2027-01-02T05:22:00Z",
    "jobs": [],
-   "now": "Looking after 9 open jobs",
+   "now": "Looking after 8 open jobs",
    "last": [
     {
      "what": "Newest job opened",
@@ -469,22 +469,11 @@
    "name": "Travel Hull Manager",
    "role": "The Australian travel guide site and app, with Quiet Flights",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T04:58:35Z",
-   "jobs": [
-    {
-     "what": "Checking the live version",
-     "for": "Travel Hull",
-     "kind": "check",
-     "since": "2027-01-02T04:58:35Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T05:25:27Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -493,13 +482,13 @@
      "result": "Passed at 89"
     },
     {
-     "what": "Check of small channel fixes",
+     "what": "Check of the live version",
      "result": "Check finished",
-     "at": "2027-01-02T04:50:33Z",
-     "where": "Laptop"
+     "at": "2027-01-02T05:25:27Z",
+     "where": "Desktop (second computer)"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Check it again, it changed since its last check",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -756,7 +745,7 @@
    "ai": "checker",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T05:22:00Z",
+   "heard_at": "2027-01-02T05:25:27Z",
    "jobs": [
     {
      "what": "Checking Studio Hull",
@@ -773,14 +762,6 @@
      "since": "2027-01-02T04:48:41Z",
      "checked_by": "This job is the check",
      "long": false
-    },
-    {
-     "what": "Checking the live version",
-     "for": "Travel Hull",
-     "kind": "check",
-     "since": "2027-01-02T04:58:35Z",
-     "checked_by": "This job is the check",
-     "long": false
     }
    ],
    "problems": 0,
@@ -790,9 +771,9 @@
    "now": null,
    "last": [
     {
-     "what": "Check of the sky camera app (the business systems)",
+     "what": "Check of the live version (Travel Hull)",
      "result": "Check finished",
-     "at": "2027-01-02T05:09:14Z",
+     "at": "2027-01-02T05:25:27Z",
      "where": "Desktop (second computer)"
     }
    ],
@@ -1109,7 +1090,7 @@
    "verdict": "pass",
    "checked_at": "2027-01-02T03:28:00Z",
    "change": 11,
-   "changed_since": false,
+   "changed_since": true,
    "parts": [],
    "note": "",
    "live": true
@@ -1121,7 +1102,7 @@
    "verdict": "fail",
    "checked_at": "2027-01-02T01:48:00Z",
    "change": -12,
-   "changed_since": false,
+   "changed_since": true,
    "parts": [],
    "note": "Parked with a known fault.",
    "live": true
@@ -1175,6 +1156,11 @@
      "what": "Parked with a known fault.",
      "for": "Hill View (parked, known fault)",
      "at": "2027-01-02T01:48:00Z"
+    },
+    {
+     "what": "Check it again, it changed since its last check",
+     "for": "Travel Hull",
+     "at": "2027-01-02T03:28:00Z"
     },
     {
      "what": "Next main project to start",
@@ -1272,16 +1258,6 @@
      "long": false,
      "by": "Desktop Checker",
      "where": "Desktop (second computer)"
-    },
-    {
-     "what": "Checking the live version",
-     "for": "Travel Hull",
-     "kind": "check",
-     "since": "2027-01-02T04:58:35Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
     }
    ]
   },
@@ -1294,6 +1270,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the live version",
+     "for": "Travel Hull",
+     "kind": "check",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T05:25:27Z",
+     "result": "Check finished"
+    },
     {
      "what": "Working on Track Edge, on a private copy",
      "for": "Track Edge",
@@ -2629,7 +2614,7 @@
   }
  ],
  "checks_today": {
-  "passed": 55,
+  "passed": 56,
   "failed": 45,
   "unread": 6
  },
