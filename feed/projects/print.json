@@ -9,7 +9,7 @@
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Parked. Live website not passed.",
   "next_step": "Parked with a known fault. One job is still open on it.",
-  "working_now": "Parked with a known fault. Live website: not passed, 78 out of 100, checked 30 Dec. It has changed since that check. New website: passed, 91 out of 100, checked 2 Jan. On hold, nothing to approve. New first look at the design: passed, 90 out of 100, checked 2 Jan. On hold, nothing to approve. The website is still online and the app is still on the phone. Running now: checking the shop items, started 2 Jan, 3:48 pm.",
+  "working_now": "Parked with a known fault. Live website: not passed, 78 out of 100, checked 30 Dec. It has changed since that check. New website: passed, 91 out of 100, checked 2 Jan. On hold, nothing to approve. New first look at the design: passed, 90 out of 100, checked 2 Jan. On hold, nothing to approve. The website is still online and the app is still on the phone. Running now: checking the shop items, started 2 Jan, 4:14 pm.",
   "next_up": "Parked with a known fault. One job is still open on it.",
   "needs_owner": "",
   "say_to_approve": "",
