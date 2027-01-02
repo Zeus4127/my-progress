@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T15:00:34Z",
+ "made_at": "2027-01-02T15:06:11Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "6 active jobs. 13 of 16 live projects passed their newest check, 2 not passed, 1 changed since the last check. 2 things need you. The Health mark is for the system only."
+  "detail": "8 active jobs. 13 of 16 live projects passed their newest check, 2 not passed, 1 changed since the last check. 2 things need you. The Health mark is for the system only."
  },
  "needs_you": [
   {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T14:59:36Z",
+   "heard_at": "2027-01-02T15:00:50Z",
    "jobs": [],
-   "now": "Looking after 6 open jobs",
+   "now": "Looking after 8 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Granite Thunder",
-     "at": "2027-01-02T14:59:36Z",
+     "result": "Granite Belt 3D",
+     "at": "2027-01-02T15:00:50Z",
      "where": null
     }
    ],
@@ -49,7 +49,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T15:00:24Z",
+   "heard_at": "2027-01-02T15:00:35Z",
    "jobs": [
     {
      "what": "Working on the business systems",
@@ -76,6 +76,16 @@
      "for": "the business systems",
      "kind": "build",
      "since": "2027-01-02T13:41:44Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
+    },
+    {
+     "what": "Working on the sky camera app, last try",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-02T15:00:35Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Main Computer Builder",
@@ -228,11 +238,22 @@
    "name": "3D Shop Manager",
    "role": "The 3D printing shop: its website and its app",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-02T14:59:30Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-02T15:00:50Z",
+   "jobs": [
+    {
+     "what": "Checking Granite Belt 3D",
+     "for": "Granite Belt 3D",
+     "kind": "check",
+     "since": "2027-01-02T15:00:50Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -247,7 +268,7 @@
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "No next step on record",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -554,17 +575,17 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T15:00:35Z",
-   "busy": 43,
-   "memory": 56,
+   "heard_at": "2027-01-02T15:05:11Z",
+   "busy": 14,
+   "memory": 54,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-02T14:50:10Z",
-   "busy": 3,
-   "memory": 20,
+   "heard_at": "2027-01-02T15:05:10Z",
+   "busy": 34,
+   "memory": 31,
    "too_busy": false
   },
   {
@@ -590,13 +611,21 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T14:59:30Z",
+   "heard_at": "2027-01-02T15:00:35Z",
    "jobs": [
     {
      "what": "Working on the video checker, on a private copy, last try",
      "for": "the business systems",
      "kind": "build",
      "since": "2027-01-02T13:41:44Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
+    {
+     "what": "Working on the sky camera app, last try",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-02T15:00:35Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -682,13 +711,21 @@
    "ai": "checker",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T14:59:30Z",
+   "heard_at": "2027-01-02T15:00:50Z",
    "jobs": [
     {
      "what": "Checking World Recipe Book",
      "for": "World Recipe Book",
      "kind": "check",
      "since": "2027-01-02T14:59:30Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Checking Granite Belt 3D",
+     "for": "Granite Belt 3D",
+     "kind": "check",
+     "since": "2027-01-02T15:00:50Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -871,10 +908,10 @@
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-02T14:50:10Z",
+   "checked_at": "2027-01-02T15:05:10Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 1:50 am, 3 Jan: 6 of 9 good. Not heard from: all three seats on the laptop.",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 2:05 am, 3 Jan: 6 of 9 good. Not heard from: all three seats on the laptop.",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -901,7 +938,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-02T15:35:10Z",
+   "good_until": "2027-01-02T15:50:10Z",
    "live": false
   },
   {
@@ -1156,6 +1193,16 @@
      "long": false,
      "by": "Main Computer Builder",
      "where": "Main computer"
+    },
+    {
+     "what": "Working on the sky camera app, last try",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-02T15:00:35Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
     }
    ]
   },
@@ -1188,6 +1235,16 @@
      "for": "World Recipe Book",
      "kind": "check",
      "since": "2027-01-02T14:59:30Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    },
+    {
+     "what": "Checking Granite Belt 3D",
+     "for": "Granite Belt 3D",
+     "kind": "check",
+     "since": "2027-01-02T15:00:50Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Desktop Checker",
@@ -1587,19 +1644,19 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 62,
-   "read_at": "2027-01-02T14:48:00Z",
+   "read_at": "2027-01-02T15:03:00Z",
    "tone": "watch",
    "forecast": {
     "state": "runs_out",
     "percent": null,
-    "at": "2027-01-04T08:36:00Z"
+    "at": "2027-01-04T08:49:00Z"
    }
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 18,
-   "read_at": "2027-01-02T14:46:00Z",
+   "read_at": "2027-01-02T15:01:00Z",
    "tone": "good",
    "forecast": {
     "state": "unproven",
