@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-02T09:52:24Z",
+ "made_at": "2027-01-02T09:57:53Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T09:45:48Z",
+   "heard_at": "2027-01-02T09:55:33Z",
    "jobs": [],
    "now": "Looking after 11 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Granite Thunder",
-     "at": "2027-01-02T09:45:48Z",
+     "result": "My Progress",
+     "at": "2027-01-02T09:55:33Z",
      "where": null
     }
    ],
@@ -188,16 +188,16 @@
    "group": "project",
    "state": "working",
    "note": "Failed its newest check",
-   "heard_at": "2027-01-02T09:42:46Z",
+   "heard_at": "2027-01-02T09:55:33Z",
    "jobs": [
     {
-     "what": "Working on the counts of checks and AI use",
+     "what": "Checking the counts of checks and AI use",
      "for": "My Progress",
-     "kind": "build",
-     "since": "2027-01-02T09:42:46Z",
-     "checked_by": "Checker AI",
+     "kind": "check",
+     "since": "2027-01-02T09:55:33Z",
+     "checked_by": "This job is the check",
      "long": false,
-     "by": "Main Computer Builder",
+     "by": "Main Computer Checker",
      "where": "Main computer"
     }
    ],
@@ -210,13 +210,13 @@
      "result": "Did not pass at 78"
     },
     {
-     "what": "Check of the counts of checks and AI use",
-     "result": "Passed at 92",
-     "at": "2027-01-02T08:57:08Z",
+     "what": "Work on the counts of checks and AI use",
+     "result": "Finished",
+     "at": "2027-01-02T09:55:30Z",
      "where": "Main computer"
     }
    ],
-   "next": "A separate check by a different AI",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -633,16 +633,8 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T09:45:38Z",
+   "heard_at": "2027-01-02T09:55:30Z",
    "jobs": [
-    {
-     "what": "Working on the counts of checks and AI use",
-     "for": "My Progress",
-     "kind": "build",
-     "since": "2027-01-02T09:42:46Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
     {
      "what": "Working on Granite Belt 3D",
      "for": "Granite Belt 3D",
@@ -659,9 +651,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on a picture clip for a song (Granite Thunder)",
+     "what": "Work on the counts of checks and AI use (My Progress)",
      "result": "Finished",
-     "at": "2027-01-02T09:45:38Z",
+     "at": "2027-01-02T09:55:30Z",
      "where": "Main computer"
     }
    ],
@@ -672,7 +664,7 @@
    "ai": "checker",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T09:45:48Z",
+   "heard_at": "2027-01-02T09:55:33Z",
    "jobs": [
     {
      "what": "Checking Bargain Finder",
@@ -688,6 +680,14 @@
      "kind": "build",
      "since": "2027-01-02T09:45:48Z",
      "checked_by": "Builder AI",
+     "long": false
+    },
+    {
+     "what": "Checking the counts of checks and AI use",
+     "for": "My Progress",
+     "kind": "check",
+     "since": "2027-01-02T09:55:33Z",
+     "checked_by": "This job is the check",
      "long": false
     }
    ],
@@ -1197,11 +1197,6 @@
     },
     {
      "what": "Check it again, it changed since its last check",
-     "for": "My Progress",
-     "at": "2027-01-02T05:02:14Z"
-    },
-    {
-     "what": "Check it again, it changed since its last check",
      "for": "Shares & Crypto",
      "at": "2027-01-02T07:55:25Z"
     },
@@ -1247,16 +1242,6 @@
      "where": "Small laptop"
     },
     {
-     "what": "Working on the counts of checks and AI use",
-     "for": "My Progress",
-     "kind": "build",
-     "since": "2027-01-02T09:42:46Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Main Computer Builder",
-     "where": "Main computer"
-    },
-    {
      "what": "Working on Granite Belt 3D",
      "for": "Granite Belt 3D",
      "kind": "build",
@@ -1297,6 +1282,16 @@
      "for": "Bargain Finder",
      "kind": "check",
      "since": "2027-01-02T09:35:53Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Checker",
+     "where": "Main computer"
+    },
+    {
+     "what": "Checking the counts of checks and AI use",
+     "for": "My Progress",
+     "kind": "check",
+     "since": "2027-01-02T09:55:33Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Main Computer Checker",
@@ -1349,6 +1344,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on the counts of checks and AI use",
+     "for": "My Progress",
+     "kind": "build",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
+     "at": "2027-01-02T09:55:30Z",
+     "result": "Finished"
+    },
     {
      "what": "Working on a picture clip for a song",
      "for": "Granite Thunder",
@@ -3243,7 +3247,7 @@
  ],
  "checks_today": {
   "passed": 79,
-  "failed": 61,
+  "failed": 63,
   "unread": 9
  },
  "records_missing": 0
