@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T10:08:51Z",
+ "made_at": "2027-01-02T10:14:23Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "9 active jobs. 11 of 16 live projects passed their newest check, 3 not passed, 2 changed since the last check. 2 things need you. The Health mark is for the system only."
+  "detail": "7 active jobs. 13 of 16 live projects passed their newest check, 2 not passed, 1 changed since the last check. 2 things need you. The Health mark is for the system only."
  },
  "needs_you": [
   {
@@ -30,7 +30,7 @@
    "note": "",
    "heard_at": "2027-01-02T10:05:18Z",
    "jobs": [],
-   "now": "Looking after 9 open jobs",
+   "now": "Looking after 7 open jobs",
    "last": [
     {
      "what": "Newest job opened",
@@ -186,37 +186,20 @@
    "name": "My Progress Manager",
    "role": "This app: the project cards, the scores and this business map",
    "group": "project",
-   "state": "working",
-   "note": "Failed its newest check",
-   "heard_at": "2027-01-02T09:55:33Z",
-   "jobs": [
-    {
-     "what": "Checking the counts of checks and AI use",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-02T09:55:33Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T10:13:52Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
-     "at": "2027-01-02T05:02:14Z",
+     "at": "2027-01-02T10:13:15Z",
      "where": null,
-     "result": "Did not pass at 78"
-    },
-    {
-     "what": "Work on the counts of checks and AI use",
-     "result": "Finished",
-     "at": "2027-01-02T09:55:30Z",
-     "where": "Main computer"
+     "result": "Passed at 88"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Check it again, it changed since its last check",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -245,37 +228,20 @@
    "name": "3D Shop Manager",
    "role": "The 3D printing shop: its website and its app",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T10:04:27Z",
-   "jobs": [
-    {
-     "what": "Checking the live version",
-     "for": "Granite Belt 3D",
-     "kind": "check",
-     "since": "2027-01-02T10:04:27Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T10:13:24Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
-     "at": "2027-01-02T08:10:49Z",
+     "at": "2027-01-02T10:12:00Z",
      "where": null,
      "result": "Passed at 93"
-    },
-    {
-     "what": "Work on Granite Belt 3D",
-     "result": "Finished",
-     "at": "2027-01-02T10:04:27Z",
-     "where": "Main computer"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -647,40 +613,23 @@
    "id": "checker-main",
    "ai": "checker",
    "computer": "main",
-   "state": "working",
-   "heard_at": "2027-01-02T10:04:27Z",
-   "jobs": [
-    {
-     "what": "Checking the counts of checks and AI use",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-02T09:55:33Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
-    {
-     "what": "Checking the live version",
-     "for": "Granite Belt 3D",
-     "kind": "check",
-     "since": "2027-01-02T10:04:27Z",
-     "checked_by": "This job is the check",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-02T10:13:52Z",
+   "jobs": [],
    "problems": 1,
    "name": "Main Computer Checker",
    "role": "Checks other AIs' work, and does small jobs, on the main computer",
    "checked_by": "Builder AI, for anything it builds",
-   "now": null,
+   "now": "Nothing running",
    "last": [
     {
-     "what": "Check of Bargain Finder",
-     "result": "Check finished",
-     "at": "2027-01-02T09:58:28Z",
+     "what": "Check of the counts of checks and AI use (My Progress)",
+     "result": "Passed at 88",
+     "at": "2027-01-02T10:13:52Z",
      "where": "Main computer"
     }
    ],
-   "next": "Writes down pass or fail"
+   "next": "No next job on record"
   },
   {
    "id": "builder-second",
@@ -888,10 +837,10 @@
   {
    "id": "my-progress",
    "name": "My Progress",
-   "score": 78,
-   "verdict": "fail",
-   "checked_at": "2027-01-02T05:02:14Z",
-   "change": 2,
+   "score": 88,
+   "verdict": "pass",
+   "checked_at": "2027-01-02T10:13:15Z",
+   "change": 10,
    "changed_since": true,
    "parts": [],
    "note": "",
@@ -1013,8 +962,8 @@
    "name": "Granite Belt 3D",
    "score": 93,
    "verdict": "pass",
-   "checked_at": "2027-01-02T08:10:49Z",
-   "change": 4,
+   "checked_at": "2027-01-02T10:12:00Z",
+   "change": 0,
    "changed_since": false,
    "parts": [],
    "note": "",
@@ -1165,6 +1114,11 @@
     },
     {
      "what": "Check it again, it changed since its last check",
+     "for": "My Progress",
+     "at": "2027-01-02T10:13:15Z"
+    },
+    {
+     "what": "Check it again, it changed since its last check",
      "for": "Shares & Crypto",
      "at": "2027-01-02T07:55:25Z"
     },
@@ -1236,26 +1190,6 @@
      "where": "Laptop"
     },
     {
-     "what": "Checking the counts of checks and AI use",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-02T09:55:33Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
-    },
-    {
-     "what": "Checking the live version",
-     "for": "Granite Belt 3D",
-     "kind": "check",
-     "since": "2027-01-02T10:04:27Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
-    },
-    {
      "what": "Checking Hill View",
      "for": "Hill View",
      "kind": "check",
@@ -1292,6 +1226,24 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the counts of checks and AI use",
+     "for": "My Progress",
+     "kind": "check",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
+     "at": "2027-01-02T10:13:52Z",
+     "result": "Passed at 88"
+    },
+    {
+     "what": "Checking the live version",
+     "for": "Granite Belt 3D",
+     "kind": "check",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
+     "at": "2027-01-02T10:13:24Z",
+     "result": "Passed at 93"
+    },
     {
      "what": "Working on Granite Belt 3D",
      "for": "Granite Belt 3D",
@@ -3248,7 +3200,7 @@
   }
  ],
  "checks_today": {
-  "passed": 79,
+  "passed": 81,
   "failed": 63,
   "unread": 9
  },
