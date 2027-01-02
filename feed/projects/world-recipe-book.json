@@ -5,11 +5,11 @@
   "stage": "live",
   "pass": 85,
   "updated": "2027-01-02",
-  "checked_at": "2027-01-02T13:39:39+11:00",
+  "checked_at": "2027-01-02T15:22:08+11:00",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Live website passed.",
   "next_step": "Fix the new food safety fixes and run a new check.",
-  "working_now": "Live website: passed, 89 out of 100, checked 2 Jan. New food safety fixes, not live yet: not passed, 76 out of 100, checked 2 Jan. Earlier test copy of the app, not the live one: passed, 92 out of 100, checked 2 Jan.",
+  "working_now": "Live website: passed, 92 out of 100, checked 2 Jan. New food safety fixes, not live yet: not passed, 76 out of 100, checked 2 Jan. Earlier test copy of the app, not the live one: passed, 92 out of 100, checked 2 Jan.",
   "next_up": "Fix the new food safety fixes and run a new check.",
   "needs_owner": "",
   "say_to_approve": "",
@@ -19,18 +19,18 @@
     {
       "name": "World Recipe Book live website",
       "type": "app",
-      "score": 89,
+      "score": 92,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "Live website: passed, 89 out of 100, checked 2 Jan.",
-      "state": "Live website: passed, 89 out of 100, checked 2 Jan. New food safety fixes, not live yet: not passed, 76 out of 100, checked 2 Jan. Earlier test copy of the app, not the live one: passed, 92 out of 100, checked 2 Jan.",
+      "score_words": "Live website: passed, 92 out of 100, checked 2 Jan.",
+      "state": "Live website: passed, 92 out of 100, checked 2 Jan. New food safety fixes, not live yet: not passed, 76 out of 100, checked 2 Jan. Earlier test copy of the app, not the live one: passed, 92 out of 100, checked 2 Jan.",
       "live_link": "zeus4127.github.io/world-recipe-book"
     }
   ],
   "score_history": [
     {
       "date": "2027-01-02",
-      "score": 89,
+      "score": 92,
       "what": "Live website check"
     }
   ],
@@ -41,7 +41,7 @@
     },
     {
       "date": "2027-01-02",
-      "text": "Live website: passed, 89 out of 100, checked 2 Jan."
+      "text": "Live website: passed, 92 out of 100, checked 2 Jan."
     },
     {
       "date": "2027-01-02",
@@ -51,7 +51,7 @@
   "ideas": [],
   "ready_score": null,
   "metrics": {
-    "look": 89,
+    "look": 92,
     "gate": 71
   }
 }

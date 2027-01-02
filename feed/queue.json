@@ -30,13 +30,13 @@
     "text": "Your own 3D designs: Open, nothing running here now."
   },
   {
-    "project": "bargain",
-    "when": "Parked",
-    "text": "Bargain Finder: Parked with a known fault. Live website: not passed, 44 out of 100, checked 2 Jan. It has changed since that check. New website fixes: passed, 93 out of 100, checked 2 Jan. On hold, nothing to approve. App on the phone: passed, 94 out of 100, checked 30 Dec. The website is still online and the app is still on the phone. No new work until you pick it."
-  },
-  {
     "project": "print",
     "when": "Parked",
     "text": "Granite Belt 3D: Parked with a known fault. Live website: not passed, 78 out of 100, checked 30 Dec. It has changed since that check. New website: passed, 91 out of 100, checked 2 Jan. On hold, nothing to approve. New first look at the design, not live yet: not passed, 71 out of 100, checked 2 Jan. The website is still online and the app is still on the phone. Running now: working on the shop items, started 2 Jan, 3:03 pm."
+  },
+  {
+    "project": "hill",
+    "when": "Parked",
+    "text": "Hill View Refuge: Parked with a known fault. Live website: not passed, 78 out of 100, checked 2 Jan. The website is still online and the app is still on the phone. Running now: working on the wording, started 2 Jan, 3:38 pm."
   }
 ]
