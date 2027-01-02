@@ -9,7 +9,7 @@
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Parked. Live website not passed.",
   "next_step": "Parked with a known fault. One job is still open on it.",
-  "working_now": "Parked with a known fault. Live website: not passed, 78 out of 100, checked 30 Dec. It has changed since that check. New website: passed, 91 out of 100, checked 2 Jan. On hold, nothing to approve. New blind look, not live yet: not passed, 71 out of 100, checked 2 Jan. The website is still online and the app is still on the phone. Running now: working on the shop items, started 2 Jan, 3:03 pm.",
+  "working_now": "Parked with a known fault. Live website: not passed, 78 out of 100, checked 30 Dec. It has changed since that check. New website: passed, 91 out of 100, checked 2 Jan. On hold, nothing to approve. New first look at the design, not live yet: not passed, 71 out of 100, checked 2 Jan. The website is still online and the app is still on the phone. Running now: working on the shop items, started 2 Jan, 3:03 pm.",
   "next_up": "Parked with a known fault. One job is still open on it.",
   "needs_owner": "",
   "say_to_approve": "",
@@ -23,7 +23,7 @@
       "score_kind": "fail",
       "stage": "live",
       "score_words": "Live website: not passed, 78 out of 100, checked 30 Dec. It has changed since that check.",
-      "state": "Live website: not passed, 78 out of 100, checked 30 Dec. It has changed since that check. New website: passed, 91 out of 100, checked 2 Jan. On hold, nothing to approve. New blind look, not live yet: not passed, 71 out of 100, checked 2 Jan.",
+      "state": "Live website: not passed, 78 out of 100, checked 30 Dec. It has changed since that check. New website: passed, 91 out of 100, checked 2 Jan. On hold, nothing to approve. New first look at the design, not live yet: not passed, 71 out of 100, checked 2 Jan.",
       "live_link": "zeus4127.github.io/granite-belt-3d",
       "fail_score": 78
     }
@@ -36,7 +36,7 @@
     },
     {
       "date": "2027-01-02",
-      "text": "New blind look, not live yet: not passed, 71 out of 100, checked 2 Jan."
+      "text": "New first look at the design, not live yet: not passed, 71 out of 100, checked 2 Jan."
     },
     {
       "date": "2026-12-30",

@@ -1,29 +1,29 @@
 {
   "id": "world-recipe-book",
   "name": "World Recipe Book",
-  "about": "Live app",
+  "about": "Live website",
   "stage": "live",
   "pass": 85,
   "updated": "2027-01-02",
   "checked_at": "2027-01-02T13:39:39+11:00",
   "goal": "Pass a separate check at 85/100 or more",
-  "time_to_goal": "Live app passed.",
-  "next_step": "Fix the new safety patch and run a new check.",
-  "working_now": "Live app: passed, 89 out of 100, checked 2 Jan. New safety patch, not live yet: not passed, 76 out of 100, checked 2 Jan. Earlier test copy of the app, not the live one: passed, 92 out of 100, checked 2 Jan.",
-  "next_up": "Fix the new safety patch and run a new check.",
+  "time_to_goal": "Live website passed.",
+  "next_step": "Fix the new food safety fixes and run a new check.",
+  "working_now": "Live website: passed, 89 out of 100, checked 2 Jan. New food safety fixes, not live yet: not passed, 76 out of 100, checked 2 Jan. Earlier test copy of the app, not the live one: passed, 92 out of 100, checked 2 Jan.",
+  "next_up": "Fix the new food safety fixes and run a new check.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "world-recipe-book",
   "live_link": "zeus4127.github.io/world-recipe-book",
   "items": [
     {
-      "name": "World Recipe Book live app",
+      "name": "World Recipe Book live website",
       "type": "app",
       "score": 89,
       "score_kind": "chk",
       "stage": "live",
-      "score_words": "Live app: passed, 89 out of 100, checked 2 Jan.",
-      "state": "Live app: passed, 89 out of 100, checked 2 Jan. New safety patch, not live yet: not passed, 76 out of 100, checked 2 Jan. Earlier test copy of the app, not the live one: passed, 92 out of 100, checked 2 Jan.",
+      "score_words": "Live website: passed, 89 out of 100, checked 2 Jan.",
+      "state": "Live website: passed, 89 out of 100, checked 2 Jan. New food safety fixes, not live yet: not passed, 76 out of 100, checked 2 Jan. Earlier test copy of the app, not the live one: passed, 92 out of 100, checked 2 Jan.",
       "live_link": "zeus4127.github.io/world-recipe-book"
     }
   ],
@@ -31,17 +31,17 @@
     {
       "date": "2027-01-02",
       "score": 89,
-      "what": "Live app check"
+      "what": "Live website check"
     }
   ],
   "report": [
     {
       "date": "2027-01-02",
-      "text": "New safety patch, not live yet: not passed, 76 out of 100, checked 2 Jan."
+      "text": "New food safety fixes, not live yet: not passed, 76 out of 100, checked 2 Jan."
     },
     {
       "date": "2027-01-02",
-      "text": "Live app: passed, 89 out of 100, checked 2 Jan."
+      "text": "Live website: passed, 89 out of 100, checked 2 Jan."
     },
     {
       "date": "2027-01-02",

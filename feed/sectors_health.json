@@ -7,18 +7,18 @@
   "overall_score": 74,
   "target_score": 94,
   "traffic_light": "RED",
-  "status_text": "9 of 16 live projects passed (7 not passed, paused left out, 1 private left out).",
+  "status_text": "9 of 16 passed. Now: 9 of 16 live projects passed (6 not passed, 1 checked an older version, 1 private left out).",
   "home_summary": {
     "live_passed": 9,
     "live_total": 16,
-    "live_failed": 7,
-    "live_outdated": 0,
+    "live_failed": 6,
+    "live_outdated": 1,
     "live_unconfirmed": 0,
     "live_not_checked": 0,
     "paused_excluded": 0,
-    "wording": "9 of 16 live projects passed (7 not passed, paused left out, 1 private left out)."
+    "wording": "9 of 16 live projects passed (6 not passed, 1 checked an older version, 1 private left out)."
   },
-  "cadence": "Fail-closed staleness: AMBER >48h \u00b7 RED >168h",
+  "cadence": "Turns amber when it is over 2 days old and red after 7 days.",
   "projects_sorted": 18,
   "tests_passed": "328/328",
   "brains_count": 5,
@@ -93,7 +93,7 @@
       "measured_at": "2027-01-02T03:31:37Z",
       "stale_after": "2027-01-04T03:31:37Z",
       "red_after": "2027-01-09T03:31:37Z",
-      "projects": "Studio Hull \u00b7 Granite Belt 3D \u00b7 Hill View \u00b7 Client job (private) \u00b7 Survival \u00b7 Travel \u00b7 Pulse Routine \u00b7 Pitches \u00b7 Progress",
+      "projects": "Studio Hull \u00b7 Granite Belt 3D \u00b7 Hill View \u00b7 Private project \u00b7 Survival \u00b7 Travel \u00b7 Pulse Routine \u00b7 Pitches \u00b7 Progress",
       "note": "Backed by automated website checks and separate reviews.",
       "guards": [
         "Script integrity lock",
@@ -189,6 +189,11 @@
       "name": "Third computer",
       "status": "Seen recently",
       "wip": "Max 5 active"
+    },
+    {
+      "name": "Small laptop",
+      "status": "No load reading",
+      "wip": "Max 5 active"
     }
   ],
   "history": [
@@ -206,12 +211,14 @@
     ]
   ],
   "alerts": [
-    "7 live project(s) failed their latest separate check.",
-    "Computer load is not measured."
+    "6 live project(s) failed their latest separate check.",
+    "1 live project(s) changed since their last check.",
+    "No fresh computer load reading when scored: Second computer, Third computer, Small laptop."
   ],
   "reasons": [
-    "7 live project(s) failed their latest separate check.",
-    "Computer load is not measured."
+    "6 live project(s) failed their latest separate check.",
+    "1 live project(s) changed since their last check.",
+    "No fresh computer load reading when scored: Second computer, Third computer, Small laptop."
   ],
-  "tests_note": "328 of 328 system tests passed. That includes tests of the health system itself, and some tests count for two areas, so the areas below do not add up to it."
+  "tests_note": "328 of 328 system tests passed. That includes tests of the health system itself, and some tests count for two areas, so the area counts add up to more."
 }

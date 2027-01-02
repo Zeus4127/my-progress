@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T04:15:34Z",
+ "made_at": "2027-01-02T04:33:23Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "12 active jobs. 3 on the work list failed the newest check: Granite Storms, Granite Thunder, My Progress. 2 parked with a known fault: Granite Belt 3D, Bargain Finder. 1 thing needs you."
+  "detail": "11 active jobs. 9 of 16 live projects passed their newest check, 6 not passed, 1 changed since the last check. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -23,14 +23,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T04:14:17Z",
+   "heard_at": "2027-01-02T04:29:02Z",
    "jobs": [],
-   "now": "Looking after 12 open jobs",
+   "now": "Looking after 11 open jobs",
    "last": [
     {
      "what": "Newest job opened",
      "result": "World Recipe Book",
-     "at": "2027-01-02T04:14:17Z",
+     "at": "2027-01-02T04:29:02Z",
      "where": null
     }
    ],
@@ -44,20 +44,9 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T04:07:51Z",
-   "jobs": [
-    {
-     "what": "Working on the business systems, no exact words for this job yet",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-02T01:33:31Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Small Laptop Builder",
-     "where": "Small laptop"
-    }
-   ],
-   "now": null,
+   "heard_at": "2027-01-02T04:28:51Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Health score for the system only, checked daily at 7:30 am",
@@ -66,13 +55,13 @@
      "where": null
     },
     {
-     "what": "A job this page has no exact words for",
-     "result": "Check finished",
-     "at": "2027-01-02T04:07:51Z",
-     "where": "Main computer"
+     "what": "Work on the sky camera app",
+     "result": "Finished",
+     "at": "2027-01-02T04:28:51Z",
+     "where": "Small laptop"
     }
    ],
-   "next": "A separate check by a different AI",
+   "next": "The daily health check at 7:30 am",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -85,7 +74,7 @@
    "heard_at": "2027-01-02T03:40:23Z",
    "jobs": [
     {
-     "what": "Working on a video clip",
+     "what": "Working on a picture clip for a song",
      "for": "Granite Thunder",
      "kind": "build",
      "since": "2027-01-02T03:40:23Z",
@@ -95,7 +84,7 @@
      "where": "Main computer"
     },
     {
-     "what": "Checking Social Manager, no exact words for this job yet",
+     "what": "Checking six new app styles",
      "for": "Social Manager",
      "kind": "check",
      "since": "2027-01-02T01:56:54Z",
@@ -126,7 +115,7 @@
      "result": "Passed at 93"
     },
     {
-     "what": "Work on a video clip (Granite Thunder)",
+     "what": "Work on a picture clip for a song (Granite Thunder)",
      "result": "Finished",
      "at": "2027-01-02T03:40:16Z",
      "where": "Main computer"
@@ -166,7 +155,7 @@
    "heard_at": "2027-01-02T03:10:20Z",
    "jobs": [
     {
-     "what": "Working on My Progress, no exact words for this job yet",
+     "what": "Working on the numbers and words on this page",
      "for": "My Progress",
      "kind": "build",
      "since": "2027-01-02T03:10:20Z",
@@ -198,7 +187,7 @@
    "heard_at": "2027-01-02T00:19:42Z",
    "jobs": [
     {
-     "what": "Working on Studio Hull, no exact words for this job yet, on a private copy",
+     "what": "Working on the new prices, on a private copy",
      "for": "Studio Hull",
      "kind": "build",
      "since": "2027-01-02T00:19:42Z",
@@ -217,7 +206,7 @@
      "result": "Passed at 96"
     },
     {
-     "what": "Check of the plan",
+     "what": "Check of the price plan",
      "result": "Check finished",
      "at": "2027-01-02T00:17:20Z",
      "where": "Laptop"
@@ -255,7 +244,7 @@
      "result": "Did not pass at 78"
     },
     {
-     "what": "A job this page has no exact words for",
+     "what": "Check of the smaller shop",
      "result": "Check finished",
      "at": "2027-01-02T03:40:38Z",
      "where": "Main computer"
@@ -274,7 +263,7 @@
    "heard_at": "2027-01-02T03:52:06Z",
    "jobs": [
     {
-     "what": "Working on Track Edge, no exact words for this job yet, on a private copy",
+     "what": "Working on Track Edge, on a private copy",
      "for": "Track Edge",
      "kind": "build",
      "since": "2027-01-02T03:52:06Z",
@@ -293,7 +282,7 @@
      "result": "Passed at 97"
     },
     {
-     "what": "Check of the shared rule files",
+     "what": "Check of the rules for the practice plan",
      "result": "Check finished",
      "at": "2027-01-02T03:47:48Z",
      "where": "Desktop (second computer)"
@@ -307,26 +296,37 @@
    "name": "Shares and Crypto Manager",
    "role": "The shares and crypto site and app, with pretend money only",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-02T03:40:09Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "Failed its newest check",
+   "heard_at": "2027-01-02T04:26:47Z",
+   "jobs": [
+    {
+     "what": "Checking a private link that should not show",
+     "for": "Shares & Crypto",
+     "kind": "check",
+     "since": "2027-01-02T04:26:47Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
      "at": "2027-01-02T01:42:00Z",
      "where": null,
-     "result": "Passed at 91"
+     "result": "Did not pass at 78"
     },
     {
-     "what": "A job this page has no exact words for",
+     "what": "Check of a private link that should not show",
      "result": "Check finished",
      "at": "2027-01-02T03:40:09Z",
      "where": "Main computer"
     }
    ],
-   "next": "Check it again, it changed since its last check",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -339,7 +339,7 @@
    "heard_at": "2027-01-02T02:56:46Z",
    "jobs": [
     {
-     "what": "Working on Acreage Finder, no exact words for this job yet",
+     "what": "Working on the website fixes",
      "for": "Acreage Finder",
      "kind": "build",
      "since": "2027-01-02T02:56:46Z",
@@ -358,7 +358,7 @@
      "result": "Passed at 88"
     },
     {
-     "what": "A job this page has no exact words for",
+     "what": "Check of the website fixes",
      "result": "Did not pass at 78",
      "at": "2027-01-02T02:47:47Z",
      "where": "Laptop"
@@ -372,11 +372,22 @@
    "name": "App Finder Manager",
    "role": "The finder for honest phone apps in Australia",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-02T03:37:57Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-02T04:28:54Z",
+   "jobs": [
+    {
+     "what": "Checking the live version",
+     "for": "App Finder",
+     "kind": "check",
+     "since": "2027-01-02T04:28:54Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -391,7 +402,7 @@
      "where": "Main computer"
     }
    ],
-   "next": "No next step on record",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -399,22 +410,11 @@
    "name": "Bargain Finder Manager",
    "role": "The finder for cheap vehicles and items worth reselling",
    "group": "project",
-   "state": "working",
-   "note": "Parked with a known fault. A passed version is being kept. A job on it is still open.",
-   "heard_at": "2027-01-02T04:08:00Z",
-   "jobs": [
-    {
-     "what": "Checking the live version",
-     "for": "Bargain Finder",
-     "kind": "check",
-     "since": "2027-01-02T04:08:00Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Parked with a known fault. A passed version is being kept.",
+   "heard_at": "2027-01-02T04:26:47Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -423,13 +423,13 @@
      "result": "Did not pass at 44"
     },
     {
-     "what": "A job this page has no exact words for",
-     "result": "Passed at 93",
-     "at": "2027-01-02T03:02:58Z",
-     "where": "Main computer"
+     "what": "Check of the live version",
+     "result": "Check finished",
+     "at": "2027-01-02T04:26:47Z",
+     "where": "Desktop (second computer)"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Nothing while it is parked. A known fault is still to fix",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -437,22 +437,11 @@
    "name": "Survive Offline Manager",
    "role": "The survival guide site and apps that work with no internet",
    "group": "project",
-   "state": "working",
-   "note": "Parked. A job on it is still open.",
-   "heard_at": "2027-01-02T04:07:56Z",
-   "jobs": [
-    {
-     "what": "Checking Survive Offline, no exact words for this job yet",
-     "for": "Survive Offline",
-     "kind": "check",
-     "since": "2027-01-02T04:07:56Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Parked.",
+   "heard_at": "2027-01-02T04:27:43Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -461,13 +450,13 @@
      "result": "Passed at 96"
     },
     {
-     "what": "A job this page has no exact words for",
-     "result": "Finished",
-     "at": "2027-01-02T04:07:56Z",
+     "what": "Check of words that are hard to read",
+     "result": "Check finished",
+     "at": "2027-01-02T04:27:43Z",
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Nothing while it is parked",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -477,17 +466,17 @@
    "group": "project",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T04:14:17Z",
+   "heard_at": "2027-01-02T04:29:02Z",
    "jobs": [
     {
-     "what": "Checking the live version",
+     "what": "Working on the cooking app for the phone, last try",
      "for": "World Recipe Book",
-     "kind": "check",
-     "since": "2027-01-02T04:14:17Z",
-     "checked_by": "This job is the check",
+     "kind": "build",
+     "since": "2027-01-02T04:29:02Z",
+     "checked_by": "Checker AI",
      "long": false,
-     "by": "Laptop Checker",
-     "where": "Laptop"
+     "by": "Small Laptop Builder",
+     "where": "Small laptop"
     }
    ],
    "now": null,
@@ -499,13 +488,13 @@
      "result": "Passed at 89"
     },
     {
-     "what": "Check of the cooking app for the phone",
+     "what": "Check of the live version",
      "result": "Check finished",
-     "at": "2027-01-02T04:03:00Z",
-     "where": "Main computer"
+     "at": "2027-01-02T04:26:46Z",
+     "where": "Laptop"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "A separate check by a different AI",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -513,11 +502,22 @@
    "name": "Travel Hull Manager",
    "role": "The Australian travel guide site and app, with Quiet Flights",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-02T04:14:07Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-02T04:26:52Z",
+   "jobs": [
+    {
+     "what": "Checking small channel fixes",
+     "for": "Travel Hull",
+     "kind": "check",
+     "since": "2027-01-02T04:26:52Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Laptop Checker",
+     "where": "Laptop"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -532,7 +532,7 @@
      "where": "Laptop"
     }
    ],
-   "next": "No next step on record",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -540,31 +540,26 @@
    "name": "Hill View Manager",
    "role": "The nature refuge website and app",
    "group": "project",
-   "state": "quiet",
-   "note": "Parked. A job on it is still open.",
-   "heard_at": "2027-01-02T01:33:26Z",
-   "jobs": [
-    {
-     "what": "Checking the plan",
-     "for": "Hill View",
-     "kind": "check",
-     "since": "2027-01-02T01:33:26Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Laptop Checker",
-     "where": "Laptop"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Parked.",
+   "heard_at": "2027-01-02T04:29:46Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
      "at": "2026-12-31T12:35:15Z",
      "where": null,
      "result": "Passed at 90"
+    },
+    {
+     "what": "Check of the live site and the plan for it",
+     "result": "Check finished",
+     "at": "2027-01-02T04:29:46Z",
+     "where": "Laptop"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Nothing while it is parked",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -641,25 +636,33 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T04:05:16Z",
-   "busy": 10,
-   "memory": 71,
+   "heard_at": "2027-01-02T04:20:11Z",
+   "busy": 27,
+   "memory": 70,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-02T04:05:12Z",
-   "busy": 31,
-   "memory": 30,
+   "heard_at": "2027-01-02T04:20:12Z",
+   "busy": 37,
+   "memory": 35,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-02T04:05:13Z",
-   "busy": 50,
-   "memory": 69,
+   "heard_at": "2027-01-02T04:20:11Z",
+   "busy": 23,
+   "memory": 62,
+   "too_busy": false
+  },
+  {
+   "id": "fourth",
+   "name": "Small laptop",
+   "heard_at": null,
+   "busy": null,
+   "memory": null,
    "too_busy": false
   }
  ],
@@ -672,7 +675,7 @@
    "heard_at": "2027-01-02T04:07:51Z",
    "jobs": [
     {
-     "what": "Working on a video clip",
+     "what": "Working on a picture clip for a song",
      "for": "Granite Thunder",
      "kind": "build",
      "since": "2027-01-02T03:40:23Z",
@@ -680,7 +683,7 @@
      "long": false
     },
     {
-     "what": "Working on My Progress, no exact words for this job yet",
+     "what": "Working on the numbers and words on this page",
      "for": "My Progress",
      "kind": "build",
      "since": "2027-01-02T03:10:20Z",
@@ -696,7 +699,7 @@
      "long": false
     },
     {
-     "what": "Working on Track Edge, no exact words for this job yet, on a private copy",
+     "what": "Working on Track Edge, on a private copy",
      "for": "Track Edge",
      "kind": "build",
      "since": "2027-01-02T03:52:06Z",
@@ -711,7 +714,7 @@
    "now": null,
    "last": [
     {
-     "what": "A job this page has no exact words for (the business systems)",
+     "what": "Check of the business systems",
      "result": "Check finished",
      "at": "2027-01-02T04:07:51Z",
      "where": "Main computer"
@@ -755,7 +758,7 @@
    "now": "Nothing running",
    "last": [
     {
-     "what": "A job this page has no exact words for (Survive Offline)",
+     "what": "Work on words that are hard to read (Survive Offline)",
      "result": "Finished",
      "at": "2027-01-02T04:07:56Z",
      "where": "Desktop (second computer)"
@@ -768,10 +771,10 @@
    "ai": "checker",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T04:08:00Z",
+   "heard_at": "2027-01-02T04:28:54Z",
    "jobs": [
     {
-     "what": "Checking Social Manager, no exact words for this job yet",
+     "what": "Checking six new app styles",
      "for": "Social Manager",
      "kind": "check",
      "since": "2027-01-02T01:56:54Z",
@@ -780,17 +783,17 @@
     },
     {
      "what": "Checking the live version",
-     "for": "Bargain Finder",
+     "for": "App Finder",
      "kind": "check",
-     "since": "2027-01-02T04:08:00Z",
+     "since": "2027-01-02T04:28:54Z",
      "checked_by": "This job is the check",
      "long": false
     },
     {
-     "what": "Checking Survive Offline, no exact words for this job yet",
-     "for": "Survive Offline",
+     "what": "Checking a private link that should not show",
+     "for": "Shares & Crypto",
      "kind": "check",
-     "since": "2027-01-02T04:07:56Z",
+     "since": "2027-01-02T04:26:47Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -802,9 +805,9 @@
    "now": null,
    "last": [
     {
-     "what": "Check of the shared rule files (Track Edge)",
+     "what": "Check of words that are hard to read (Survive Offline)",
      "result": "Check finished",
-     "at": "2027-01-02T03:47:48Z",
+     "at": "2027-01-02T04:27:43Z",
      "where": "Desktop (second computer)"
     }
    ],
@@ -818,7 +821,7 @@
    "heard_at": "2027-01-02T04:14:07Z",
    "jobs": [
     {
-     "what": "Working on Acreage Finder, no exact words for this job yet",
+     "what": "Working on the website fixes",
      "for": "Acreage Finder",
      "kind": "build",
      "since": "2027-01-02T02:56:46Z",
@@ -826,7 +829,7 @@
      "long": false
     },
     {
-     "what": "Working on Studio Hull, no exact words for this job yet, on a private copy",
+     "what": "Working on the new prices, on a private copy",
      "for": "Studio Hull",
      "kind": "build",
      "since": "2027-01-02T00:19:42Z",
@@ -854,21 +857,13 @@
    "ai": "checker",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-02T04:14:17Z",
+   "heard_at": "2027-01-02T04:29:46Z",
    "jobs": [
     {
-     "what": "Checking the plan",
-     "for": "Hill View",
+     "what": "Checking small channel fixes",
+     "for": "Travel Hull",
      "kind": "check",
-     "since": "2027-01-02T01:33:26Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
-    {
-     "what": "Checking the live version",
-     "for": "World Recipe Book",
-     "kind": "check",
-     "since": "2027-01-02T04:14:17Z",
+     "since": "2027-01-02T04:26:52Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -880,9 +875,9 @@
    "now": null,
    "last": [
     {
-     "what": "Check of the live version (Travel Hull)",
-     "result": "Passed at 89",
-     "at": "2027-01-02T03:29:45Z",
+     "what": "Check of the live site and the plan for it (Hill View)",
+     "result": "Check finished",
+     "at": "2027-01-02T04:29:46Z",
      "where": "Laptop"
     }
    ],
@@ -892,14 +887,14 @@
    "id": "builder-fourth",
    "ai": "builder",
    "computer": "fourth",
-   "state": "quiet",
-   "heard_at": "2027-01-02T01:33:31Z",
+   "state": "working",
+   "heard_at": "2027-01-02T04:29:02Z",
    "jobs": [
     {
-     "what": "Working on the business systems, no exact words for this job yet",
-     "for": "the business systems",
+     "what": "Working on the cooking app for the phone, last try",
+     "for": "World Recipe Book",
      "kind": "build",
-     "since": "2027-01-02T01:33:31Z",
+     "since": "2027-01-02T04:29:02Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -911,9 +906,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on link checks and web research, changing nothing (the business systems)",
+     "what": "Work on the sky camera app (the business systems)",
      "result": "Finished",
-     "at": "2027-01-01T21:17:55Z",
+     "at": "2027-01-02T04:28:51Z",
      "where": "Small laptop"
     }
    ],
@@ -998,10 +993,10 @@
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-02T04:05:12Z",
+   "checked_at": "2027-01-02T04:20:11Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 3:05 pm, 2 Jan: 9 of 9 good.",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 3:20 pm, 2 Jan: 9 of 9 good.",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -1028,7 +1023,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-02T04:50:12Z",
+   "good_until": "2027-01-02T05:05:11Z",
    "live": false
   },
   {
@@ -1110,10 +1105,10 @@
   {
    "id": "shares",
    "name": "Shares & Crypto",
-   "score": 91,
-   "verdict": "pass",
+   "score": 78,
+   "verdict": "fail",
    "checked_at": "2027-01-02T01:42:00Z",
-   "change": 13,
+   "change": -12,
    "changed_since": true,
    "parts": [],
    "note": "",
@@ -1174,7 +1169,7 @@
    "verdict": "pass",
    "checked_at": "2027-01-02T01:25:00Z",
    "change": -7,
-   "changed_since": false,
+   "changed_since": true,
    "parts": [],
    "note": "",
    "live": true
@@ -1249,9 +1244,14 @@
      "at": "2026-12-30T09:20:49Z"
     },
     {
+     "what": "Parked with a known fault. A passed version is being kept.",
+     "for": "Bargain Finder (parked, known fault)",
+     "at": "2027-01-02T00:54:48Z"
+    },
+    {
      "what": "Check it again, it changed since its last check",
-     "for": "Shares & Crypto",
-     "at": "2027-01-02T01:42:00Z"
+     "for": "World Recipe Book",
+     "at": "2027-01-02T01:25:00Z"
     },
     {
      "what": "Next main project to start",
@@ -1265,7 +1265,7 @@
    "name": "Being built",
    "items": [
     {
-     "what": "Working on Acreage Finder, no exact words for this job yet",
+     "what": "Working on the website fixes",
      "for": "Acreage Finder",
      "kind": "build",
      "since": "2027-01-02T02:56:46Z",
@@ -1275,7 +1275,7 @@
      "where": "Laptop"
     },
     {
-     "what": "Working on Studio Hull, no exact words for this job yet, on a private copy",
+     "what": "Working on the new prices, on a private copy",
      "for": "Studio Hull",
      "kind": "build",
      "since": "2027-01-02T00:19:42Z",
@@ -1285,17 +1285,17 @@
      "where": "Laptop"
     },
     {
-     "what": "Working on the business systems, no exact words for this job yet",
-     "for": "the business systems",
+     "what": "Working on the cooking app for the phone, last try",
+     "for": "World Recipe Book",
      "kind": "build",
-     "since": "2027-01-02T01:33:31Z",
+     "since": "2027-01-02T04:29:02Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Small Laptop Builder",
      "where": "Small laptop"
     },
     {
-     "what": "Working on a video clip",
+     "what": "Working on a picture clip for a song",
      "for": "Granite Thunder",
      "kind": "build",
      "since": "2027-01-02T03:40:23Z",
@@ -1305,7 +1305,7 @@
      "where": "Main computer"
     },
     {
-     "what": "Working on My Progress, no exact words for this job yet",
+     "what": "Working on the numbers and words on this page",
      "for": "My Progress",
      "kind": "build",
      "since": "2027-01-02T03:10:20Z",
@@ -1325,7 +1325,7 @@
      "where": "Main computer"
     },
     {
-     "what": "Working on Track Edge, no exact words for this job yet, on a private copy",
+     "what": "Working on Track Edge, on a private copy",
      "for": "Track Edge",
      "kind": "build",
      "since": "2027-01-02T03:52:06Z",
@@ -1341,27 +1341,17 @@
    "name": "Being checked",
    "items": [
     {
-     "what": "Checking the plan",
-     "for": "Hill View",
+     "what": "Checking small channel fixes",
+     "for": "Travel Hull",
      "kind": "check",
-     "since": "2027-01-02T01:33:26Z",
+     "since": "2027-01-02T04:26:52Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Laptop Checker",
      "where": "Laptop"
     },
     {
-     "what": "Checking the live version",
-     "for": "World Recipe Book",
-     "kind": "check",
-     "since": "2027-01-02T04:14:17Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Laptop Checker",
-     "where": "Laptop"
-    },
-    {
-     "what": "Checking Social Manager, no exact words for this job yet",
+     "what": "Checking six new app styles",
      "for": "Social Manager",
      "kind": "check",
      "since": "2027-01-02T01:56:54Z",
@@ -1372,19 +1362,19 @@
     },
     {
      "what": "Checking the live version",
-     "for": "Bargain Finder",
+     "for": "App Finder",
      "kind": "check",
-     "since": "2027-01-02T04:08:00Z",
+     "since": "2027-01-02T04:28:54Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Desktop Checker",
      "where": "Desktop (second computer)"
     },
     {
-     "what": "Checking Survive Offline, no exact words for this job yet",
-     "for": "Survive Offline",
+     "what": "Checking a private link that should not show",
+     "for": "Shares & Crypto",
      "kind": "check",
-     "since": "2027-01-02T04:07:56Z",
+     "since": "2027-01-02T04:26:47Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Desktop Checker",
@@ -1402,6 +1392,51 @@
    "name": "Done today",
    "items": [
     {
+     "what": "Checking the live site and the plan for it",
+     "for": "Hill View",
+     "kind": "check",
+     "by": "Laptop Checker",
+     "where": "Laptop",
+     "at": "2027-01-02T04:29:46Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Working on the sky camera app",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Small Laptop Builder",
+     "where": "Small laptop",
+     "at": "2027-01-02T04:28:51Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Checking words that are hard to read",
+     "for": "Survive Offline",
+     "kind": "check",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T04:27:43Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Checking the live version",
+     "for": "Bargain Finder",
+     "kind": "check",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T04:26:47Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Checking the live version",
+     "for": "World Recipe Book",
+     "kind": "check",
+     "by": "Laptop Checker",
+     "where": "Laptop",
+     "at": "2027-01-02T04:26:46Z",
+     "result": "Check finished"
+    },
+    {
      "what": "Working on small channel fixes",
      "for": "Travel Hull",
      "kind": "build",
@@ -1411,7 +1446,7 @@
      "result": "Finished"
     },
     {
-     "what": "Working on Survive Offline, no exact words for this job yet",
+     "what": "Working on words that are hard to read",
      "for": "Survive Offline",
      "kind": "build",
      "by": "Desktop Builder",
@@ -1420,7 +1455,7 @@
      "result": "Finished"
     },
     {
-     "what": "Checking the business systems, no exact words for this job yet",
+     "what": "Checking the business systems",
      "for": "the business systems",
      "kind": "check",
      "by": "Main Computer Builder",
@@ -1438,7 +1473,7 @@
      "result": "Check finished"
     },
     {
-     "what": "Checking the shared rule files",
+     "what": "Checking the rules for the practice plan",
      "for": "Track Edge",
      "kind": "check",
      "by": "Desktop Checker",
@@ -1447,7 +1482,7 @@
      "result": "Check finished"
     },
     {
-     "what": "Checking Granite Belt 3D, no exact words for this job yet",
+     "what": "Checking the smaller shop",
      "for": "Granite Belt 3D",
      "kind": "check",
      "by": "Main Computer Checker",
@@ -1456,7 +1491,7 @@
      "result": "Check finished"
     },
     {
-     "what": "Working on a video clip",
+     "what": "Working on a picture clip for a song",
      "for": "Granite Thunder",
      "kind": "build",
      "by": "Main Computer Builder",
@@ -1465,7 +1500,7 @@
      "result": "Finished"
     },
     {
-     "what": "Checking Shares & Crypto, no exact words for this job yet",
+     "what": "Checking a private link that should not show",
      "for": "Shares & Crypto",
      "kind": "check",
      "by": "Main Computer Checker",
@@ -1483,7 +1518,7 @@
      "result": "Check finished"
     },
     {
-     "what": "Checking World Recipe Book, no exact words for this job yet",
+     "what": "Checking the food safety notes",
      "for": "World Recipe Book",
      "kind": "check",
      "by": "Desktop Checker",
@@ -1501,7 +1536,7 @@
      "result": "Passed at 89"
     },
     {
-     "what": "Working on the shared rule files",
+     "what": "Working on the rules for the practice plan",
      "for": "Track Edge",
      "kind": "build",
      "by": "Desktop Builder",
@@ -1510,7 +1545,7 @@
      "result": "Finished"
     },
     {
-     "what": "Working on Shares & Crypto, no exact words for this job yet",
+     "what": "Working on a private link that should not show",
      "for": "Shares & Crypto",
      "kind": "build",
      "by": "Main Computer Builder",
@@ -1528,7 +1563,7 @@
      "result": "Finished"
     },
     {
-     "what": "Working on Granite Belt 3D, no exact words for this job yet",
+     "what": "Working on the shop pictures",
      "for": "Granite Belt 3D",
      "kind": "build",
      "by": "Main Computer Builder",
@@ -1537,7 +1572,7 @@
      "result": "Finished"
     },
     {
-     "what": "Working on World Recipe Book, no exact words for this job yet",
+     "what": "Working on the food safety notes",
      "for": "World Recipe Book",
      "kind": "build",
      "by": "Desktop Builder",
@@ -1546,7 +1581,7 @@
      "result": "Finished"
     },
     {
-     "what": "Checking the live version",
+     "what": "Checking the live page on your phone",
      "for": "My Progress",
      "kind": "check",
      "by": "Main Computer Checker",
@@ -1555,7 +1590,7 @@
      "result": "Did not pass at 76"
     },
     {
-     "what": "Checking Bargain Finder, no exact words for this job yet",
+     "what": "Checking the website fixes",
      "for": "Bargain Finder",
      "kind": "check",
      "by": "Main Computer Checker",
@@ -1573,7 +1608,7 @@
      "result": "Did not pass at 82"
     },
     {
-     "what": "Checking the plan",
+     "what": "Checking the practice plan",
      "for": "Track Edge",
      "kind": "check",
      "by": "Desktop Checker",
@@ -1582,7 +1617,7 @@
      "result": "Passed at 87"
     },
     {
-     "what": "Checking Acreage Finder, no exact words for this job yet",
+     "what": "Checking the website fixes",
      "for": "Acreage Finder",
      "kind": "check",
      "by": "Laptop Checker",
@@ -1600,7 +1635,7 @@
      "result": "Finished"
     },
     {
-     "what": "Checking Shares & Crypto, no exact words for this job yet",
+     "what": "Checking a private link that should not show",
      "for": "Shares & Crypto",
      "kind": "check",
      "by": "Main Computer Checker",
@@ -1609,7 +1644,7 @@
      "result": "Did not pass at 75"
     },
     {
-     "what": "Working on Bargain Finder, no exact words for this job yet",
+     "what": "Working on the website fixes",
      "for": "Bargain Finder",
      "kind": "build",
      "by": "Main Computer Builder",
@@ -1618,7 +1653,7 @@
      "result": "Finished"
     },
     {
-     "what": "Working on the plan",
+     "what": "Working on the practice plan",
      "for": "Track Edge",
      "kind": "build",
      "by": "Desktop Builder",
@@ -1627,7 +1662,7 @@
      "result": "Finished"
     },
     {
-     "what": "Checking World Recipe Book, no exact words for this job yet",
+     "what": "Checking the food safety notes",
      "for": "World Recipe Book",
      "kind": "check",
      "by": "Desktop Checker",
@@ -1636,7 +1671,7 @@
      "result": "Did not pass at 76"
     },
     {
-     "what": "Working on Shares & Crypto, no exact words for this job yet",
+     "what": "Working on a private link that should not show",
      "for": "Shares & Crypto",
      "kind": "build",
      "by": "Main Computer Builder",
@@ -1645,7 +1680,7 @@
      "result": "Finished"
     },
     {
-     "what": "Working on World Recipe Book, no exact words for this job yet, on a private copy",
+     "what": "Working on the food safety notes, on a private copy",
      "for": "World Recipe Book",
      "kind": "build",
      "by": "Desktop Builder",
@@ -1654,7 +1689,7 @@
      "result": "Finished"
     },
     {
-     "what": "Checking the plan",
+     "what": "Checking a large set of practice tests",
      "for": "Track Edge",
      "kind": "check",
      "by": "Desktop Checker",
@@ -1663,7 +1698,7 @@
      "result": "Passed at 91"
     },
     {
-     "what": "Working on the wording",
+     "what": "Working on the price guide and hazard wording",
      "for": "Acreage Finder",
      "kind": "build",
      "by": "Laptop Builder",
@@ -1672,7 +1707,7 @@
      "result": "Finished"
     },
     {
-     "what": "Checking Granite Belt 3D, no exact words for this job yet",
+     "what": "Checking the smaller shop",
      "for": "Granite Belt 3D",
      "kind": "check",
      "by": "Main Computer Checker",
@@ -1681,7 +1716,7 @@
      "result": "Passed at 91"
     },
     {
-     "what": "Checking Bargain Finder, no exact words for this job yet",
+     "what": "Checking the website fixes",
      "for": "Bargain Finder",
      "kind": "check",
      "by": "Main Computer Builder",
@@ -1690,7 +1725,7 @@
      "result": "Did not pass at 64"
     },
     {
-     "what": "Working on Track Edge, no exact words for this job yet",
+     "what": "Working on a large set of practice tests",
      "for": "Track Edge",
      "kind": "build",
      "by": "Desktop Builder",
@@ -1699,7 +1734,7 @@
      "result": "Finished"
     },
     {
-     "what": "Checking Travel Hull, no exact words for this job yet",
+     "what": "Checking the website fixes",
      "for": "Travel Hull",
      "kind": "check",
      "by": "Desktop Checker",
@@ -1708,7 +1743,7 @@
      "result": "Passed at 91"
     },
     {
-     "what": "Checking the plan",
+     "what": "Checking the video checker",
      "for": "the business systems",
      "kind": "check",
      "by": "Desktop Checker",
@@ -1717,7 +1752,7 @@
      "result": "Stopped early"
     },
     {
-     "what": "Working on Granite Belt 3D, no exact words for this job yet, on a private copy",
+     "what": "Working on the smaller shop, on a private copy",
      "for": "Granite Belt 3D",
      "kind": "build",
      "by": "Main Computer Builder",
@@ -1726,7 +1761,7 @@
      "result": "Finished"
     },
     {
-     "what": "Checking the live version",
+     "what": "Checking the phone page",
      "for": "Shares & Crypto",
      "kind": "check",
      "by": "Main Computer Checker",
@@ -1753,7 +1788,7 @@
      "result": "Did not pass"
     },
     {
-     "what": "Working on Bargain Finder, no exact words for this job yet, on a private copy",
+     "what": "Working on the website fixes, on a private copy",
      "for": "Bargain Finder",
      "kind": "build",
      "by": "Desktop Checker",
@@ -1762,7 +1797,7 @@
      "result": "Finished"
     },
     {
-     "what": "Checking My Progress, no exact words for this job yet",
+     "what": "Checking the counts of checks and AI use",
      "for": "My Progress",
      "kind": "check",
      "by": "Main Computer Checker",
@@ -1771,7 +1806,7 @@
      "result": "Passed at 88"
     },
     {
-     "what": "Working on Travel Hull, no exact words for this job yet, on a private copy",
+     "what": "Working on the website fixes, on a private copy",
      "for": "Travel Hull",
      "kind": "build",
      "by": "Desktop Builder",
@@ -1780,7 +1815,7 @@
      "result": "Finished"
     },
     {
-     "what": "Checking the business systems, no exact words for this job yet",
+     "what": "Checking the sky camera app",
      "for": "the business systems",
      "kind": "check",
      "by": "Laptop Checker",
@@ -1798,7 +1833,7 @@
      "result": "Finished"
     },
     {
-     "what": "Checking Shares & Crypto, no exact words for this job yet",
+     "what": "Checking the phone page",
      "for": "Shares & Crypto",
      "kind": "check",
      "by": "Main Computer Checker",
@@ -1807,7 +1842,7 @@
      "result": "Check finished"
     },
     {
-     "what": "Working on a video clip",
+     "what": "Working on a picture clip for a song",
      "for": "Granite Thunder",
      "kind": "build",
      "by": "Main Computer Builder",
@@ -1816,7 +1851,7 @@
      "result": "Did not pass"
     },
     {
-     "what": "Working on the plan, on a private copy",
+     "what": "Working on the video checker, on a private copy",
      "for": "the business systems",
      "kind": "build",
      "by": "Desktop Builder",
@@ -1834,7 +1869,7 @@
      "result": "Passed at 89"
     },
     {
-     "what": "Working on a video clip",
+     "what": "Working on the counts of checks and AI use",
      "for": "My Progress",
      "kind": "build",
      "by": "Main Computer Builder",
@@ -1843,7 +1878,7 @@
      "result": "Finished"
     },
     {
-     "what": "Working on Shares & Crypto, no exact words for this job yet, on a private copy",
+     "what": "Working on the phone page, on a private copy",
      "for": "Shares & Crypto",
      "kind": "build",
      "by": "Main Computer Builder",
@@ -1852,7 +1887,7 @@
      "result": "Finished"
     },
     {
-     "what": "Working on the plan",
+     "what": "Working on free, legal sold prices",
      "for": "Bargain Finder",
      "kind": "build",
      "by": "Desktop Checker",
@@ -1870,7 +1905,7 @@
      "result": "Did not pass at 78"
     },
     {
-     "what": "Working on the plan",
+     "what": "Working on a fair practice test of bonus offers",
      "for": "Track Edge",
      "kind": "build",
      "by": "Desktop Builder",
@@ -1879,7 +1914,7 @@
      "result": "Finished"
     },
     {
-     "what": "Checking World Recipe Book, no exact words for this job yet",
+     "what": "Checking World Recipe Book",
      "for": "World Recipe Book",
      "kind": "check",
      "by": "Laptop Checker",
@@ -1906,7 +1941,7 @@
      "result": "Did not pass at 44"
     },
     {
-     "what": "Checking Shares & Crypto, no exact words for this job yet",
+     "what": "Checking the company size line",
      "for": "Shares & Crypto",
      "kind": "check",
      "by": "Main Computer Checker",
@@ -1933,7 +1968,7 @@
      "result": "Finished"
     },
     {
-     "what": "Working on the sky clip and its opening",
+     "what": "Working on the red sky clip",
      "for": "Granite Storms",
      "kind": "build",
      "by": "Main Computer Builder",
@@ -1942,7 +1977,7 @@
      "result": "Did not pass"
     },
     {
-     "what": "Working on the business systems, no exact words for this job yet",
+     "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
      "by": "Laptop Builder",
@@ -1951,7 +1986,7 @@
      "result": "Finished"
     },
     {
-     "what": "Working on the business systems, no exact words for this job yet",
+     "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
      "by": "Desktop Builder",
@@ -1960,7 +1995,7 @@
      "result": "Finished"
     },
     {
-     "what": "Checking Track Edge, no exact words for this job yet",
+     "what": "Checking the report on which practice tests do best",
      "for": "Track Edge",
      "kind": "check",
      "by": "Desktop Checker",
@@ -1969,7 +2004,7 @@
      "result": "Check finished"
     },
     {
-     "what": "Checking the plan",
+     "what": "Checking the price plan",
      "for": "Studio Hull",
      "kind": "check",
      "by": "Laptop Checker",
@@ -1978,7 +2013,7 @@
      "result": "Check finished"
     },
     {
-     "what": "Working on the plan",
+     "what": "Working on the price plan",
      "for": "Studio Hull",
      "kind": "build",
      "by": "Laptop Builder",
@@ -1996,7 +2031,7 @@
      "result": "Finished"
     },
     {
-     "what": "Working on Track Edge, no exact words for this job yet",
+     "what": "Working on the report on which practice tests do best",
      "for": "Track Edge",
      "kind": "build",
      "by": "Desktop Builder",
@@ -2005,7 +2040,7 @@
      "result": "Finished"
     },
     {
-     "what": "Checking the plan",
+     "what": "Checking the price plan",
      "for": "Studio Hull",
      "kind": "check",
      "by": "Laptop Checker",
@@ -2023,7 +2058,7 @@
      "result": "Passed at 93"
     },
     {
-     "what": "Working on the business systems, no exact words for this job yet",
+     "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
      "by": "Laptop Builder",
@@ -2032,7 +2067,7 @@
      "result": "Finished"
     },
     {
-     "what": "Working on the plan",
+     "what": "Working on the price plan",
      "for": "Studio Hull",
      "kind": "build",
      "by": "Laptop Builder",
@@ -2041,7 +2076,7 @@
      "result": "Finished"
     },
     {
-     "what": "Working on the business systems, no exact words for this job yet",
+     "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
      "by": "Desktop Builder",
@@ -2050,7 +2085,7 @@
      "result": "Finished"
     },
     {
-     "what": "Checking the plan",
+     "what": "Checking the price plan",
      "for": "Studio Hull",
      "kind": "check",
      "by": "Laptop Checker",
@@ -2059,7 +2094,7 @@
      "result": "Check finished"
     },
     {
-     "what": "Working on Granite Storms, no exact words for this job yet",
+     "what": "Working on Granite Storms",
      "for": "Granite Storms",
      "kind": "build",
      "by": "Main Computer Builder",
@@ -2077,7 +2112,7 @@
      "result": "Did not pass"
     },
     {
-     "what": "Working on the business systems, no exact words for this job yet",
+     "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
      "by": "Laptop Builder",
@@ -2086,7 +2121,7 @@
      "result": "Finished"
     },
     {
-     "what": "Working on the plan",
+     "what": "Working on the price plan",
      "for": "Studio Hull",
      "kind": "build",
      "by": "Laptop Builder",
@@ -2104,7 +2139,7 @@
      "result": "Finished"
     },
     {
-     "what": "Working on My Progress, no exact words for this job yet",
+     "what": "Working on My Progress",
      "for": "My Progress",
      "kind": "build",
      "by": "AI worker",
@@ -2113,7 +2148,7 @@
      "result": "Finished"
     },
     {
-     "what": "Checking Shares & Crypto, no exact words for this job yet",
+     "what": "Checking Shares & Crypto",
      "for": "Shares & Crypto",
      "kind": "check",
      "by": "Desktop Checker",
@@ -2122,7 +2157,7 @@
      "result": "Check finished"
     },
     {
-     "what": "Checking My Progress, no exact words for this job yet",
+     "what": "Checking My Progress",
      "for": "My Progress",
      "kind": "check",
      "by": "Desktop Checker",
@@ -2140,7 +2175,7 @@
      "result": "Did not pass"
     },
     {
-     "what": "Checking My Progress, no exact words for this job yet",
+     "what": "Checking My Progress",
      "for": "My Progress",
      "kind": "check",
      "by": "Desktop Checker",
@@ -2149,7 +2184,7 @@
      "result": "Did not pass at 74"
     },
     {
-     "what": "Working on Shares & Crypto, no exact words for this job yet, on a private copy",
+     "what": "Working on Shares & Crypto, on a private copy",
      "for": "Shares & Crypto",
      "kind": "build",
      "by": "Laptop Builder",
@@ -2158,7 +2193,7 @@
      "result": "Finished"
     },
     {
-     "what": "Working on My Progress, no exact words for this job yet",
+     "what": "Working on My Progress",
      "for": "My Progress",
      "kind": "build",
      "by": "AI worker",
@@ -2176,7 +2211,7 @@
      "result": "Finished"
     },
     {
-     "what": "Working on App Finder, no exact words for this job yet",
+     "what": "Working on App Finder",
      "for": "App Finder",
      "kind": "build",
      "by": "AI worker",
@@ -2185,7 +2220,7 @@
      "result": "Finished"
     },
     {
-     "what": "Working on World Recipe Book, no exact words for this job yet",
+     "what": "Working on World Recipe Book",
      "for": "World Recipe Book",
      "kind": "build",
      "by": "Main Computer Builder",
@@ -2239,7 +2274,7 @@
      "result": "Finished"
     },
     {
-     "what": "Checking Studio Hull, no exact words for this job yet",
+     "what": "Checking Studio Hull",
      "for": "Studio Hull",
      "kind": "check",
      "by": "Main Computer Checker",
@@ -2248,7 +2283,7 @@
      "result": "Check finished"
     },
     {
-     "what": "Checking the cooking app for the phone",
+     "what": "Checking the food safety notes",
      "for": "World Recipe Book",
      "kind": "check",
      "by": "Desktop Checker",
@@ -2266,7 +2301,7 @@
      "result": "Check finished"
     },
     {
-     "what": "Checking the business systems, no exact words for this job yet",
+     "what": "Checking the business systems",
      "for": "the business systems",
      "kind": "check",
      "by": "Desktop Checker",
@@ -2302,7 +2337,7 @@
      "result": "Finished"
     },
     {
-     "what": "Checking App Finder, no exact words for this job yet",
+     "what": "Checking App Finder",
      "for": "App Finder",
      "kind": "check",
      "by": "Desktop Checker",
@@ -2320,7 +2355,7 @@
      "result": "Passed at 89"
     },
     {
-     "what": "Checking My Progress, no exact words for this job yet",
+     "what": "Checking My Progress",
      "for": "My Progress",
      "kind": "check",
      "by": "Laptop Checker",
@@ -2329,7 +2364,7 @@
      "result": "Passed at 89"
     },
     {
-     "what": "Checking World Recipe Book, no exact words for this job yet",
+     "what": "Checking World Recipe Book",
      "for": "World Recipe Book",
      "kind": "check",
      "by": "Main Computer Checker",
@@ -2338,7 +2373,7 @@
      "result": "Check finished"
     },
     {
-     "what": "Working on Studio Hull, no exact words for this job yet",
+     "what": "Working on Studio Hull",
      "for": "Studio Hull",
      "kind": "build",
      "by": "Desktop Checker",
@@ -2356,7 +2391,7 @@
      "result": "Check finished"
     },
     {
-     "what": "Working on World Recipe Book, no exact words for this job yet, last try",
+     "what": "Working on World Recipe Book, last try",
      "for": "World Recipe Book",
      "kind": "build",
      "by": "Desktop Builder",
@@ -2374,7 +2409,7 @@
      "result": "Passed at 85"
     },
     {
-     "what": "Working on Studio Hull, no exact words for this job yet",
+     "what": "Working on Studio Hull",
      "for": "Studio Hull",
      "kind": "build",
      "by": "Main Computer Builder",
@@ -2525,19 +2560,19 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 52,
-   "read_at": "2027-01-02T04:01:00Z",
+   "read_at": "2027-01-02T04:16:00Z",
    "tone": "watch",
    "forecast": {
     "state": "runs_out",
     "percent": null,
-    "at": "2027-01-04T13:56:00Z"
+    "at": "2027-01-04T14:04:00Z"
    }
   },
   {
    "id": "checker",
    "name": "Checker AI",
-   "used": 5,
-   "read_at": "2027-01-02T04:01:00Z",
+   "used": 6,
+   "read_at": "2027-01-02T04:16:00Z",
    "tone": "good",
    "forecast": {
     "state": "unproven",
@@ -2547,8 +2582,8 @@
   }
  ],
  "checks_today": {
-  "passed": 44,
-  "failed": 40,
+  "passed": 49,
+  "failed": 41,
   "unread": 5
  },
  "records_missing": 0

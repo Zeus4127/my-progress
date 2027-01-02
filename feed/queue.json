@@ -12,7 +12,7 @@
   {
     "project": "my-progress",
     "when": "Needs fix",
-    "text": "My Progress: Live website: not passed, 76 out of 100, checked 2 Jan. It has changed since that check. Earlier test copy of the forecast page, not the live one: passed, 88 out of 100, checked 2 Jan. Earlier test copy of the checks count and forecast data, not the live one: passed, 94 out of 100, checked 2 Jan. Earlier test copy of the page, not the live one: passed, 89 out of 100, checked 2 Jan. Earlier test copy of the data, not the live one: passed, 92 out of 100, checked 2 Jan."
+    "text": "My Progress: Live website: not passed, 76 out of 100, checked 2 Jan. It has changed since that check. New page part for number and wording: passed, 90 out of 100, checked 2 Jan. On hold, nothing to approve. Number and wording fixes, already live: passed, 94 out of 100, checked 2 Jan. Earlier test copy of the page part that shows if each AI will last the week, not the live one: passed, 88 out of 100, checked 2 Jan. Earlier test copy of the counts of checks and AI use, not the live one: passed, 94 out of 100, checked 2 Jan. Earlier test copy of the page, not the live one: passed, 89 out of 100, checked 2 Jan. Earlier test copy of the data, not the live one: passed, 92 out of 100, checked 2 Jan."
   },
   {
     "project": "shares",
@@ -32,11 +32,11 @@
   {
     "project": "bargain",
     "when": "Parked",
-    "text": "Bargain Finder: Parked with a known fault. Live website: not passed, 44 out of 100, checked 2 Jan. It has changed since that check. New website fixes: passed, 93 out of 100, checked 2 Jan. On hold, nothing to approve. App on the phone: passed, 94 out of 100, checked 30 Dec. The website is still online and the app is still on the phone. Running now: checking the live version, started 2 Jan, 3:08 pm."
+    "text": "Bargain Finder: Parked with a known fault. Live website: not passed, 44 out of 100, checked 2 Jan. It has changed since that check. New website fixes: passed, 93 out of 100, checked 2 Jan. On hold, nothing to approve. App on the phone: passed, 94 out of 100, checked 30 Dec. The website is still online and the app is still on the phone. No new work until you pick it."
   },
   {
     "project": "print",
     "when": "Parked",
-    "text": "Granite Belt 3D: Parked with a known fault. Live website: not passed, 78 out of 100, checked 30 Dec. It has changed since that check. New website: passed, 91 out of 100, checked 2 Jan. On hold, nothing to approve. New blind look, not live yet: not passed, 71 out of 100, checked 2 Jan. The website is still online and the app is still on the phone. Running now: working on the shop items, started 2 Jan, 3:03 pm."
+    "text": "Granite Belt 3D: Parked with a known fault. Live website: not passed, 78 out of 100, checked 30 Dec. It has changed since that check. New website: passed, 91 out of 100, checked 2 Jan. On hold, nothing to approve. New first look at the design, not live yet: not passed, 71 out of 100, checked 2 Jan. The website is still online and the app is still on the phone. Running now: working on the shop items, started 2 Jan, 3:03 pm."
   }
 ]

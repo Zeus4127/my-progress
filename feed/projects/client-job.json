@@ -1,6 +1,6 @@
 {
   "id": "client-job",
-  "name": "Client job (private)",
+  "name": "Private project",
   "about": "Private prototype",
   "stage": "build",
   "pass": 85,
