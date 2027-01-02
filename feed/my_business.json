@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T00:59:18Z",
+ "made_at": "2027-01-02T01:04:44Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "11 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, Shares & Crypto, App Finder. 1 parked with a known fault: Granite Belt 3D. 1 thing needs you."
+  "detail": "9 active jobs. 2 on the work list failed the newest check: Granite Storms, Granite Thunder. 1 parked with a known fault: Granite Belt 3D. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -25,7 +25,7 @@
    "note": "",
    "heard_at": "2027-01-02T00:54:33Z",
    "jobs": [],
-   "now": "Looking after 11 open jobs",
+   "now": "Looking after 9 open jobs",
    "last": [
     {
      "what": "Newest job opened",
@@ -44,7 +44,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T00:35:31Z",
+   "heard_at": "2027-01-02T01:00:47Z",
    "jobs": [
     {
      "what": "Working on the 30-minute rule",
@@ -67,16 +67,6 @@
      "where": "Main computer"
     },
     {
-     "what": "Checking the 30-minute rule",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-02T00:35:31Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Laptop Checker",
-     "where": "Laptop"
-    },
-    {
      "what": "Working on the plan, on a private copy",
      "for": "the business systems",
      "kind": "build",
@@ -96,9 +86,9 @@
      "where": null
     },
     {
-     "what": "A job this page has no exact words for",
-     "result": "Finished",
-     "at": "2027-01-02T00:21:05Z",
+     "what": "Check of the 30-minute rule",
+     "result": "Did not pass at 58",
+     "at": "2027-01-02T01:00:47Z",
      "where": "Laptop"
     }
    ],
@@ -323,7 +313,7 @@
    "role": "The shares and crypto site and app, with pretend money only",
    "group": "project",
    "state": "working",
-   "note": "Failed its newest check",
+   "note": "",
    "heard_at": "2027-01-02T00:54:33Z",
    "jobs": [
     {
@@ -341,15 +331,9 @@
    "last": [
     {
      "what": "Live check",
-     "at": "2026-12-31T10:08:00Z",
+     "at": "2027-01-02T00:50:00Z",
      "where": null,
-     "result": "Did not pass at 77"
-    },
-    {
-     "what": "A job this page has no exact words for",
-     "result": "Check finished",
-     "at": "2027-01-02T00:54:33Z",
-     "where": "Main computer"
+     "result": "Passed at 90"
     }
    ],
    "next": "A separate check by a different AI",
@@ -381,26 +365,20 @@
    "name": "App Finder Manager",
    "role": "The finder for honest phone apps in Australia",
    "group": "project",
-   "state": "stuck",
-   "note": "Failed its newest check and nobody is on it",
+   "state": "waiting",
+   "note": "Waiting its turn",
    "heard_at": "2027-01-02T00:53:09Z",
    "jobs": [],
    "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
-     "at": "2027-01-01T11:45:21Z",
+     "at": "2027-01-02T00:49:00Z",
      "where": null,
-     "result": "Did not pass at 83"
-    },
-    {
-     "what": "Check of the live version",
-     "result": "Check finished",
-     "at": "2027-01-02T00:53:09Z",
-     "where": "Laptop"
+     "result": "Passed at 91"
     }
    ],
-   "next": "Fix it, then check it again",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -462,22 +440,11 @@
    "name": "World Recipe Book Manager",
    "role": "The world recipe book that works with no internet",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T00:53:09Z",
-   "jobs": [
-    {
-     "what": "Checking World Recipe Book, no exact words for this job yet",
-     "for": "World Recipe Book",
-     "kind": "check",
-     "since": "2027-01-02T00:53:09Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Laptop Checker",
-     "where": "Laptop"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T01:03:18Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -487,12 +454,12 @@
     },
     {
      "what": "A job this page has no exact words for",
-     "result": "Finished",
-     "at": "2027-01-01T21:28:11Z",
-     "where": "Main computer"
+     "result": "Check finished",
+     "at": "2027-01-02T01:03:18Z",
+     "where": "Laptop"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Check it again, it changed since its last check",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -721,7 +688,7 @@
    "last": [
     {
      "what": "A job this page has no exact words for (Shares & Crypto)",
-     "result": "Check finished",
+     "result": "Passed at 90",
      "at": "2027-01-02T00:54:33Z",
      "where": "Main computer"
     }
@@ -833,40 +800,23 @@
    "id": "checker-third",
    "ai": "checker",
    "computer": "third",
-   "state": "working",
-   "heard_at": "2027-01-02T00:53:09Z",
-   "jobs": [
-    {
-     "what": "Checking World Recipe Book, no exact words for this job yet",
-     "for": "World Recipe Book",
-     "kind": "check",
-     "since": "2027-01-02T00:53:09Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
-    {
-     "what": "Checking the 30-minute rule",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-02T00:35:31Z",
-     "checked_by": "This job is the check",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-02T01:03:18Z",
+   "jobs": [],
    "problems": 0,
    "name": "Laptop Checker",
    "role": "Checks other AIs' work, and does small jobs, on the laptop",
    "checked_by": "Builder AI, for anything it builds",
-   "now": null,
+   "now": "Nothing running",
    "last": [
     {
-     "what": "Check of the live version (App Finder)",
+     "what": "A job this page has no exact words for (World Recipe Book)",
      "result": "Check finished",
-     "at": "2027-01-02T00:53:09Z",
+     "at": "2027-01-02T01:03:18Z",
      "where": "Laptop"
     }
    ],
-   "next": "Writes down pass or fail"
+   "next": "No next job on record"
   }
  ],
  "scores": [
@@ -1059,11 +1009,11 @@
   {
    "id": "shares",
    "name": "Shares & Crypto",
-   "score": 77,
-   "verdict": "fail",
-   "checked_at": "2026-12-31T10:08:00Z",
-   "change": -12,
-   "changed_since": true,
+   "score": 90,
+   "verdict": "pass",
+   "checked_at": "2027-01-02T00:50:00Z",
+   "change": 13,
+   "changed_since": false,
    "parts": [],
    "note": "",
    "live": true
@@ -1083,11 +1033,11 @@
   {
    "id": "app-finder",
    "name": "App Finder",
-   "score": 83,
-   "verdict": "fail",
-   "checked_at": "2027-01-01T11:45:21Z",
-   "change": -5,
-   "changed_since": true,
+   "score": 91,
+   "verdict": "pass",
+   "checked_at": "2027-01-02T00:49:00Z",
+   "change": 8,
+   "changed_since": false,
    "parts": [],
    "note": "",
    "live": true
@@ -1199,13 +1149,8 @@
     },
     {
      "what": "Check it again, it changed since its last check",
-     "for": "Shares & Crypto",
-     "at": "2026-12-31T10:08:00Z"
-    },
-    {
-     "what": "Fix it, then check it again",
-     "for": "App Finder",
-     "at": "2027-01-01T11:45:21Z"
+     "for": "World Recipe Book",
+     "at": "2026-12-30T22:40:55Z"
     },
     {
      "what": "Next main project to start",
@@ -1305,26 +1250,6 @@
    "name": "Being checked",
    "items": [
     {
-     "what": "Checking World Recipe Book, no exact words for this job yet",
-     "for": "World Recipe Book",
-     "kind": "check",
-     "since": "2027-01-02T00:53:09Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Laptop Checker",
-     "where": "Laptop"
-    },
-    {
-     "what": "Checking the 30-minute rule",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-02T00:35:31Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Laptop Checker",
-     "where": "Laptop"
-    },
-    {
      "what": "Checking the live version",
      "for": "Travel Hull",
      "kind": "check",
@@ -1346,6 +1271,24 @@
    "name": "Done today",
    "items": [
     {
+     "what": "Checking World Recipe Book, no exact words for this job yet",
+     "for": "World Recipe Book",
+     "kind": "check",
+     "by": "Laptop Checker",
+     "where": "Laptop",
+     "at": "2027-01-02T01:03:18Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Checking the 30-minute rule",
+     "for": "the business systems",
+     "kind": "check",
+     "by": "Laptop Checker",
+     "where": "Laptop",
+     "at": "2027-01-02T01:00:47Z",
+     "result": "Did not pass at 58"
+    },
+    {
      "what": "Checking the live version",
      "for": "Bargain Finder",
      "kind": "check",
@@ -1361,7 +1304,7 @@
      "by": "Main Computer Checker",
      "where": "Main computer",
      "at": "2027-01-02T00:54:33Z",
-     "result": "Check finished"
+     "result": "Passed at 90"
     },
     {
      "what": "Checking the live version",
@@ -1370,7 +1313,7 @@
      "by": "Laptop Checker",
      "where": "Laptop",
      "at": "2027-01-02T00:53:09Z",
-     "result": "Check finished"
+     "result": "Passed at 91"
     },
     {
      "what": "Working on the company size numbers, on a private copy",
@@ -1986,8 +1929,8 @@
   }
  ],
  "checks_today": {
-  "passed": 10,
-  "failed": 1
+  "passed": 12,
+  "failed": 2
  },
  "records_missing": 0
 }
