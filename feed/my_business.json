@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T01:39:13Z",
+ "made_at": "2027-01-02T01:43:13Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "12 active jobs. 2 on the work list failed the newest check: Granite Storms, Granite Thunder. 1 parked with a known fault: Granite Belt 3D. 1 thing needs you."
+  "detail": "11 active jobs. 3 on the work list failed the newest check: Granite Storms, Granite Thunder, Travel Hull. 2 parked with a known fault: Granite Belt 3D, Bargain Finder. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -25,7 +25,7 @@
    "note": "",
    "heard_at": "2027-01-02T01:35:31Z",
    "jobs": [],
-   "now": "Looking after 12 open jobs",
+   "now": "Looking after 11 open jobs",
    "last": [
     {
      "what": "Newest job opened",
@@ -171,22 +171,11 @@
    "name": "My Progress Manager",
    "role": "This app: the project cards, the scores and this business map",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T01:28:07Z",
-   "jobs": [
-    {
-     "what": "Checking My Progress, no exact words for this job yet",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-02T01:28:07Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T01:40:12Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -195,13 +184,13 @@
      "result": "Passed at 94"
     },
     {
-     "what": "Work on a video clip",
-     "result": "Finished",
-     "at": "2027-01-02T01:19:25Z",
+     "what": "A job this page has no exact words for",
+     "result": "Passed at 88",
+     "at": "2027-01-02T01:40:12Z",
      "where": "Main computer"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Check it again, it changed since its last check",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -415,7 +404,7 @@
    "role": "The finder for cheap vehicles and items worth reselling",
    "group": "project",
    "state": "working",
-   "note": "Parked. A job on it is still open.",
+   "note": "Parked with a known fault. A job on it is still open.",
    "heard_at": "2027-01-02T01:24:40Z",
    "jobs": [
     {
@@ -433,9 +422,9 @@
    "last": [
     {
      "what": "Live check",
-     "at": "2026-12-30T22:38:00Z",
+     "at": "2027-01-02T00:54:48Z",
      "where": null,
-     "result": "Passed at 92"
+     "result": "Did not pass at 44"
     },
     {
      "what": "Work on the plan",
@@ -506,17 +495,17 @@
    "name": "Travel Hull Manager",
    "role": "The Australian travel guide site and app, with Quiet Flights",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
+   "state": "stuck",
+   "note": "Failed its newest check and nobody is on it",
    "heard_at": "2027-01-02T01:37:14Z",
    "jobs": [],
    "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
-     "at": "2026-12-30T05:38:53Z",
+     "at": "2027-01-02T01:13:00Z",
      "where": null,
-     "result": "Passed at 88"
+     "result": "Did not pass at 78"
     },
     {
      "what": "A job this page has no exact words for",
@@ -525,7 +514,7 @@
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "No next step on record",
+   "next": "Fix it, then check it again",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -709,16 +698,8 @@
    "ai": "checker",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T01:28:47Z",
+   "heard_at": "2027-01-02T01:40:12Z",
    "jobs": [
-    {
-     "what": "Checking My Progress, no exact words for this job yet",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-02T01:28:07Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
     {
      "what": "Checking the live version",
      "for": "Shares & Crypto",
@@ -735,9 +716,9 @@
    "now": null,
    "last": [
     {
-     "what": "A job this page has no exact words for (Shares & Crypto)",
-     "result": "Check finished",
-     "at": "2027-01-02T01:27:03Z",
+     "what": "A job this page has no exact words for (My Progress)",
+     "result": "Passed at 88",
+     "at": "2027-01-02T01:40:12Z",
      "where": "Main computer"
     }
    ],
@@ -1141,13 +1122,13 @@
   {
    "id": "bargain-finder",
    "name": "Bargain Finder",
-   "score": 92,
-   "verdict": "pass",
-   "checked_at": "2026-12-30T22:38:00Z",
-   "change": 0,
+   "score": 44,
+   "verdict": "fail",
+   "checked_at": "2027-01-02T00:54:48Z",
+   "change": -48,
    "changed_since": false,
    "parts": [],
-   "note": "Parked.",
+   "note": "Parked with a known fault.",
    "live": true
   },
   {
@@ -1177,10 +1158,10 @@
   {
    "id": "travel-hull",
    "name": "Travel Hull",
-   "score": 88,
-   "verdict": "pass",
-   "checked_at": "2026-12-30T05:38:53Z",
-   "change": 0,
+   "score": 78,
+   "verdict": "fail",
+   "checked_at": "2027-01-02T01:13:00Z",
+   "change": -10,
    "changed_since": false,
    "parts": [],
    "note": "",
@@ -1234,9 +1215,19 @@
      "at": "2026-12-31T02:10:58Z"
     },
     {
+     "what": "Check it again, it changed since its last check",
+     "for": "My Progress",
+     "at": "2026-12-31T12:49:15Z"
+    },
+    {
      "what": "Parked with a known fault. A passed version is being kept. It changed since its last check.",
      "for": "Granite Belt 3D (parked, known fault)",
      "at": "2026-12-30T09:20:49Z"
+    },
+    {
+     "what": "Fix it, then check it again",
+     "for": "Travel Hull",
+     "at": "2027-01-02T01:13:00Z"
     },
     {
      "what": "Check it again, it changed since its last check",
@@ -1351,16 +1342,6 @@
      "where": "Laptop"
     },
     {
-     "what": "Checking My Progress, no exact words for this job yet",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-02T01:28:07Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
-    },
-    {
      "what": "Checking the live version",
      "for": "Shares & Crypto",
      "kind": "check",
@@ -1391,6 +1372,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking My Progress, no exact words for this job yet",
+     "for": "My Progress",
+     "kind": "check",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
+     "at": "2027-01-02T01:40:12Z",
+     "result": "Passed at 88"
+    },
     {
      "what": "Working on Travel Hull, no exact words for this job yet, on a private copy",
      "for": "Travel Hull",
@@ -1488,7 +1478,7 @@
      "by": "Desktop Checker",
      "where": "Desktop (second computer)",
      "at": "2027-01-02T01:13:48Z",
-     "result": "Check finished"
+     "result": "Did not pass at 78"
     },
     {
      "what": "Working on the plan",
@@ -1506,7 +1496,7 @@
      "by": "Laptop Checker",
      "where": "Laptop",
      "at": "2027-01-02T01:03:18Z",
-     "result": "Check finished"
+     "result": "Passed at 92"
     },
     {
      "what": "Checking the 30-minute rule",
@@ -1524,7 +1514,7 @@
      "by": "Desktop Checker",
      "where": "Desktop (second computer)",
      "at": "2027-01-02T00:55:41Z",
-     "result": "Check finished"
+     "result": "Did not pass at 44"
     },
     {
      "what": "Checking Shares & Crypto, no exact words for this job yet",
@@ -2169,7 +2159,7 @@
  ],
  "checks_today": {
   "passed": 29,
-  "failed": 28,
+  "failed": 29,
   "unread": 1
  },
  "records_missing": 0

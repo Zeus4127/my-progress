@@ -4,12 +4,12 @@
   "about": "Live app",
   "stage": "live",
   "pass": 85,
-  "updated": "2026-12-31",
-  "checked_at": "2026-12-31T09:40:55+11:00",
+  "updated": "2027-01-02",
+  "checked_at": "2027-01-02T11:03:00+11:00",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Live app passed.",
   "next_step": "Keep live checks up to date.",
-  "working_now": "Live app: passed, 96 out of 100, checked 31 Dec. Earlier test copy of the app, not the live one: passed, 96 out of 100, checked 30 Dec.",
+  "working_now": "Live app: passed, 96 out of 100, checked 31 Dec. New app: passed, 92 out of 100, checked 2 Jan. On hold, nothing to approve.",
   "next_up": "Keep live checks up to date.",
   "needs_owner": "",
   "say_to_approve": "",
@@ -23,7 +23,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "Live app: passed, 96 out of 100, checked 31 Dec.",
-      "state": "Live app: passed, 96 out of 100, checked 31 Dec. Earlier test copy of the app, not the live one: passed, 96 out of 100, checked 30 Dec.",
+      "state": "Live app: passed, 96 out of 100, checked 31 Dec. New app: passed, 92 out of 100, checked 2 Jan. On hold, nothing to approve.",
       "live_link": "zeus4127.github.io/world-recipe-book"
     }
   ],
@@ -36,12 +36,12 @@
   ],
   "report": [
     {
-      "date": "2026-12-31",
-      "text": "Live app: passed, 96 out of 100, checked 31 Dec."
+      "date": "2027-01-02",
+      "text": "New app: passed, 92 out of 100, checked 2 Jan. On hold, nothing to approve."
     },
     {
-      "date": "2026-12-30",
-      "text": "Earlier test copy of the app, not the live one: passed, 96 out of 100, checked 30 Dec."
+      "date": "2026-12-31",
+      "text": "Live app: passed, 96 out of 100, checked 31 Dec."
     }
   ],
   "ideas": [],

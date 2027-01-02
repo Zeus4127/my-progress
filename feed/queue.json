@@ -10,6 +10,11 @@
     "text": "Granite Thunder: Running now: working on a video clip, started 2 Jan, 12:25 pm. No clips passed and waiting for your yes. Clips not ready: 5 (3 made but not passed, 2 still being made or planned). Booked: nothing. Clip list from 1 Jan, 11:04 pm. Live channel: not passed, 72 out of 100, checked 1 Jan. New clip: not passed, 82 out of 100, checked 29 Dec."
   },
   {
+    "project": "travel",
+    "when": "Needs fix",
+    "text": "Travel Hull & Quiet Flights: Live website: not passed, 78 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 30 Dec. Earlier test copy of the data, not the live one: not passed, 89 out of 100, checked 30 Dec."
+  },
+  {
     "project": "sky-app",
     "when": "Open",
     "text": "Sky app: Open, nothing running here now."
@@ -18,6 +23,11 @@
     "project": "own-3d-designs",
     "when": "Open",
     "text": "Your own 3D designs: Open, nothing running here now."
+  },
+  {
+    "project": "bargain",
+    "when": "Parked",
+    "text": "Bargain Finder: Parked with a known fault. Live website: not passed, 44 out of 100, checked 2 Jan. App on the phone: passed, 94 out of 100, checked 30 Dec. The website is still online and the app is still on the phone. Running now: working on this project, started 2 Jan, 12:24 pm."
   },
   {
     "project": "print",
