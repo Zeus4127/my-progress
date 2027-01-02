@@ -1,29 +1,30 @@
 {
   "schema_version": "3.2.0",
-  "scored_at": "2027-01-02T04:28:40Z",
-  "stale_after": "2027-01-04T04:28:40Z",
-  "red_after": "2027-01-09T04:28:40Z",
+  "scored_at": "2027-01-02T15:36:20Z",
+  "stale_after": "2027-01-04T15:36:20Z",
+  "red_after": "2027-01-09T15:36:20Z",
   "total_score": 74,
   "traffic_light": "RED",
-  "action": "Updated since then: 13 of 16 live projects passed (2 not passed, 1 checked an older version, 1 private left out).",
+  "action": "13 of 16 live projects passed (2 not passed, 1 checked an older version, 1 private left out).",
   "reasons": [
     "2 live projects failed their latest separate check.",
     "1 live project changed since its last check.",
-    "No fresh computer load reading when scored: Main computer, Second computer, Small laptop."
+    "No fresh computer load reading when scored: Main computer, Third computer, Small laptop.",
+    "A computer is running several jobs while too busy."
   ],
   "sector_scores": {
-    "socials": 59,
-    "web_apps": 71,
-    "quant_paper": 80,
-    "finders": 85,
-    "printing_x2d": 74
+    "socials": 69,
+    "web_apps": 92,
+    "quant_paper": 87,
+    "finders": 92,
+    "printing_x2d": 92
   },
   "pillars": {
     "cleanliness": 20,
     "research_and_gates": 20,
-    "independent_checks_and_rework": 1,
+    "independent_checks_and_rework": 11,
     "api_and_live_health": 20,
-    "focus_wip": 15
+    "focus_wip": 10
   },
   "projects_checked": 18,
   "fleet": [
@@ -39,7 +40,7 @@
     },
     {
       "name": "Third computer",
-      "status": "Seen recently",
+      "status": "not seen",
       "wip": "Max 5 active"
     },
     {
