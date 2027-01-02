@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-02T06:34:13Z",
+ "made_at": "2027-01-02T06:39:48Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -23,14 +23,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T06:28:30Z",
+   "heard_at": "2027-01-02T06:35:49Z",
    "jobs": [],
    "now": "Looking after 11 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Survive Offline",
-     "at": "2027-01-02T06:28:30Z",
+     "result": "the business systems",
+     "at": "2027-01-02T06:35:49Z",
      "where": null
     }
    ],
@@ -44,7 +44,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T06:28:14Z",
+   "heard_at": "2027-01-02T06:35:49Z",
    "jobs": [
     {
      "what": "Working on a video clip",
@@ -54,6 +54,16 @@
      "checked_by": "Checker AI",
      "long": false,
      "by": "Laptop Builder",
+     "where": "Laptop"
+    },
+    {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-02T06:35:49Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Laptop Checker",
      "where": "Laptop"
     }
    ],
@@ -281,16 +291,16 @@
    "group": "project",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T05:35:11Z",
+   "heard_at": "2027-01-02T06:34:37Z",
    "jobs": [
     {
-     "what": "Working on Track Edge, on a private copy",
+     "what": "Checking Track Edge",
      "for": "Track Edge",
-     "kind": "build",
-     "since": "2027-01-02T05:35:11Z",
-     "checked_by": "Checker AI",
+     "kind": "check",
+     "since": "2027-01-02T06:34:37Z",
+     "checked_by": "This job is the check",
      "long": false,
-     "by": "Main Computer Builder",
+     "by": "Main Computer Checker",
      "where": "Main computer"
     }
    ],
@@ -303,13 +313,13 @@
      "result": "Passed at 97"
     },
     {
-     "what": "Check of Track Edge",
-     "result": "Did not pass at 76",
-     "at": "2027-01-02T05:35:01Z",
+     "what": "Work on Track Edge, on a private copy",
+     "result": "Finished",
+     "at": "2027-01-02T06:34:36Z",
      "where": "Main computer"
     }
    ],
-   "next": "A separate check by a different AI",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -349,22 +359,11 @@
    "name": "Acreage Finder Manager",
    "role": "The finder for rural land that tells you the catch first",
    "group": "project",
-   "state": "working",
-   "note": "Parked. A job on it is still open.",
-   "heard_at": "2027-01-02T06:09:12Z",
-   "jobs": [
-    {
-     "what": "Checking Acreage Finder",
-     "for": "Acreage Finder",
-     "kind": "check",
-     "since": "2027-01-02T06:09:12Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Parked.",
+   "heard_at": "2027-01-02T06:34:55Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -373,13 +372,13 @@
      "result": "Passed at 88"
     },
     {
-     "what": "Work on the website fixes",
-     "result": "Finished",
-     "at": "2027-01-02T05:54:22Z",
+     "what": "Check of Acreage Finder",
+     "result": "Check finished",
+     "at": "2027-01-02T06:34:55Z",
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Nothing while it is parked",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -599,25 +598,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T06:20:11Z",
-   "busy": 35,
-   "memory": 67,
+   "heard_at": "2027-01-02T06:35:11Z",
+   "busy": 28,
+   "memory": 73,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-02T06:20:12Z",
-   "busy": 84,
-   "memory": 38,
+   "heard_at": "2027-01-02T06:35:12Z",
+   "busy": 47,
+   "memory": 33,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-02T06:20:11Z",
-   "busy": 5,
-   "memory": 57,
+   "heard_at": "2027-01-02T06:35:11Z",
+   "busy": 14,
+   "memory": 65,
    "too_busy": false
   },
   {
@@ -635,7 +634,7 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T06:19:04Z",
+   "heard_at": "2027-01-02T06:34:36Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
@@ -668,14 +667,6 @@
      "since": "2027-01-02T06:19:04Z",
      "checked_by": "Checker AI",
      "long": false
-    },
-    {
-     "what": "Working on Track Edge, on a private copy",
-     "for": "Track Edge",
-     "kind": "build",
-     "since": "2027-01-02T05:35:11Z",
-     "checked_by": "Checker AI",
-     "long": false
     }
    ],
    "problems": 2,
@@ -685,9 +676,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on the counts of checks and AI use (My Progress)",
+     "what": "Work on Track Edge, on a private copy (Track Edge)",
      "result": "Finished",
-     "at": "2027-01-02T05:54:00Z",
+     "at": "2027-01-02T06:34:36Z",
      "where": "Main computer"
     }
    ],
@@ -697,14 +688,23 @@
    "id": "checker-main",
    "ai": "checker",
    "computer": "main",
-   "state": "waiting",
-   "heard_at": "2027-01-02T06:04:38Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-02T06:34:37Z",
+   "jobs": [
+    {
+     "what": "Checking Track Edge",
+     "for": "Track Edge",
+     "kind": "check",
+     "since": "2027-01-02T06:34:37Z",
+     "checked_by": "This job is the check",
+     "long": false
+    }
+   ],
    "problems": 1,
    "name": "Main Computer Checker",
    "role": "Checks other AIs' work, and does small jobs, on the main computer",
    "checked_by": "Builder AI, for anything it builds",
-   "now": "Nothing running",
+   "now": null,
    "last": [
     {
      "what": "Check of the counts of checks and AI use (My Progress)",
@@ -713,7 +713,7 @@
      "where": "Main computer"
     }
    ],
-   "next": "No next job on record"
+   "next": "Writes down pass or fail"
   },
   {
    "id": "builder-second",
@@ -758,32 +758,23 @@
    "id": "checker-second",
    "ai": "checker",
    "computer": "second",
-   "state": "working",
-   "heard_at": "2027-01-02T06:09:12Z",
-   "jobs": [
-    {
-     "what": "Checking Acreage Finder",
-     "for": "Acreage Finder",
-     "kind": "check",
-     "since": "2027-01-02T06:09:12Z",
-     "checked_by": "This job is the check",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-02T06:34:55Z",
+   "jobs": [],
    "problems": 0,
    "name": "Desktop Checker",
    "role": "Checks other AIs' work, and does small jobs, on the desktop, the second computer",
    "checked_by": "Builder AI, for anything it builds",
-   "now": null,
+   "now": "Nothing running",
    "last": [
     {
-     "what": "Check of the live version (Hill View)",
-     "result": "Passed at 91",
-     "at": "2027-01-02T05:53:19Z",
+     "what": "Check of Acreage Finder",
+     "result": "Check finished",
+     "at": "2027-01-02T06:34:55Z",
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "Writes down pass or fail"
+   "next": "No next job on record"
   },
   {
    "id": "builder-third",
@@ -829,8 +820,16 @@
    "ai": "checker",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-02T06:28:01Z",
+   "heard_at": "2027-01-02T06:35:49Z",
    "jobs": [
+    {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-02T06:35:49Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
     {
      "what": "Working on the business audit",
      "for": "Granite Storms",
@@ -934,10 +933,10 @@
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-02T06:20:11Z",
+   "checked_at": "2027-01-02T06:35:11Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 5:20 pm, 2 Jan: 9 of 9 good.",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 5:35 pm, 2 Jan: 9 of 9 good.",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -964,7 +963,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-02T07:05:11Z",
+   "good_until": "2027-01-02T07:20:11Z",
    "live": false
   },
   {
@@ -1261,16 +1260,6 @@
      "where": "Main computer"
     },
     {
-     "what": "Working on Track Edge, on a private copy",
-     "for": "Track Edge",
-     "kind": "build",
-     "since": "2027-01-02T05:35:11Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Main Computer Builder",
-     "where": "Main computer"
-    },
-    {
      "what": "Working on Granite Belt 3D",
      "for": "Granite Belt 3D",
      "kind": "build",
@@ -1297,14 +1286,24 @@
    "name": "Being checked",
    "items": [
     {
-     "what": "Checking Acreage Finder",
-     "for": "Acreage Finder",
+     "what": "Checking the business systems",
+     "for": "the business systems",
      "kind": "check",
-     "since": "2027-01-02T06:09:12Z",
+     "since": "2027-01-02T06:35:49Z",
      "checked_by": "This job is the check",
      "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
+     "by": "Laptop Checker",
+     "where": "Laptop"
+    },
+    {
+     "what": "Checking Track Edge",
+     "for": "Track Edge",
+     "kind": "check",
+     "since": "2027-01-02T06:34:37Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Checker",
+     "where": "Main computer"
     }
    ]
   },
@@ -1317,6 +1316,24 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking Acreage Finder",
+     "for": "Acreage Finder",
+     "kind": "check",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T06:34:55Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Working on Track Edge, on a private copy",
+     "for": "Track Edge",
+     "kind": "build",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
+     "at": "2027-01-02T06:34:36Z",
+     "result": "Finished"
+    },
     {
      "what": "Checking the counts of checks and AI use",
      "for": "My Progress",
@@ -2728,20 +2745,20 @@
   {
    "id": "builder",
    "name": "Builder AI",
-   "used": 54,
-   "read_at": "2027-01-02T06:16:00Z",
+   "used": 55,
+   "read_at": "2027-01-02T06:31:00Z",
    "tone": "watch",
    "forecast": {
     "state": "runs_out",
     "percent": null,
-    "at": "2027-01-04T11:33:00Z"
+    "at": "2027-01-04T09:12:00Z"
    }
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 8,
-   "read_at": "2027-01-02T06:16:00Z",
+   "read_at": "2027-01-02T06:31:00Z",
    "tone": "good",
    "forecast": {
     "state": "unproven",
