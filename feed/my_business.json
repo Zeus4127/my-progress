@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T01:21:29Z",
+ "made_at": "2027-01-02T01:27:00Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "10 active jobs. 2 on the work list failed the newest check: Granite Storms, Granite Thunder. 1 parked with a known fault: Granite Belt 3D. 1 thing needs you."
+  "detail": "9 active jobs. 2 on the work list failed the newest check: Granite Storms, Granite Thunder. 1 parked with a known fault: Granite Belt 3D. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -23,14 +23,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T01:18:40Z",
+   "heard_at": "2027-01-02T01:25:21Z",
    "jobs": [],
-   "now": "Looking after 10 open jobs",
+   "now": "Looking after 9 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Travel Hull",
-     "at": "2027-01-02T01:18:40Z",
+     "result": "Granite Thunder",
+     "at": "2027-01-02T01:25:21Z",
      "where": null
     }
    ],
@@ -44,7 +44,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T01:09:05Z",
+   "heard_at": "2027-01-02T01:24:59Z",
    "jobs": [
     {
      "what": "Working on the 30-minute rule",
@@ -75,16 +75,6 @@
      "long": false,
      "by": "Laptop Checker",
      "where": "Laptop"
-    },
-    {
-     "what": "Working on the plan, on a private copy",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-01T23:43:10Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Desktop Builder",
-     "where": "Desktop (second computer)"
     }
    ],
    "now": null,
@@ -96,10 +86,10 @@
      "where": null
     },
     {
-     "what": "Check of the 30-minute rule",
-     "result": "Did not pass at 58",
-     "at": "2027-01-02T01:00:47Z",
-     "where": "Laptop"
+     "what": "Work on the plan, on a private copy",
+     "result": "Finished",
+     "at": "2027-01-02T01:24:59Z",
+     "where": "Desktop (second computer)"
     }
    ],
    "next": "A separate check by a different AI",
@@ -112,13 +102,13 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-02T00:32:39Z",
+   "heard_at": "2027-01-02T01:25:21Z",
    "jobs": [
     {
      "what": "Working on a video clip",
      "for": "Granite Thunder",
      "kind": "build",
-     "since": "2027-01-02T00:32:39Z",
+     "since": "2027-01-02T01:25:21Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Main Computer Builder",
@@ -146,9 +136,9 @@
      "result": "Passed at 93"
     },
     {
-     "what": "Work on the sky clip and its opening (Granite Storms)",
+     "what": "Work on a video clip (Granite Thunder)",
      "result": "Did not pass",
-     "at": "2027-01-02T00:29:44Z",
+     "at": "2027-01-02T01:25:13Z",
      "where": "Main computer"
     }
    ],
@@ -391,11 +381,22 @@
    "name": "Bargain Finder Manager",
    "role": "The finder for cheap vehicles and items worth reselling",
    "group": "project",
-   "state": "waiting",
-   "note": "Parked.",
-   "heard_at": "2027-01-02T01:18:37Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "Parked. A job on it is still open.",
+   "heard_at": "2027-01-02T01:24:40Z",
+   "jobs": [
+    {
+     "what": "Working on Bargain Finder, no exact words for this job yet, on a private copy",
+     "for": "Bargain Finder",
+     "kind": "build",
+     "since": "2027-01-02T01:24:40Z",
+     "checked_by": "Builder AI",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -410,7 +411,7 @@
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "Nothing while it is parked",
+   "next": "A separate check by a different AI",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -445,22 +446,11 @@
    "name": "World Recipe Book Manager",
    "role": "The world recipe book that works with no internet",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T01:14:04Z",
-   "jobs": [
-    {
-     "what": "Checking the live version",
-     "for": "World Recipe Book",
-     "kind": "check",
-     "since": "2027-01-02T01:14:04Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Laptop Checker",
-     "where": "Laptop"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T01:24:40Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -469,13 +459,13 @@
      "result": "Passed at 96"
     },
     {
-     "what": "A job this page has no exact words for",
+     "what": "Check of the live version",
      "result": "Check finished",
-     "at": "2027-01-02T01:03:18Z",
+     "at": "2027-01-02T01:24:40Z",
      "where": "Laptop"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Check it again, it changed since its last check",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -639,7 +629,7 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T01:19:25Z",
+   "heard_at": "2027-01-02T01:25:21Z",
    "jobs": [
     {
      "what": "Working on the 30-minute rule",
@@ -653,7 +643,7 @@
      "what": "Working on a video clip",
      "for": "Granite Thunder",
      "kind": "build",
-     "since": "2027-01-02T00:32:39Z",
+     "since": "2027-01-02T01:25:21Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -665,9 +655,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on a video clip (My Progress)",
-     "result": "Finished",
-     "at": "2027-01-02T01:19:25Z",
+     "what": "Work on a video clip (Granite Thunder)",
+     "result": "Did not pass",
+     "at": "2027-01-02T01:25:13Z",
      "where": "Main computer"
     }
    ],
@@ -709,16 +699,8 @@
    "ai": "builder",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T01:18:40Z",
+   "heard_at": "2027-01-02T01:24:59Z",
    "jobs": [
-    {
-     "what": "Working on the plan, on a private copy",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-01T23:43:10Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
     {
      "what": "Working on Track Edge, no exact words for this job yet",
      "for": "Track Edge",
@@ -743,9 +725,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on the plan (Track Edge)",
+     "what": "Work on the plan, on a private copy (the business systems)",
      "result": "Finished",
-     "at": "2027-01-02T01:10:29Z",
+     "at": "2027-01-02T01:24:59Z",
      "where": "Desktop (second computer)"
     }
    ],
@@ -755,14 +737,23 @@
    "id": "checker-second",
    "ai": "checker",
    "computer": "second",
-   "state": "waiting",
-   "heard_at": "2027-01-02T01:18:37Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-02T01:24:40Z",
+   "jobs": [
+    {
+     "what": "Working on Bargain Finder, no exact words for this job yet, on a private copy",
+     "for": "Bargain Finder",
+     "kind": "build",
+     "since": "2027-01-02T01:24:40Z",
+     "checked_by": "Builder AI",
+     "long": false
+    }
+   ],
    "problems": 0,
    "name": "Desktop Checker",
    "role": "Checks other AIs' work, and does small jobs, on the desktop, the second computer",
    "checked_by": "Builder AI, for anything it builds",
-   "now": "Nothing running",
+   "now": null,
    "last": [
     {
      "what": "Work on the plan (Bargain Finder)",
@@ -771,7 +762,7 @@
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "No next job on record"
+   "next": "Hands it over for a separate check"
   },
   {
    "id": "builder-third",
@@ -809,16 +800,8 @@
    "ai": "checker",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-02T01:14:04Z",
+   "heard_at": "2027-01-02T01:24:40Z",
    "jobs": [
-    {
-     "what": "Checking the live version",
-     "for": "World Recipe Book",
-     "kind": "check",
-     "since": "2027-01-02T01:14:04Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
     {
      "what": "Checking the business systems, no exact words for this job yet",
      "for": "the business systems",
@@ -835,9 +818,9 @@
    "now": null,
    "last": [
     {
-     "what": "A job this page has no exact words for (World Recipe Book)",
+     "what": "Check of the live version (World Recipe Book)",
      "result": "Check finished",
-     "at": "2027-01-02T01:03:18Z",
+     "at": "2027-01-02T01:24:40Z",
      "where": "Laptop"
     }
    ],
@@ -1014,7 +997,7 @@
    "verdict": "fail",
    "checked_at": "2026-12-30T09:20:49Z",
    "change": -9,
-   "changed_since": false,
+   "changed_since": true,
    "parts": [],
    "note": "Parked with a known fault. A passed version is being kept.",
    "live": true
@@ -1173,6 +1156,11 @@
      "at": "2026-12-30T09:20:49Z"
     },
     {
+     "what": "Check it again, it changed since its last check",
+     "for": "World Recipe Book",
+     "at": "2026-12-30T22:40:55Z"
+    },
+    {
      "what": "Next main project to start",
      "for": "Track Edge",
      "at": null
@@ -1217,20 +1205,20 @@
      "what": "Working on a video clip",
      "for": "Granite Thunder",
      "kind": "build",
-     "since": "2027-01-02T00:32:39Z",
+     "since": "2027-01-02T01:25:21Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Main Computer Builder",
      "where": "Main computer"
     },
     {
-     "what": "Working on the plan, on a private copy",
-     "for": "the business systems",
+     "what": "Working on Bargain Finder, no exact words for this job yet, on a private copy",
+     "for": "Bargain Finder",
      "kind": "build",
-     "since": "2027-01-01T23:43:10Z",
-     "checked_by": "Checker AI",
+     "since": "2027-01-02T01:24:40Z",
+     "checked_by": "Builder AI",
      "long": false,
-     "by": "Desktop Builder",
+     "by": "Desktop Checker",
      "where": "Desktop (second computer)"
     },
     {
@@ -1259,16 +1247,6 @@
    "id": "checking",
    "name": "Being checked",
    "items": [
-    {
-     "what": "Checking the live version",
-     "for": "World Recipe Book",
-     "kind": "check",
-     "since": "2027-01-02T01:14:04Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Laptop Checker",
-     "where": "Laptop"
-    },
     {
      "what": "Checking the business systems, no exact words for this job yet",
      "for": "the business systems",
@@ -1300,6 +1278,33 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on a video clip",
+     "for": "Granite Thunder",
+     "kind": "build",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
+     "at": "2027-01-02T01:25:13Z",
+     "result": "Did not pass"
+    },
+    {
+     "what": "Working on the plan, on a private copy",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Desktop Builder",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T01:24:59Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Checking the live version",
+     "for": "World Recipe Book",
+     "kind": "check",
+     "by": "Laptop Checker",
+     "where": "Laptop",
+     "at": "2027-01-02T01:24:40Z",
+     "result": "Check finished"
+    },
     {
      "what": "Working on a video clip",
      "for": "My Progress",
