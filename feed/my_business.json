@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T11:06:20Z",
+ "made_at": "2027-01-02T11:12:07Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "11 active jobs. 11 of 16 live projects passed their newest check, 2 not passed, 3 changed since the last check. 2 things need you. The Health mark is for the system only."
+  "detail": "10 active jobs. 11 of 16 live projects passed their newest check, 2 not passed, 3 changed since the last check. 2 things need you. The Health mark is for the system only."
  },
  "needs_you": [
   {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T11:05:47Z",
+   "heard_at": "2027-01-02T11:06:27Z",
    "jobs": [],
-   "now": "Looking after 11 open jobs",
+   "now": "Looking after 10 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "World Recipe Book",
-     "at": "2027-01-02T11:05:47Z",
+     "result": "Granite Belt 3D",
+     "at": "2027-01-02T11:06:27Z",
      "where": null
     }
    ],
@@ -241,16 +241,16 @@
    "group": "project",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T10:29:24Z",
+   "heard_at": "2027-01-02T11:06:27Z",
    "jobs": [
     {
-     "what": "Working on Granite Belt 3D",
+     "what": "Checking Granite Belt 3D",
      "for": "Granite Belt 3D",
-     "kind": "build",
-     "since": "2027-01-02T10:29:24Z",
-     "checked_by": "Checker AI",
+     "kind": "check",
+     "since": "2027-01-02T11:06:27Z",
+     "checked_by": "This job is the check",
      "long": false,
-     "by": "Main Computer Builder",
+     "by": "Main Computer Checker",
      "where": "Main computer"
     }
    ],
@@ -261,9 +261,15 @@
      "at": "2027-01-02T10:12:00Z",
      "where": null,
      "result": "Passed at 93"
+    },
+    {
+     "what": "Work on Granite Belt 3D",
+     "result": "Finished",
+     "at": "2027-01-02T11:06:26Z",
+     "where": "Main computer"
     }
    ],
-   "next": "A separate check by a different AI",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -361,22 +367,11 @@
    "name": "Bargain Finder Manager",
    "role": "The finder for cheap vehicles and items worth reselling",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T10:59:29Z",
-   "jobs": [
-    {
-     "what": "Checking the live version",
-     "for": "Bargain Finder",
-     "kind": "check",
-     "since": "2027-01-02T10:59:29Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Laptop Checker",
-     "where": "Laptop"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T11:11:34Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -385,13 +380,13 @@
      "result": "Passed at 93"
     },
     {
-     "what": "Check of the website fixes",
+     "what": "Check of the live version",
      "result": "Check finished",
-     "at": "2027-01-02T10:53:54Z",
-     "where": "Main computer"
+     "at": "2027-01-02T11:11:34Z",
+     "where": "Laptop"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -639,7 +634,7 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T10:54:20Z",
+   "heard_at": "2027-01-02T11:06:26Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
@@ -664,14 +659,6 @@
      "since": "2027-01-02T10:47:20Z",
      "checked_by": "Checker AI",
      "long": false
-    },
-    {
-     "what": "Working on Granite Belt 3D",
-     "for": "Granite Belt 3D",
-     "kind": "build",
-     "since": "2027-01-02T10:29:24Z",
-     "checked_by": "Checker AI",
-     "long": false
     }
    ],
    "problems": 2,
@@ -681,9 +668,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on Social Manager",
+     "what": "Work on Granite Belt 3D",
      "result": "Finished",
-     "at": "2027-01-02T10:29:20Z",
+     "at": "2027-01-02T11:06:26Z",
      "where": "Main computer"
     }
    ],
@@ -694,8 +681,16 @@
    "ai": "checker",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T10:59:22Z",
+   "heard_at": "2027-01-02T11:06:27Z",
    "jobs": [
+    {
+     "what": "Checking Granite Belt 3D",
+     "for": "Granite Belt 3D",
+     "kind": "check",
+     "since": "2027-01-02T11:06:27Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
     {
      "what": "Checking the live version",
      "for": "Travel Hull",
@@ -807,32 +802,23 @@
    "id": "checker-third",
    "ai": "checker",
    "computer": "third",
-   "state": "working",
-   "heard_at": "2027-01-02T11:05:47Z",
-   "jobs": [
-    {
-     "what": "Checking the live version",
-     "for": "Bargain Finder",
-     "kind": "check",
-     "since": "2027-01-02T10:59:29Z",
-     "checked_by": "This job is the check",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-02T11:11:34Z",
+   "jobs": [],
    "problems": 0,
    "name": "Laptop Checker",
    "role": "Checks other AIs' work, and does small jobs, on the laptop",
    "checked_by": "Builder AI, for anything it builds",
-   "now": null,
+   "now": "Nothing running",
    "last": [
     {
-     "what": "Check of World Recipe Book",
+     "what": "Check of the live version (Bargain Finder)",
      "result": "Check finished",
-     "at": "2027-01-02T11:05:47Z",
+     "at": "2027-01-02T11:11:34Z",
      "where": "Laptop"
     }
    ],
-   "next": "Writes down pass or fail"
+   "next": "No next job on record"
   },
   {
    "id": "builder-fourth",
@@ -1295,16 +1281,6 @@
      "long": false,
      "by": "Main Computer Builder",
      "where": "Main computer"
-    },
-    {
-     "what": "Working on Granite Belt 3D",
-     "for": "Granite Belt 3D",
-     "kind": "build",
-     "since": "2027-01-02T10:29:24Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Main Computer Builder",
-     "where": "Main computer"
     }
    ]
   },
@@ -1313,14 +1289,14 @@
    "name": "Being checked",
    "items": [
     {
-     "what": "Checking the live version",
-     "for": "Bargain Finder",
+     "what": "Checking Granite Belt 3D",
+     "for": "Granite Belt 3D",
      "kind": "check",
-     "since": "2027-01-02T10:59:29Z",
+     "since": "2027-01-02T11:06:27Z",
      "checked_by": "This job is the check",
      "long": false,
-     "by": "Laptop Checker",
-     "where": "Laptop"
+     "by": "Main Computer Checker",
+     "where": "Main computer"
     },
     {
      "what": "Checking the live version",
@@ -1349,6 +1325,24 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the live version",
+     "for": "Bargain Finder",
+     "kind": "check",
+     "by": "Laptop Checker",
+     "where": "Laptop",
+     "at": "2027-01-02T11:11:34Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Working on Granite Belt 3D",
+     "for": "Granite Belt 3D",
+     "kind": "build",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
+     "at": "2027-01-02T11:06:26Z",
+     "result": "Finished"
+    },
     {
      "what": "Checking World Recipe Book",
      "for": "World Recipe Book",
@@ -3404,7 +3398,7 @@
   }
  ],
  "checks_today": {
-  "passed": 88,
+  "passed": 89,
   "failed": 63,
   "unread": 13
  },
