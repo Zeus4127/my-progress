@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-02T05:28:29Z",
+ "made_at": "2027-01-02T05:34:03Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -23,14 +23,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T05:22:00Z",
+   "heard_at": "2027-01-02T05:33:43Z",
    "jobs": [],
    "now": "Looking after 8 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Studio Hull",
-     "at": "2027-01-02T05:22:00Z",
+     "result": "Hill View",
+     "at": "2027-01-02T05:33:43Z",
      "where": null
     }
    ],
@@ -216,22 +216,11 @@
    "name": "3D Shop Manager",
    "role": "The 3D printing shop: its website and its app",
    "group": "project",
-   "state": "working",
-   "note": "Parked with a known fault. A passed version is being kept. A job on it is still open.",
-   "heard_at": "2027-01-02T05:14:09Z",
-   "jobs": [
-    {
-     "what": "Checking the live version",
-     "for": "Granite Belt 3D",
-     "kind": "check",
-     "since": "2027-01-02T05:14:09Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Parked with a known fault. A passed version is being kept.",
+   "heard_at": "2027-01-02T05:33:16Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -240,13 +229,13 @@
      "result": "Did not pass at 78"
     },
     {
-     "what": "Check of Granite Belt 3D",
+     "what": "Check of the live version",
      "result": "Check finished",
-     "at": "2027-01-02T05:13:54Z",
+     "at": "2027-01-02T05:33:16Z",
      "where": "Main computer"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Nothing while it is parked. A known fault is still to fix",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -404,22 +393,11 @@
    "name": "Survive Offline Manager",
    "role": "The survival guide site and apps that work with no internet",
    "group": "project",
-   "state": "working",
-   "note": "Parked. A passed version is being kept. A job on it is still open.",
-   "heard_at": "2027-01-02T04:48:41Z",
-   "jobs": [
-    {
-     "what": "Checking the live version",
-     "for": "Survive Offline",
-     "kind": "check",
-     "since": "2027-01-02T04:48:41Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Parked. A passed version is being kept.",
+   "heard_at": "2027-01-02T05:33:43Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -428,13 +406,13 @@
      "result": "Passed at 96"
     },
     {
-     "what": "Check of words that are hard to read",
-     "result": "Passed at 89",
-     "at": "2027-01-02T04:27:43Z",
+     "what": "Check of the live version",
+     "result": "Check finished",
+     "at": "2027-01-02T05:33:43Z",
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Nothing while it is parked",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -442,11 +420,22 @@
    "name": "World Recipe Book Manager",
    "role": "The world recipe book that works with no internet",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-02T05:09:14Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-02T05:33:17Z",
+   "jobs": [
+    {
+     "what": "Checking the cooking app for the phone",
+     "for": "World Recipe Book",
+     "kind": "check",
+     "since": "2027-01-02T05:33:17Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Checker",
+     "where": "Main computer"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -461,7 +450,7 @@
      "where": "Small laptop"
     }
    ],
-   "next": "No next step on record",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -496,11 +485,22 @@
    "name": "Hill View Manager",
    "role": "The nature refuge website and app",
    "group": "project",
-   "state": "waiting",
-   "note": "Parked with a known fault.",
-   "heard_at": "2027-01-02T05:13:54Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "Parked with a known fault. A job on it is still open.",
+   "heard_at": "2027-01-02T05:33:43Z",
+   "jobs": [
+    {
+     "what": "Checking the live version",
+     "for": "Hill View",
+     "kind": "check",
+     "since": "2027-01-02T05:33:43Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -515,7 +515,7 @@
      "where": "Main computer"
     }
    ],
-   "next": "Nothing while it is parked. A known fault is still to fix",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -675,13 +675,13 @@
    "ai": "checker",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T05:19:39Z",
+   "heard_at": "2027-01-02T05:33:17Z",
    "jobs": [
     {
-     "what": "Checking the live version",
-     "for": "Granite Belt 3D",
+     "what": "Checking the cooking app for the phone",
+     "for": "World Recipe Book",
      "kind": "check",
-     "since": "2027-01-02T05:14:09Z",
+     "since": "2027-01-02T05:33:17Z",
      "checked_by": "This job is the check",
      "long": false
     },
@@ -701,9 +701,9 @@
    "now": null,
    "last": [
     {
-     "what": "Check of the live site and the plan for it (Hill View)",
+     "what": "Check of the live version (Granite Belt 3D)",
      "result": "Check finished",
-     "at": "2027-01-02T05:13:54Z",
+     "at": "2027-01-02T05:33:16Z",
      "where": "Main computer"
     }
    ],
@@ -745,21 +745,21 @@
    "ai": "checker",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T05:25:27Z",
+   "heard_at": "2027-01-02T05:33:43Z",
    "jobs": [
+    {
+     "what": "Checking the live version",
+     "for": "Hill View",
+     "kind": "check",
+     "since": "2027-01-02T05:33:43Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
     {
      "what": "Checking Studio Hull",
      "for": "Studio Hull",
      "kind": "check",
      "since": "2027-01-02T05:22:00Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
-    {
-     "what": "Checking the live version",
-     "for": "Survive Offline",
-     "kind": "check",
-     "since": "2027-01-02T04:48:41Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -771,9 +771,9 @@
    "now": null,
    "last": [
     {
-     "what": "Check of the live version (Travel Hull)",
+     "what": "Check of the live version (Survive Offline)",
      "result": "Check finished",
-     "at": "2027-01-02T05:25:27Z",
+     "at": "2027-01-02T05:33:43Z",
      "where": "Desktop (second computer)"
     }
    ],
@@ -1148,14 +1148,19 @@
      "at": "2027-01-02T02:52:30Z"
     },
     {
+     "what": "Parked with a known fault. A passed version is being kept.",
+     "for": "Granite Belt 3D (parked, known fault)",
+     "at": "2026-12-30T09:20:49Z"
+    },
+    {
      "what": "Check it again, it changed since its last check",
      "for": "Shares & Crypto",
      "at": "2027-01-02T04:39:40Z"
     },
     {
-     "what": "Parked with a known fault.",
-     "for": "Hill View (parked, known fault)",
-     "at": "2027-01-02T01:48:00Z"
+     "what": "Parked. A passed version is being kept. It changed since its last check.",
+     "for": "Survive Offline (parked)",
+     "at": "2026-12-30T08:25:32Z"
     },
     {
      "what": "Check it again, it changed since its last check",
@@ -1220,10 +1225,10 @@
    "name": "Being checked",
    "items": [
     {
-     "what": "Checking the live version",
-     "for": "Granite Belt 3D",
+     "what": "Checking the cooking app for the phone",
+     "for": "World Recipe Book",
      "kind": "check",
-     "since": "2027-01-02T05:14:09Z",
+     "since": "2027-01-02T05:33:17Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Main Computer Checker",
@@ -1240,20 +1245,20 @@
      "where": "Main computer"
     },
     {
-     "what": "Checking Studio Hull",
-     "for": "Studio Hull",
+     "what": "Checking the live version",
+     "for": "Hill View",
      "kind": "check",
-     "since": "2027-01-02T05:22:00Z",
+     "since": "2027-01-02T05:33:43Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Desktop Checker",
      "where": "Desktop (second computer)"
     },
     {
-     "what": "Checking the live version",
-     "for": "Survive Offline",
+     "what": "Checking Studio Hull",
+     "for": "Studio Hull",
      "kind": "check",
-     "since": "2027-01-02T04:48:41Z",
+     "since": "2027-01-02T05:22:00Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Desktop Checker",
@@ -1270,6 +1275,24 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the live version",
+     "for": "Survive Offline",
+     "kind": "check",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T05:33:43Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Checking the live version",
+     "for": "Granite Belt 3D",
+     "kind": "check",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
+     "at": "2027-01-02T05:33:16Z",
+     "result": "Check finished"
+    },
     {
      "what": "Checking the live version",
      "for": "Travel Hull",
@@ -2614,7 +2637,7 @@
   }
  ],
  "checks_today": {
-  "passed": 56,
+  "passed": 58,
   "failed": 45,
   "unread": 6
  },
