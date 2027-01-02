@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-02T02:32:55Z",
+ "made_at": "2027-01-02T02:38:22Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -551,7 +551,7 @@
    "name": "Hill View Manager",
    "role": "The nature refuge website and app",
    "group": "project",
-   "state": "working",
+   "state": "quiet",
    "note": "Parked. A job on it is still open.",
    "heard_at": "2027-01-02T01:33:26Z",
    "jobs": [
@@ -652,25 +652,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T02:32:35Z",
-   "busy": 25,
-   "memory": 66,
+   "heard_at": "2027-01-02T02:35:11Z",
+   "busy": 10,
+   "memory": 65,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-02T02:20:12Z",
-   "busy": 21,
-   "memory": 29,
+   "heard_at": "2027-01-02T02:35:12Z",
+   "busy": 26,
+   "memory": 31,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-02T02:20:11Z",
-   "busy": 9,
-   "memory": 61,
+   "heard_at": "2027-01-02T02:35:11Z",
+   "busy": 52,
+   "memory": 74,
    "too_busy": false
   }
  ],
@@ -913,7 +913,7 @@
    "id": "builder-fourth",
    "ai": "builder",
    "computer": "fourth",
-   "state": "working",
+   "state": "quiet",
    "heard_at": "2027-01-02T01:33:31Z",
    "jobs": [
     {
@@ -1019,10 +1019,10 @@
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-02T02:20:11Z",
+   "checked_at": "2027-01-02T02:35:11Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 1:20 pm, 2 Jan: 9 of 9 good.",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 1:35 pm, 2 Jan: 9 of 9 good.",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -1049,7 +1049,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-02T03:05:11Z",
+   "good_until": "2027-01-02T03:20:11Z",
    "live": false
   },
   {
@@ -2316,20 +2316,20 @@
   {
    "id": "builder",
    "name": "Builder AI",
-   "used": 49,
-   "read_at": "2027-01-02T01:36:00Z",
+   "used": 50,
+   "read_at": "2027-01-02T02:31:00Z",
    "tone": "good",
    "forecast": {
     "state": "on_track",
-    "percent": 95,
+    "percent": 99,
     "at": "2027-01-04T16:00:00Z"
    }
   },
   {
    "id": "checker",
    "name": "Checker AI",
-   "used": 2,
-   "read_at": "2027-01-02T01:36:00Z",
+   "used": 3,
+   "read_at": "2027-01-02T02:31:00Z",
    "tone": "good",
    "forecast": {
     "state": "unproven",
