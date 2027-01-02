@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T11:18:47Z",
+ "made_at": "2027-01-02T11:32:23Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "10 active jobs. 11 of 16 live projects passed their newest check, 2 not passed, 3 changed since the last check. 2 things need you. The Health mark is for the system only."
+  "detail": "9 active jobs. 11 of 16 live projects passed their newest check, 2 not passed, 3 changed since the last check. 2 things need you. The Health mark is for the system only."
  },
  "needs_you": [
   {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T11:17:34Z",
+   "heard_at": "2027-01-02T11:31:52Z",
    "jobs": [],
-   "now": "Looking after 10 open jobs",
+   "now": "Looking after 9 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Granite Belt 3D",
-     "at": "2027-01-02T11:17:34Z",
+     "result": "Hill View",
+     "at": "2027-01-02T11:31:52Z",
      "where": null
     }
    ],
@@ -386,7 +386,7 @@
      "where": "Laptop"
     }
    ],
-   "next": "No next step on record",
+   "next": "Check it again, it changed since its last check",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -453,22 +453,11 @@
    "name": "Travel Hull Manager",
    "role": "The Australian travel guide site and app, with Quiet Flights",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T10:59:22Z",
-   "jobs": [
-    {
-     "what": "Checking the live version",
-     "for": "Travel Hull",
-     "kind": "check",
-     "since": "2027-01-02T10:59:22Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T11:31:45Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -477,13 +466,13 @@
      "result": "Passed at 91"
     },
     {
-     "what": "Check of Travel Hull",
+     "what": "Check of the live version",
      "result": "Check finished",
-     "at": "2027-01-02T10:47:05Z",
-     "where": "Desktop (second computer)"
+     "at": "2027-01-02T11:31:45Z",
+     "where": "Main computer"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Check it again, it changed since its last check",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -493,17 +482,17 @@
    "group": "project",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T10:54:47Z",
+   "heard_at": "2027-01-02T11:31:52Z",
    "jobs": [
     {
-     "what": "Working on Hill View",
+     "what": "Checking Hill View",
      "for": "Hill View",
-     "kind": "build",
-     "since": "2027-01-02T10:54:47Z",
-     "checked_by": "Checker AI",
+     "kind": "check",
+     "since": "2027-01-02T11:31:52Z",
+     "checked_by": "This job is the check",
      "long": false,
-     "by": "Small Laptop Builder",
-     "where": "Small laptop"
+     "by": "Laptop Checker",
+     "where": "Laptop"
     }
    ],
    "now": null,
@@ -515,13 +504,13 @@
      "result": "Passed at 91"
     },
     {
-     "what": "Check of Hill View",
-     "result": "Check finished",
-     "at": "2027-01-02T10:54:34Z",
-     "where": "Desktop (second computer)"
+     "what": "Work on Hill View",
+     "result": "Finished",
+     "at": "2027-01-02T11:31:52Z",
+     "where": "Small laptop"
     }
    ],
-   "next": "A separate check by a different AI",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -598,25 +587,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T11:05:11Z",
-   "busy": 42,
-   "memory": 68,
+   "heard_at": "2027-01-02T11:20:11Z",
+   "busy": 28,
+   "memory": 64,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-02T11:05:10Z",
-   "busy": 17,
-   "memory": 18,
+   "heard_at": "2027-01-02T11:20:10Z",
+   "busy": 23,
+   "memory": 28,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-02T11:05:11Z",
+   "heard_at": "2027-01-02T11:20:11Z",
    "busy": 10,
-   "memory": 51,
+   "memory": 49,
    "too_busy": false
   },
   {
@@ -688,32 +677,23 @@
    "id": "checker-main",
    "ai": "checker",
    "computer": "main",
-   "state": "working",
-   "heard_at": "2027-01-02T11:17:34Z",
-   "jobs": [
-    {
-     "what": "Checking the live version",
-     "for": "Travel Hull",
-     "kind": "check",
-     "since": "2027-01-02T10:59:22Z",
-     "checked_by": "This job is the check",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-02T11:31:45Z",
+   "jobs": [],
    "problems": 1,
    "name": "Main Computer Checker",
    "role": "Checks other AIs' work, and does small jobs, on the main computer",
    "checked_by": "Builder AI, for anything it builds",
-   "now": null,
+   "now": "Nothing running",
    "last": [
     {
-     "what": "Check of Granite Belt 3D",
+     "what": "Check of the live version (Travel Hull)",
      "result": "Check finished",
-     "at": "2027-01-02T11:17:34Z",
+     "at": "2027-01-02T11:31:45Z",
      "where": "Main computer"
     }
    ],
-   "next": "Writes down pass or fail"
+   "next": "No next job on record"
   },
   {
    "id": "builder-second",
@@ -802,14 +782,23 @@
    "id": "checker-third",
    "ai": "checker",
    "computer": "third",
-   "state": "waiting",
-   "heard_at": "2027-01-02T11:11:34Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-02T11:31:52Z",
+   "jobs": [
+    {
+     "what": "Checking Hill View",
+     "for": "Hill View",
+     "kind": "check",
+     "since": "2027-01-02T11:31:52Z",
+     "checked_by": "This job is the check",
+     "long": false
+    }
+   ],
    "problems": 0,
    "name": "Laptop Checker",
    "role": "Checks other AIs' work, and does small jobs, on the laptop",
    "checked_by": "Builder AI, for anything it builds",
-   "now": "Nothing running",
+   "now": null,
    "last": [
     {
      "what": "Check of the live version (Bargain Finder)",
@@ -818,23 +807,15 @@
      "where": "Laptop"
     }
    ],
-   "next": "No next job on record"
+   "next": "Writes down pass or fail"
   },
   {
    "id": "builder-fourth",
    "ai": "builder",
    "computer": "fourth",
    "state": "working",
-   "heard_at": "2027-01-02T10:54:47Z",
+   "heard_at": "2027-01-02T10:46:59Z",
    "jobs": [
-    {
-     "what": "Working on Hill View",
-     "for": "Hill View",
-     "kind": "build",
-     "since": "2027-01-02T10:54:47Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
     {
      "what": "Working on the business systems",
      "for": "the business systems",
@@ -859,9 +840,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on the cooking app for the phone, last try (World Recipe Book)",
+     "what": "Work on Hill View",
      "result": "Finished",
-     "at": "2027-01-02T05:09:14Z",
+     "at": "2027-01-02T11:31:52Z",
      "where": "Small laptop"
     }
    ],
@@ -946,10 +927,10 @@
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-02T11:05:10Z",
+   "checked_at": "2027-01-02T11:20:10Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 10:05 pm, 2 Jan: 8 of 9 good. Problem: Coordinator on the second computer (no answer when last asked).",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 10:20 pm, 2 Jan: 8 of 9 good. Problem: Coordinator on the second computer (no answer when last asked).",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -976,7 +957,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-02T11:50:10Z",
+   "good_until": "2027-01-02T12:05:10Z",
    "live": false
   },
   {
@@ -1098,7 +1079,7 @@
    "verdict": "pass",
    "checked_at": "2027-01-02T04:21:55Z",
    "change": 49,
-   "changed_since": false,
+   "changed_since": true,
    "parts": [],
    "note": "",
    "live": true
@@ -1134,7 +1115,7 @@
    "verdict": "pass",
    "checked_at": "2027-01-02T05:23:00Z",
    "change": 2,
-   "changed_since": false,
+   "changed_since": true,
    "parts": [],
    "note": "",
    "live": true
@@ -1192,6 +1173,16 @@
      "at": "2027-01-02T07:55:25Z"
     },
     {
+     "what": "Check it again, it changed since its last check",
+     "for": "Bargain Finder",
+     "at": "2027-01-02T04:21:55Z"
+    },
+    {
+     "what": "Check it again, it changed since its last check",
+     "for": "Travel Hull",
+     "at": "2027-01-02T05:23:00Z"
+    },
+    {
      "what": "Next main project to start",
      "for": "Track Edge",
      "at": null
@@ -1221,16 +1212,6 @@
      "long": true,
      "by": "Laptop Builder",
      "where": "Laptop"
-    },
-    {
-     "what": "Working on Hill View",
-     "for": "Hill View",
-     "kind": "build",
-     "since": "2027-01-02T10:54:47Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Small Laptop Builder",
-     "where": "Small laptop"
     },
     {
      "what": "Working on the business systems",
@@ -1299,14 +1280,14 @@
    "name": "Being checked",
    "items": [
     {
-     "what": "Checking the live version",
-     "for": "Travel Hull",
+     "what": "Checking Hill View",
+     "for": "Hill View",
      "kind": "check",
-     "since": "2027-01-02T10:59:22Z",
+     "since": "2027-01-02T11:31:52Z",
      "checked_by": "This job is the check",
      "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
+     "by": "Laptop Checker",
+     "where": "Laptop"
     }
    ]
   },
@@ -1325,6 +1306,24 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on Hill View",
+     "for": "Hill View",
+     "kind": "build",
+     "by": "Small Laptop Builder",
+     "where": "Small laptop",
+     "at": "2027-01-02T11:31:52Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Checking the live version",
+     "for": "Travel Hull",
+     "kind": "check",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
+     "at": "2027-01-02T11:31:45Z",
+     "result": "Check finished"
+    },
     {
      "what": "Checking Granite Belt 3D",
      "for": "Granite Belt 3D",
@@ -3384,20 +3383,20 @@
   {
    "id": "builder",
    "name": "Builder AI",
-   "used": 58,
-   "read_at": "2027-01-02T11:02:00Z",
+   "used": 59,
+   "read_at": "2027-01-02T11:17:00Z",
    "tone": "watch",
    "forecast": {
     "state": "runs_out",
     "percent": null,
-    "at": "2027-01-04T09:16:00Z"
+    "at": "2027-01-04T08:44:00Z"
    }
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 13,
-   "read_at": "2027-01-02T11:01:00Z",
+   "read_at": "2027-01-02T11:16:00Z",
    "tone": "good",
    "forecast": {
     "state": "unproven",
@@ -3407,7 +3406,7 @@
   }
  ],
  "checks_today": {
-  "passed": 90,
+  "passed": 91,
   "failed": 63,
   "unread": 13
  },
