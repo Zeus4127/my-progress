@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T14:37:00Z",
+ "made_at": "2027-01-02T14:42:48Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "9 active jobs. 12 of 16 live projects passed their newest check, 2 not passed, 2 changed since the last check. 2 things need you. The Health mark is for the system only."
+  "detail": "9 active jobs. 13 of 16 live projects passed their newest check, 2 not passed, 1 changed since the last check. 2 things need you. The Health mark is for the system only."
  },
  "needs_you": [
   {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T14:35:38Z",
+   "heard_at": "2027-01-02T14:42:13Z",
    "jobs": [],
    "now": "Looking after 9 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "World Recipe Book",
-     "at": "2027-01-02T14:35:38Z",
+     "result": "Granite Thunder",
+     "at": "2027-01-02T14:42:13Z",
      "where": null
     }
    ],
@@ -127,8 +127,18 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-02T14:34:45Z",
+   "heard_at": "2027-01-02T14:42:13Z",
    "jobs": [
+    {
+     "what": "Checking a picture clip for a song",
+     "for": "Granite Thunder",
+     "kind": "check",
+     "since": "2027-01-02T14:42:13Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Checker",
+     "where": "Main computer"
+    },
     {
      "what": "Checking Granite Thunder",
      "for": "Granite Thunder",
@@ -138,16 +148,6 @@
      "long": false,
      "by": "Main Computer Checker",
      "where": "Main computer"
-    },
-    {
-     "what": "Working on Granite Storms",
-     "for": "Granite Storms",
-     "kind": "build",
-     "since": "2027-01-02T13:38:35Z",
-     "checked_by": "Builder AI",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
     }
    ],
    "now": null,
@@ -171,13 +171,13 @@
      "result": "Passed at 90"
     },
     {
-     "what": "Check of the wording (Granite Thunder)",
-     "result": "Check finished",
-     "at": "2027-01-02T14:34:45Z",
-     "where": "Main computer"
+     "what": "Work on Granite Storms",
+     "result": "Finished",
+     "at": "2027-01-02T14:41:23Z",
+     "where": "Desktop (second computer)"
     }
    ],
-   "next": "A separate check by a different AI",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -654,8 +654,16 @@
    "ai": "checker",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T14:34:45Z",
+   "heard_at": "2027-01-02T14:42:13Z",
    "jobs": [
+    {
+     "what": "Checking a picture clip for a song",
+     "for": "Granite Thunder",
+     "kind": "check",
+     "since": "2027-01-02T14:42:13Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
     {
      "what": "Checking the business systems",
      "for": "the business systems",
@@ -724,7 +732,7 @@
    "ai": "checker",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T14:35:18Z",
+   "heard_at": "2027-01-02T14:41:23Z",
    "jobs": [
     {
      "what": "Checking Granite Belt 3D",
@@ -732,14 +740,6 @@
      "kind": "check",
      "since": "2027-01-02T14:35:18Z",
      "checked_by": "This job is the check",
-     "long": false
-    },
-    {
-     "what": "Working on Granite Storms",
-     "for": "Granite Storms",
-     "kind": "build",
-     "since": "2027-01-02T13:38:35Z",
-     "checked_by": "Builder AI",
      "long": false
     }
    ],
@@ -750,13 +750,13 @@
    "now": null,
    "last": [
     {
-     "what": "Check of World Recipe Book",
-     "result": "Check finished",
-     "at": "2027-01-02T14:34:45Z",
+     "what": "Work on Granite Storms",
+     "result": "Finished",
+     "at": "2027-01-02T14:41:23Z",
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "Hands it over for a separate check"
+   "next": "Writes down pass or fail"
   },
   {
    "id": "builder-third",
@@ -1157,6 +1157,11 @@
    "name": "Waiting",
    "items": [
     {
+     "what": "Fix it, then check it again",
+     "for": "Granite Storms",
+     "at": "2027-01-02T06:39:45Z"
+    },
+    {
      "what": "Check it again, it changed since its last check",
      "for": "Shares & Crypto",
      "at": "2027-01-02T07:55:25Z"
@@ -1221,16 +1226,6 @@
      "long": false,
      "by": "Desktop Builder",
      "where": "Desktop (second computer)"
-    },
-    {
-     "what": "Working on Granite Storms",
-     "for": "Granite Storms",
-     "kind": "build",
-     "since": "2027-01-02T13:38:35Z",
-     "checked_by": "Builder AI",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
     }
    ]
   },
@@ -1238,6 +1233,16 @@
    "id": "checking",
    "name": "Being checked",
    "items": [
+    {
+     "what": "Checking a picture clip for a song",
+     "for": "Granite Thunder",
+     "kind": "check",
+     "since": "2027-01-02T14:42:13Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Checker",
+     "where": "Main computer"
+    },
     {
      "what": "Checking the business systems",
      "for": "the business systems",
@@ -1285,6 +1290,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on Granite Storms",
+     "for": "Granite Storms",
+     "kind": "build",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T14:41:23Z",
+     "result": "Finished"
+    },
     {
      "what": "Checking the wording",
      "for": "Granite Thunder",
