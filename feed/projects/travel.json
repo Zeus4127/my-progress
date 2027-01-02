@@ -5,11 +5,11 @@
   "stage": "live",
   "pass": 85,
   "updated": "2027-01-02",
-  "checked_at": "2027-01-02T12:13:00+11:00",
+  "checked_at": "2027-01-02T12:56:23+11:00",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Live website not passed.",
   "next_step": "Check the current live website again and fix any faults still there.",
-  "working_now": "Live website: not passed, 78 out of 100, checked 2 Jan. It has changed since that check. Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 30 Dec. Earlier test copy of the data, not the live one: not passed, 89 out of 100, checked 30 Dec.",
+  "working_now": "Live website: not passed, 78 out of 100, checked 2 Jan. It has changed since that check. New website fixes: passed, 91 out of 100, checked 2 Jan. On hold, nothing to approve. Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 30 Dec. Earlier test copy of the data, not the live one: not passed, 89 out of 100, checked 30 Dec.",
   "next_up": "Check the current live website again and fix any faults still there.",
   "needs_owner": "",
   "say_to_approve": "",
@@ -23,13 +23,17 @@
       "score_kind": "fail",
       "stage": "live",
       "score_words": "Live website: not passed, 78 out of 100, checked 2 Jan. It has changed since that check.",
-      "state": "Live website: not passed, 78 out of 100, checked 2 Jan. It has changed since that check. Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 30 Dec. Earlier test copy of the data, not the live one: not passed, 89 out of 100, checked 30 Dec.",
+      "state": "Live website: not passed, 78 out of 100, checked 2 Jan. It has changed since that check. New website fixes: passed, 91 out of 100, checked 2 Jan. On hold, nothing to approve. Earlier test copy of the website, not the live one: passed, 94 out of 100, checked 30 Dec. Earlier test copy of the data, not the live one: not passed, 89 out of 100, checked 30 Dec.",
       "live_link": "zeus4127.github.io/quiet-flights",
       "fail_score": 78
     }
   ],
   "score_history": [],
   "report": [
+    {
+      "date": "2027-01-02",
+      "text": "New website fixes: passed, 91 out of 100, checked 2 Jan. On hold, nothing to approve."
+    },
     {
       "date": "2027-01-02",
       "text": "Live website: not passed, 78 out of 100, checked 2 Jan. It has changed since that check."
@@ -47,6 +51,6 @@
   "ready_score": null,
   "metrics": {
     "look": null,
-    "gate": 72
+    "gate": 71
   }
 }

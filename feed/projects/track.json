@@ -4,12 +4,12 @@
   "about": "Live website",
   "stage": "live",
   "pass": 85,
-  "updated": "2026-12-31",
-  "checked_at": "2026-12-31T01:37:06+11:00",
+  "updated": "2027-01-02",
+  "checked_at": "2027-01-02T13:55:52+11:00",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Live website passed.",
   "next_step": "Keep live checks up to date.",
-  "working_now": "Live website: passed, 97 out of 100, checked 30 Dec. Data updated since check (new data not rechecked). App on the phone: passed, 92 out of 100, checked 31 Dec.",
+  "working_now": "Live website: passed, 97 out of 100, checked 30 Dec. Data updated since check (new data not rechecked). New live paper plan: passed, 87 out of 100, checked 2 Jan. On hold, nothing to approve. New practice test factory: passed, 91 out of 100, checked 2 Jan. On hold, nothing to approve. App on the phone: passed, 92 out of 100, checked 31 Dec.",
   "next_up": "Keep live checks up to date.",
   "needs_owner": "",
   "say_to_approve": "",
@@ -23,7 +23,7 @@
       "score_kind": "chk",
       "stage": "live",
       "score_words": "Live website: passed, 97 out of 100, checked 30 Dec. Data updated since check (new data not rechecked).",
-      "state": "Live website: passed, 97 out of 100, checked 30 Dec. Data updated since check (new data not rechecked). App on the phone: passed, 92 out of 100, checked 31 Dec.",
+      "state": "Live website: passed, 97 out of 100, checked 30 Dec. Data updated since check (new data not rechecked). New live paper plan: passed, 87 out of 100, checked 2 Jan. On hold, nothing to approve. New practice test factory: passed, 91 out of 100, checked 2 Jan. On hold, nothing to approve. App on the phone: passed, 92 out of 100, checked 31 Dec.",
       "live_link": "zeus4127.github.io/racing-app"
     }
   ],
@@ -35,6 +35,14 @@
     }
   ],
   "report": [
+    {
+      "date": "2027-01-02",
+      "text": "New practice test factory: passed, 91 out of 100, checked 2 Jan. On hold, nothing to approve."
+    },
+    {
+      "date": "2027-01-02",
+      "text": "New live paper plan: passed, 87 out of 100, checked 2 Jan. On hold, nothing to approve."
+    },
     {
       "date": "2026-12-31",
       "text": "App on the phone: passed, 92 out of 100, checked 31 Dec."
@@ -48,6 +56,6 @@
   "ready_score": null,
   "metrics": {
     "look": 97,
-    "gate": 87
+    "gate": 80
   }
 }
