@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-02T14:42:48Z",
+ "made_at": "2027-01-02T14:48:22Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T14:42:13Z",
+   "heard_at": "2027-01-02T14:47:39Z",
    "jobs": [],
    "now": "Looking after 9 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Granite Thunder",
-     "at": "2027-01-02T14:42:13Z",
+     "result": "Granite Storms",
+     "at": "2027-01-02T14:47:39Z",
      "where": null
     }
    ],
@@ -49,7 +49,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T14:29:06Z",
+   "heard_at": "2027-01-02T14:47:00Z",
    "jobs": [
     {
      "what": "Working on the business systems",
@@ -82,20 +82,20 @@
      "where": "Main computer"
     },
     {
-     "what": "Working on the sky camera app",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-02T14:29:06Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Main Computer Builder",
-     "where": "Main computer"
-    },
-    {
      "what": "Checking the business systems",
      "for": "the business systems",
      "kind": "check",
      "since": "2027-01-02T14:19:08Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Checker",
+     "where": "Main computer"
+    },
+    {
+     "what": "Checking the sky camera app",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-02T14:47:00Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Main Computer Checker",
@@ -111,9 +111,9 @@
      "where": null
     },
     {
-     "what": "Work on the business systems",
+     "what": "Work on the sky camera app",
      "result": "Finished",
-     "at": "2027-01-02T14:18:17Z",
+     "at": "2027-01-02T14:46:43Z",
      "where": "Main computer"
     }
    ],
@@ -127,13 +127,13 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-02T14:42:13Z",
+   "heard_at": "2027-01-02T14:47:39Z",
    "jobs": [
     {
-     "what": "Checking a picture clip for a song",
-     "for": "Granite Thunder",
+     "what": "Checking the shared rule files",
+     "for": "Granite Storms",
      "kind": "check",
-     "since": "2027-01-02T14:42:13Z",
+     "since": "2027-01-02T14:47:39Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Main Computer Checker",
@@ -171,10 +171,10 @@
      "result": "Passed at 90"
     },
     {
-     "what": "Work on Granite Storms",
+     "what": "Work on the shared rule files (Granite Storms)",
      "result": "Finished",
-     "at": "2027-01-02T14:41:23Z",
-     "where": "Desktop (second computer)"
+     "at": "2027-01-02T14:47:39Z",
+     "where": "Main computer"
     }
    ],
    "next": "The result of this check: go ahead, or back to be fixed",
@@ -579,9 +579,9 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T14:35:11Z",
-   "busy": 9,
-   "memory": 60,
+   "heard_at": "2027-01-02T14:47:22Z",
+   "busy": 8,
+   "memory": 50,
    "too_busy": false
   },
   {
@@ -615,21 +615,13 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T14:29:06Z",
+   "heard_at": "2027-01-02T14:47:39Z",
    "jobs": [
     {
      "what": "Working on the video checker, on a private copy, last try",
      "for": "the business systems",
      "kind": "build",
      "since": "2027-01-02T13:41:44Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
-    {
-     "what": "Working on the sky camera app",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-02T14:29:06Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -641,9 +633,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on Granite Thunder",
+     "what": "Work on the shared rule files (Granite Storms)",
      "result": "Finished",
-     "at": "2027-01-02T14:28:39Z",
+     "at": "2027-01-02T14:47:39Z",
      "where": "Main computer"
     }
    ],
@@ -654,21 +646,29 @@
    "ai": "checker",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T14:42:13Z",
+   "heard_at": "2027-01-02T14:47:39Z",
    "jobs": [
-    {
-     "what": "Checking a picture clip for a song",
-     "for": "Granite Thunder",
-     "kind": "check",
-     "since": "2027-01-02T14:42:13Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
     {
      "what": "Checking the business systems",
      "for": "the business systems",
      "kind": "check",
      "since": "2027-01-02T14:19:08Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Checking the sky camera app",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-02T14:47:00Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Checking the shared rule files",
+     "for": "Granite Storms",
+     "kind": "check",
+     "since": "2027-01-02T14:47:39Z",
      "checked_by": "This job is the check",
      "long": false
     },
@@ -688,9 +688,9 @@
    "now": null,
    "last": [
     {
-     "what": "Check of the wording (Granite Thunder)",
+     "what": "Check of a picture clip for a song (Granite Thunder)",
      "result": "Check finished",
-     "at": "2027-01-02T14:34:45Z",
+     "at": "2027-01-02T14:46:25Z",
      "where": "Main computer"
     }
    ],
@@ -1157,11 +1157,6 @@
    "name": "Waiting",
    "items": [
     {
-     "what": "Fix it, then check it again",
-     "for": "Granite Storms",
-     "at": "2027-01-02T06:39:45Z"
-    },
-    {
      "what": "Check it again, it changed since its last check",
      "for": "Shares & Crypto",
      "at": "2027-01-02T07:55:25Z"
@@ -1208,16 +1203,6 @@
      "where": "Main computer"
     },
     {
-     "what": "Working on the sky camera app",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-02T14:29:06Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Main Computer Builder",
-     "where": "Main computer"
-    },
-    {
      "what": "Working on World Recipe Book",
      "for": "World Recipe Book",
      "kind": "build",
@@ -1234,20 +1219,30 @@
    "name": "Being checked",
    "items": [
     {
-     "what": "Checking a picture clip for a song",
-     "for": "Granite Thunder",
+     "what": "Checking the business systems",
+     "for": "the business systems",
      "kind": "check",
-     "since": "2027-01-02T14:42:13Z",
+     "since": "2027-01-02T14:19:08Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Main Computer Checker",
      "where": "Main computer"
     },
     {
-     "what": "Checking the business systems",
+     "what": "Checking the sky camera app",
      "for": "the business systems",
      "kind": "check",
-     "since": "2027-01-02T14:19:08Z",
+     "since": "2027-01-02T14:47:00Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Checker",
+     "where": "Main computer"
+    },
+    {
+     "what": "Checking the shared rule files",
+     "for": "Granite Storms",
+     "kind": "check",
+     "since": "2027-01-02T14:47:39Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Main Computer Checker",
@@ -1290,6 +1285,33 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on the shared rule files",
+     "for": "Granite Storms",
+     "kind": "build",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
+     "at": "2027-01-02T14:47:39Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Working on the sky camera app",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
+     "at": "2027-01-02T14:46:43Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Checking a picture clip for a song",
+     "for": "Granite Thunder",
+     "kind": "check",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
+     "at": "2027-01-02T14:46:25Z",
+     "result": "Check finished"
+    },
     {
      "what": "Working on Granite Storms",
      "for": "Granite Storms",
@@ -1577,19 +1599,19 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 62,
-   "read_at": "2027-01-02T14:33:00Z",
+   "read_at": "2027-01-02T14:43:00Z",
    "tone": "watch",
    "forecast": {
     "state": "runs_out",
     "percent": null,
-    "at": "2027-01-04T08:23:00Z"
+    "at": "2027-01-04T08:39:00Z"
    }
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 18,
-   "read_at": "2027-01-02T14:31:00Z",
+   "read_at": "2027-01-02T14:46:00Z",
    "tone": "good",
    "forecast": {
     "state": "unproven",
@@ -1599,8 +1621,8 @@
   }
  ],
  "checks_today": {
-  "passed": 10,
-  "failed": 6,
+  "passed": 11,
+  "failed": 7,
   "unread": 3
  },
  "records_missing": 0
