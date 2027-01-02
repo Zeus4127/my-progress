@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T12:29:45Z",
+ "made_at": "2027-01-02T12:35:16Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "8 active jobs. 11 of 16 live projects passed their newest check, 2 not passed, 3 changed since the last check. 2 things need you. The Health mark is for the system only."
+  "detail": "10 active jobs. 11 of 16 live projects passed their newest check, 2 not passed, 3 changed since the last check. 2 things need you. The Health mark is for the system only."
  },
  "needs_you": [
   {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T12:26:38Z",
+   "heard_at": "2027-01-02T12:32:57Z",
    "jobs": [],
-   "now": "Looking after 8 open jobs",
+   "now": "Looking after 10 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "World Recipe Book",
-     "at": "2027-01-02T12:26:38Z",
+     "result": "Acreage Finder",
+     "at": "2027-01-02T12:32:57Z",
      "where": null
     }
    ],
@@ -107,23 +107,13 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-02T12:26:32Z",
+   "heard_at": "2027-01-02T12:32:20Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
      "for": "Granite Thunder",
      "kind": "build",
      "since": "2027-01-02T10:05:18Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Main Computer Builder",
-     "where": "Main computer"
-    },
-    {
-     "what": "Working on a video clip",
-     "for": "Granite Storms",
-     "kind": "build",
-     "since": "2027-01-02T12:04:18Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Main Computer Builder",
@@ -245,11 +235,22 @@
    "name": "3D Shop Manager",
    "role": "The 3D printing shop: its website and its app",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-02T11:46:16Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-02T12:32:36Z",
+   "jobs": [
+    {
+     "what": "Checking Granite Belt 3D",
+     "for": "Granite Belt 3D",
+     "kind": "check",
+     "since": "2027-01-02T12:32:36Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Checker",
+     "where": "Main computer"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -264,7 +265,7 @@
      "where": "Main computer"
     }
    ],
-   "next": "No next step on record",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -320,11 +321,22 @@
    "name": "Acreage Finder Manager",
    "role": "The finder for rural land that tells you the catch first",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-02T07:13:12Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-02T12:32:57Z",
+   "jobs": [
+    {
+     "what": "Checking the wording",
+     "for": "Acreage Finder",
+     "kind": "check",
+     "since": "2027-01-02T12:32:57Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -333,7 +345,7 @@
      "result": "Passed at 94"
     }
    ],
-   "next": "No next step on record",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -436,11 +448,22 @@
    "name": "Travel Hull Manager",
    "role": "The Australian travel guide site and app, with Quiet Flights",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-02T11:31:45Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-02T12:32:54Z",
+   "jobs": [
+    {
+     "what": "Checking Travel Hull",
+     "for": "Travel Hull",
+     "kind": "check",
+     "since": "2027-01-02T12:32:54Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -449,7 +472,7 @@
      "result": "Passed at 94"
     }
    ],
-   "next": "No next step on record",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -564,9 +587,9 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T12:20:11Z",
-   "busy": 20,
-   "memory": 66,
+   "heard_at": "2027-01-02T12:35:11Z",
+   "busy": 13,
+   "memory": 63,
    "too_busy": false
   },
   {
@@ -600,7 +623,7 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T12:04:18Z",
+   "heard_at": "2027-01-02T12:32:20Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
@@ -615,14 +638,6 @@
      "for": "the business systems",
      "kind": "build",
      "since": "2027-01-02T10:47:20Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
-    {
-     "what": "Working on a video clip",
-     "for": "Granite Storms",
-     "kind": "build",
-     "since": "2027-01-02T12:04:18Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -646,14 +661,23 @@
    "id": "checker-main",
    "ai": "checker",
    "computer": "main",
-   "state": "waiting",
-   "heard_at": "2027-01-02T12:26:32Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-02T12:32:36Z",
+   "jobs": [
+    {
+     "what": "Checking Granite Belt 3D",
+     "for": "Granite Belt 3D",
+     "kind": "check",
+     "since": "2027-01-02T12:32:36Z",
+     "checked_by": "This job is the check",
+     "long": false
+    }
+   ],
    "problems": 1,
    "name": "Main Computer Checker",
    "role": "Checks other AIs' work, and does small jobs, on the main computer",
    "checked_by": "Builder AI, for anything it builds",
-   "now": "Nothing running",
+   "now": null,
    "last": [
     {
      "what": "Check of the live channels (Granite Storms)",
@@ -662,7 +686,7 @@
      "where": "Main computer"
     }
    ],
-   "next": "No next job on record"
+   "next": "Writes down pass or fail"
   },
   {
    "id": "builder-second",
@@ -699,14 +723,31 @@
    "id": "checker-second",
    "ai": "checker",
    "computer": "second",
-   "state": "quiet",
-   "heard_at": "2027-01-02T10:54:34Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-02T12:32:57Z",
+   "jobs": [
+    {
+     "what": "Checking the wording",
+     "for": "Acreage Finder",
+     "kind": "check",
+     "since": "2027-01-02T12:32:57Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Checking Travel Hull",
+     "for": "Travel Hull",
+     "kind": "check",
+     "since": "2027-01-02T12:32:54Z",
+     "checked_by": "This job is the check",
+     "long": false
+    }
+   ],
    "problems": 0,
    "name": "Desktop Checker",
    "role": "Checks other AIs' work, and does small jobs, on the desktop, the second computer",
    "checked_by": "Builder AI, for anything it builds",
-   "now": "Nothing running",
+   "now": null,
    "last": [
     {
      "what": "Check of Hill View",
@@ -715,7 +756,7 @@
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "No next job on record"
+   "next": "Writes down pass or fail"
   },
   {
    "id": "builder-third",
@@ -1133,6 +1174,11 @@
    "name": "Waiting",
    "items": [
     {
+     "what": "Fix it, then check it again",
+     "for": "Granite Storms",
+     "at": "2027-01-02T06:39:45Z"
+    },
+    {
      "what": "Check it again, it changed since its last check",
      "for": "Shares & Crypto",
      "at": "2027-01-02T07:55:25Z"
@@ -1189,16 +1235,6 @@
      "where": "Main computer"
     },
     {
-     "what": "Working on a video clip",
-     "for": "Granite Storms",
-     "kind": "build",
-     "since": "2027-01-02T12:04:18Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Main Computer Builder",
-     "where": "Main computer"
-    },
-    {
      "what": "Working on the wording",
      "for": "World Recipe Book",
      "kind": "build",
@@ -1233,6 +1269,36 @@
      "long": false,
      "by": "Laptop Checker",
      "where": "Laptop"
+    },
+    {
+     "what": "Checking Granite Belt 3D",
+     "for": "Granite Belt 3D",
+     "kind": "check",
+     "since": "2027-01-02T12:32:36Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Checker",
+     "where": "Main computer"
+    },
+    {
+     "what": "Checking the wording",
+     "for": "Acreage Finder",
+     "kind": "check",
+     "since": "2027-01-02T12:32:57Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    },
+    {
+     "what": "Checking Travel Hull",
+     "for": "Travel Hull",
+     "kind": "check",
+     "since": "2027-01-02T12:32:54Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
     }
    ]
   },
@@ -3410,19 +3476,19 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 60,
-   "read_at": "2027-01-02T12:18:00Z",
+   "read_at": "2027-01-02T12:33:00Z",
    "tone": "watch",
    "forecast": {
     "state": "runs_out",
     "percent": null,
-    "at": "2027-01-04T08:40:00Z"
+    "at": "2027-01-04T08:42:00Z"
    }
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 15,
-   "read_at": "2027-01-02T12:16:00Z",
+   "read_at": "2027-01-02T12:31:00Z",
    "tone": "good",
    "forecast": {
     "state": "unproven",
