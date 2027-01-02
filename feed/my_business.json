@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T10:54:47Z",
+ "made_at": "2027-01-02T11:00:32Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "9 active jobs. 13 of 16 live projects passed their newest check, 2 not passed, 1 changed since the last check. 2 things need you. The Health mark is for the system only."
+  "detail": "11 active jobs. 11 of 16 live projects passed their newest check, 2 not passed, 3 changed since the last check. 2 things need you. The Health mark is for the system only."
  },
  "needs_you": [
   {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T10:54:47Z",
+   "heard_at": "2027-01-02T10:59:29Z",
    "jobs": [],
-   "now": "Looking after 9 open jobs",
+   "now": "Looking after 11 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Hill View",
-     "at": "2027-01-02T10:54:47Z",
+     "result": "Bargain Finder",
+     "at": "2027-01-02T10:59:29Z",
      "where": null
     }
    ],
@@ -361,11 +361,22 @@
    "name": "Bargain Finder Manager",
    "role": "The finder for cheap vehicles and items worth reselling",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-02T10:53:54Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-02T10:59:29Z",
+   "jobs": [
+    {
+     "what": "Checking the live version",
+     "for": "Bargain Finder",
+     "kind": "check",
+     "since": "2027-01-02T10:59:29Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Laptop Checker",
+     "where": "Laptop"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -380,7 +391,7 @@
      "where": "Main computer"
     }
    ],
-   "next": "No next step on record",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -447,11 +458,22 @@
    "name": "Travel Hull Manager",
    "role": "The Australian travel guide site and app, with Quiet Flights",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-02T10:47:05Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-02T10:59:22Z",
+   "jobs": [
+    {
+     "what": "Checking the live version",
+     "for": "Travel Hull",
+     "kind": "check",
+     "since": "2027-01-02T10:59:22Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Checker",
+     "where": "Main computer"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -466,7 +488,7 @@
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "No next step on record",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -581,9 +603,9 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T10:50:11Z",
-   "busy": 14,
-   "memory": 66,
+   "heard_at": "2027-01-02T10:59:22Z",
+   "busy": 19,
+   "memory": 70,
    "too_busy": false
   },
   {
@@ -671,14 +693,23 @@
    "id": "checker-main",
    "ai": "checker",
    "computer": "main",
-   "state": "waiting",
-   "heard_at": "2027-01-02T10:53:54Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-02T10:59:22Z",
+   "jobs": [
+    {
+     "what": "Checking the live version",
+     "for": "Travel Hull",
+     "kind": "check",
+     "since": "2027-01-02T10:59:22Z",
+     "checked_by": "This job is the check",
+     "long": false
+    }
+   ],
    "problems": 1,
    "name": "Main Computer Checker",
    "role": "Checks other AIs' work, and does small jobs, on the main computer",
    "checked_by": "Builder AI, for anything it builds",
-   "now": "Nothing running",
+   "now": null,
    "last": [
     {
      "what": "Check of the website fixes (Bargain Finder)",
@@ -687,7 +718,7 @@
      "where": "Main computer"
     }
    ],
-   "next": "No next job on record"
+   "next": "Writes down pass or fail"
   },
   {
    "id": "builder-second",
@@ -769,8 +800,16 @@
    "ai": "checker",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-02T10:47:05Z",
+   "heard_at": "2027-01-02T10:59:29Z",
    "jobs": [
+    {
+     "what": "Checking the live version",
+     "for": "Bargain Finder",
+     "kind": "check",
+     "since": "2027-01-02T10:59:29Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
     {
      "what": "Checking World Recipe Book",
      "for": "World Recipe Book",
@@ -1264,6 +1303,16 @@
    "name": "Being checked",
    "items": [
     {
+     "what": "Checking the live version",
+     "for": "Bargain Finder",
+     "kind": "check",
+     "since": "2027-01-02T10:59:29Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Laptop Checker",
+     "where": "Laptop"
+    },
+    {
      "what": "Checking World Recipe Book",
      "for": "World Recipe Book",
      "kind": "check",
@@ -1272,6 +1321,16 @@
      "long": false,
      "by": "Laptop Checker",
      "where": "Laptop"
+    },
+    {
+     "what": "Checking the live version",
+     "for": "Travel Hull",
+     "kind": "check",
+     "since": "2027-01-02T10:59:22Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Checker",
+     "where": "Main computer"
     }
    ]
   },
@@ -3336,7 +3395,7 @@
   }
  ],
  "checks_today": {
-  "passed": 87,
+  "passed": 88,
   "failed": 63,
   "unread": 12
  },

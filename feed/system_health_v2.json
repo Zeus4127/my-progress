@@ -5,10 +5,10 @@
   "red_after": "2027-01-09T04:28:40Z",
   "total_score": 74,
   "traffic_light": "RED",
-  "action": "Updated since then: 13 of 16 live projects passed (2 not passed, 1 checked an older version, 1 private left out).",
+  "action": "Updated since then: 11 of 16 live projects passed (2 not passed, 3 checked an older version, 1 private left out).",
   "reasons": [
     "2 live projects failed their latest separate check.",
-    "1 live project changed since its last check.",
+    "3 live projects changed since their last check.",
     "No fresh computer load reading when scored: Main computer, Second computer, Small laptop."
   ],
   "sector_scores": {
