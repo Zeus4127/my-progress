@@ -5,11 +5,11 @@
   "stage": "live",
   "pass": 85,
   "updated": "2027-01-02",
-  "checked_at": "2027-01-02T13:41:47+11:00",
+  "checked_at": "2027-01-02T15:39:40+11:00",
   "goal": "Pass a separate check at 85/100 or more",
   "time_to_goal": "Live website not passed.",
   "next_step": "Check the current live website again and fix any faults still there.",
-  "working_now": "Live website: not passed, 78 out of 100, checked 2 Jan. It has changed since that check. New private link fix, not live yet: not passed, 75 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: not passed, 58 out of 100, checked 31 Dec.",
+  "working_now": "Live website: not passed, 83 out of 100, checked 2 Jan. It has changed since that check. Earlier test copy of the private link fix, not the live one: passed, 86 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: not passed, 58 out of 100, checked 31 Dec.",
   "next_up": "Check the current live website again and fix any faults still there.",
   "needs_owner": "",
   "say_to_approve": "",
@@ -22,21 +22,21 @@
       "score": null,
       "score_kind": "fail",
       "stage": "live",
-      "score_words": "Live website: not passed, 78 out of 100, checked 2 Jan. It has changed since that check.",
-      "state": "Live website: not passed, 78 out of 100, checked 2 Jan. It has changed since that check. New private link fix, not live yet: not passed, 75 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: not passed, 58 out of 100, checked 31 Dec.",
+      "score_words": "Live website: not passed, 83 out of 100, checked 2 Jan. It has changed since that check.",
+      "state": "Live website: not passed, 83 out of 100, checked 2 Jan. It has changed since that check. Earlier test copy of the private link fix, not the live one: passed, 86 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: not passed, 58 out of 100, checked 31 Dec.",
       "live_link": "zeus4127.github.io/share-crypto-trades",
-      "fail_score": 78
+      "fail_score": 83
     }
   ],
   "score_history": [],
   "report": [
     {
       "date": "2027-01-02",
-      "text": "New private link fix, not live yet: not passed, 75 out of 100, checked 2 Jan."
+      "text": "Live website: not passed, 83 out of 100, checked 2 Jan. It has changed since that check."
     },
     {
       "date": "2027-01-02",
-      "text": "Live website: not passed, 78 out of 100, checked 2 Jan. It has changed since that check."
+      "text": "Earlier test copy of the private link fix, not the live one: passed, 86 out of 100, checked 2 Jan."
     },
     {
       "date": "2026-12-31",

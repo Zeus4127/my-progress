@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T04:50:00Z",
+ "made_at": "2027-01-02T04:55:31Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "10 active jobs. 8 of 16 live projects passed their newest check, 6 not passed, 2 changed since the last check. 1 thing needs you."
+  "detail": "11 active jobs. 9 of 16 live projects passed their newest check, 6 not passed, 1 changed since the last check. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -23,14 +23,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T04:48:54Z",
+   "heard_at": "2027-01-02T04:50:12Z",
    "jobs": [],
-   "now": "Looking after 10 open jobs",
+   "now": "Looking after 11 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Granite Belt 3D",
-     "at": "2027-01-02T04:48:54Z",
+     "result": "Shares & Crypto",
+     "at": "2027-01-02T04:50:12Z",
      "where": null
     }
    ],
@@ -151,11 +151,22 @@
    "name": "My Progress Manager",
    "role": "This app: the project cards, the scores and this business map",
    "group": "project",
-   "state": "stuck",
-   "note": "Failed its newest check and nobody is on it",
-   "heard_at": "2027-01-02T04:44:47Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "Failed its newest check",
+   "heard_at": "2027-01-02T04:50:09Z",
+   "jobs": [
+    {
+     "what": "Checking the live page on your phone",
+     "for": "My Progress",
+     "kind": "check",
+     "since": "2027-01-02T04:50:09Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Laptop Checker",
+     "where": "Laptop"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -170,7 +181,7 @@
      "where": "Main computer"
     }
    ],
-   "next": "Fix it, then check it again",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -254,7 +265,7 @@
    "name": "Track Edge Manager",
    "role": "The race numbers site and app, for practice only",
    "group": "project",
-   "state": "working",
+   "state": "quiet",
    "note": "",
    "heard_at": "2027-01-02T03:52:06Z",
    "jobs": [
@@ -279,7 +290,7 @@
     },
     {
      "what": "Check of the rules for the practice plan",
-     "result": "Check finished",
+     "result": "Passed at 92",
      "at": "2027-01-02T03:47:48Z",
      "where": "Desktop (second computer)"
     }
@@ -292,26 +303,31 @@
    "name": "Shares and Crypto Manager",
    "role": "The shares and crypto site and app, with pretend money only",
    "group": "project",
-   "state": "stuck",
-   "note": "Failed its newest check and nobody is on it",
-   "heard_at": "2027-01-02T04:40:14Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "Failed its newest check",
+   "heard_at": "2027-01-02T04:50:12Z",
+   "jobs": [
+    {
+     "what": "Working on Shares & Crypto, on a private copy",
+     "for": "Shares & Crypto",
+     "kind": "build",
+     "since": "2027-01-02T04:50:12Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
-     "at": "2027-01-02T01:42:00Z",
+     "at": "2027-01-02T04:39:40Z",
      "where": null,
-     "result": "Did not pass at 78"
-    },
-    {
-     "what": "Check of a private link that should not show",
-     "result": "Check finished",
-     "at": "2027-01-02T04:40:14Z",
-     "where": "Desktop (second computer)"
+     "result": "Did not pass at 83"
     }
    ],
-   "next": "Fix it, then check it again",
+   "next": "A separate check by a different AI",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -365,15 +381,9 @@
    "last": [
     {
      "what": "Live check",
-     "at": "2027-01-02T00:49:00Z",
+     "at": "2027-01-02T04:42:07Z",
      "where": null,
-     "result": "Passed at 91"
-    },
-    {
-     "what": "Check of the live version",
-     "result": "Check finished",
-     "at": "2027-01-02T04:43:07Z",
-     "where": "Desktop (second computer)"
+     "result": "Passed at 92"
     }
    ],
    "next": "No next step on record",
@@ -475,22 +485,11 @@
    "name": "Travel Hull Manager",
    "role": "The Australian travel guide site and app, with Quiet Flights",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T04:26:52Z",
-   "jobs": [
-    {
-     "what": "Checking small channel fixes",
-     "for": "Travel Hull",
-     "kind": "check",
-     "since": "2027-01-02T04:26:52Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Laptop Checker",
-     "where": "Laptop"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T04:50:33Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -499,13 +498,13 @@
      "result": "Passed at 89"
     },
     {
-     "what": "Work on small channel fixes",
-     "result": "Finished",
-     "at": "2027-01-02T04:14:07Z",
+     "what": "Check of small channel fixes",
+     "result": "Check finished",
+     "at": "2027-01-02T04:50:33Z",
      "where": "Laptop"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -620,25 +619,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T04:48:54Z",
-   "busy": 16,
-   "memory": 64,
+   "heard_at": "2027-01-02T04:50:11Z",
+   "busy": 18,
+   "memory": 66,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-02T04:35:12Z",
-   "busy": 28,
-   "memory": 32,
+   "heard_at": "2027-01-02T04:50:12Z",
+   "busy": 33,
+   "memory": 31,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-02T04:35:11Z",
-   "busy": 47,
-   "memory": 70,
+   "heard_at": "2027-01-02T04:50:11Z",
+   "busy": 3,
+   "memory": 62,
    "too_busy": false
   },
   {
@@ -656,7 +655,7 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T04:46:17Z",
+   "heard_at": "2027-01-02T04:50:12Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
@@ -671,6 +670,14 @@
      "for": "Hill View",
      "kind": "build",
      "since": "2027-01-02T04:38:22Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
+    {
+     "what": "Working on Shares & Crypto, on a private copy",
+     "for": "Shares & Crypto",
+     "kind": "build",
+     "since": "2027-01-02T04:50:12Z",
      "checked_by": "Checker AI",
      "long": false
     },
@@ -791,7 +798,7 @@
    "last": [
     {
      "what": "Check of the live version (App Finder)",
-     "result": "Check finished",
+     "result": "Passed at 92",
      "at": "2027-01-02T04:43:07Z",
      "where": "Desktop (second computer)"
     }
@@ -834,13 +841,13 @@
    "ai": "checker",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-02T04:29:46Z",
+   "heard_at": "2027-01-02T04:50:33Z",
    "jobs": [
     {
-     "what": "Checking small channel fixes",
-     "for": "Travel Hull",
+     "what": "Checking the live page on your phone",
+     "for": "My Progress",
      "kind": "check",
-     "since": "2027-01-02T04:26:52Z",
+     "since": "2027-01-02T04:50:09Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -852,9 +859,9 @@
    "now": null,
    "last": [
     {
-     "what": "Check of the live site and the plan for it (Hill View)",
-     "result": "Did not pass at 78",
-     "at": "2027-01-02T04:29:46Z",
+     "what": "Check of small channel fixes (Travel Hull)",
+     "result": "Check finished",
+     "at": "2027-01-02T04:50:33Z",
      "where": "Laptop"
     }
    ],
@@ -970,10 +977,10 @@
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-02T04:35:11Z",
+   "checked_at": "2027-01-02T04:50:11Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 3:35 pm, 2 Jan: 9 of 9 good.",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 3:50 pm, 2 Jan: 9 of 9 good.",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -1000,7 +1007,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-02T05:20:11Z",
+   "good_until": "2027-01-02T05:35:11Z",
    "live": false
   },
   {
@@ -1082,10 +1089,10 @@
   {
    "id": "shares",
    "name": "Shares & Crypto",
-   "score": 78,
+   "score": 83,
    "verdict": "fail",
-   "checked_at": "2027-01-02T01:42:00Z",
-   "change": -12,
+   "checked_at": "2027-01-02T04:39:40Z",
+   "change": 5,
    "changed_since": true,
    "parts": [],
    "note": "",
@@ -1106,10 +1113,10 @@
   {
    "id": "app-finder",
    "name": "App Finder",
-   "score": 91,
+   "score": 92,
    "verdict": "pass",
-   "checked_at": "2027-01-02T00:49:00Z",
-   "change": 8,
+   "checked_at": "2027-01-02T04:42:07Z",
+   "change": 1,
    "changed_since": false,
    "parts": [],
    "note": "",
@@ -1211,14 +1218,9 @@
      "at": "2026-12-31T02:10:58Z"
     },
     {
-     "what": "Fix it, then check it again",
-     "for": "My Progress",
-     "at": "2027-01-02T02:52:30Z"
-    },
-    {
-     "what": "Fix it, then check it again",
+     "what": "Check it again, it changed since its last check",
      "for": "Shares & Crypto",
-     "at": "2027-01-02T01:42:00Z"
+     "at": "2027-01-02T04:39:40Z"
     },
     {
      "what": "Next main project to start",
@@ -1272,6 +1274,16 @@
      "where": "Main computer"
     },
     {
+     "what": "Working on Shares & Crypto, on a private copy",
+     "for": "Shares & Crypto",
+     "kind": "build",
+     "since": "2027-01-02T04:50:12Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
+    },
+    {
      "what": "Working on Track Edge, on a private copy",
      "for": "Track Edge",
      "kind": "build",
@@ -1288,10 +1300,10 @@
    "name": "Being checked",
    "items": [
     {
-     "what": "Checking small channel fixes",
-     "for": "Travel Hull",
+     "what": "Checking the live page on your phone",
+     "for": "My Progress",
      "kind": "check",
-     "since": "2027-01-02T04:26:52Z",
+     "since": "2027-01-02T04:50:09Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Laptop Checker",
@@ -1349,6 +1361,15 @@
    "name": "Done today",
    "items": [
     {
+     "what": "Checking small channel fixes",
+     "for": "Travel Hull",
+     "kind": "check",
+     "by": "Laptop Checker",
+     "where": "Laptop",
+     "at": "2027-01-02T04:50:33Z",
+     "result": "Check finished"
+    },
+    {
      "what": "Working on the website locks",
      "for": "Granite Belt 3D",
      "kind": "build",
@@ -1373,7 +1394,7 @@
      "by": "Desktop Checker",
      "where": "Desktop (second computer)",
      "at": "2027-01-02T04:43:07Z",
-     "result": "Check finished"
+     "result": "Passed at 92"
     },
     {
      "what": "Checking a private link that should not show",
@@ -1382,7 +1403,7 @@
      "by": "Desktop Checker",
      "where": "Desktop (second computer)",
      "at": "2027-01-02T04:40:14Z",
-     "result": "Check finished"
+     "result": "Did not pass at 83"
     },
     {
      "what": "Working on the website fixes",
@@ -1490,7 +1511,7 @@
      "by": "Desktop Checker",
      "where": "Desktop (second computer)",
      "at": "2027-01-02T03:47:48Z",
-     "result": "Check finished"
+     "result": "Passed at 92"
     },
     {
      "what": "Checking the smaller shop",
@@ -1499,7 +1520,7 @@
      "by": "Main Computer Checker",
      "where": "Main computer",
      "at": "2027-01-02T03:40:38Z",
-     "result": "Check finished"
+     "result": "Passed at 91"
     },
     {
      "what": "Working on a picture clip for a song",
@@ -1517,7 +1538,7 @@
      "by": "Main Computer Checker",
      "where": "Main computer",
      "at": "2027-01-02T03:40:09Z",
-     "result": "Check finished"
+     "result": "Passed at 86"
     },
     {
      "what": "Checking the wording",
@@ -1526,7 +1547,7 @@
      "by": "Main Computer Checker",
      "where": "Main computer",
      "at": "2027-01-02T03:37:57Z",
-     "result": "Check finished"
+     "result": "Passed at 96"
     },
     {
      "what": "Checking the food safety notes",
@@ -2570,20 +2591,20 @@
   {
    "id": "builder",
    "name": "Builder AI",
-   "used": 52,
-   "read_at": "2027-01-02T04:31:00Z",
+   "used": 53,
+   "read_at": "2027-01-02T04:46:00Z",
    "tone": "watch",
    "forecast": {
     "state": "runs_out",
     "percent": null,
-    "at": "2027-01-04T14:12:00Z"
+    "at": "2027-01-04T11:30:00Z"
    }
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 6,
-   "read_at": "2027-01-02T04:31:00Z",
+   "read_at": "2027-01-02T04:46:00Z",
    "tone": "good",
    "forecast": {
     "state": "unproven",
@@ -2594,7 +2615,7 @@
  ],
  "checks_today": {
   "passed": 52,
-  "failed": 42,
+  "failed": 43,
   "unread": 6
  },
  "records_missing": 0
