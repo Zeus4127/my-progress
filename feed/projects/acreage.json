@@ -7,9 +7,9 @@
   "updated": "2027-01-02",
   "checked_at": "2027-01-02T15:51:00+11:00",
   "goal": "Pass a separate check at 85/100 or more",
-  "time_to_goal": "Parked. Live website passed.",
+  "time_to_goal": "Parked. Needs a passing live website check.",
   "next_step": "Parked. Work starts again when you pick it.",
-  "working_now": "Parked. Live website: passed, 88 out of 100, checked 1 Jan. Data updated since check (new data not rechecked). New website fixes, not live yet: not passed, 81 out of 100, checked 2 Jan. Earlier test copy of the scan date fix, not the live one: passed, 92 out of 100, checked 1 Jan. Earlier test copy of the website, not the live one: passed, 95 out of 100, checked 31 Dec. App on the phone: passed, 92 out of 100, checked 30 Dec. The website is still online and the app is still on the phone. No new work until you pick it.",
+  "working_now": "Parked. Last live website check: passed, 88 out of 100, checked 1 Jan. It has changed since, so it needs a fresh check. New website fixes, not live yet: not passed, 81 out of 100, checked 2 Jan. Earlier test copy of the scan date fix, not the live one: passed, 92 out of 100, checked 1 Jan. Earlier test copy of the website, not the live one: passed, 95 out of 100, checked 31 Dec. App on the phone: passed, 92 out of 100, checked 30 Dec. The website is still online and the app is still on the phone. No new work until you pick it.",
   "next_up": "Parked. Work starts again when you pick it.",
   "needs_owner": "",
   "say_to_approve": "",
@@ -19,21 +19,16 @@
     {
       "name": "Acreage Finder live website",
       "type": "app",
-      "score": 88,
-      "score_kind": "chk",
+      "score": null,
+      "score_kind": "outdated",
       "stage": "live",
-      "score_words": "Live website: passed, 88 out of 100, checked 1 Jan. Data updated since check (new data not rechecked).",
-      "state": "Live website: passed, 88 out of 100, checked 1 Jan. Data updated since check (new data not rechecked). New website fixes, not live yet: not passed, 81 out of 100, checked 2 Jan. Earlier test copy of the scan date fix, not the live one: passed, 92 out of 100, checked 1 Jan. Earlier test copy of the website, not the live one: passed, 95 out of 100, checked 31 Dec. App on the phone: passed, 92 out of 100, checked 30 Dec.",
-      "live_link": "zeus4127.github.io/acreage-finder"
+      "score_words": "Last live website check: passed, 88 out of 100, checked 1 Jan. It has changed since, so it needs a fresh check.",
+      "state": "Last live website check: passed, 88 out of 100, checked 1 Jan. It has changed since, so it needs a fresh check. New website fixes, not live yet: not passed, 81 out of 100, checked 2 Jan. Earlier test copy of the scan date fix, not the live one: passed, 92 out of 100, checked 1 Jan. Earlier test copy of the website, not the live one: passed, 95 out of 100, checked 31 Dec. App on the phone: passed, 92 out of 100, checked 30 Dec.",
+      "live_link": "zeus4127.github.io/acreage-finder",
+      "last_score": 88
     }
   ],
-  "score_history": [
-    {
-      "date": "2027-01-01",
-      "score": 88,
-      "what": "Live website check"
-    }
-  ],
+  "score_history": [],
   "report": [
     {
       "date": "2027-01-02",
@@ -41,7 +36,7 @@
     },
     {
       "date": "2027-01-01",
-      "text": "Live website: passed, 88 out of 100, checked 1 Jan. Data updated since check (new data not rechecked)."
+      "text": "Last live website check: passed, 88 out of 100, checked 1 Jan. It has changed since, so it needs a fresh check."
     },
     {
       "date": "2027-01-01",
@@ -59,7 +54,7 @@
   "ideas": [],
   "ready_score": null,
   "metrics": {
-    "look": 88,
+    "look": null,
     "gate": 85
   }
 }
