@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-02T08:23:09Z",
+ "made_at": "2027-01-02T08:28:40Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T08:17:05Z",
+   "heard_at": "2027-01-02T08:27:17Z",
    "jobs": [],
    "now": "Looking after 7 open jobs",
    "last": [
     {
      "what": "Newest job opened",
      "result": "the business systems",
-     "at": "2027-01-02T08:17:05Z",
+     "at": "2027-01-02T08:27:17Z",
      "where": null
     }
    ],
@@ -49,7 +49,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T08:17:05Z",
+   "heard_at": "2027-01-02T08:27:17Z",
    "jobs": [
     {
      "what": "Working on a video clip",
@@ -72,10 +72,10 @@
      "where": "Laptop"
     },
     {
-     "what": "Working on the business systems",
+     "what": "Working on the business systems, on a private copy",
      "for": "the business systems",
      "kind": "build",
-     "since": "2027-01-02T08:17:05Z",
+     "since": "2027-01-02T08:27:17Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Main Computer Builder",
@@ -91,9 +91,9 @@
      "where": null
     },
     {
-     "what": "Check of the business systems",
-     "result": "Did not pass at 72",
-     "at": "2027-01-02T08:16:59Z",
+     "what": "Work on the business systems",
+     "result": "Finished",
+     "at": "2027-01-02T08:27:16Z",
      "where": "Main computer"
     }
    ],
@@ -107,7 +107,7 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-02T08:11:08Z",
+   "heard_at": "2027-01-02T08:24:30Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
@@ -120,14 +120,14 @@
      "where": "Main computer"
     },
     {
-     "what": "Working on Social Manager",
-     "for": "Social Manager",
+     "what": "Working on Granite Thunder",
+     "for": "Granite Thunder",
      "kind": "build",
-     "since": "2027-01-02T07:58:44Z",
+     "since": "2027-01-02T08:24:30Z",
      "checked_by": "Builder AI",
      "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
     }
    ],
    "now": null,
@@ -151,10 +151,10 @@
      "result": "Passed at 93"
     },
     {
-     "what": "Check of Granite Storms",
-     "result": "Check finished",
-     "at": "2027-01-02T08:11:08Z",
-     "where": "Desktop (second computer)"
+     "what": "Work on Social Manager",
+     "result": "Finished",
+     "at": "2027-01-02T08:24:30Z",
+     "where": "Main computer"
     }
    ],
    "next": "A separate check by a different AI",
@@ -595,7 +595,7 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T08:17:05Z",
+   "heard_at": "2027-01-02T08:27:17Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
@@ -614,10 +614,10 @@
      "long": false
     },
     {
-     "what": "Working on the business systems",
+     "what": "Working on the business systems, on a private copy",
      "for": "the business systems",
      "kind": "build",
-     "since": "2027-01-02T08:17:05Z",
+     "since": "2027-01-02T08:27:17Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -629,9 +629,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on Social Manager",
+     "what": "Work on the business systems",
      "result": "Finished",
-     "at": "2027-01-02T07:47:57Z",
+     "at": "2027-01-02T08:27:16Z",
      "where": "Main computer"
     }
    ],
@@ -641,32 +641,23 @@
    "id": "checker-main",
    "ai": "checker",
    "computer": "main",
-   "state": "working",
-   "heard_at": "2027-01-02T08:16:59Z",
-   "jobs": [
-    {
-     "what": "Working on Social Manager",
-     "for": "Social Manager",
-     "kind": "build",
-     "since": "2027-01-02T07:58:44Z",
-     "checked_by": "Builder AI",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-02T08:24:30Z",
+   "jobs": [],
    "problems": 1,
    "name": "Main Computer Checker",
    "role": "Checks other AIs' work, and does small jobs, on the main computer",
    "checked_by": "Builder AI, for anything it builds",
-   "now": null,
+   "now": "Nothing running",
    "last": [
     {
-     "what": "Check of the business systems",
-     "result": "Did not pass at 72",
-     "at": "2027-01-02T08:16:59Z",
+     "what": "Work on Social Manager",
+     "result": "Finished",
+     "at": "2027-01-02T08:24:30Z",
      "where": "Main computer"
     }
    ],
-   "next": "Hands it over for a separate check"
+   "next": "No next job on record"
   },
   {
    "id": "builder-second",
@@ -694,14 +685,23 @@
    "id": "checker-second",
    "ai": "checker",
    "computer": "second",
-   "state": "waiting",
-   "heard_at": "2027-01-02T08:11:08Z",
-   "jobs": [],
+   "state": "working",
+   "heard_at": "2027-01-02T08:24:30Z",
+   "jobs": [
+    {
+     "what": "Working on Granite Thunder",
+     "for": "Granite Thunder",
+     "kind": "build",
+     "since": "2027-01-02T08:24:30Z",
+     "checked_by": "Builder AI",
+     "long": false
+    }
+   ],
    "problems": 0,
    "name": "Desktop Checker",
    "role": "Checks other AIs' work, and does small jobs, on the desktop, the second computer",
    "checked_by": "Builder AI, for anything it builds",
-   "now": "Nothing running",
+   "now": null,
    "last": [
     {
      "what": "Check of Granite Storms",
@@ -710,7 +710,7 @@
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "No next job on record"
+   "next": "Hands it over for a separate check"
   },
   {
    "id": "builder-third",
@@ -1163,24 +1163,24 @@
      "where": "Main computer"
     },
     {
-     "what": "Working on the business systems",
+     "what": "Working on the business systems, on a private copy",
      "for": "the business systems",
      "kind": "build",
-     "since": "2027-01-02T08:17:05Z",
+     "since": "2027-01-02T08:27:17Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Main Computer Builder",
      "where": "Main computer"
     },
     {
-     "what": "Working on Social Manager",
-     "for": "Social Manager",
+     "what": "Working on Granite Thunder",
+     "for": "Granite Thunder",
      "kind": "build",
-     "since": "2027-01-02T07:58:44Z",
+     "since": "2027-01-02T08:24:30Z",
      "checked_by": "Builder AI",
      "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
     }
    ]
   },
@@ -1215,6 +1215,24 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
+     "at": "2027-01-02T08:27:16Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Working on Social Manager",
+     "for": "Social Manager",
+     "kind": "build",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
+     "at": "2027-01-02T08:24:30Z",
+     "result": "Finished"
+    },
     {
      "what": "Checking the live version",
      "for": "Granite Belt 3D",
@@ -2928,7 +2946,7 @@
   }
  ],
  "checks_today": {
-  "passed": 72,
+  "passed": 73,
   "failed": 57,
   "unread": 9
  },
