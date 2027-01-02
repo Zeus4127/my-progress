@@ -4,13 +4,13 @@
   "about": "Live website",
   "stage": "live",
   "pass": 85,
-  "updated": "2027-01-02",
-  "checked_at": "2027-01-02T21:12:00+11:00",
+  "updated": "2027-01-03",
+  "checked_at": "2027-01-03T00:15:10+11:00",
   "goal": "Pass a separate check at 85/100 or more",
-  "time_to_goal": "Needs a passing live website check.",
-  "next_step": "Run a fresh check on the current live website.",
-  "working_now": "Last live website check: passed, 93 out of 100, checked 2 Jan. It has changed since, so it needs a fresh check. Small 3d shop fixes patch, already live: passed, 94 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: passed, 91 out of 100, checked 2 Jan. Earlier test copy of the first look at the design, not the live one: passed, 90 out of 100, checked 2 Jan.",
-  "next_up": "Run a fresh check on the current live website.",
+  "time_to_goal": "Live website passed.",
+  "next_step": "Keep live checks up to date.",
+  "working_now": "Live website: passed, 93 out of 100, checked 3 Jan. Small 3d shop fixes patch, already live: passed, 94 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: passed, 91 out of 100, checked 2 Jan. Earlier test copy of the first look at the design, not the live one: passed, 90 out of 100, checked 2 Jan.",
+  "next_up": "Keep live checks up to date.",
   "needs_owner": "",
   "say_to_approve": "",
   "picture": "granite-belt-3d",
@@ -19,24 +19,29 @@
     {
       "name": "Granite Belt 3D live website",
       "type": "site",
-      "score": null,
-      "score_kind": "outdated",
+      "score": 93,
+      "score_kind": "chk",
       "stage": "live",
-      "score_words": "Last live website check: passed, 93 out of 100, checked 2 Jan. It has changed since, so it needs a fresh check.",
-      "state": "Last live website check: passed, 93 out of 100, checked 2 Jan. It has changed since, so it needs a fresh check. Small 3d shop fixes patch, already live: passed, 94 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: passed, 91 out of 100, checked 2 Jan. Earlier test copy of the first look at the design, not the live one: passed, 90 out of 100, checked 2 Jan.",
-      "live_link": "zeus4127.github.io/granite-belt-3d",
-      "last_score": 93
+      "score_words": "Live website: passed, 93 out of 100, checked 3 Jan.",
+      "state": "Live website: passed, 93 out of 100, checked 3 Jan. Small 3d shop fixes patch, already live: passed, 94 out of 100, checked 2 Jan. Earlier test copy of the website, not the live one: passed, 91 out of 100, checked 2 Jan. Earlier test copy of the first look at the design, not the live one: passed, 90 out of 100, checked 2 Jan.",
+      "live_link": "zeus4127.github.io/granite-belt-3d"
     }
   ],
-  "score_history": [],
+  "score_history": [
+    {
+      "date": "2027-01-03",
+      "score": 93,
+      "what": "Live website check"
+    }
+  ],
   "report": [
     {
-      "date": "2027-01-02",
-      "text": "Small 3d shop fixes patch, already live: passed, 94 out of 100, checked 2 Jan."
+      "date": "2027-01-03",
+      "text": "Live website: passed, 93 out of 100, checked 3 Jan."
     },
     {
       "date": "2027-01-02",
-      "text": "Last live website check: passed, 93 out of 100, checked 2 Jan. It has changed since, so it needs a fresh check."
+      "text": "Small 3d shop fixes patch, already live: passed, 94 out of 100, checked 2 Jan."
     },
     {
       "date": "2027-01-02",
@@ -50,7 +55,7 @@
   "ideas": [],
   "ready_score": null,
   "metrics": {
-    "look": null,
+    "look": 93,
     "gate": 74
   }
 }
