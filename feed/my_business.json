@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-02T09:09:11Z",
+ "made_at": "2027-01-02T09:14:44Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T09:06:23Z",
+   "heard_at": "2027-01-02T09:11:15Z",
    "jobs": [],
    "now": "Looking after 8 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Social Manager",
-     "at": "2027-01-02T09:06:23Z",
+     "result": "the business systems",
+     "at": "2027-01-02T09:11:15Z",
      "where": null
     }
    ],
@@ -49,7 +49,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T09:02:17Z",
+   "heard_at": "2027-01-02T09:11:15Z",
    "jobs": [
     {
      "what": "Working on the business systems",
@@ -77,6 +77,16 @@
      "kind": "check",
      "since": "2027-01-02T08:46:05Z",
      "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Checker",
+     "where": "Main computer"
+    },
+    {
+     "what": "Working on the shared rule files",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-02T09:11:15Z",
+     "checked_by": "Builder AI",
      "long": false,
      "by": "Main Computer Checker",
      "where": "Main computer"
@@ -233,22 +243,11 @@
    "name": "Studio Hull Manager",
    "role": "The website design business: its site, sample designs and app",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T08:41:24Z",
-   "jobs": [
-    {
-     "what": "Checking Studio Hull",
-     "for": "Studio Hull",
-     "kind": "check",
-     "since": "2027-01-02T08:41:24Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T09:12:21Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -257,13 +256,13 @@
      "result": "Passed at 96"
     },
     {
-     "what": "Work on Studio Hull",
-     "result": "Finished",
-     "at": "2027-01-02T07:39:43Z",
+     "what": "Check of Studio Hull",
+     "result": "Check finished",
+     "at": "2027-01-02T09:12:21Z",
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -620,7 +619,7 @@
    "ai": "checker",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T09:02:17Z",
+   "heard_at": "2027-01-02T09:11:15Z",
    "jobs": [
     {
      "what": "Checking a video clip",
@@ -628,6 +627,14 @@
      "kind": "check",
      "since": "2027-01-02T08:46:05Z",
      "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Working on the shared rule files",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-02T09:11:15Z",
+     "checked_by": "Builder AI",
      "long": false
     }
    ],
@@ -644,7 +651,7 @@
      "where": "Main computer"
     }
    ],
-   "next": "Writes down pass or fail"
+   "next": "Hands it over for a separate check"
   },
   {
    "id": "builder-second",
@@ -682,7 +689,7 @@
    "ai": "checker",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T08:59:29Z",
+   "heard_at": "2027-01-02T09:12:21Z",
    "jobs": [
     {
      "what": "Working on Granite Thunder",
@@ -690,14 +697,6 @@
      "kind": "build",
      "since": "2027-01-02T08:24:30Z",
      "checked_by": "Builder AI",
-     "long": false
-    },
-    {
-     "what": "Checking Studio Hull",
-     "for": "Studio Hull",
-     "kind": "check",
-     "since": "2027-01-02T08:41:24Z",
-     "checked_by": "This job is the check",
      "long": false
     }
    ],
@@ -708,9 +707,9 @@
    "now": null,
    "last": [
     {
-     "what": "Check of the live version (Survive Offline)",
-     "result": "Passed at 95",
-     "at": "2027-01-02T08:59:29Z",
+     "what": "Check of Studio Hull",
+     "result": "Check finished",
+     "at": "2027-01-02T09:12:21Z",
      "where": "Desktop (second computer)"
     }
    ],
@@ -1199,6 +1198,16 @@
     },
     {
      "what": "Working on the shared rule files",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-02T09:11:15Z",
+     "checked_by": "Builder AI",
+     "long": false,
+     "by": "Main Computer Checker",
+     "where": "Main computer"
+    },
+    {
+     "what": "Working on the shared rule files",
      "for": "Social Manager",
      "kind": "build",
      "since": "2027-01-02T09:06:23Z",
@@ -1232,16 +1241,6 @@
      "long": false,
      "by": "Main Computer Checker",
      "where": "Main computer"
-    },
-    {
-     "what": "Checking Studio Hull",
-     "for": "Studio Hull",
-     "kind": "check",
-     "since": "2027-01-02T08:41:24Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
     }
    ]
   },
@@ -1260,6 +1259,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking Studio Hull",
+     "for": "Studio Hull",
+     "kind": "check",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T09:12:21Z",
+     "result": "Check finished"
+    },
     {
      "what": "Checking the business systems",
      "for": "the business systems",
@@ -3063,7 +3071,7 @@
   }
  ],
  "checks_today": {
-  "passed": 76,
+  "passed": 77,
   "failed": 58,
   "unread": 9
  },
