@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T04:39:01Z",
+ "made_at": "2027-01-02T04:44:32Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "11 active jobs. 9 of 16 live projects passed their newest check, 6 not passed, 1 changed since the last check. 1 thing needs you."
+  "detail": "9 active jobs. 9 of 16 live projects passed their newest check, 6 not passed, 1 changed since the last check. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -25,7 +25,7 @@
    "note": "",
    "heard_at": "2027-01-02T04:38:22Z",
    "jobs": [],
-   "now": "Looking after 11 open jobs",
+   "now": "Looking after 9 open jobs",
    "last": [
     {
      "what": "Newest job opened",
@@ -51,7 +51,7 @@
     {
      "what": "Health score for the system only, checked daily at 7:30 am",
      "result": "81 out of 100",
-     "at": "2027-01-02T03:31:37Z",
+     "at": "2027-01-02T04:28:40Z",
      "where": null
     },
     {
@@ -286,22 +286,11 @@
    "name": "Shares and Crypto Manager",
    "role": "The shares and crypto site and app, with pretend money only",
    "group": "project",
-   "state": "working",
-   "note": "Failed its newest check",
-   "heard_at": "2027-01-02T04:26:47Z",
-   "jobs": [
-    {
-     "what": "Checking a private link that should not show",
-     "for": "Shares & Crypto",
-     "kind": "check",
-     "since": "2027-01-02T04:26:47Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    }
-   ],
-   "now": null,
+   "state": "stuck",
+   "note": "Failed its newest check and nobody is on it",
+   "heard_at": "2027-01-02T04:40:14Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -312,11 +301,11 @@
     {
      "what": "Check of a private link that should not show",
      "result": "Check finished",
-     "at": "2027-01-02T03:40:09Z",
-     "where": "Main computer"
+     "at": "2027-01-02T04:40:14Z",
+     "where": "Desktop (second computer)"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Fix it, then check it again",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -362,22 +351,11 @@
    "name": "App Finder Manager",
    "role": "The finder for honest phone apps in Australia",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T04:28:54Z",
-   "jobs": [
-    {
-     "what": "Checking the live version",
-     "for": "App Finder",
-     "kind": "check",
-     "since": "2027-01-02T04:28:54Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T04:43:07Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -386,13 +364,13 @@
      "result": "Passed at 91"
     },
     {
-     "what": "Check of the wording",
+     "what": "Check of the live version",
      "result": "Check finished",
-     "at": "2027-01-02T03:37:57Z",
-     "where": "Main computer"
+     "at": "2027-01-02T04:43:07Z",
+     "where": "Desktop (second computer)"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -422,7 +400,7 @@
    "role": "The survival guide site and apps that work with no internet",
    "group": "project",
    "state": "waiting",
-   "note": "Parked.",
+   "note": "Parked. A passed version is being kept.",
    "heard_at": "2027-01-02T04:27:43Z",
    "jobs": [],
    "now": "Nothing running",
@@ -435,7 +413,7 @@
     },
     {
      "what": "Check of words that are hard to read",
-     "result": "Check finished",
+     "result": "Passed at 89",
      "at": "2027-01-02T04:27:43Z",
      "where": "Desktop (second computer)"
     }
@@ -768,29 +746,13 @@
    "ai": "checker",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T04:38:14Z",
+   "heard_at": "2027-01-02T04:43:07Z",
    "jobs": [
     {
      "what": "Checking the price guide and hazard wording",
      "for": "Acreage Finder",
      "kind": "check",
      "since": "2027-01-02T04:38:14Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
-    {
-     "what": "Checking the live version",
-     "for": "App Finder",
-     "kind": "check",
-     "since": "2027-01-02T04:28:54Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
-    {
-     "what": "Checking a private link that should not show",
-     "for": "Shares & Crypto",
-     "kind": "check",
-     "since": "2027-01-02T04:26:47Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -802,9 +764,9 @@
    "now": null,
    "last": [
     {
-     "what": "Check of six new app styles (Social Manager)",
+     "what": "Check of the live version (App Finder)",
      "result": "Check finished",
-     "at": "2027-01-02T04:38:02Z",
+     "at": "2027-01-02T04:43:07Z",
      "where": "Desktop (second computer)"
     }
    ],
@@ -910,7 +872,7 @@
    "name": "Socials",
    "score": 59,
    "verdict": "fail",
-   "checked_at": "2027-01-02T03:31:37Z",
+   "checked_at": "2027-01-02T04:28:40Z",
    "change": 0,
    "changed_since": false,
    "parts": [
@@ -941,7 +903,7 @@
    ],
    "note": "",
    "light": "bad",
-   "good_until": "2027-01-04T03:31:37Z",
+   "good_until": "2027-01-04T04:28:40Z",
    "live": false
   },
   {
@@ -961,13 +923,13 @@
    "name": "Health",
    "score": 81,
    "verdict": "fail",
-   "checked_at": "2027-01-02T03:31:37Z",
+   "checked_at": "2027-01-02T04:28:40Z",
    "change": 0,
    "changed_since": false,
    "parts": [],
    "note": "The system only, checked daily at 7:30 am. Projects are shown separately.",
    "light": "watch",
-   "good_until": "2027-01-04T03:31:37Z",
+   "good_until": "2027-01-04T04:28:40Z",
    "live": false
   },
   {
@@ -1148,7 +1110,7 @@
    "change": 0,
    "changed_since": false,
    "parts": [],
-   "note": "Parked.",
+   "note": "Parked. A passed version is being kept.",
    "live": true
   },
   {
@@ -1231,6 +1193,11 @@
      "what": "Parked with a known fault. A passed version is being kept. It changed since its last check.",
      "for": "Granite Belt 3D (parked, known fault)",
      "at": "2026-12-30T09:20:49Z"
+    },
+    {
+     "what": "Fix it, then check it again",
+     "for": "Shares & Crypto",
+     "at": "2027-01-02T01:42:00Z"
     },
     {
      "what": "Next main project to start",
@@ -1338,26 +1305,6 @@
      "long": false,
      "by": "Desktop Checker",
      "where": "Desktop (second computer)"
-    },
-    {
-     "what": "Checking the live version",
-     "for": "App Finder",
-     "kind": "check",
-     "since": "2027-01-02T04:28:54Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    },
-    {
-     "what": "Checking a private link that should not show",
-     "for": "Shares & Crypto",
-     "kind": "check",
-     "since": "2027-01-02T04:26:47Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
     }
    ]
   },
@@ -1370,6 +1317,24 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the live version",
+     "for": "App Finder",
+     "kind": "check",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T04:43:07Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Checking a private link that should not show",
+     "for": "Shares & Crypto",
+     "kind": "check",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T04:40:14Z",
+     "result": "Check finished"
+    },
     {
      "what": "Working on the website fixes",
      "for": "Acreage Finder",
@@ -1413,7 +1378,7 @@
      "by": "Desktop Checker",
      "where": "Desktop (second computer)",
      "at": "2027-01-02T04:27:43Z",
-     "result": "Check finished"
+     "result": "Passed at 89"
     },
     {
      "what": "Checking the live version",
@@ -2579,8 +2544,8 @@
   }
  ],
  "checks_today": {
-  "passed": 50,
-  "failed": 41,
+  "passed": 51,
+  "failed": 42,
   "unread": 6
  },
  "records_missing": 0
