@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-02T13:12:00Z",
+ "made_at": "2027-01-02T13:17:31Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T13:01:58Z",
+   "heard_at": "2027-01-02T13:14:07Z",
    "jobs": [],
    "now": "Looking after 8 open jobs",
    "last": [
     {
      "what": "Newest job opened",
      "result": "the business systems",
-     "at": "2027-01-02T13:01:58Z",
+     "at": "2027-01-02T13:14:07Z",
      "where": null
     }
    ],
@@ -49,7 +49,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T13:08:36Z",
+   "heard_at": "2027-01-02T13:14:07Z",
    "jobs": [
     {
      "what": "Working on the business systems",
@@ -72,6 +72,16 @@
      "where": "Small laptop"
     },
     {
+     "what": "Working on the business systems, on a private copy",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-02T13:14:07Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
+    },
+    {
      "what": "Working on the shared rule files",
      "for": "the business systems",
      "kind": "build",
@@ -79,16 +89,6 @@
      "checked_by": "Checker AI",
      "long": false,
      "by": "Main Computer Builder",
-     "where": "Main computer"
-    },
-    {
-     "what": "Checking the business systems",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-02T13:01:58Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
      "where": "Main computer"
     }
    ],
@@ -101,9 +101,9 @@
      "where": null
     },
     {
-     "what": "Check of a lightning clip",
+     "what": "Check of the business systems",
      "result": "Did not pass",
-     "at": "2027-01-02T13:08:36Z",
+     "at": "2027-01-02T13:14:07Z",
      "where": "Main computer"
     }
    ],
@@ -605,7 +605,7 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T13:01:42Z",
+   "heard_at": "2027-01-02T13:14:07Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
@@ -614,6 +614,14 @@
      "since": "2027-01-02T10:05:18Z",
      "checked_by": "Checker AI",
      "long": true
+    },
+    {
+     "what": "Working on the business systems, on a private copy",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-02T13:14:07Z",
+     "checked_by": "Checker AI",
+     "long": false
     },
     {
      "what": "Working on the shared rule files",
@@ -644,16 +652,8 @@
    "ai": "checker",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T13:08:36Z",
+   "heard_at": "2027-01-02T13:14:07Z",
    "jobs": [
-    {
-     "what": "Checking the business systems",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-02T13:01:58Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
     {
      "what": "Working on the backup copy of footage and music",
      "for": "Granite Storms",
@@ -670,9 +670,9 @@
    "now": null,
    "last": [
     {
-     "what": "Check of a lightning clip (the business systems)",
+     "what": "Check of the business systems",
      "result": "Did not pass",
-     "at": "2027-01-02T13:08:36Z",
+     "at": "2027-01-02T13:14:07Z",
      "where": "Main computer"
     }
    ],
@@ -1185,6 +1185,16 @@
      "where": "Main computer"
     },
     {
+     "what": "Working on the business systems, on a private copy",
+     "for": "the business systems",
+     "kind": "build",
+     "since": "2027-01-02T13:14:07Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
+    },
+    {
      "what": "Working on the shared rule files",
      "for": "the business systems",
      "kind": "build",
@@ -1221,16 +1231,6 @@
    "name": "Being checked",
    "items": [
     {
-     "what": "Checking the business systems",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-02T13:01:58Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
-    },
-    {
      "what": "Checking the privacy page",
      "for": "Granite Belt 3D",
      "kind": "check",
@@ -1257,6 +1257,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
+     "at": "2027-01-02T13:14:07Z",
+     "result": "Did not pass"
+    },
     {
      "what": "Checking a lightning clip",
      "for": "the business systems",
@@ -1324,7 +1333,7 @@
  ],
  "checks_today": {
   "passed": 0,
-  "failed": 1,
+  "failed": 2,
   "unread": 2
  },
  "records_missing": 0
