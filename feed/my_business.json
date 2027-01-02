@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T08:52:47Z",
+ "made_at": "2027-01-02T08:58:19Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "10 active jobs. 11 of 16 live projects passed their newest check, 3 not passed, 2 changed since the last check. 2 things need you."
+  "detail": "8 active jobs. 11 of 16 live projects passed their newest check, 3 not passed, 2 changed since the last check. 2 things need you."
  },
  "needs_you": [
   {
@@ -30,7 +30,7 @@
    "note": "",
    "heard_at": "2027-01-02T08:50:12Z",
    "jobs": [],
-   "now": "Looking after 10 open jobs",
+   "now": "Looking after 8 open jobs",
    "last": [
     {
      "what": "Newest job opened",
@@ -117,7 +117,7 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-02T08:47:24Z",
+   "heard_at": "2027-01-02T08:56:33Z",
    "jobs": [
     {
      "what": "Working on Social Manager",
@@ -128,16 +128,6 @@
      "long": false,
      "by": "Laptop Builder",
      "where": "Laptop"
-    },
-    {
-     "what": "Working on a picture clip for a song",
-     "for": "Granite Thunder",
-     "kind": "build",
-     "since": "2027-01-02T03:40:23Z",
-     "checked_by": "Checker AI",
-     "long": true,
-     "by": "Main Computer Builder",
-     "where": "Main computer"
     },
     {
      "what": "Working on Granite Thunder",
@@ -171,9 +161,9 @@
      "result": "Passed at 93"
     },
     {
-     "what": "Work on Social Manager",
+     "what": "Work on a picture clip for a song (Granite Thunder)",
      "result": "Finished",
-     "at": "2027-01-02T08:24:30Z",
+     "at": "2027-01-02T08:56:33Z",
      "where": "Main computer"
     }
    ],
@@ -206,22 +196,11 @@
    "name": "My Progress Manager",
    "role": "This app: the project cards, the scores and this business map",
    "group": "project",
-   "state": "working",
-   "note": "Failed its newest check",
-   "heard_at": "2027-01-02T08:41:20Z",
-   "jobs": [
-    {
-     "what": "Checking the counts of checks and AI use",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-02T08:41:20Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
-    }
-   ],
-   "now": null,
+   "state": "stuck",
+   "note": "Failed its newest check and nobody is on it",
+   "heard_at": "2027-01-02T08:57:08Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -230,13 +209,13 @@
      "result": "Did not pass at 78"
     },
     {
-     "what": "Work on the counts of checks and AI use",
-     "result": "Finished",
-     "at": "2027-01-02T08:41:20Z",
+     "what": "Check of the counts of checks and AI use",
+     "result": "Check finished",
+     "at": "2027-01-02T08:57:08Z",
      "where": "Main computer"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Fix it, then check it again",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -625,53 +604,36 @@
    "id": "builder-main",
    "ai": "builder",
    "computer": "main",
-   "state": "working",
-   "heard_at": "2027-01-02T08:50:01Z",
-   "jobs": [
-    {
-     "what": "Working on a picture clip for a song",
-     "for": "Granite Thunder",
-     "kind": "build",
-     "since": "2027-01-02T03:40:23Z",
-     "checked_by": "Checker AI",
-     "long": true
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-02T08:56:33Z",
+   "jobs": [],
    "problems": 2,
    "name": "Main Computer Builder",
    "role": "Builds and fixes things on the main computer",
    "checked_by": "Checker AI, a different AI",
-   "now": null,
+   "now": "Nothing running",
    "last": [
     {
-     "what": "Work on the business systems, on a private copy (the business systems)",
+     "what": "Work on a picture clip for a song (Granite Thunder)",
      "result": "Finished",
-     "at": "2027-01-02T08:50:01Z",
+     "at": "2027-01-02T08:56:33Z",
      "where": "Main computer"
     }
    ],
-   "next": "Hands it over for a separate check"
+   "next": "No next job on record"
   },
   {
    "id": "checker-main",
    "ai": "checker",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T08:50:12Z",
+   "heard_at": "2027-01-02T08:57:08Z",
    "jobs": [
     {
      "what": "Checking a video clip",
      "for": "the business systems",
      "kind": "check",
      "since": "2027-01-02T08:46:05Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
-    {
-     "what": "Checking the counts of checks and AI use",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-02T08:41:20Z",
      "checked_by": "This job is the check",
      "long": false
     },
@@ -691,9 +653,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on Social Manager",
-     "result": "Finished",
-     "at": "2027-01-02T08:24:30Z",
+     "what": "Check of the counts of checks and AI use (My Progress)",
+     "result": "Check finished",
+     "at": "2027-01-02T08:57:08Z",
      "where": "Main computer"
     }
    ],
@@ -1180,6 +1142,11 @@
      "at": "2027-01-02T06:39:45Z"
     },
     {
+     "what": "Fix it, then check it again",
+     "for": "My Progress",
+     "at": "2027-01-02T05:02:14Z"
+    },
+    {
      "what": "Check it again, it changed since its last check",
      "for": "Shares & Crypto",
      "at": "2027-01-02T07:55:25Z"
@@ -1226,16 +1193,6 @@
      "where": "Small laptop"
     },
     {
-     "what": "Working on a picture clip for a song",
-     "for": "Granite Thunder",
-     "kind": "build",
-     "since": "2027-01-02T03:40:23Z",
-     "checked_by": "Checker AI",
-     "long": true,
-     "by": "Main Computer Builder",
-     "where": "Main computer"
-    },
-    {
      "what": "Working on Granite Thunder",
      "for": "Granite Thunder",
      "kind": "build",
@@ -1256,16 +1213,6 @@
      "for": "the business systems",
      "kind": "check",
      "since": "2027-01-02T08:46:05Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
-    },
-    {
-     "what": "Checking the counts of checks and AI use",
-     "for": "My Progress",
-     "kind": "check",
-     "since": "2027-01-02T08:41:20Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Main Computer Checker",
@@ -1318,6 +1265,24 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the counts of checks and AI use",
+     "for": "My Progress",
+     "kind": "check",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
+     "at": "2027-01-02T08:57:08Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Working on a picture clip for a song",
+     "for": "Granite Thunder",
+     "kind": "build",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
+     "at": "2027-01-02T08:56:33Z",
+     "result": "Finished"
+    },
     {
      "what": "Working on the business systems, on a private copy",
      "for": "the business systems",
