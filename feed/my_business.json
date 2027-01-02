@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T07:55:30Z",
+ "made_at": "2027-01-02T08:01:02Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "11 active jobs. 11 of 16 live projects passed their newest check, 4 not passed, 1 changed since the last check. 2 things need you."
+  "detail": "8 active jobs. 11 of 16 live projects passed their newest check, 4 not passed, 1 changed since the last check. 2 things need you."
  },
  "needs_you": [
   {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T07:51:07Z",
+   "heard_at": "2027-01-02T07:59:19Z",
    "jobs": [],
-   "now": "Looking after 11 open jobs",
+   "now": "Looking after 8 open jobs",
    "last": [
     {
      "what": "Newest job opened",
      "result": "Granite Storms",
-     "at": "2027-01-02T07:51:07Z",
+     "at": "2027-01-02T07:59:19Z",
      "where": null
     }
    ],
@@ -97,7 +97,7 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-02T07:51:07Z",
+   "heard_at": "2027-01-02T07:59:19Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
@@ -110,40 +110,20 @@
      "where": "Main computer"
     },
     {
-     "what": "Checking Social Manager",
+     "what": "Working on Social Manager",
      "for": "Social Manager",
-     "kind": "check",
-     "since": "2027-01-02T07:47:58Z",
-     "checked_by": "This job is the check",
+     "kind": "build",
+     "since": "2027-01-02T07:58:44Z",
+     "checked_by": "Builder AI",
      "long": false,
      "by": "Main Computer Checker",
      "where": "Main computer"
     },
     {
-     "what": "Working on Granite Storms, last try",
-     "for": "Granite Storms",
-     "kind": "build",
-     "since": "2027-01-02T07:51:07Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Desktop Builder",
-     "where": "Desktop (second computer)"
-    },
-    {
-     "what": "Checking a video clip",
-     "for": "Granite Thunder",
-     "kind": "check",
-     "since": "2027-01-02T07:49:38Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    },
-    {
-     "what": "Checking a video clip",
+     "what": "Checking Granite Storms",
      "for": "Granite Storms",
      "kind": "check",
-     "since": "2027-01-02T07:23:55Z",
+     "since": "2027-01-02T07:59:19Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Desktop Checker",
@@ -171,10 +151,10 @@
      "result": "Passed at 93"
     },
     {
-     "what": "Work on Social Manager",
+     "what": "Work on Granite Storms, last try (Granite Storms)",
      "result": "Finished",
-     "at": "2027-01-02T07:47:57Z",
-     "where": "Main computer"
+     "at": "2027-01-02T07:59:19Z",
+     "where": "Desktop (second computer)"
     }
    ],
    "next": "A separate check by a different AI",
@@ -336,22 +316,11 @@
    "name": "Shares and Crypto Manager",
    "role": "The shares and crypto site and app, with pretend money only",
    "group": "project",
-   "state": "working",
-   "note": "Failed its newest check",
-   "heard_at": "2027-01-02T07:41:01Z",
-   "jobs": [
-    {
-     "what": "Checking the live version",
-     "for": "Shares & Crypto",
-     "kind": "check",
-     "since": "2027-01-02T07:41:01Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    }
-   ],
-   "now": null,
+   "state": "stuck",
+   "note": "Failed its newest check and nobody is on it",
+   "heard_at": "2027-01-02T07:58:20Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -360,13 +329,13 @@
      "result": "Did not pass at 83"
     },
     {
-     "what": "Check of Shares & Crypto",
+     "what": "Check of the live version",
      "result": "Check finished",
-     "at": "2027-01-02T07:21:46Z",
-     "where": "Main computer"
+     "at": "2027-01-02T07:58:20Z",
+     "where": "Desktop (second computer)"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Fix it, then check it again",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -688,14 +657,14 @@
    "ai": "checker",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T07:47:58Z",
+   "heard_at": "2027-01-02T07:58:44Z",
    "jobs": [
     {
-     "what": "Checking Social Manager",
+     "what": "Working on Social Manager",
      "for": "Social Manager",
-     "kind": "check",
-     "since": "2027-01-02T07:47:58Z",
-     "checked_by": "This job is the check",
+     "kind": "build",
+     "since": "2027-01-02T07:58:44Z",
+     "checked_by": "Builder AI",
      "long": false
     }
    ],
@@ -706,73 +675,48 @@
    "now": null,
    "last": [
     {
-     "what": "Work on a video clip (Granite Thunder)",
-     "result": "Finished",
-     "at": "2027-01-02T07:32:38Z",
+     "what": "Check of Social Manager",
+     "result": "Check finished",
+     "at": "2027-01-02T07:58:20Z",
      "where": "Main computer"
     }
    ],
-   "next": "Writes down pass or fail"
+   "next": "Hands it over for a separate check"
   },
   {
    "id": "builder-second",
    "ai": "builder",
    "computer": "second",
-   "state": "working",
-   "heard_at": "2027-01-02T07:51:07Z",
-   "jobs": [
-    {
-     "what": "Working on Granite Storms, last try",
-     "for": "Granite Storms",
-     "kind": "build",
-     "since": "2027-01-02T07:51:07Z",
-     "checked_by": "Checker AI",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-02T07:59:19Z",
+   "jobs": [],
    "problems": 0,
    "name": "Desktop Builder",
    "role": "Builds and fixes things on the desktop, the second computer",
    "checked_by": "Checker AI, a different AI",
-   "now": null,
+   "now": "Nothing running",
    "last": [
     {
-     "what": "Check of a video clip (the business systems)",
-     "result": "Check finished",
-     "at": "2027-01-02T07:49:38Z",
+     "what": "Work on Granite Storms, last try (Granite Storms)",
+     "result": "Finished",
+     "at": "2027-01-02T07:59:19Z",
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "Hands it over for a separate check"
+   "next": "No next job on record"
   },
   {
    "id": "checker-second",
    "ai": "checker",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T07:49:38Z",
+   "heard_at": "2027-01-02T07:59:19Z",
    "jobs": [
     {
-     "what": "Checking a video clip",
-     "for": "Granite Thunder",
-     "kind": "check",
-     "since": "2027-01-02T07:49:38Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
-    {
-     "what": "Checking the live version",
-     "for": "Shares & Crypto",
-     "kind": "check",
-     "since": "2027-01-02T07:41:01Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
-    {
-     "what": "Checking a video clip",
+     "what": "Checking Granite Storms",
      "for": "Granite Storms",
      "kind": "check",
-     "since": "2027-01-02T07:23:55Z",
+     "since": "2027-01-02T07:59:19Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -784,9 +728,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on the plan (Social Manager)",
-     "result": "Finished",
-     "at": "2027-01-02T07:32:38Z",
+     "what": "Check of a video clip (Granite Storms)",
+     "result": "Check finished",
+     "at": "2027-01-02T07:59:19Z",
      "where": "Desktop (second computer)"
     }
    ],
@@ -1190,6 +1134,11 @@
      "at": "2027-01-02T05:02:14Z"
     },
     {
+     "what": "Fix it, then check it again",
+     "for": "Shares & Crypto",
+     "at": "2027-01-02T04:39:40Z"
+    },
+    {
      "what": "Next main project to start",
      "for": "Track Edge",
      "at": null
@@ -1241,14 +1190,14 @@
      "where": "Main computer"
     },
     {
-     "what": "Working on Granite Storms, last try",
-     "for": "Granite Storms",
+     "what": "Working on Social Manager",
+     "for": "Social Manager",
      "kind": "build",
-     "since": "2027-01-02T07:51:07Z",
-     "checked_by": "Checker AI",
+     "since": "2027-01-02T07:58:44Z",
+     "checked_by": "Builder AI",
      "long": false,
-     "by": "Desktop Builder",
-     "where": "Desktop (second computer)"
+     "by": "Main Computer Checker",
+     "where": "Main computer"
     }
    ]
   },
@@ -1277,40 +1226,10 @@
      "where": "Laptop"
     },
     {
-     "what": "Checking Social Manager",
-     "for": "Social Manager",
-     "kind": "check",
-     "since": "2027-01-02T07:47:58Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
-    },
-    {
-     "what": "Checking a video clip",
-     "for": "Granite Thunder",
-     "kind": "check",
-     "since": "2027-01-02T07:49:38Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    },
-    {
-     "what": "Checking the live version",
-     "for": "Shares & Crypto",
-     "kind": "check",
-     "since": "2027-01-02T07:41:01Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    },
-    {
-     "what": "Checking a video clip",
+     "what": "Checking Granite Storms",
      "for": "Granite Storms",
      "kind": "check",
-     "since": "2027-01-02T07:23:55Z",
+     "since": "2027-01-02T07:59:19Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Desktop Checker",
@@ -1333,6 +1252,51 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on Granite Storms, last try",
+     "for": "Granite Storms",
+     "kind": "build",
+     "by": "Desktop Builder",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T07:59:19Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Checking a video clip",
+     "for": "Granite Storms",
+     "kind": "check",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T07:59:19Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Checking Social Manager",
+     "for": "Social Manager",
+     "kind": "check",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
+     "at": "2027-01-02T07:58:20Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Checking a video clip",
+     "for": "Granite Thunder",
+     "kind": "check",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T07:58:20Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Checking the live version",
+     "for": "Shares & Crypto",
+     "kind": "check",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T07:58:20Z",
+     "result": "Check finished"
+    },
     {
      "what": "Checking a video clip",
      "for": "the business systems",
@@ -2974,9 +2938,9 @@
   }
  ],
  "checks_today": {
-  "passed": 67,
-  "failed": 55,
-  "unread": 8
+  "passed": 68,
+  "failed": 56,
+  "unread": 9
  },
  "records_missing": 0
 }
