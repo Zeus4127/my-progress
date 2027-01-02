@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-JEUvBNi9CPGOo5g6UO2E2zHU3TMwVCDiPIswpiXlto8='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-YUEud5nfvWlJW/8z/8BfC5mwu/AbrJRNVwesuukY16Y='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
 <title>My Progress</title>
 <meta name="description" content="Private progress tracker for live sites, apps, games and system health. Honest checker scores, current work queue, and Design options.">
 <link rel="icon" href="data:,">
@@ -460,7 +460,7 @@ div.th{display:grid;place-items:center;font:800 20px var(--disp);color:var(--k);
 .sh-prow b{font:800 max(13.5px,var(--min)) var(--mono);color:var(--acct,var(--acc));font-variant-numeric:tabular-nums}
 .sh-prow .tr{grid-column:1/-1;height:8px;margin-right:6px}.sh-prow .tr i::after{width:12px;height:12px;top:-2px}
 .sh-fleet{display:grid;grid-template-columns:1fr;gap:8px}
-@media(min-width:620px){.sh-fleet{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:620px){.sh-fleet{grid-template-columns:repeat(2,1fr)}}
 .sh-lap{border:1px solid var(--line);border-radius:14px;background:color-mix(in srgb,var(--deep) 74%,var(--panel));padding:10px 12px}
 .sh-lap b{display:block;font:800 max(14px,var(--min)) var(--disp);font-stretch:var(--stretch)}
 .sh-lap small{display:block;font:600 max(12px,var(--min)) var(--mono);color:var(--ok);margin-top:3px}
@@ -531,11 +531,11 @@ div.th{display:grid;place-items:center;font:800 20px var(--disp);color:var(--k);
 @media(max-width:859px){h1,h2{overflow-wrap:break-word}.gl .kv{display:flex;flex-wrap:wrap}.gl .kv>div{flex:1 1 calc(50% - 6px);min-width:min-content}.idea .r1,.it .r1,.sec{flex-wrap:wrap}.idea .r1 small{flex:1 1 0;min-width:min-content}.idea .r1 .tag,.sec>span{max-width:100%;white-space:normal}.top{flex-wrap:wrap}.top .chip{max-width:100%;white-space:normal}.b-live,.sec .tag{white-space:normal;max-width:100%}.sh-card-top{display:flex;flex-wrap:wrap;justify-content:space-between}.mr1{flex-wrap:wrap}}
 @media(min-width:860px){.tabs,.tabs-gap{display:none}}
 </style>
-<link rel="stylesheet" href="business.css?v=20270102a"></head><body>
+<link rel="stylesheet" href="business.css?v=20270102b"></head><body>
 <div id="app"></div>
 <div class="shade" id="shade" role="dialog" aria-modal="true" aria-label="Options"><div class="sheet" id="sheet"></div></div>
 <script src="data.js"></script>
-<script src="business.js?v=20270102a"></script>
+<script src="business.js?v=20270102b"></script>
 <script>
 /* ---------- defensive globals, agreed schema & ONE shared Sydney clock ---------- */
 if(typeof P==="undefined")window.P=[];
@@ -662,6 +662,10 @@ const avg=a=>a.length?Math.round(a.reduce((x,y)=>x+y,0)/a.length):null;
 const isLiveFail=p=>!!(p&&p.g=="live"&&(p.it.some(d=>d.k=="fail")||/^live [^:]+:\s*not passed/i.test(p.now||"")));
 const failScoreOf=p=>{const d=p&&p.it.find(x=>x.k=="fail"&&x.fs!=null);return d?Math.round(d.fs):null};
 const lastScoreOf=p=>{const d=p&&p.it.find(x=>x.k=="outdated"&&x.ls!=null);return d?Math.round(d.ls):null};
+/* a parked project still counts among the live ones, so its fail is counted and named too */
+const isParkedFail=p=>!!(p&&p.id!="system"&&p.g=="paused"&&p.it.some(d=>d.k=="fail"));
+const failName=p=>p.n+(p.g=="paused"?" (parked)":"");
+const outdatedN=()=>ALL.filter(d=>d.k=="outdated").length;
 const isLiveOutdated=p=>!!(p&&p.g=="live"&&p.it.some(d=>d.k=="outdated"));
 const cardStateCls=p=>isLiveFail(p)?"fail":isLiveOutdated(p)?"warn":(p.g=="live"&&liveScoreOf(p)==null?"idea":(SG[p.g]?p.g:"idea"));
 const cardStateTxt=p=>isLiveFail(p)?"Live · Not passed":(p.id=="parked"?"Parked":(SG[p.g]||p.g));
@@ -675,10 +679,11 @@ const sayCmdOf=p=>{
 };
 const waitBodyOf=p=>String(p&&p.need||"").trim().replace(/\s*Type:\s*yes push:.*$/i,"").trim();
 const liveFailLine=()=>{
- if(!LIVE_FAILS.length)return"";
- const shown=LIVE_FAILS.slice(0,6).map(p=>p.n).join(", ");
+ const old=outdatedN(),oldTxt=old?` ${old} changed since ${old==1?"its":"their"} last check.`:"";
+ if(!LIVE_FAILS.length)return oldTxt;
+ const shown=LIVE_FAILS.slice(0,6).map(failName).join(", ");
  const more=LIVE_FAILS.length>6?` + ${LIVE_FAILS.length-6} more`:"";
- return ` ${LIVE_FAILS.length} not passed: ${shown}${more}.`;
+ return ` ${LIVE_FAILS.length} not passed: ${shown}${more}.${oldTxt}`;
 };
 /* ONE list of what is waiting on you: yeses come from the project cards, everything else from My business. Every count on the site is the length of this list. */
 /* right after an update a phone can hold the new page with the older map file for one load, so neither may lean on the other blindly */
@@ -702,7 +707,7 @@ function recompute(){
  BUILD=P.filter(p=>p.g=="build").length;
  NEED=P.filter(p=>p.need&&p.id!="system");
  NOTICES=P.filter(p=>p.need&&p.id=="system");
- LIVE_FAILS=P.filter(p=>isLiveFail(p)).sort((a,b)=>a.n.localeCompare(b.n));
+ LIVE_FAILS=P.filter(p=>isLiveFail(p)||isParkedFail(p)).sort((a,b)=>a.n.localeCompare(b.n));
  NEWS=P.filter(p=>p.id!="system").flatMap(p=>p.rep.map(r=>({d:r[0],t:r[1],p}))).sort((a,b)=>String(b.d).localeCompare(String(a.d)));
  const activeBelow=SCORED.filter(d=>d.s<d.pm&&(d.g=="live"||d.g=="build"));
  const pool=activeBelow.length?activeBelow:SCORED.filter(d=>d.s<d.pm);
@@ -872,7 +877,7 @@ const miniMetricsOf=p=>{
 const barCls=v=>v==null?"n":v>=85?"g":v>=70?"m":"b";
 const miniBarsHtml=p=>{
  const m=miniMetricsOf(p);
- const rows=[["Look",m.look],["Area",m.gate]];
+ const rows=[["Look",m.look],["Area health",m.gate]];
  if(m.biz!=null)rows.push(["Biz",m.biz]);
  return `<div class="po-bars" aria-label="Look and area health scores">${rows.map(([lbl,val])=>`<div class="po-bar-i ${barCls(val)}"><div class="po-bar-h"><span>${lbl}</span><b>${val==null?"–":val}</b></div><span class="po-bar-t"><i style="width:${val==null?0:Math.min(100,val)}%"></i></span></div>`).join("")}</div>`;
 };
@@ -936,7 +941,7 @@ const pctOf=p=>p.pct==null?"":`<b>${p.pct}%</b>`;
 const siteAttrs=p=>linkOf(p)?`href="https://${linkOf(p)}/" target="_blank" rel="noopener noreferrer"`:`href="#p-${p.id}"`;
 const bigPart=p=>`<img src="img/live/${p.id}-l.webp" alt="${esc(p.n)} wide preview">`;
 const capPart=p=>`<div><h2>${esc(p.n)}</h2><div class="bits"><span>${esc(cardStateTxt(p))}</span>${p.pct==null?"":`<span class="bar"><i style="width:${p.pct}%"></i></span><span>${p.pct>=100?(p.gs?"Goal reached":"Passed"):p.pct+"% "+toGoal(p)}</span>`}</div><p><b>${p.now?"Now":"Next"}:</b> ${esc(p.now||p.nxt||"Nothing planned.")}</p></div><div class="two">${linkOf(p)?`<a class="main" ${siteAttrs(p)}>Open it</a>`:""}<button data-go="p-${p.id}">See progress</button></div>`;
-function liveTop(verdict,moves){const L=reelList(),p=L.find(x=>x.id==pick)||L[0];if(!p)return"";const liveProj=P.filter(x=>x.g=="live"&&x.id!="system").length,buildProj=P.filter(x=>x.g=="build").length;requestAnimationFrame(wireTop);
+function liveTop(verdict,moves){const L=reelList(),p=L.find(x=>x.id==pick)||L[0];if(!p)return"";const liveProj=ALL.length,buildProj=P.filter(x=>x.g=="build").length;requestAnimationFrame(wireTop);
  return `<div class="lh"><div class="say"><div><div class="dt">All your work · ${sydHeaderDate(Date.now())}</div>
  <h1><span>${liveProj} live.</span><span>${buildProj} being built.</span></h1>
  <p class="sum">${verdict}</p></div>
@@ -1024,8 +1029,8 @@ const shTopStrip=()=>{
 };
 const shHomeStrip=()=>"";
 /* the job limit is read from the computers themselves, so it can never disagree with the boxes under it */
-/* the health score is a snapshot: its counts always carry the time they were taken, because Home counts from the newest checks */
-const scoredLine=h=>h.status_text?`${h.scored_at?"When scored, "+fmtChecked(h.scored_at)+": ":""}${h.status_text}`:"";
+/* the refresh brings the counts up to date between scores, and marks them when they moved */
+const scoredLine=h=>{const t=String(h.status_text||""),now=t.replace(/^(\d+ of \d+ passed\. )?Now: /,"");return t?(now!=t||!h.scored_at?now:`${t} Scored ${fmtChecked(h.scored_at)}.`):""};
 const jobLimit=h=>{const w=[...new Set((h.fleet||[]).map(f=>(String(f.wip).match(/\d+/)||[])[0]).filter(Boolean))];return w.length==1?`Up to ${w[0]} jobs each`:"Now"};
 function shFullSections(){
  const rawH=typeof SECTORS_HEALTH=="object"&&SECTORS_HEALTH?SECTORS_HEALTH:null;
@@ -1044,7 +1049,7 @@ function shFullSections(){
  const whyBox=alerts.length?`<section class="full"><div class="sec" style="margin-top:10px"><h3>Why health is ${esc(fr.label)} (${scoreTxt}/100)</h3><span class="tag ${cls=="amb"?"m":cls=="red"?"b":"g"}">${alertCount} ${alertCount==1?"reason":"reasons"}</span></div><div class="pad">${h.status_text?`<p class="note" style="margin:0 0 8px;padding:0;color:var(--ink)">${esc(scoredLine(h))}</p>`:""}${alertHtml}</div></section>`:"";
  return `${whyBox}<section class="full"><div class="sec" style="margin-top:10px"><h3>Health by area (${scoreTxt}/100)</h3><span class="tag ${cls=="amb"?"m":cls=="red"?"b":"g"}">${esc(fr.label)}${h.tests_passed?" · "+esc(h.tests_passed):""}</span></div><div class="pad"><div class="sh-grid">${cards}</div>${h.tests_note?`<p class="note" style="margin:10px 2px 0;padding:0">${esc(h.tests_note)}</p>`:""}<p class="note" style="margin:10px 2px 0;padding:0">${esc(h.cadence||"Turns amber after 24h and red after 7 days without a fresh check.")} · ${h.projects_sorted} projects checked · Target ${h.target_score}+</p></div></section>
  <section><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>Score breakdown</b><small>${scoreTxt}/100 overall · tap to view</small></span><i aria-hidden="true"></i></summary><div class="sec"><h3>Score breakdown</h3><span>20 pts each</span></div><div class="pad"><div class="box sh-pillars">${pillars}</div></div></details></section>
- <section><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>Computers &amp; notices</b><small>${(h.fleet||[]).length} computers · ${alertCount} ${alertCount==1?"notice":"notices"}</small></span><i aria-hidden="true"></i></summary><div class="sec"><h3>Computers &amp; notices</h3><span>${esc(jobLimit(h))}</span></div><div class="pad"><div class="sh-fleet">${fleet}</div>${alerts.length&&h.scored_at?`<p class="note" style="margin:0 0 8px;padding:0">When scored, ${esc(fmtChecked(h.scored_at))}:</p>`:""}${alertHtml}</div></details></section>`;
+ <section><details class="mp-fold"${openAttr}><summary class="mp-fsum"><span><b>Computers &amp; notices</b><small>${(h.fleet||[]).length} computers · ${alertCount} ${alertCount==1?"notice":"notices"}</small></span><i aria-hidden="true"></i></summary><div class="sec"><h3>Computers &amp; notices</h3><span>${esc(jobLimit(h))}</span></div><div class="pad"><div class="sh-fleet">${fleet}</div>${alerts.length&&h.scored_at?`<p class="note" style="margin:0 0 8px;padding:0">Health score from ${esc(fmtChecked(h.scored_at))}. Project counts are from the newest checks.</p>`:""}${alertHtml}</div></details></section>`;
 }
 function home(){
  const projs=userProjects();
@@ -1066,7 +1071,7 @@ function home(){
  const newIdeas=IDEAS.filter(x=>x.s=="New");
  const waitHtml=forYouN()?forYou().map(n=>`<button class="act" data-go="${n.go}"><span><b>${esc(n.t)}</b><small>${esc(n.b)}</small>${n.say?`<span class="act-cmd">Type: ${esc(n.say)}</span>`:""}</span><i>›</i></button>`).join(""):`<div class="empty-ok">${noJobsTxt()}</div>`;
  const noticeHtml=NOTICES.map(p=>`<button class="sys-notice" data-go="p-${p.id}"><span><small class="sn-lbl">Backup notice · info</small><b>${esc(p.need)}</b></span><i>›</i></button>`).join("");
- const liveFailsSec=LIVE_FAILS.length?`<section class="full"><div class="sec" id="live-fails"><h3>Live not passed</h3><span>${LIVE_FAILS.length} ${LIVE_FAILS.length==1?"site":"sites"} · tap to open</span></div><div class="pad"><div class="fail-list">${LIVE_FAILS.map(p=>`<button class="fail-chip" data-go="p-${p.id}"><span class="fc-dot" aria-hidden="true"></span><span><b>${esc(p.n)}</b><small>${failScoreOf(p)!=null?`Not passed · ${failScoreOf(p)}/100`:"Live · not passed"}</small></span><i>›</i></button>`).join("")}</div></div></section>`:"";
+ const liveFailsSec=LIVE_FAILS.length?`<section class="full"><div class="sec" id="live-fails"><h3>Live not passed</h3><span>${LIVE_FAILS.length} ${LIVE_FAILS.length==1?"site":"sites"} · tap to open</span></div><div class="pad"><div class="fail-list">${LIVE_FAILS.map(p=>`<button class="fail-chip" data-go="p-${p.id}"><span class="fc-dot" aria-hidden="true"></span><span><b>${esc(failName(p))}</b><small>${failScoreOf(p)!=null?`Not passed · ${failScoreOf(p)}/100`:"Live · not passed"}</small></span><i>›</i></button>`).join("")}</div></div></section>`:"";
  return topbar("","","home")+businessCard()+shTopStrip()+(S.top=="live"&&reelList().length?liveTop(short,moves):`<div class="hero h0">${wall()}${tops[S.top]||tops.gauge}</div>`)+`
  <div class="cols">
  ${shHomeStrip()}

@@ -3,7 +3,7 @@
  * Precaches core data plus the compact Home & Projects thumbnails (~1.2 MB total; skips unviewed
  * wide banners and falls back to the cached compact preview offline).
  */
-const CACHE = "mp-v14-20270102a";
+const CACHE = "mp-v14-20270102b";
 const CORE = [
   "./",
   "./index.html",
@@ -11,8 +11,8 @@ const CORE = [
   "./fonts/saira.woff2",
   "./fonts/public-sans.woff2",
   "./fonts/jetbrains-mono.woff2",
-  "./business.js?v=20270102a",
-  "./business.css?v=20270102a",
+  "./business.js?v=20270102b",
+  "./business.css?v=20270102b",
   "./feed/my_business.json",
   "./feed/list.json",
   "./feed/queue.json",
