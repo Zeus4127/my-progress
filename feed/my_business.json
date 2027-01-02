@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T03:45:56Z",
+ "made_at": "2027-01-02T03:51:22Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "11 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, My Progress, Travel Hull. 2 parked with a known fault: Granite Belt 3D, Bargain Finder. 1 thing needs you."
+  "detail": "10 active jobs. 4 on the work list failed the newest check: Granite Storms, Granite Thunder, My Progress, Travel Hull. 2 parked with a known fault: Granite Belt 3D, Bargain Finder. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -25,7 +25,7 @@
    "note": "",
    "heard_at": "2027-01-02T03:40:38Z",
    "jobs": [],
-   "now": "Looking after 11 open jobs",
+   "now": "Looking after 10 open jobs",
    "last": [
     {
      "what": "Newest job opened",
@@ -258,22 +258,11 @@
    "name": "Track Edge Manager",
    "role": "The race numbers site and app, for practice only",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T03:36:48Z",
-   "jobs": [
-    {
-     "what": "Checking the shared rule files",
-     "for": "Track Edge",
-     "kind": "check",
-     "since": "2027-01-02T03:36:48Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T03:47:48Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -282,13 +271,13 @@
      "result": "Passed at 97"
     },
     {
-     "what": "Work on the shared rule files",
-     "result": "Finished",
-     "at": "2027-01-02T03:27:36Z",
+     "what": "Check of the shared rule files",
+     "result": "Check finished",
+     "at": "2027-01-02T03:47:48Z",
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Next main project to start",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -630,25 +619,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T03:35:11Z",
-   "busy": 16,
-   "memory": 66,
+   "heard_at": "2027-01-02T03:50:11Z",
+   "busy": 8,
+   "memory": 62,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-02T03:35:14Z",
-   "busy": 72,
-   "memory": 32,
+   "heard_at": "2027-01-02T03:50:12Z",
+   "busy": 23,
+   "memory": 30,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-02T03:35:11Z",
-   "busy": 17,
-   "memory": 60,
+   "heard_at": "2027-01-02T03:50:11Z",
+   "busy": 61,
+   "memory": 65,
    "too_busy": false
   }
  ],
@@ -759,21 +748,13 @@
    "ai": "checker",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T03:36:48Z",
+   "heard_at": "2027-01-02T03:47:48Z",
    "jobs": [
     {
      "what": "Checking Social Manager, no exact words for this job yet",
      "for": "Social Manager",
      "kind": "check",
      "since": "2027-01-02T01:56:54Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
-    {
-     "what": "Checking the shared rule files",
-     "for": "Track Edge",
-     "kind": "check",
-     "since": "2027-01-02T03:36:48Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -785,9 +766,9 @@
    "now": null,
    "last": [
     {
-     "what": "A job this page has no exact words for (World Recipe Book)",
+     "what": "Check of the shared rule files (Track Edge)",
      "result": "Check finished",
-     "at": "2027-01-02T03:36:48Z",
+     "at": "2027-01-02T03:47:48Z",
      "where": "Desktop (second computer)"
     }
    ],
@@ -981,10 +962,10 @@
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-02T03:35:11Z",
+   "checked_at": "2027-01-02T03:50:11Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 2:35 pm, 2 Jan: 9 of 9 good.",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 2:50 pm, 2 Jan: 9 of 9 good.",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -1011,7 +992,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-02T04:20:11Z",
+   "good_until": "2027-01-02T04:35:11Z",
    "live": false
   },
   {
@@ -1362,16 +1343,6 @@
      "long": false,
      "by": "Desktop Checker",
      "where": "Desktop (second computer)"
-    },
-    {
-     "what": "Checking the shared rule files",
-     "for": "Track Edge",
-     "kind": "check",
-     "since": "2027-01-02T03:36:48Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
     }
    ]
   },
@@ -1384,6 +1355,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Checking the shared rule files",
+     "for": "Track Edge",
+     "kind": "check",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T03:47:48Z",
+     "result": "Check finished"
+    },
     {
      "what": "Checking Granite Belt 3D, no exact words for this job yet",
      "for": "Granite Belt 3D",
@@ -2464,11 +2444,11 @@
    "name": "Builder AI",
    "used": 50,
    "read_at": "2027-01-02T02:46:00Z",
-   "tone": "good",
+   "tone": "none",
    "forecast": {
-    "state": "on_track",
-    "percent": 95,
-    "at": "2027-01-04T16:00:00Z"
+    "state": "old",
+    "percent": null,
+    "at": null
    }
   },
   {
@@ -2485,7 +2465,7 @@
   }
  ],
  "checks_today": {
-  "passed": 43,
+  "passed": 44,
   "failed": 38,
   "unread": 4
  },
