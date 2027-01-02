@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T06:11:18Z",
+ "made_at": "2027-01-02T06:19:59Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "7 active jobs. 12 of 16 live projects passed their newest check, 4 not passed. 1 thing needs you."
+  "detail": "8 active jobs. 12 of 16 live projects passed their newest check, 4 not passed. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -23,14 +23,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T06:09:12Z",
+   "heard_at": "2027-01-02T06:19:04Z",
    "jobs": [],
-   "now": "Looking after 7 open jobs",
+   "now": "Looking after 8 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Acreage Finder",
-     "at": "2027-01-02T06:09:12Z",
+     "result": "Social Manager",
+     "at": "2027-01-02T06:19:04Z",
      "where": null
     }
    ],
@@ -71,13 +71,23 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-02T05:53:19Z",
+   "heard_at": "2027-01-02T06:19:04Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
      "for": "Granite Thunder",
      "kind": "build",
      "since": "2027-01-02T03:40:23Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
+    },
+    {
+     "what": "Working on Social Manager",
+     "for": "Social Manager",
+     "kind": "build",
+     "since": "2027-01-02T06:19:04Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Main Computer Builder",
@@ -593,7 +603,7 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T06:04:38Z",
+   "heard_at": "2027-01-02T06:19:04Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
@@ -616,6 +626,14 @@
      "for": "Shares & Crypto",
      "kind": "build",
      "since": "2027-01-02T04:50:12Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
+    {
+     "what": "Working on Social Manager",
+     "for": "Social Manager",
+     "kind": "build",
+     "since": "2027-01-02T06:19:04Z",
      "checked_by": "Checker AI",
      "long": false
     },
@@ -1144,6 +1162,16 @@
      "for": "Shares & Crypto",
      "kind": "build",
      "since": "2027-01-02T04:50:12Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
+    },
+    {
+     "what": "Working on Social Manager",
+     "for": "Social Manager",
+     "kind": "build",
+     "since": "2027-01-02T06:19:04Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Main Computer Builder",
