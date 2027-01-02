@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-02T04:10:02Z",
+ "made_at": "2027-01-02T04:15:34Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -23,14 +23,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T04:08:00Z",
+   "heard_at": "2027-01-02T04:14:17Z",
    "jobs": [],
    "now": "Looking after 12 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Bargain Finder",
-     "at": "2027-01-02T04:08:00Z",
+     "result": "World Recipe Book",
+     "at": "2027-01-02T04:14:17Z",
      "where": null
     }
    ],
@@ -161,7 +161,7 @@
    "name": "My Progress Manager",
    "role": "This app: the project cards, the scores and this business map",
    "group": "project",
-   "state": "working",
+   "state": "quiet",
    "note": "Failed its newest check",
    "heard_at": "2027-01-02T03:10:20Z",
    "jobs": [
@@ -475,11 +475,22 @@
    "name": "World Recipe Book Manager",
    "role": "The world recipe book that works with no internet",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-02T04:03:00Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-02T04:14:17Z",
+   "jobs": [
+    {
+     "what": "Checking the live version",
+     "for": "World Recipe Book",
+     "kind": "check",
+     "since": "2027-01-02T04:14:17Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Laptop Checker",
+     "where": "Laptop"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -494,7 +505,7 @@
      "where": "Main computer"
     }
    ],
-   "next": "No next step on record",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -502,31 +513,26 @@
    "name": "Travel Hull Manager",
    "role": "The Australian travel guide site and app, with Quiet Flights",
    "group": "project",
-   "state": "working",
-   "note": "",
-   "heard_at": "2027-01-02T03:36:52Z",
-   "jobs": [
-    {
-     "what": "Working on small channel fixes",
-     "for": "Travel Hull",
-     "kind": "build",
-     "since": "2027-01-02T03:36:52Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Laptop Builder",
-     "where": "Laptop"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T04:14:07Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
      "at": "2027-01-02T03:28:00Z",
      "where": null,
      "result": "Passed at 89"
+    },
+    {
+     "what": "Work on small channel fixes",
+     "result": "Finished",
+     "at": "2027-01-02T04:14:07Z",
+     "where": "Laptop"
     }
    ],
-   "next": "A separate check by a different AI",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -809,7 +815,7 @@
    "ai": "builder",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-02T03:36:52Z",
+   "heard_at": "2027-01-02T04:14:07Z",
    "jobs": [
     {
      "what": "Working on Acreage Finder, no exact words for this job yet",
@@ -826,14 +832,6 @@
      "since": "2027-01-02T00:19:42Z",
      "checked_by": "Checker AI",
      "long": true
-    },
-    {
-     "what": "Working on small channel fixes",
-     "for": "Travel Hull",
-     "kind": "build",
-     "since": "2027-01-02T03:36:52Z",
-     "checked_by": "Checker AI",
-     "long": false
     }
    ],
    "problems": 0,
@@ -843,9 +841,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on the wording (App Finder)",
+     "what": "Work on small channel fixes (Travel Hull)",
      "result": "Finished",
-     "at": "2027-01-02T02:45:43Z",
+     "at": "2027-01-02T04:14:07Z",
      "where": "Laptop"
     }
    ],
@@ -856,13 +854,21 @@
    "ai": "checker",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-02T03:29:45Z",
+   "heard_at": "2027-01-02T04:14:17Z",
    "jobs": [
     {
      "what": "Checking the plan",
      "for": "Hill View",
      "kind": "check",
      "since": "2027-01-02T01:33:26Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Checking the live version",
+     "for": "World Recipe Book",
+     "kind": "check",
+     "since": "2027-01-02T04:14:17Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -1144,7 +1150,7 @@
    "verdict": "fail",
    "checked_at": "2027-01-02T00:54:48Z",
    "change": -48,
-   "changed_since": false,
+   "changed_since": true,
    "parts": [],
    "note": "Parked with a known fault. A passed version is being kept.",
    "live": true
@@ -1279,16 +1285,6 @@
      "where": "Laptop"
     },
     {
-     "what": "Working on small channel fixes",
-     "for": "Travel Hull",
-     "kind": "build",
-     "since": "2027-01-02T03:36:52Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Laptop Builder",
-     "where": "Laptop"
-    },
-    {
      "what": "Working on the business systems, no exact words for this job yet",
      "for": "the business systems",
      "kind": "build",
@@ -1355,6 +1351,16 @@
      "where": "Laptop"
     },
     {
+     "what": "Checking the live version",
+     "for": "World Recipe Book",
+     "kind": "check",
+     "since": "2027-01-02T04:14:17Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Laptop Checker",
+     "where": "Laptop"
+    },
+    {
      "what": "Checking Social Manager, no exact words for this job yet",
      "for": "Social Manager",
      "kind": "check",
@@ -1395,6 +1401,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on small channel fixes",
+     "for": "Travel Hull",
+     "kind": "build",
+     "by": "Laptop Builder",
+     "where": "Laptop",
+     "at": "2027-01-02T04:14:07Z",
+     "result": "Finished"
+    },
     {
      "what": "Working on Survive Offline, no exact words for this job yet",
      "for": "Survive Offline",
