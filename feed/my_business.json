@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T14:10:43Z",
+ "made_at": "2027-01-02T14:19:19Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "10 active jobs. 13 of 16 live projects passed their newest check, 2 not passed, 1 changed since the last check. 2 things need you. The Health mark is for the system only."
+  "detail": "11 active jobs. 13 of 16 live projects passed their newest check, 2 not passed, 1 changed since the last check. 2 things need you. The Health mark is for the system only."
  },
  "needs_you": [
   {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T14:06:06Z",
+   "heard_at": "2027-01-02T14:19:12Z",
    "jobs": [],
-   "now": "Looking after 10 open jobs",
+   "now": "Looking after 11 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Granite Thunder",
-     "at": "2027-01-02T14:06:06Z",
+     "result": "World Recipe Book",
+     "at": "2027-01-02T14:19:12Z",
      "where": null
     }
    ],
@@ -49,7 +49,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T13:51:32Z",
+   "heard_at": "2027-01-02T14:19:08Z",
    "jobs": [
     {
      "what": "Working on the business systems",
@@ -82,13 +82,13 @@
      "where": "Main computer"
     },
     {
-     "what": "Working on the business systems",
+     "what": "Checking the business systems",
      "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-02T13:19:06Z",
-     "checked_by": "Checker AI",
+     "kind": "check",
+     "since": "2027-01-02T14:19:08Z",
+     "checked_by": "This job is the check",
      "long": false,
-     "by": "Main Computer Builder",
+     "by": "Main Computer Checker",
      "where": "Main computer"
     }
    ],
@@ -101,9 +101,9 @@
      "where": null
     },
     {
-     "what": "Check of the business systems",
-     "result": "Did not pass",
-     "at": "2027-01-02T13:51:32Z",
+     "what": "Work on the business systems",
+     "result": "Finished",
+     "at": "2027-01-02T14:18:17Z",
      "where": "Main computer"
     }
    ],
@@ -117,16 +117,26 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-02T14:06:06Z",
+   "heard_at": "2027-01-02T14:18:53Z",
    "jobs": [
     {
-     "what": "Checking the shared rule files",
+     "what": "Working on the shared rule files",
      "for": "Granite Thunder",
-     "kind": "check",
-     "since": "2027-01-02T14:06:06Z",
-     "checked_by": "This job is the check",
+     "kind": "build",
+     "since": "2027-01-02T14:18:18Z",
+     "checked_by": "Checker AI",
      "long": false,
-     "by": "Main Computer Checker",
+     "by": "Main Computer Builder",
+     "where": "Main computer"
+    },
+    {
+     "what": "Working on Granite Thunder",
+     "for": "Granite Thunder",
+     "kind": "build",
+     "since": "2027-01-02T14:18:53Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Main Computer Builder",
      "where": "Main computer"
     },
     {
@@ -135,16 +145,6 @@
      "kind": "check",
      "since": "2027-01-02T13:29:45Z",
      "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
-    },
-    {
-     "what": "Working on the plan",
-     "for": "Granite Thunder",
-     "kind": "build",
-     "since": "2027-01-02T13:39:01Z",
-     "checked_by": "Builder AI",
      "long": false,
      "by": "Main Computer Checker",
      "where": "Main computer"
@@ -181,9 +181,9 @@
      "result": "Passed at 90"
     },
     {
-     "what": "Work on the shared rule files (Granite Thunder)",
-     "result": "Finished",
-     "at": "2027-01-02T14:05:55Z",
+     "what": "Check of the shared rule files (Granite Thunder)",
+     "result": "Check finished",
+     "at": "2027-01-02T14:17:58Z",
      "where": "Main computer"
     }
    ],
@@ -434,11 +434,22 @@
    "name": "World Recipe Book Manager",
    "role": "The world recipe book that works with no internet",
    "group": "project",
-   "state": "waiting",
-   "note": "Waiting its turn",
-   "heard_at": "2027-01-02T14:04:15Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "",
+   "heard_at": "2027-01-02T14:19:12Z",
+   "jobs": [
+    {
+     "what": "Checking World Recipe Book",
+     "for": "World Recipe Book",
+     "kind": "check",
+     "since": "2027-01-02T14:19:12Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -453,7 +464,7 @@
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "No next step on record",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -583,9 +594,9 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T14:05:12Z",
-   "busy": 14,
-   "memory": 67,
+   "heard_at": "2027-01-02T14:19:20Z",
+   "busy": 36,
+   "memory": 62,
    "too_busy": false
   },
   {
@@ -619,8 +630,16 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T14:05:55Z",
+   "heard_at": "2027-01-02T14:18:53Z",
    "jobs": [
+    {
+     "what": "Working on the shared rule files",
+     "for": "Granite Thunder",
+     "kind": "build",
+     "since": "2027-01-02T14:18:18Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
     {
      "what": "Working on the video checker, on a private copy, last try",
      "for": "the business systems",
@@ -630,10 +649,10 @@
      "long": false
     },
     {
-     "what": "Working on the business systems",
-     "for": "the business systems",
+     "what": "Working on Granite Thunder",
+     "for": "Granite Thunder",
      "kind": "build",
-     "since": "2027-01-02T13:19:06Z",
+     "since": "2027-01-02T14:18:53Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -645,9 +664,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on the shared rule files (Granite Thunder)",
+     "what": "Work on the business systems",
      "result": "Finished",
-     "at": "2027-01-02T14:05:55Z",
+     "at": "2027-01-02T14:18:17Z",
      "where": "Main computer"
     }
    ],
@@ -658,16 +677,8 @@
    "ai": "checker",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T14:06:06Z",
+   "heard_at": "2027-01-02T14:19:08Z",
    "jobs": [
-    {
-     "what": "Checking the shared rule files",
-     "for": "Granite Thunder",
-     "kind": "check",
-     "since": "2027-01-02T14:06:06Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
     {
      "what": "Checking a picture clip for a song",
      "for": "Granite Thunder",
@@ -677,11 +688,11 @@
      "long": false
     },
     {
-     "what": "Working on the plan",
-     "for": "Granite Thunder",
-     "kind": "build",
-     "since": "2027-01-02T13:39:01Z",
-     "checked_by": "Builder AI",
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-02T14:19:08Z",
+     "checked_by": "This job is the check",
      "long": false
     }
    ],
@@ -694,11 +705,11 @@
     {
      "what": "Check of the shared rule files (Granite Thunder)",
      "result": "Check finished",
-     "at": "2027-01-02T14:04:07Z",
+     "at": "2027-01-02T14:17:58Z",
      "where": "Main computer"
     }
    ],
-   "next": "Hands it over for a separate check"
+   "next": "Writes down pass or fail"
   },
   {
    "id": "builder-second",
@@ -727,7 +738,7 @@
    "ai": "checker",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T14:04:41Z",
+   "heard_at": "2027-01-02T14:19:12Z",
    "jobs": [
     {
      "what": "Checking App Finder",
@@ -742,6 +753,14 @@
      "for": "Hill View",
      "kind": "check",
      "since": "2027-01-02T14:04:41Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Checking World Recipe Book",
+     "for": "World Recipe Book",
+     "kind": "check",
+     "since": "2027-01-02T14:19:12Z",
      "checked_by": "This job is the check",
      "long": false
     },
@@ -804,7 +823,7 @@
    "id": "checker-third",
    "ai": "checker",
    "computer": "third",
-   "state": "waiting",
+   "state": "quiet",
    "heard_at": "2027-01-02T13:17:56Z",
    "jobs": [],
    "problems": 0,
@@ -1204,6 +1223,16 @@
      "where": "Small laptop"
     },
     {
+     "what": "Working on the shared rule files",
+     "for": "Granite Thunder",
+     "kind": "build",
+     "since": "2027-01-02T14:18:18Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Main Computer Builder",
+     "where": "Main computer"
+    },
+    {
      "what": "Working on the video checker, on a private copy, last try",
      "for": "the business systems",
      "kind": "build",
@@ -1214,23 +1243,13 @@
      "where": "Main computer"
     },
     {
-     "what": "Working on the business systems",
-     "for": "the business systems",
+     "what": "Working on Granite Thunder",
+     "for": "Granite Thunder",
      "kind": "build",
-     "since": "2027-01-02T13:19:06Z",
+     "since": "2027-01-02T14:18:53Z",
      "checked_by": "Checker AI",
      "long": false,
      "by": "Main Computer Builder",
-     "where": "Main computer"
-    },
-    {
-     "what": "Working on the plan",
-     "for": "Granite Thunder",
-     "kind": "build",
-     "since": "2027-01-02T13:39:01Z",
-     "checked_by": "Builder AI",
-     "long": false,
-     "by": "Main Computer Checker",
      "where": "Main computer"
     },
     {
@@ -1250,20 +1269,20 @@
    "name": "Being checked",
    "items": [
     {
-     "what": "Checking the shared rule files",
+     "what": "Checking a picture clip for a song",
      "for": "Granite Thunder",
      "kind": "check",
-     "since": "2027-01-02T14:06:06Z",
+     "since": "2027-01-02T13:29:45Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Main Computer Checker",
      "where": "Main computer"
     },
     {
-     "what": "Checking a picture clip for a song",
-     "for": "Granite Thunder",
+     "what": "Checking the business systems",
+     "for": "the business systems",
      "kind": "check",
-     "since": "2027-01-02T13:29:45Z",
+     "since": "2027-01-02T14:19:08Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Main Computer Checker",
@@ -1288,6 +1307,16 @@
      "long": false,
      "by": "Desktop Checker",
      "where": "Desktop (second computer)"
+    },
+    {
+     "what": "Checking World Recipe Book",
+     "for": "World Recipe Book",
+     "kind": "check",
+     "since": "2027-01-02T14:19:12Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
     }
    ]
   },
@@ -1306,6 +1335,33 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on the business systems",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
+     "at": "2027-01-02T14:18:17Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Checking the shared rule files",
+     "for": "Granite Thunder",
+     "kind": "check",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
+     "at": "2027-01-02T14:17:58Z",
+     "result": "Check finished"
+    },
+    {
+     "what": "Working on the plan",
+     "for": "Granite Thunder",
+     "kind": "build",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
+     "at": "2027-01-02T14:17:58Z",
+     "result": "Finished"
+    },
     {
      "what": "Working on the shared rule files",
      "for": "Granite Thunder",
@@ -1516,7 +1572,7 @@
   }
  ],
  "checks_today": {
-  "passed": 5,
+  "passed": 6,
   "failed": 5,
   "unread": 2
  },
