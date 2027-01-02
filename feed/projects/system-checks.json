@@ -5,11 +5,11 @@
   "stage": "build",
   "pass": 80,
   "updated": "2027-01-02",
-  "checked_at": "2027-01-02T19:15:51+11:00",
+  "checked_at": "2027-01-02T19:59:40+11:00",
   "goal": "Pass a separate check at 80/100 or more",
   "time_to_goal": "Handled by the system update.",
   "next_step": "Fix the new his words first and run a new check.",
-  "working_now": "Local system checks. New quiet watch on paper engine: passed, 92 out of 100, checked 2 Jan. New his words first: not passed, 72 out of 100, checked 2 Jan. New social jobs side by side: passed, 91 out of 100, checked 2 Jan. New sky camera app: passed, 94 out of 100, checked 2 Jan. New 30-minute fault alarm fix: not passed, 68 out of 100, checked 2 Jan. New 30-minute fault alarm fix: not passed, 58 out of 100, checked 2 Jan. New 30-minute fault alarm fix: passed, 93 out of 100, checked 2 Jan. New keeper that restarts this page's updates: passed, 91 out of 100, checked 2 Jan. New quiet mail message: passed, 92 out of 100, checked 2 Jan. New system checks: passed, 96 out of 100, checked 2 Jan. New records: not passed, 83 out of 100, checked 1 Jan. New second backup copy: passed, 95 out of 100, checked 1 Jan. New backup restore test: passed, 96 out of 100, checked 1 Jan. New health score update: passed, 86 out of 100, checked 1 Jan. New audit: passed, 82 out of 100, checked 1 Jan. New split health scores: not passed, 74 out of 100, checked 1 Jan. New website test kit: passed, 84 out of 100, checked 31 Dec. New business structure: passed, 84 out of 100, checked 31 Dec. New finishing check: not passed, 66 out of 100, checked 31 Dec. New free tools list: not passed, 74 out of 100, checked 31 Dec. New test for past mistakes: passed, 82 out of 100, checked 31 Dec.",
+  "working_now": "Local system checks. New his words first: not passed, 78 out of 100, checked 2 Jan. New quiet watch on paper engine: passed, 92 out of 100, checked 2 Jan. New social jobs side by side: passed, 91 out of 100, checked 2 Jan. New sky camera app: passed, 94 out of 100, checked 2 Jan. New 30-minute fault alarm fix: not passed, 68 out of 100, checked 2 Jan. New 30-minute fault alarm fix: not passed, 58 out of 100, checked 2 Jan. New 30-minute fault alarm fix: passed, 93 out of 100, checked 2 Jan. New keeper that restarts this page's updates: passed, 91 out of 100, checked 2 Jan. New quiet mail message: passed, 92 out of 100, checked 2 Jan. New system checks: passed, 96 out of 100, checked 2 Jan. New records: not passed, 83 out of 100, checked 1 Jan. New second backup copy: passed, 95 out of 100, checked 1 Jan. New backup restore test: passed, 96 out of 100, checked 1 Jan. New health score update: passed, 86 out of 100, checked 1 Jan. New audit: passed, 82 out of 100, checked 1 Jan. New split health scores: not passed, 74 out of 100, checked 1 Jan. New website test kit: passed, 84 out of 100, checked 31 Dec. New business structure: passed, 84 out of 100, checked 31 Dec. New finishing check: not passed, 66 out of 100, checked 31 Dec. New free tools list: not passed, 74 out of 100, checked 31 Dec. New test for past mistakes: passed, 82 out of 100, checked 31 Dec.",
   "next_up": "Fix the new his words first and run a new check.",
   "needs_owner": "",
   "say_to_approve": "",
@@ -44,7 +44,7 @@
     },
     {
       "date": "2027-01-02",
-      "text": "New his words first: not passed, 72 out of 100, checked 2 Jan."
+      "text": "New his words first: not passed, 78 out of 100, checked 2 Jan."
     },
     {
       "date": "2027-01-02",

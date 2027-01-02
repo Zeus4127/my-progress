@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T08:58:19Z",
+ "made_at": "2027-01-02T09:03:46Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "8 active jobs. 11 of 16 live projects passed their newest check, 3 not passed, 2 changed since the last check. 2 things need you."
+  "detail": "6 active jobs. 12 of 16 live projects passed their newest check, 3 not passed, 1 changed since the last check. 2 things need you."
  },
  "needs_you": [
   {
@@ -30,7 +30,7 @@
    "note": "",
    "heard_at": "2027-01-02T08:50:12Z",
    "jobs": [],
-   "now": "Looking after 8 open jobs",
+   "now": "Looking after 6 open jobs",
    "last": [
     {
      "what": "Newest job opened",
@@ -49,7 +49,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T08:50:12Z",
+   "heard_at": "2027-01-02T09:02:17Z",
    "jobs": [
     {
      "what": "Working on the business systems",
@@ -80,16 +80,6 @@
      "long": false,
      "by": "Main Computer Checker",
      "where": "Main computer"
-    },
-    {
-     "what": "Checking the business systems",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-02T08:50:12Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
     }
    ],
    "now": null,
@@ -101,9 +91,9 @@
      "where": null
     },
     {
-     "what": "Work on the business systems, on a private copy",
-     "result": "Finished",
-     "at": "2027-01-02T08:50:01Z",
+     "what": "Check of the business systems",
+     "result": "Did not pass",
+     "at": "2027-01-02T09:02:17Z",
      "where": "Main computer"
     }
    ],
@@ -210,7 +200,7 @@
     },
     {
      "what": "Check of the counts of checks and AI use",
-     "result": "Check finished",
+     "result": "Passed at 92",
      "at": "2027-01-02T08:57:08Z",
      "where": "Main computer"
     }
@@ -393,37 +383,20 @@
    "name": "Survive Offline Manager",
    "role": "The survival guide site and apps that work with no internet",
    "group": "project",
-   "state": "working",
-   "note": "Parked. A job on it is still open.",
-   "heard_at": "2027-01-02T08:45:27Z",
-   "jobs": [
-    {
-     "what": "Checking the live version",
-     "for": "Survive Offline",
-     "kind": "check",
-     "since": "2027-01-02T08:45:27Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Parked.",
+   "heard_at": "2027-01-02T08:59:29Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
-     "at": "2027-01-02T05:31:00Z",
+     "at": "2027-01-02T08:57:30Z",
      "where": null,
-     "result": "Passed at 88"
-    },
-    {
-     "what": "Check of Survive Offline",
-     "result": "Check finished",
-     "at": "2027-01-02T08:33:20Z",
-     "where": "Laptop"
+     "result": "Passed at 95"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Nothing while it is parked",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -627,21 +600,13 @@
    "ai": "checker",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T08:57:08Z",
+   "heard_at": "2027-01-02T09:02:17Z",
    "jobs": [
     {
      "what": "Checking a video clip",
      "for": "the business systems",
      "kind": "check",
      "since": "2027-01-02T08:46:05Z",
-     "checked_by": "This job is the check",
-     "long": false
-    },
-    {
-     "what": "Checking the business systems",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-02T08:50:12Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -653,9 +618,9 @@
    "now": null,
    "last": [
     {
-     "what": "Check of the counts of checks and AI use (My Progress)",
-     "result": "Check finished",
-     "at": "2027-01-02T08:57:08Z",
+     "what": "Check of the business systems",
+     "result": "Did not pass",
+     "at": "2027-01-02T09:02:17Z",
      "where": "Main computer"
     }
    ],
@@ -665,7 +630,7 @@
    "id": "builder-second",
    "ai": "builder",
    "computer": "second",
-   "state": "waiting",
+   "state": "quiet",
    "heard_at": "2027-01-02T07:59:19Z",
    "jobs": [],
    "problems": 0,
@@ -688,7 +653,7 @@
    "ai": "checker",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T08:45:27Z",
+   "heard_at": "2027-01-02T08:59:29Z",
    "jobs": [
     {
      "what": "Working on Granite Thunder",
@@ -705,14 +670,6 @@
      "since": "2027-01-02T08:41:24Z",
      "checked_by": "This job is the check",
      "long": false
-    },
-    {
-     "what": "Checking the live version",
-     "for": "Survive Offline",
-     "kind": "check",
-     "since": "2027-01-02T08:45:27Z",
-     "checked_by": "This job is the check",
-     "long": false
     }
    ],
    "problems": 0,
@@ -722,9 +679,9 @@
    "now": null,
    "last": [
     {
-     "what": "Check of Granite Storms",
-     "result": "Check finished",
-     "at": "2027-01-02T08:11:08Z",
+     "what": "Check of the live version (Survive Offline)",
+     "result": "Passed at 95",
+     "at": "2027-01-02T08:59:29Z",
      "where": "Desktop (second computer)"
     }
    ],
@@ -1061,10 +1018,10 @@
   {
    "id": "survival",
    "name": "Survive Offline",
-   "score": 88,
+   "score": 95,
    "verdict": "pass",
-   "checked_at": "2027-01-02T05:31:00Z",
-   "change": -8,
+   "checked_at": "2027-01-02T08:57:30Z",
+   "change": 7,
    "changed_since": false,
    "parts": [],
    "note": "Parked.",
@@ -1219,30 +1176,10 @@
      "where": "Main computer"
     },
     {
-     "what": "Checking the business systems",
-     "for": "the business systems",
-     "kind": "check",
-     "since": "2027-01-02T08:50:12Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
-    },
-    {
      "what": "Checking Studio Hull",
      "for": "Studio Hull",
      "kind": "check",
      "since": "2027-01-02T08:41:24Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Desktop Checker",
-     "where": "Desktop (second computer)"
-    },
-    {
-     "what": "Checking the live version",
-     "for": "Survive Offline",
-     "kind": "check",
-     "since": "2027-01-02T08:45:27Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Desktop Checker",
@@ -1266,13 +1203,31 @@
    "name": "Done today",
    "items": [
     {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
+     "at": "2027-01-02T09:02:17Z",
+     "result": "Did not pass"
+    },
+    {
+     "what": "Checking the live version",
+     "for": "Survive Offline",
+     "kind": "check",
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T08:59:29Z",
+     "result": "Passed at 95"
+    },
+    {
      "what": "Checking the counts of checks and AI use",
      "for": "My Progress",
      "kind": "check",
      "by": "Main Computer Checker",
      "where": "Main computer",
      "at": "2027-01-02T08:57:08Z",
-     "result": "Check finished"
+     "result": "Passed at 92"
     },
     {
      "what": "Working on a picture clip for a song",
@@ -3050,8 +3005,8 @@
   }
  ],
  "checks_today": {
-  "passed": 75,
-  "failed": 57,
+  "passed": 76,
+  "failed": 58,
   "unread": 9
  },
  "records_missing": 0
