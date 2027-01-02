@@ -1,7 +1,12 @@
 {
   "projects": [
     "social-manager",
+    "acreage",
     "appfinder",
+    "bargain",
+    "print",
+    "hill",
+    "pulse-routine",
     "studio",
     "survival",
     "track",
@@ -11,14 +16,9 @@
     "granite-storms",
     "my-progress",
     "shares",
+    "pitchsites",
     "client-job",
     "system-checks",
-    "acreage",
-    "bargain",
-    "print",
-    "hill",
-    "pulse-routine",
-    "pitchsites",
     "parked",
     "system"
   ]

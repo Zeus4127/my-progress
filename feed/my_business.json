@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T08:47:15Z",
+ "made_at": "2027-01-02T08:52:47Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "9 active jobs. 11 of 16 live projects passed their newest check, 3 not passed, 2 changed since the last check. 2 things need you."
+  "detail": "10 active jobs. 11 of 16 live projects passed their newest check, 3 not passed, 2 changed since the last check. 2 things need you."
  },
  "needs_you": [
   {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T08:46:05Z",
+   "heard_at": "2027-01-02T08:50:12Z",
    "jobs": [],
-   "now": "Looking after 9 open jobs",
+   "now": "Looking after 10 open jobs",
    "last": [
     {
      "what": "Newest job opened",
      "result": "the business systems",
-     "at": "2027-01-02T08:46:05Z",
+     "at": "2027-01-02T08:50:12Z",
      "where": null
     }
    ],
@@ -49,7 +49,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T08:46:05Z",
+   "heard_at": "2027-01-02T08:50:12Z",
    "jobs": [
     {
      "what": "Working on the business systems",
@@ -72,20 +72,20 @@
      "where": "Small laptop"
     },
     {
-     "what": "Working on the business systems, on a private copy",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-02T08:27:17Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Main Computer Builder",
-     "where": "Main computer"
-    },
-    {
      "what": "Checking a video clip",
      "for": "the business systems",
      "kind": "check",
      "since": "2027-01-02T08:46:05Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Checker",
+     "where": "Main computer"
+    },
+    {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-02T08:50:12Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Main Computer Checker",
@@ -101,10 +101,10 @@
      "where": null
     },
     {
-     "what": "Work on a video clip",
+     "what": "Work on the business systems, on a private copy",
      "result": "Finished",
-     "at": "2027-01-02T08:45:55Z",
-     "where": "Laptop"
+     "at": "2027-01-02T08:50:01Z",
+     "where": "Main computer"
     }
    ],
    "next": "A separate check by a different AI",
@@ -117,8 +117,18 @@
    "group": "top",
    "state": "working",
    "note": "Failed its newest check: Granite Storms, Granite Thunder",
-   "heard_at": "2027-01-02T08:24:30Z",
+   "heard_at": "2027-01-02T08:47:24Z",
    "jobs": [
+    {
+     "what": "Working on Social Manager",
+     "for": "Social Manager",
+     "kind": "build",
+     "since": "2027-01-02T08:47:24Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Laptop Builder",
+     "where": "Laptop"
+    },
     {
      "what": "Working on a picture clip for a song",
      "for": "Granite Thunder",
@@ -273,7 +283,7 @@
    "role": "The 3D printing shop: its website and its app",
    "group": "project",
    "state": "waiting",
-   "note": "Parked.",
+   "note": "Waiting its turn",
    "heard_at": "2027-01-02T08:17:39Z",
    "jobs": [],
    "now": "Nothing running",
@@ -285,7 +295,7 @@
      "result": "Passed at 93"
     }
    ],
-   "next": "Nothing while it is parked",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -342,7 +352,7 @@
    "role": "The finder for rural land that tells you the catch first",
    "group": "project",
    "state": "waiting",
-   "note": "Parked.",
+   "note": "Waiting its turn",
    "heard_at": "2027-01-02T07:13:12Z",
    "jobs": [],
    "now": "Nothing running",
@@ -354,7 +364,7 @@
      "result": "Passed at 94"
     }
    ],
-   "next": "Nothing while it is parked",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -384,7 +394,7 @@
    "role": "The finder for cheap vehicles and items worth reselling",
    "group": "project",
    "state": "waiting",
-   "note": "Parked.",
+   "note": "Waiting its turn",
    "heard_at": "2027-01-02T04:26:47Z",
    "jobs": [],
    "now": "Nothing running",
@@ -396,7 +406,7 @@
      "result": "Passed at 93"
     }
    ],
-   "next": "Nothing while it is parked",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -491,7 +501,7 @@
    "role": "The nature refuge website and app",
    "group": "project",
    "state": "waiting",
-   "note": "Parked.",
+   "note": "Waiting its turn",
    "heard_at": "2027-01-02T05:53:19Z",
    "jobs": [],
    "now": "Nothing running",
@@ -503,7 +513,7 @@
      "result": "Passed at 91"
     }
    ],
-   "next": "Nothing while it is parked",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -512,7 +522,7 @@
    "role": "The Vibe phone app for your daily routines",
    "group": "project",
    "state": "waiting",
-   "note": "Parked.",
+   "note": "Waiting its turn",
    "heard_at": "2026-12-30T11:18:22Z",
    "jobs": [],
    "now": "Nothing running",
@@ -524,7 +534,7 @@
      "result": "Passed at 94"
     }
    ],
-   "next": "Nothing while it is parked",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -533,7 +543,7 @@
    "role": "Sample websites made for local businesses",
    "group": "project",
    "state": "waiting",
-   "note": "Parked.",
+   "note": "Waiting its turn",
    "heard_at": "2027-01-01T12:40:12Z",
    "jobs": [],
    "now": "Nothing running",
@@ -551,7 +561,7 @@
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "Nothing while it is parked",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -580,25 +590,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T08:46:05Z",
-   "busy": 22,
-   "memory": 65,
+   "heard_at": "2027-01-02T08:50:12Z",
+   "busy": 26,
+   "memory": 68,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-02T08:35:12Z",
-   "busy": 12,
-   "memory": 32,
+   "heard_at": "2027-01-02T08:50:12Z",
+   "busy": 27,
+   "memory": 39,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-02T08:35:11Z",
-   "busy": 5,
-   "memory": 46,
+   "heard_at": "2027-01-02T08:50:11Z",
+   "busy": 12,
+   "memory": 50,
    "too_busy": false
   },
   {
@@ -616,7 +626,7 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T08:41:20Z",
+   "heard_at": "2027-01-02T08:50:01Z",
    "jobs": [
     {
      "what": "Working on a picture clip for a song",
@@ -625,14 +635,6 @@
      "since": "2027-01-02T03:40:23Z",
      "checked_by": "Checker AI",
      "long": true
-    },
-    {
-     "what": "Working on the business systems, on a private copy",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-02T08:27:17Z",
-     "checked_by": "Checker AI",
-     "long": false
     }
    ],
    "problems": 2,
@@ -642,9 +644,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on the counts of checks and AI use (My Progress)",
+     "what": "Work on the business systems, on a private copy (the business systems)",
      "result": "Finished",
-     "at": "2027-01-02T08:41:20Z",
+     "at": "2027-01-02T08:50:01Z",
      "where": "Main computer"
     }
    ],
@@ -655,7 +657,7 @@
    "ai": "checker",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T08:46:05Z",
+   "heard_at": "2027-01-02T08:50:12Z",
    "jobs": [
     {
      "what": "Checking a video clip",
@@ -670,6 +672,14 @@
      "for": "My Progress",
      "kind": "check",
      "since": "2027-01-02T08:41:20Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-02T08:50:12Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -763,13 +773,21 @@
    "ai": "builder",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-02T08:45:55Z",
+   "heard_at": "2027-01-02T08:47:24Z",
    "jobs": [
     {
      "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
      "since": "2027-01-02T07:22:00Z",
+     "checked_by": "Checker AI",
+     "long": false
+    },
+    {
+     "what": "Working on Social Manager",
+     "for": "Social Manager",
+     "kind": "build",
+     "since": "2027-01-02T08:47:24Z",
      "checked_by": "Checker AI",
      "long": false
     }
@@ -921,10 +939,10 @@
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-02T08:35:11Z",
+   "checked_at": "2027-01-02T08:50:11Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 7:35 pm, 2 Jan: 9 of 9 good.",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 7:50 pm, 2 Jan: 9 of 9 good.",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -951,7 +969,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-02T09:20:11Z",
+   "good_until": "2027-01-02T09:35:11Z",
    "live": false
   },
   {
@@ -1015,7 +1033,7 @@
    "change": 4,
    "changed_since": false,
    "parts": [],
-   "note": "Parked.",
+   "note": "",
    "live": true
   },
   {
@@ -1051,7 +1069,7 @@
    "change": 6,
    "changed_since": false,
    "parts": [],
-   "note": "Parked.",
+   "note": "",
    "live": true
   },
   {
@@ -1075,7 +1093,7 @@
    "change": 49,
    "changed_since": false,
    "parts": [],
-   "note": "Parked.",
+   "note": "",
    "live": true
   },
   {
@@ -1123,7 +1141,7 @@
    "change": 13,
    "changed_since": false,
    "parts": [],
-   "note": "Parked.",
+   "note": "",
    "live": true
   },
   {
@@ -1135,7 +1153,7 @@
    "change": 17,
    "changed_since": false,
    "parts": [],
-   "note": "Parked.",
+   "note": "",
    "live": true
   },
   {
@@ -1147,7 +1165,7 @@
    "change": null,
    "changed_since": false,
    "parts": [],
-   "note": "Demo only, not live yet. Parked.",
+   "note": "Demo only, not live yet.",
    "live": false
   }
  ],
@@ -1188,6 +1206,16 @@
      "where": "Laptop"
     },
     {
+     "what": "Working on Social Manager",
+     "for": "Social Manager",
+     "kind": "build",
+     "since": "2027-01-02T08:47:24Z",
+     "checked_by": "Checker AI",
+     "long": false,
+     "by": "Laptop Builder",
+     "where": "Laptop"
+    },
+    {
      "what": "Working on the business systems",
      "for": "the business systems",
      "kind": "build",
@@ -1204,16 +1232,6 @@
      "since": "2027-01-02T03:40:23Z",
      "checked_by": "Checker AI",
      "long": true,
-     "by": "Main Computer Builder",
-     "where": "Main computer"
-    },
-    {
-     "what": "Working on the business systems, on a private copy",
-     "for": "the business systems",
-     "kind": "build",
-     "since": "2027-01-02T08:27:17Z",
-     "checked_by": "Checker AI",
-     "long": false,
      "by": "Main Computer Builder",
      "where": "Main computer"
     },
@@ -1248,6 +1266,16 @@
      "for": "My Progress",
      "kind": "check",
      "since": "2027-01-02T08:41:20Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Main Computer Checker",
+     "where": "Main computer"
+    },
+    {
+     "what": "Checking the business systems",
+     "for": "the business systems",
+     "kind": "check",
+     "since": "2027-01-02T08:50:12Z",
      "checked_by": "This job is the check",
      "long": false,
      "by": "Main Computer Checker",
@@ -1290,6 +1318,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on the business systems, on a private copy",
+     "for": "the business systems",
+     "kind": "build",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
+     "at": "2027-01-02T08:50:01Z",
+     "result": "Finished"
+    },
     {
      "what": "Working on a video clip",
      "for": "the business systems",
@@ -3026,19 +3063,19 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 57,
-   "read_at": "2027-01-02T08:32:00Z",
+   "read_at": "2027-01-02T08:47:00Z",
    "tone": "watch",
    "forecast": {
     "state": "runs_out",
     "percent": null,
-    "at": "2027-01-04T07:22:00Z"
+    "at": "2027-01-04T09:00:00Z"
    }
   },
   {
    "id": "checker",
    "name": "Checker AI",
    "used": 11,
-   "read_at": "2027-01-02T08:31:00Z",
+   "read_at": "2027-01-02T08:46:00Z",
    "tone": "good",
    "forecast": {
     "state": "unproven",
@@ -3048,7 +3085,7 @@
   }
  ],
  "checks_today": {
-  "passed": 73,
+  "passed": 75,
   "failed": 57,
   "unread": 9
  },
