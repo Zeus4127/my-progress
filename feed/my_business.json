@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T04:04:28Z",
+ "made_at": "2027-01-02T04:10:02Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "11 active jobs. 3 on the work list failed the newest check: Granite Storms, Granite Thunder, My Progress. 2 parked with a known fault: Granite Belt 3D, Bargain Finder. 1 thing needs you."
+  "detail": "12 active jobs. 3 on the work list failed the newest check: Granite Storms, Granite Thunder, My Progress. 2 parked with a known fault: Granite Belt 3D, Bargain Finder. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -23,14 +23,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T04:03:07Z",
+   "heard_at": "2027-01-02T04:08:00Z",
    "jobs": [],
-   "now": "Looking after 11 open jobs",
+   "now": "Looking after 12 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Granite Belt 3D",
-     "at": "2027-01-02T04:03:07Z",
+     "result": "Bargain Finder",
+     "at": "2027-01-02T04:08:00Z",
      "where": null
     }
    ],
@@ -44,7 +44,7 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T03:31:37Z",
+   "heard_at": "2027-01-02T04:07:51Z",
    "jobs": [
     {
      "what": "Working on the business systems, no exact words for this job yet",
@@ -66,10 +66,10 @@
      "where": null
     },
     {
-     "what": "Check of the plan",
-     "result": "Stopped early",
-     "at": "2027-01-02T01:52:50Z",
-     "where": "Desktop (second computer)"
+     "what": "A job this page has no exact words for",
+     "result": "Check finished",
+     "at": "2027-01-02T04:07:51Z",
+     "where": "Main computer"
     }
    ],
    "next": "A separate check by a different AI",
@@ -399,11 +399,22 @@
    "name": "Bargain Finder Manager",
    "role": "The finder for cheap vehicles and items worth reselling",
    "group": "project",
-   "state": "waiting",
-   "note": "Parked with a known fault. A passed version is being kept.",
-   "heard_at": "2027-01-02T03:02:58Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "Parked with a known fault. A passed version is being kept. A job on it is still open.",
+   "heard_at": "2027-01-02T04:08:00Z",
+   "jobs": [
+    {
+     "what": "Checking the live version",
+     "for": "Bargain Finder",
+     "kind": "check",
+     "since": "2027-01-02T04:08:00Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -418,7 +429,7 @@
      "where": "Main computer"
     }
    ],
-   "next": "Nothing while it is parked. A known fault is still to fix",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -426,18 +437,18 @@
    "name": "Survive Offline Manager",
    "role": "The survival guide site and apps that work with no internet",
    "group": "project",
-   "state": "quiet",
+   "state": "working",
    "note": "Parked. A job on it is still open.",
-   "heard_at": "2027-01-02T02:56:25Z",
+   "heard_at": "2027-01-02T04:07:56Z",
    "jobs": [
     {
-     "what": "Working on Survive Offline, no exact words for this job yet",
+     "what": "Checking Survive Offline, no exact words for this job yet",
      "for": "Survive Offline",
-     "kind": "build",
-     "since": "2027-01-02T02:56:25Z",
-     "checked_by": "Checker AI",
+     "kind": "check",
+     "since": "2027-01-02T04:07:56Z",
+     "checked_by": "This job is the check",
      "long": false,
-     "by": "Desktop Builder",
+     "by": "Desktop Checker",
      "where": "Desktop (second computer)"
     }
    ],
@@ -450,13 +461,13 @@
      "result": "Passed at 96"
     },
     {
-     "what": "Check of the live version",
-     "result": "Check finished",
-     "at": "2026-12-30T06:31:37Z",
+     "what": "A job this page has no exact words for",
+     "result": "Finished",
+     "at": "2027-01-02T04:07:56Z",
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "A separate check by a different AI",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -624,25 +635,25 @@
   {
    "id": "main",
    "name": "Main computer",
-   "heard_at": "2027-01-02T03:59:58Z",
-   "busy": 16,
-   "memory": 72,
+   "heard_at": "2027-01-02T04:05:16Z",
+   "busy": 10,
+   "memory": 71,
    "too_busy": false
   },
   {
    "id": "second",
    "name": "Second computer",
-   "heard_at": "2027-01-02T03:50:12Z",
-   "busy": 23,
+   "heard_at": "2027-01-02T04:05:12Z",
+   "busy": 31,
    "memory": 30,
    "too_busy": false
   },
   {
    "id": "third",
    "name": "Third computer (laptop)",
-   "heard_at": "2027-01-02T03:50:11Z",
-   "busy": 61,
-   "memory": 65,
+   "heard_at": "2027-01-02T04:05:13Z",
+   "busy": 50,
+   "memory": 69,
    "too_busy": false
   }
  ],
@@ -652,7 +663,7 @@
    "ai": "builder",
    "computer": "main",
    "state": "working",
-   "heard_at": "2027-01-02T04:03:07Z",
+   "heard_at": "2027-01-02T04:07:51Z",
    "jobs": [
     {
      "what": "Working on a video clip",
@@ -694,9 +705,9 @@
    "now": null,
    "last": [
     {
-     "what": "Work on a video clip (Granite Thunder)",
-     "result": "Finished",
-     "at": "2027-01-02T03:40:16Z",
+     "what": "A job this page has no exact words for (the business systems)",
+     "result": "Check finished",
+     "at": "2027-01-02T04:07:51Z",
      "where": "Main computer"
     }
    ],
@@ -728,45 +739,52 @@
    "id": "builder-second",
    "ai": "builder",
    "computer": "second",
-   "state": "working",
-   "heard_at": "2027-01-02T03:27:36Z",
-   "jobs": [
-    {
-     "what": "Working on Survive Offline, no exact words for this job yet",
-     "for": "Survive Offline",
-     "kind": "build",
-     "since": "2027-01-02T02:56:25Z",
-     "checked_by": "Checker AI",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-02T04:07:56Z",
+   "jobs": [],
    "problems": 0,
    "name": "Desktop Builder",
    "role": "Builds and fixes things on the desktop, the second computer",
    "checked_by": "Checker AI, a different AI",
-   "now": null,
+   "now": "Nothing running",
    "last": [
     {
-     "what": "Work on the shared rule files (Track Edge)",
+     "what": "A job this page has no exact words for (Survive Offline)",
      "result": "Finished",
-     "at": "2027-01-02T03:27:36Z",
+     "at": "2027-01-02T04:07:56Z",
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "Hands it over for a separate check"
+   "next": "No next job on record"
   },
   {
    "id": "checker-second",
    "ai": "checker",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T03:47:48Z",
+   "heard_at": "2027-01-02T04:08:00Z",
    "jobs": [
     {
      "what": "Checking Social Manager, no exact words for this job yet",
      "for": "Social Manager",
      "kind": "check",
      "since": "2027-01-02T01:56:54Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Checking the live version",
+     "for": "Bargain Finder",
+     "kind": "check",
+     "since": "2027-01-02T04:08:00Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
+    {
+     "what": "Checking Survive Offline, no exact words for this job yet",
+     "for": "Survive Offline",
+     "kind": "check",
+     "since": "2027-01-02T04:07:56Z",
      "checked_by": "This job is the check",
      "long": false
     }
@@ -974,10 +992,10 @@
    },
    "score": null,
    "verdict": "none",
-   "checked_at": "2027-01-02T03:50:11Z",
+   "checked_at": "2027-01-02T04:05:12Z",
    "change": null,
    "changed_since": false,
-   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 2:50 pm, 2 Jan: 9 of 9 good.",
+   "note": "Counts Coordinator, Builder AI and Checker AI on 3 computers. Read 3:05 pm, 2 Jan: 9 of 9 good.",
    "parts": [
     {
      "name": "Builder AI brain",
@@ -1004,7 +1022,7 @@
      "changed_since": false
     }
    ],
-   "good_until": "2027-01-02T04:35:11Z",
+   "good_until": "2027-01-02T04:50:12Z",
    "live": false
   },
   {
@@ -1230,11 +1248,6 @@
      "at": "2027-01-02T01:42:00Z"
     },
     {
-     "what": "Parked with a known fault. A passed version is being kept.",
-     "for": "Bargain Finder (parked, known fault)",
-     "at": "2027-01-02T00:54:48Z"
-    },
-    {
      "what": "Next main project to start",
      "for": "Track Edge",
      "at": null
@@ -1324,16 +1337,6 @@
      "long": false,
      "by": "Main Computer Builder",
      "where": "Main computer"
-    },
-    {
-     "what": "Working on Survive Offline, no exact words for this job yet",
-     "for": "Survive Offline",
-     "kind": "build",
-     "since": "2027-01-02T02:56:25Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Desktop Builder",
-     "where": "Desktop (second computer)"
     }
    ]
   },
@@ -1360,6 +1363,26 @@
      "long": false,
      "by": "Desktop Checker",
      "where": "Desktop (second computer)"
+    },
+    {
+     "what": "Checking the live version",
+     "for": "Bargain Finder",
+     "kind": "check",
+     "since": "2027-01-02T04:08:00Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    },
+    {
+     "what": "Checking Survive Offline, no exact words for this job yet",
+     "for": "Survive Offline",
+     "kind": "check",
+     "since": "2027-01-02T04:07:56Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
     }
    ]
   },
@@ -1372,6 +1395,24 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on Survive Offline, no exact words for this job yet",
+     "for": "Survive Offline",
+     "kind": "build",
+     "by": "Desktop Builder",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T04:07:56Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Checking the business systems, no exact words for this job yet",
+     "for": "the business systems",
+     "kind": "check",
+     "by": "Main Computer Builder",
+     "where": "Main computer",
+     "at": "2027-01-02T04:07:51Z",
+     "result": "Check finished"
+    },
     {
      "what": "Checking the cooking app for the phone",
      "for": "World Recipe Book",
@@ -2469,19 +2510,19 @@
    "id": "builder",
    "name": "Builder AI",
    "used": 52,
-   "read_at": "2027-01-02T03:56:00Z",
+   "read_at": "2027-01-02T04:01:00Z",
    "tone": "watch",
    "forecast": {
     "state": "runs_out",
     "percent": null,
-    "at": "2027-01-04T13:46:00Z"
+    "at": "2027-01-04T13:56:00Z"
    }
   },
   {
    "id": "checker",
    "name": "Checker AI",
-   "used": 6,
-   "read_at": "2027-01-02T03:56:00Z",
+   "used": 5,
+   "read_at": "2027-01-02T04:01:00Z",
    "tone": "good",
    "forecast": {
     "state": "unproven",
@@ -2493,7 +2534,7 @@
  "checks_today": {
   "passed": 44,
   "failed": 40,
-  "unread": 4
+  "unread": 5
  },
  "records_missing": 0
 }

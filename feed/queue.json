@@ -32,7 +32,7 @@
   {
     "project": "bargain",
     "when": "Parked",
-    "text": "Bargain Finder: Parked with a known fault. Live website: not passed, 44 out of 100, checked 2 Jan. It has changed since that check. New website fixes: passed, 93 out of 100, checked 2 Jan. On hold, nothing to approve. App on the phone: passed, 94 out of 100, checked 30 Dec. The website is still online and the app is still on the phone. No new work until you pick it."
+    "text": "Bargain Finder: Parked with a known fault. Live website: not passed, 44 out of 100, checked 2 Jan. It has changed since that check. New website fixes: passed, 93 out of 100, checked 2 Jan. On hold, nothing to approve. App on the phone: passed, 94 out of 100, checked 30 Dec. The website is still online and the app is still on the phone. Running now: checking the live version, started 2 Jan, 3:08 pm."
   },
   {
     "project": "print",
