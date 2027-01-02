@@ -1,12 +1,12 @@
 {
  "version": 1,
- "made_at": "2027-01-02T02:14:26Z",
+ "made_at": "2027-01-02T02:19:54Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
   "tone": "bad",
   "title": "Working, but not healthy yet",
-  "detail": "11 active jobs. 3 on the work list failed the newest check: Granite Storms, Granite Thunder, Travel Hull. 2 parked with a known fault: Granite Belt 3D, Bargain Finder. 1 thing needs you."
+  "detail": "10 active jobs. 3 on the work list failed the newest check: Granite Storms, Granite Thunder, Travel Hull. 2 parked with a known fault: Granite Belt 3D, Bargain Finder. 1 thing needs you."
  },
  "needs_you": [
   {
@@ -23,14 +23,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T02:13:48Z",
+   "heard_at": "2027-01-02T02:19:43Z",
    "jobs": [],
-   "now": "Looking after 11 open jobs",
+   "now": "Looking after 10 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "Bargain Finder",
-     "at": "2027-01-02T02:13:48Z",
+     "result": "Acreage Finder",
+     "at": "2027-01-02T02:19:43Z",
      "where": null
     }
    ],
@@ -226,22 +226,11 @@
    "name": "3D Shop Manager",
    "role": "The 3D printing shop: its website and its app",
    "group": "project",
-   "state": "working",
-   "note": "Parked with a known fault. A passed version is being kept. A job on it is still open.",
-   "heard_at": "2027-01-02T01:52:20Z",
-   "jobs": [
-    {
-     "what": "Checking Granite Belt 3D, no exact words for this job yet",
-     "for": "Granite Belt 3D",
-     "kind": "check",
-     "since": "2027-01-02T01:52:20Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Parked with a known fault. A passed version is being kept.",
+   "heard_at": "2027-01-02T02:19:10Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -251,12 +240,12 @@
     },
     {
      "what": "A job this page has no exact words for",
-     "result": "Finished",
-     "at": "2027-01-02T01:52:17Z",
+     "result": "Check finished",
+     "at": "2027-01-02T02:19:10Z",
      "where": "Main computer"
     }
    ],
-   "next": "The result of this check: go ahead, or back to be fixed",
+   "next": "Nothing while it is parked. A known fault is still to fix",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -342,16 +331,16 @@
    "group": "project",
    "state": "working",
    "note": "Parked. A job on it is still open.",
-   "heard_at": "2027-01-02T01:33:29Z",
+   "heard_at": "2027-01-02T02:19:43Z",
    "jobs": [
     {
-     "what": "Working on the wording",
+     "what": "Checking Acreage Finder, no exact words for this job yet",
      "for": "Acreage Finder",
-     "kind": "build",
-     "since": "2027-01-02T01:33:29Z",
-     "checked_by": "Checker AI",
+     "kind": "check",
+     "since": "2027-01-02T02:19:43Z",
+     "checked_by": "This job is the check",
      "long": false,
-     "by": "Laptop Builder",
+     "by": "Laptop Checker",
      "where": "Laptop"
     }
    ],
@@ -362,9 +351,15 @@
      "at": "2027-01-01T11:33:22Z",
      "where": null,
      "result": "Passed at 88"
+    },
+    {
+     "what": "Work on the wording",
+     "result": "Finished",
+     "at": "2027-01-02T02:19:10Z",
+     "where": "Laptop"
     }
    ],
-   "next": "A separate check by a different AI",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -698,32 +693,23 @@
    "id": "checker-main",
    "ai": "checker",
    "computer": "main",
-   "state": "working",
-   "heard_at": "2027-01-02T01:52:20Z",
-   "jobs": [
-    {
-     "what": "Checking Granite Belt 3D, no exact words for this job yet",
-     "for": "Granite Belt 3D",
-     "kind": "check",
-     "since": "2027-01-02T01:52:20Z",
-     "checked_by": "This job is the check",
-     "long": false
-    }
-   ],
+   "state": "waiting",
+   "heard_at": "2027-01-02T02:19:10Z",
+   "jobs": [],
    "problems": 1,
    "name": "Main Computer Checker",
    "role": "Checks other AIs' work, and does small jobs, on the main computer",
    "checked_by": "Builder AI, for anything it builds",
-   "now": null,
+   "now": "Nothing running",
    "last": [
     {
-     "what": "Check of the live version (Shares & Crypto)",
+     "what": "A job this page has no exact words for (Granite Belt 3D)",
      "result": "Check finished",
-     "at": "2027-01-02T01:51:51Z",
+     "at": "2027-01-02T02:19:10Z",
      "where": "Main computer"
     }
    ],
-   "next": "Writes down pass or fail"
+   "next": "No next job on record"
   },
   {
    "id": "builder-second",
@@ -800,16 +786,8 @@
    "ai": "builder",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-02T01:33:29Z",
+   "heard_at": "2027-01-02T02:19:10Z",
    "jobs": [
-    {
-     "what": "Working on the wording",
-     "for": "Acreage Finder",
-     "kind": "build",
-     "since": "2027-01-02T01:33:29Z",
-     "checked_by": "Checker AI",
-     "long": false
-    },
     {
      "what": "Working on Studio Hull, no exact words for this job yet, on a private copy",
      "for": "Studio Hull",
@@ -826,9 +804,9 @@
    "now": null,
    "last": [
     {
-     "what": "A job this page has no exact words for (the business systems)",
+     "what": "Work on the wording (Acreage Finder)",
      "result": "Finished",
-     "at": "2027-01-02T00:21:05Z",
+     "at": "2027-01-02T02:19:10Z",
      "where": "Laptop"
     }
    ],
@@ -839,8 +817,16 @@
    "ai": "checker",
    "computer": "third",
    "state": "working",
-   "heard_at": "2027-01-02T01:33:26Z",
+   "heard_at": "2027-01-02T02:19:43Z",
    "jobs": [
+    {
+     "what": "Checking Acreage Finder, no exact words for this job yet",
+     "for": "Acreage Finder",
+     "kind": "check",
+     "since": "2027-01-02T02:19:43Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
     {
      "what": "Checking the plan",
      "for": "Hill View",
@@ -1221,6 +1207,11 @@
      "at": "2026-12-31T12:49:15Z"
     },
     {
+     "what": "Parked with a known fault. A passed version is being kept.",
+     "for": "Granite Belt 3D (parked, known fault)",
+     "at": "2026-12-30T09:20:49Z"
+    },
+    {
      "what": "Check it again, it changed since its last check",
      "for": "Shares & Crypto",
      "at": "2027-01-02T00:50:00Z"
@@ -1246,16 +1237,6 @@
    "id": "building",
    "name": "Being built",
    "items": [
-    {
-     "what": "Working on the wording",
-     "for": "Acreage Finder",
-     "kind": "build",
-     "since": "2027-01-02T01:33:29Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Laptop Builder",
-     "where": "Laptop"
-    },
     {
      "what": "Working on Studio Hull, no exact words for this job yet, on a private copy",
      "for": "Studio Hull",
@@ -1323,6 +1304,16 @@
    "name": "Being checked",
    "items": [
     {
+     "what": "Checking Acreage Finder, no exact words for this job yet",
+     "for": "Acreage Finder",
+     "kind": "check",
+     "since": "2027-01-02T02:19:43Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Laptop Checker",
+     "where": "Laptop"
+    },
+    {
      "what": "Checking the plan",
      "for": "Hill View",
      "kind": "check",
@@ -1331,16 +1322,6 @@
      "long": false,
      "by": "Laptop Checker",
      "where": "Laptop"
-    },
-    {
-     "what": "Checking Granite Belt 3D, no exact words for this job yet",
-     "for": "Granite Belt 3D",
-     "kind": "check",
-     "since": "2027-01-02T01:52:20Z",
-     "checked_by": "This job is the check",
-     "long": false,
-     "by": "Main Computer Checker",
-     "where": "Main computer"
     },
     {
      "what": "Checking Social Manager, no exact words for this job yet",
@@ -1373,6 +1354,24 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on the wording",
+     "for": "Acreage Finder",
+     "kind": "build",
+     "by": "Laptop Builder",
+     "where": "Laptop",
+     "at": "2027-01-02T02:19:10Z",
+     "result": "Finished"
+    },
+    {
+     "what": "Checking Granite Belt 3D, no exact words for this job yet",
+     "for": "Granite Belt 3D",
+     "kind": "check",
+     "by": "Main Computer Checker",
+     "where": "Main computer",
+     "at": "2027-01-02T02:19:10Z",
+     "result": "Check finished"
+    },
     {
      "what": "Checking Bargain Finder, no exact words for this job yet",
      "for": "Bargain Finder",
@@ -2242,7 +2241,7 @@
  "checks_today": {
   "passed": 32,
   "failed": 33,
-  "unread": 2
+  "unread": 3
  },
  "records_missing": 0
 }
