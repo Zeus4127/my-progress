@@ -1,6 +1,6 @@
 {
  "version": 1,
- "made_at": "2027-01-02T07:38:59Z",
+ "made_at": "2027-01-02T07:44:33Z",
  "stale_minutes": 60,
  "pass_mark": 85,
  "headline": {
@@ -28,14 +28,14 @@
    "group": "top",
    "state": "working",
    "note": "",
-   "heard_at": "2027-01-02T07:33:56Z",
+   "heard_at": "2027-01-02T07:41:01Z",
    "jobs": [],
    "now": "Looking after 9 open jobs",
    "last": [
     {
      "what": "Newest job opened",
-     "result": "My Progress",
-     "at": "2027-01-02T07:33:56Z",
+     "result": "Shares & Crypto",
+     "at": "2027-01-02T07:41:01Z",
      "where": null
     }
    ],
@@ -234,22 +234,11 @@
    "name": "Studio Hull Manager",
    "role": "The website design business: its site, sample designs and app",
    "group": "project",
-   "state": "quiet",
-   "note": "",
-   "heard_at": "2027-01-02T05:54:00Z",
-   "jobs": [
-    {
-     "what": "Working on Studio Hull",
-     "for": "Studio Hull",
-     "kind": "build",
-     "since": "2027-01-02T05:54:00Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Desktop Builder",
-     "where": "Desktop (second computer)"
-    }
-   ],
-   "now": null,
+   "state": "waiting",
+   "note": "Waiting its turn",
+   "heard_at": "2027-01-02T07:39:43Z",
+   "jobs": [],
+   "now": "Nothing running",
    "last": [
     {
      "what": "Live check",
@@ -258,13 +247,13 @@
      "result": "Passed at 96"
     },
     {
-     "what": "Check of Studio Hull",
-     "result": "Did not pass at 83",
-     "at": "2027-01-02T05:53:19Z",
+     "what": "Work on Studio Hull",
+     "result": "Finished",
+     "at": "2027-01-02T07:39:43Z",
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "A separate check by a different AI",
+   "next": "No next step on record",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -274,7 +263,7 @@
    "group": "project",
    "state": "waiting",
    "note": "Parked.",
-   "heard_at": "2027-01-02T07:14:20Z",
+   "heard_at": "2027-01-02T07:41:01Z",
    "jobs": [],
    "now": "Nothing running",
    "last": [
@@ -326,11 +315,22 @@
    "name": "Shares and Crypto Manager",
    "role": "The shares and crypto site and app, with pretend money only",
    "group": "project",
-   "state": "stuck",
-   "note": "Failed its newest check and nobody is on it",
-   "heard_at": "2027-01-02T07:21:46Z",
-   "jobs": [],
-   "now": "Nothing running",
+   "state": "working",
+   "note": "Failed its newest check",
+   "heard_at": "2027-01-02T07:41:01Z",
+   "jobs": [
+    {
+     "what": "Checking the live version",
+     "for": "Shares & Crypto",
+     "kind": "check",
+     "since": "2027-01-02T07:41:01Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
+     "where": "Desktop (second computer)"
+    }
+   ],
+   "now": null,
    "last": [
     {
      "what": "Live check",
@@ -345,7 +345,7 @@
      "where": "Main computer"
     }
    ],
-   "next": "Fix it, then check it again",
+   "next": "The result of this check: go ahead, or back to be fixed",
    "checked_by": "A different AI, never its own"
   },
   {
@@ -697,7 +697,7 @@
    "ai": "builder",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T07:33:09Z",
+   "heard_at": "2027-01-02T07:39:43Z",
    "jobs": [
     {
      "what": "Checking a video clip",
@@ -705,14 +705,6 @@
      "kind": "check",
      "since": "2027-01-02T07:33:09Z",
      "checked_by": "This job is the check",
-     "long": false
-    },
-    {
-     "what": "Working on Studio Hull",
-     "for": "Studio Hull",
-     "kind": "build",
-     "since": "2027-01-02T05:54:00Z",
-     "checked_by": "Checker AI",
      "long": false
     }
    ],
@@ -723,21 +715,29 @@
    "now": null,
    "last": [
     {
-     "what": "Work on Granite Belt 3D",
+     "what": "Work on Studio Hull",
      "result": "Finished",
-     "at": "2027-01-02T06:47:56Z",
+     "at": "2027-01-02T07:39:43Z",
      "where": "Desktop (second computer)"
     }
    ],
-   "next": "Hands it over for a separate check"
+   "next": "Writes down pass or fail"
   },
   {
    "id": "checker-second",
    "ai": "checker",
    "computer": "second",
    "state": "working",
-   "heard_at": "2027-01-02T07:32:38Z",
+   "heard_at": "2027-01-02T07:41:01Z",
    "jobs": [
+    {
+     "what": "Checking the live version",
+     "for": "Shares & Crypto",
+     "kind": "check",
+     "since": "2027-01-02T07:41:01Z",
+     "checked_by": "This job is the check",
+     "long": false
+    },
     {
      "what": "Checking a video clip",
      "for": "Granite Storms",
@@ -1152,11 +1152,6 @@
      "at": "2027-01-02T05:02:14Z"
     },
     {
-     "what": "Fix it, then check it again",
-     "for": "Shares & Crypto",
-     "at": "2027-01-02T04:39:40Z"
-    },
-    {
      "what": "Next main project to start",
      "for": "Track Edge",
      "at": null
@@ -1216,16 +1211,6 @@
      "long": false,
      "by": "Main Computer Builder",
      "where": "Main computer"
-    },
-    {
-     "what": "Working on Studio Hull",
-     "for": "Studio Hull",
-     "kind": "build",
-     "since": "2027-01-02T05:54:00Z",
-     "checked_by": "Checker AI",
-     "long": false,
-     "by": "Desktop Builder",
-     "where": "Desktop (second computer)"
     }
    ]
   },
@@ -1251,6 +1236,16 @@
      "checked_by": "This job is the check",
      "long": false,
      "by": "Desktop Builder",
+     "where": "Desktop (second computer)"
+    },
+    {
+     "what": "Checking the live version",
+     "for": "Shares & Crypto",
+     "kind": "check",
+     "since": "2027-01-02T07:41:01Z",
+     "checked_by": "This job is the check",
+     "long": false,
+     "by": "Desktop Checker",
      "where": "Desktop (second computer)"
     },
     {
@@ -1280,6 +1275,15 @@
    "id": "done",
    "name": "Done today",
    "items": [
+    {
+     "what": "Working on Studio Hull",
+     "for": "Studio Hull",
+     "kind": "build",
+     "by": "Desktop Builder",
+     "where": "Desktop (second computer)",
+     "at": "2027-01-02T07:39:43Z",
+     "result": "Finished"
+    },
     {
      "what": "Working on a video clip",
      "for": "Granite Thunder",
@@ -2896,7 +2900,7 @@
  "checks_today": {
   "passed": 66,
   "failed": 53,
-  "unread": 7
+  "unread": 8
  },
  "records_missing": 0
 }
